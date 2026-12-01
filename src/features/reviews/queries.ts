@@ -12,7 +12,7 @@ export const REVIEW_COLUMNS = `
   longevity, projection, sillage, versatility, value,
   author:profiles!reviews_user_id_fkey ( username, display_name, avatar_url ),
   entry:user_fragrances!reviews_diary_entry_fk ( rating ),
-  fragrance:fragrances!reviews_fragrance_id_fkey ( slug, name, concentration, brand:brands!inner ( name ) )
+  fragrance:fragrances!reviews_fragrance_id_fkey ( slug, name, concentration, release_year, image_url, brand:brands!inner ( name ), family:fragrance_families ( slug ) )
 ` as const;
 
 type ServerClient = Awaited<ReturnType<typeof createClient>>;

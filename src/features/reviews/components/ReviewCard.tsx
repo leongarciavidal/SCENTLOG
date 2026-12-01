@@ -3,6 +3,7 @@ import { getFormatter, getTranslations } from "next-intl/server";
 import { Avatar } from "@/components/profile/Avatar";
 import { RatingStars } from "@/components/ui/RatingStars";
 import { getCurrentProfile } from "@/features/auth/session";
+import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -65,15 +66,33 @@ export async function ReviewCard({
       </header>
 
       {showFragrance ? (
-        <h3 className="flex flex-col gap-1">
-          <span className="eyebrow">{review.fragrance.brand.name}</span>
+        <div className="flex items-center gap-4">
           <Link
             href={`/fragrances/${review.fragrance.slug}`}
-            className="relative z-10 font-serif text-h2 hover:text-accent"
+            className="group relative z-10 w-14 shrink-0 sm:w-16"
+            aria-hidden="true"
+            tabIndex={-1}
           >
-            {review.fragrance.name}
+            <FragranceArtwork
+              name={review.fragrance.name}
+              brand={review.fragrance.brand.name}
+              concentrationShort={review.fragrance.concentration.toUpperCase()}
+              year={review.fragrance.release_year}
+              imageUrl={review.fragrance.image_url}
+              familySlug={review.fragrance.family?.slug}
+              className="[&_span]:hidden"
+            />
           </Link>
-        </h3>
+          <h3 className="flex flex-col gap-1">
+            <span className="eyebrow">{review.fragrance.brand.name}</span>
+            <Link
+              href={`/fragrances/${review.fragrance.slug}`}
+              className="relative z-10 font-serif text-h2 hover:text-accent"
+            >
+              {review.fragrance.name}
+            </Link>
+          </h3>
+        </div>
       ) : null}
 
       <p

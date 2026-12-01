@@ -45,7 +45,6 @@ etiquetas. Se registra desde la ficha del perfume con «Registrar uso».
 
 ## Pendiente o mejorable
 
-- Las reseñas del perfil muestran nombre y marca, pero no la miniatura del frasco.
 - Valorar un perfume no genera un evento propio: la nota aparece en el evento de
   colección o de diario.
 - Las etiquetas existen solo en el diario, no en la colección ni en las reseñas.
