@@ -26,6 +26,7 @@ type Entry = {
   added_on: string;
   quantity: number;
   bottle_sizes_ml: number[];
+  tags: string[];
 };
 
 export function DiaryPanel({
@@ -146,6 +147,26 @@ export function DiaryPanel({
       ) : null}
 
       <RatingInput name="rating" defaultValue={entry?.rating ?? null} />
+
+      <label className="flex flex-col gap-2">
+        <span className="eyebrow">{t("tags")}</span>
+        <input
+          type="text"
+          name="tags"
+          autoComplete="off"
+          placeholder={t("tagsPlaceholder")}
+          defaultValue={state.values?.tags ?? visibleEntry?.tags.join(", ") ?? ""}
+          aria-invalid={state.fieldErrors?.tags ? true : undefined}
+          aria-describedby="diary-tags-hint"
+          className="h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+        />
+        <span id="diary-tags-hint" className="text-xs text-fg-faint">
+          {t("tagsHint")}
+        </span>
+        {state.fieldErrors?.tags ? (
+          <span className="text-sm text-danger">{te(state.fieldErrors.tags)}</span>
+        ) : null}
+      </label>
 
       <label className="flex flex-col gap-2">
         <span className="eyebrow">{t("notes")}</span>

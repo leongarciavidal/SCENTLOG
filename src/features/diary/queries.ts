@@ -10,7 +10,7 @@ export async function getMyDiaryEntry(userId: string, fragranceId: string) {
   const supabase = await createClient();
   const { data } = await supabase
     .from("user_fragrances")
-    .select("id, status, rating, notes, is_private, added_on, quantity, bottle_sizes_ml")
+    .select("id, status, rating, notes, is_private, added_on, quantity, bottle_sizes_ml, tags")
     .eq("user_id", userId)
     .eq("fragrance_id", fragranceId)
     .maybeSingle();
@@ -22,7 +22,7 @@ export type CollectionSort = (typeof COLLECTION_SORTS)[number];
 export const COLLECTION_PAGE_SIZE = 24;
 
 const ENTRY_COLUMNS =
-  `id, status, rating, notes, is_private, added_on, quantity, fragrance:fragrances!inner ( ${FRAGRANCE_CARD_COLUMNS} )` as const;
+  `id, status, rating, notes, is_private, added_on, quantity, tags, fragrance:fragrances!inner ( ${FRAGRANCE_CARD_COLUMNS} )` as const;
 
 /**
  * A user's diary, optionally filtered by status. RLS hides private entries
@@ -111,3 +111,17 @@ export async function getEntriesByStatus(userId: string, status: "owned" | "wish
 }
 
 export type StatusEntry = Awaited<ReturnType<typeof getEntriesByStatus>>[number];
+
+/** Collection / wishlist entries carrying a tag (profile tag page). */
+export async function getEntriesWithTag(userId: string, tag: string) {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("user_fragrances")
+    .select(ENTRY_COLUMNS)
+    .eq("user_id", userId)
+    .in("status", [...VISIBLE_STATUSES])
+    .contains("tags", [tag])
+    .order("added_on", { ascending: false })
+    .limit(200);
+  return data ?? [];
+}

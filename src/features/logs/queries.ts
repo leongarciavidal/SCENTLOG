@@ -53,8 +53,15 @@ export async function getUserTags(userId: string) {
     .eq("user_id", userId)
     .not("tags", "eq", "{}")
     .limit(5000);
+  const { data: entries } = await supabase
+    .from("user_fragrances")
+    .select("tags")
+    .eq("user_id", userId)
+    .in("status", ["owned", "wishlist"])
+    .not("tags", "eq", "{}")
+    .limit(5000);
   const counts = new Map<string, number>();
-  for (const row of data ?? []) {
+  for (const row of [...(data ?? []), ...(entries ?? [])]) {
     for (const tag of row.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
   }
   return [...counts.entries()]

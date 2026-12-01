@@ -34,6 +34,7 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   const collection = page.getByRole("form", { name: "Your collection" });
   await collection.getByText("Owned", { exact: true }).click();
   await collection.getByLabel("3 stars", { exact: true }).check({ force: true });
+  await collection.getByLabel("Tags").fill("Winter, Signature");
   await collection.getByRole("button", { name: "Add to collection" }).click();
   await expect(collection.getByRole("status")).toHaveText("Saved to your collection.");
   await collection.getByLabel("5 stars", { exact: true }).check({ force: true });
@@ -72,7 +73,11 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   await expect(page.getByRole("heading", { name: "#night-out" })).toBeVisible();
   await expect(page.getByText("1 diary entry")).toBeVisible();
   await nav.getByRole("link", { name: "Tags", exact: true }).click();
-  await expect(page.getByRole("link", { name: /#winter/ })).toBeVisible();
+  // "winter" is used by the diary log and the collection entry.
+  await expect(page.getByRole("link", { name: /#winter\s*2/ })).toBeVisible();
+  await page.getByRole("link", { name: /#signature/ }).click();
+  await expect(page.getByRole("heading", { name: "In the collection" })).toBeVisible();
+  await expect(page.locator("main article")).toHaveCount(1);
 
   // --- Likes and activity --------------------------------------------------------
   await nav.getByRole("link", { name: "Likes", exact: true }).click();

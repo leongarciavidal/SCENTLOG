@@ -437,7 +437,10 @@
     "quantity": "Unidades",
     "sizes": "Tamaño de cada frasco (ml)",
     "sizesPlaceholder": "p. ej. 200, 60",
-    "sizesHint": "Opcional. Separa los tamaños con comas."
+    "sizesHint": "Opcional. Separa los tamaños con comas.",
+    "tags": "Etiquetas",
+    "tagsPlaceholder": "p. ej. invierno, oficina",
+    "tagsHint": "Opcional. Sepáralas con comas; aparecen en la pestaña Etiquetas de tu perfil."
   },
   "Collection": {
     "metaTitle": "Colección de {name}",
@@ -803,12 +806,15 @@
   "Tags": {
     "metaTitle": "Etiquetas de {name}",
     "count": "{count, plural, =0 {Ninguna etiqueta} one {# etiqueta} other {# etiquetas}}",
-    "explain": "Etiquetas añadidas a los registros del diario. Más grande, más usada.",
+    "explain": "Etiquetas añadidas a perfumes y registros del diario. Más grande, más usada.",
     "emptyOwn": "Añade etiquetas al registrar un uso (p. ej. verano, oficina).",
     "empty": "Todavía no hay etiquetas.",
     "tagTitle": "#{tag} · {name}",
     "allTags": "Todas las etiquetas",
     "logsWithTag": "{count, plural, one {# registro} other {# registros}}",
-    "tagEmpty": "No hay registros visibles con esta etiqueta."
+    "tagEmpty": "No hay registros visibles con esta etiqueta.",
+    "summary": "{entries, plural, =0 {} one {# perfume en la colección · } other {# perfumes en la colección · }}{logs, plural, one {# registro del diario} other {# registros del diario}}",
+    "inCollection": "En la colección",
+    "inDiary": "En el diario"
   }
 }

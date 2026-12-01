@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+import { MAX_TAGS, normalizeTags, TAG_PATTERN } from "@/features/logs/schemas";
+
 export const DIARY_STATUSES = ["owned", "tested", "wishlist", "finished"] as const;
 export type DiaryStatus = (typeof DIARY_STATUSES)[number];
 /**
@@ -69,6 +71,14 @@ export const diaryEntrySchema = z
     added_on: addedOn,
     quantity,
     bottle_sizes_ml: bottleSizes,
+    tags: z
+      .string()
+      .transform(normalizeTags)
+      .refine(
+        (tags) =>
+          tags.length <= MAX_TAGS && tags.every((tag) => tag.length <= 30 && TAG_PATTERN.test(tag)),
+        { error: "tagsInvalid" },
+      ),
   })
   // Same rule as the database: never more sizes than bottles.
   .refine((entry) => entry.bottle_sizes_ml.length <= entry.quantity, {

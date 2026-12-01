@@ -501,14 +501,14 @@ isOneToOne: false
                   ]
                 },"user_fragrances": {
                   Row: {
-                    "added_on": string,"bottle_sizes_ml": (number)[],"created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"notes": string | null,"quantity": number,"rating": number | null,"status": Database["public"]['Enums']["diary_status"],"updated_at": string,"user_id": string
+                    "added_on": string,"bottle_sizes_ml": (number)[],"created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"notes": string | null,"quantity": number,"rating": number | null,"status": Database["public"]['Enums']["diary_status"],"tags": (string)[],"updated_at": string,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "added_on"?: string,"bottle_sizes_ml"?: (number)[],"created_at"?: string,"fragrance_id": string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"quantity"?: number,"rating"?: number | null,"status": Database["public"]['Enums']["diary_status"],"updated_at"?: string,"user_id": string
+                    "added_on"?: string,"bottle_sizes_ml"?: (number)[],"created_at"?: string,"fragrance_id": string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"quantity"?: number,"rating"?: number | null,"status": Database["public"]['Enums']["diary_status"],"tags"?: (string)[],"updated_at"?: string,"user_id": string
                   }
                   Update: {
-                    "added_on"?: string,"bottle_sizes_ml"?: (number)[],"created_at"?: string,"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"quantity"?: number,"rating"?: number | null,"status"?: Database["public"]['Enums']["diary_status"],"updated_at"?: string,"user_id"?: string
+                    "added_on"?: string,"bottle_sizes_ml"?: (number)[],"created_at"?: string,"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"quantity"?: number,"rating"?: number | null,"status"?: Database["public"]['Enums']["diary_status"],"tags"?: (string)[],"updated_at"?: string,"user_id"?: string
                   }
                   Relationships: [
                     {

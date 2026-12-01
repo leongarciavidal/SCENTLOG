@@ -40,6 +40,13 @@ Cambiar o poner la nota de un perfume que ya está en la colección crea un even
 Las entradas privadas no generan eventos. Filtro: Actividad → Valoraciones.
 Pruebas: `supabase/tests/database/09_rating_activity.test.sql`.
 
+## Etiquetas en la colección (migración `20261204110000_collection_tags.sql`)
+
+Los perfumes de la colección y de deseados también aceptan etiquetas, desde el panel «Tu
+colección» de cada ficha. La pestaña Etiquetas suma las del diario y las de la colección,
+y cada etiqueta muestra ambos grupos.
+Pruebas: `supabase/tests/database/10_collection_tags.test.sql`.
+
 ## Publicar
 
 1. Llevar las migraciones a producción:
@@ -52,5 +59,4 @@ Pruebas: `supabase/tests/database/09_rating_activity.test.sql`.
 
 ## Pendiente o mejorable
 
-- Las etiquetas existen solo en el diario, no en la colección ni en las reseñas.
 - `FavoritesForm.tsx` ya no se usa (lo sustituye `FavoritesPicker.tsx`). Se puede borrar.

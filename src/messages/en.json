@@ -437,7 +437,10 @@
     "quantity": "Bottles",
     "sizes": "Size of each bottle (ml)",
     "sizesPlaceholder": "e.g. 200, 60",
-    "sizesHint": "Optional. Separate sizes with commas."
+    "sizesHint": "Optional. Separate sizes with commas.",
+    "tags": "Tags",
+    "tagsPlaceholder": "e.g. winter, office",
+    "tagsHint": "Optional. Separate with commas; they appear in your profile’s Tags tab."
   },
   "Collection": {
     "metaTitle": "{name}'s collection",
@@ -803,12 +806,15 @@
   "Tags": {
     "metaTitle": "{name}’s tags",
     "count": "{count, plural, =0 {No tags} one {# tag} other {# tags}}",
-    "explain": "Tags added to diary entries. Bigger means used more often.",
+    "explain": "Tags added to fragrances and diary entries. Bigger means used more often.",
     "emptyOwn": "Add tags when you log a wear (e.g. summer, office).",
     "empty": "No tags yet.",
     "tagTitle": "#{tag} · {name}",
     "allTags": "All tags",
     "logsWithTag": "{count, plural, one {# diary entry} other {# diary entries}}",
-    "tagEmpty": "No visible entries with this tag."
+    "tagEmpty": "No visible entries with this tag.",
+    "summary": "{entries, plural, =0 {} one {# fragrance in the collection · } other {# fragrances in the collection · }}{logs, plural, one {# diary entry} other {# diary entries}}",
+    "inCollection": "In the collection",
+    "inDiary": "In the diary"
   }
 }
