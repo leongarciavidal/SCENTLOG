@@ -7,7 +7,7 @@ import type { ErrorCode } from "@/lib/forms";
 import { cn } from "@/lib/utils";
 
 const CONTROL =
-  "w-full rounded-xs border border-line-strong bg-ink-sunken px-4 text-paper placeholder:text-paper-faint transition-colors duration-200 hover:border-paper-faint focus:border-paper focus:outline-none aria-invalid:border-amber";
+  "w-full rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";
 
 type BaseProps = {
   label: string;
@@ -38,17 +38,17 @@ function FieldShell({
 }: BaseProps & { id: string; hintId?: string; errorId?: string; children: React.ReactNode }) {
   const t = useTranslations("Forms.errors");
   return (
-    <div className="flex flex-col gap-2">
-      <label htmlFor={id} className="eyebrow text-paper">
+    <div className="flex flex-col gap-1.5">
+      <label htmlFor={id} className="text-secondary font-semibold text-fg-muted">
         {label}
       </label>
       {children}
       {error ? (
-        <p id={errorId} className="text-sm text-amber">
+        <p id={errorId} className="text-secondary text-danger">
           {t(error)}
         </p>
       ) : hint ? (
-        <p id={hintId} className="text-xs text-paper-faint">
+        <p id={hintId} className="text-xs text-fg-faint">
           {hint}
         </p>
       ) : null}
@@ -71,7 +71,7 @@ export function Field({
         id={ids.id}
         aria-invalid={error ? true : undefined}
         aria-describedby={ids.describedBy}
-        className={cn(CONTROL, "h-12", className)}
+        className={cn(CONTROL, "h-10", className)}
         {...props}
       />
     </FieldShell>
@@ -92,7 +92,7 @@ export function TextAreaField({
         id={ids.id}
         aria-invalid={error ? true : undefined}
         aria-describedby={ids.describedBy}
-        className={cn(CONTROL, "min-h-32 resize-y py-3 leading-relaxed", className)}
+        className={cn(CONTROL, "min-h-28 resize-y py-2.5 leading-relaxed", className)}
         {...props}
       />
     </FieldShell>
@@ -114,7 +114,7 @@ export function SelectField({
         id={ids.id}
         aria-invalid={error ? true : undefined}
         aria-describedby={ids.describedBy}
-        className={cn(CONTROL, "h-12 appearance-none", className)}
+        className={cn(CONTROL, "h-10", className)}
         {...props}
       >
         {children}

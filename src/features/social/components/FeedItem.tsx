@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 
 import type { FeedEvent } from "../queries";
 
-const linkClass = "font-serif text-lg text-paper hover:text-moss-bright";
+const linkClass = "font-serif text-lg text-fg hover:text-accent";
 
 /** One line of activity: "<avatar> Léa added Shalimar to their collection ★★★★ · 2 h". */
 export async function FeedItem({ event, viewerId }: { event: FeedEvent; viewerId: string }) {
@@ -77,8 +77,8 @@ export async function FeedItem({ event, viewerId }: { event: FeedEvent; viewerId
         />
       </Link>
       <div className="flex min-w-0 flex-1 flex-col gap-2">
-        <p className="leading-relaxed text-paper-muted">
-          <Link href={`/${event.actor.username}`} className="text-paper hover:text-paper-muted">
+        <p className="leading-relaxed text-fg-muted">
+          <Link href={`/${event.actor.username}`} className="text-fg hover:text-fg-muted">
             {actorName}
           </Link>{" "}
           {sentence}
@@ -94,12 +94,12 @@ export async function FeedItem({ event, viewerId }: { event: FeedEvent; viewerId
         {event.type === "review" && event.review ? (
           <Link
             href={`/reviews/${event.review.id}`}
-            className="line-clamp-3 border-l border-line-strong pl-4 font-serif text-lg leading-snug text-paper/80 italic hover:text-paper"
+            className="line-clamp-3 border-l border-line-strong pl-4 font-serif text-lg leading-snug text-fg/80 italic hover:text-fg"
           >
             {event.review.body}
           </Link>
         ) : null}
-        <time dateTime={event.created_at} className="text-xs text-paper-faint">
+        <time dateTime={event.created_at} className="text-xs text-fg-faint">
           {format.relativeTime(new Date(event.created_at))}
         </time>
       </div>

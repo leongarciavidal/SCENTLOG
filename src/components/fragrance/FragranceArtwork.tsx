@@ -3,16 +3,17 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 /** Muted background tones per olfactive family, used when there is no photo. */
+// Slate base (#1d242c) with a faint tint per family, in tune with the palette.
 const FAMILY_TONES: Array<[prefix: string, tone: string]> = [
-  ["amber", "#211a12"],
-  ["gourmand", "#22180f"],
-  ["leather", "#1f1814"],
-  ["floral", "#201a1c"],
-  ["chypre", "#1a1c15"],
-  ["citrus", "#1e1d14"],
-  ["green", "#151c16"],
-  ["aromatic", "#161b19"],
-  ["woody", "#1b1915"],
+  ["amber", "#2a2520"],
+  ["gourmand", "#2b241e"],
+  ["leather", "#28231f"],
+  ["floral", "#28222a"],
+  ["chypre", "#232823"],
+  ["citrus", "#29281f"],
+  ["green", "#1f2a25"],
+  ["aromatic", "#1f2829"],
+  ["woody", "#25252a"],
 ];
 
 function isLocalUrl(url: string) {
@@ -20,8 +21,8 @@ function isLocalUrl(url: string) {
 }
 
 function toneFor(familySlug: string | null | undefined) {
-  if (!familySlug) return "#171715";
-  return FAMILY_TONES.find(([prefix]) => familySlug.startsWith(prefix))?.[1] ?? "#171715";
+  if (!familySlug) return "#1d242c";
+  return FAMILY_TONES.find(([prefix]) => familySlug.startsWith(prefix))?.[1] ?? "#1d242c";
 }
 
 type Props = {
@@ -54,7 +55,12 @@ export function FragranceArtwork({
 }: Props) {
   if (imageUrl) {
     return (
-      <div className={cn("relative aspect-[4/5] overflow-hidden bg-ink-raised", className)}>
+      <div
+        className={cn(
+          "relative aspect-[4/5] overflow-hidden rounded-md bg-surface ring-1 ring-line transition-shadow duration-150 ring-inset group-hover:ring-2 group-hover:ring-accent",
+          className,
+        )}
+      >
         <Image
           src={imageUrl}
           alt={`${brand} ${name}`}
@@ -66,7 +72,7 @@ export function FragranceArtwork({
           sizes={
             size === "large" ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 25vw, 50vw"
           }
-          className="object-cover transition-transform duration-700 ease-editorial group-hover:scale-[1.03]"
+          className="object-cover"
         />
       </div>
     );
@@ -75,35 +81,40 @@ export function FragranceArtwork({
   return (
     <div
       aria-hidden="true"
-      className={cn("relative aspect-[4/5] overflow-hidden", className)}
+      className={cn(
+        "relative aspect-[4/5] overflow-hidden rounded-md ring-1 ring-line transition-shadow duration-150 ring-inset group-hover:ring-2 group-hover:ring-accent",
+        className,
+      )}
       style={{ backgroundColor: toneFor(familySlug) }}
     >
       {/* Soft vignette for depth */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_35%,rgba(237,232,223,0.06),transparent_65%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(255,255,255,0.05),transparent_65%)]" />
 
       <div
         className={cn(
-          "absolute flex flex-col justify-between border border-paper/12 transition-colors duration-500 ease-editorial group-hover:border-paper/25",
-          size === "large" ? "inset-6 p-6 sm:inset-8 sm:p-8" : "inset-3 p-3 sm:inset-4 sm:p-4",
+          "absolute flex flex-col justify-between rounded-sm border border-fg/10",
+          size === "large" ? "inset-5 p-5 sm:inset-6 sm:p-6" : "inset-2.5 p-2.5 sm:inset-3 sm:p-3",
         )}
       >
-        <span className="eyebrow truncate text-paper/55">{brand}</span>
+        <span className="truncate text-[0.625rem] font-semibold tracking-[0.12em] text-fg/60 uppercase">
+          {brand}
+        </span>
 
         <span
           className={cn(
-            "font-serif leading-[0.95] text-balance text-paper/90",
-            size === "large" ? "text-5xl sm:text-6xl lg:text-7xl" : "text-2xl sm:text-[1.75rem]",
+            "font-serif leading-[1.05] text-balance text-fg/90",
+            size === "large" ? "text-[2rem] sm:text-[2.5rem]" : "text-lg sm:text-xl",
           )}
         >
           {name}
         </span>
 
-        <span className="flex items-end justify-between text-paper/45">
-          <span className="text-[0.625rem] font-medium tracking-[0.2em] uppercase">
+        <span className="flex items-end justify-between text-fg/50">
+          <span className="text-[0.625rem] font-semibold tracking-[0.12em] uppercase">
             {concentrationShort}
           </span>
           {year ? (
-            <span className="text-[0.625rem] tracking-[0.2em] tabular-nums">{year}</span>
+            <span className="text-[0.625rem] tracking-[0.08em] tabular-nums">{year}</span>
           ) : null}
         </span>
       </div>

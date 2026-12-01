@@ -43,21 +43,19 @@ export default async function BrandPage({ params }: Props) {
   return (
     <>
       <section className="border-b border-line">
-        <Container className="flex flex-col gap-6 py-16 sm:py-24">
+        <Container className="flex flex-col gap-6 py-10 sm:py-12">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h1 className="font-serif text-6xl leading-[0.9] sm:text-8xl">{brand.name}</h1>
-          {meta.length > 0 ? <p className="text-paper-muted">{meta.join(" · ")}</p> : null}
+          <h1 className="font-serif text-h1">{brand.name}</h1>
+          {meta.length > 0 ? <p className="text-fg-muted">{meta.join(" · ")}</p> : null}
           {description ? (
-            <p className="max-w-2xl font-serif text-2xl leading-snug text-paper/90">
-              {description}
-            </p>
+            <p className="max-w-2xl font-serif text-h3 leading-snug text-fg/90">{description}</p>
           ) : null}
           {brand.website_url ? (
             <a
               href={brand.website_url}
               target="_blank"
               rel="noopener noreferrer"
-              className="link-underline self-start text-sm text-paper-muted"
+              className="link-underline self-start text-sm text-fg-muted"
             >
               {t("website")} ↗
             </a>
@@ -65,17 +63,17 @@ export default async function BrandPage({ params }: Props) {
         </Container>
       </section>
 
-      <Container className="py-16 sm:py-20">
-        <div className="mb-10 flex items-end justify-between gap-6 border-b border-line pb-4">
-          <h2 className="font-serif text-4xl leading-none sm:text-5xl">{t("fragrances")}</h2>
-          <p className="text-sm text-paper-faint tabular-nums">
+      <Container className="py-10 sm:py-12">
+        <div className="mb-6 flex items-end justify-between gap-6 border-b border-line pb-4">
+          <h2 className="font-serif text-h2">{t("fragrances")}</h2>
+          <p className="text-sm text-fg-faint tabular-nums">
             {t("count", { count: fragrances.length })}
           </p>
         </div>
         {fragrances.length > 0 ? (
           <FragranceGrid items={fragrances} />
         ) : (
-          <p className="font-serif text-2xl text-paper-muted italic">{t("empty")}</p>
+          <p className="font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
         )}
       </Container>
     </>

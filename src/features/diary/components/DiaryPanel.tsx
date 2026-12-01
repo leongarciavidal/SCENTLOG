@@ -50,18 +50,22 @@ export function DiaryPanel({
     <form
       action={action}
       aria-label={t("title")}
-      className="flex flex-col gap-7 border border-line-strong bg-ink-raised/40 p-6 sm:p-8"
+      className="flex flex-col gap-6 rounded-xl border border-line bg-surface p-5 sm:p-6"
     >
       <div className="flex items-center justify-between gap-4">
-        <h2 className="font-serif text-3xl">{t("title")}</h2>
-        {exists ? <span className="eyebrow text-moss-bright">{t("inDiary")}</span> : null}
+        <h2 className="font-serif text-h2">{t("title")}</h2>
+        {exists ? (
+          <span className="rounded-sm bg-accent/15 px-2 py-0.5 text-meta font-semibold tracking-[0.08em] text-accent uppercase">
+            {t("inDiary")}
+          </span>
+        ) : null}
       </div>
 
       <FormAlert state={state} />
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="eyebrow mb-3 text-paper">{t("status")}</legend>
-        <div className="grid grid-cols-2 gap-px border border-line-strong bg-line-strong sm:grid-cols-4">
+        <legend className="eyebrow mb-2">{t("status")}</legend>
+        <div className="grid grid-cols-2 gap-1 rounded-md bg-elevated p-1 sm:grid-cols-4">
           {DIARY_STATUSES.map((code) => (
             <label key={code} className="relative">
               <input
@@ -74,8 +78,10 @@ export function DiaryPanel({
               />
               <span
                 className={cn(
-                  "flex h-11 cursor-pointer items-center justify-center bg-ink text-sm transition-colors peer-focus-visible:outline peer-focus-visible:outline-1 peer-focus-visible:-outline-offset-4 peer-focus-visible:outline-moss-bright",
-                  status === code ? "bg-paper text-ink" : "text-paper-muted hover:text-paper",
+                  "flex h-8 cursor-pointer items-center justify-center rounded-sm text-secondary font-semibold peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-accent",
+                  status === code
+                    ? "bg-accent text-canvas"
+                    : "text-fg-muted hover:bg-line-strong/50 hover:text-fg",
                 )}
               >
                 {t(`statuses.${code}`)}
@@ -88,31 +94,31 @@ export function DiaryPanel({
       <RatingInput name="rating" defaultValue={entry?.rating ?? null} />
 
       <label className="flex flex-col gap-2">
-        <span className="eyebrow text-paper">{t("notes")}</span>
+        <span className="eyebrow">{t("notes")}</span>
         <textarea
           name="notes"
           defaultValue={state.values?.notes ?? entry?.notes ?? ""}
           maxLength={2000}
           placeholder={t("notesPlaceholder")}
-          className="min-h-28 resize-y rounded-xs border border-line-strong bg-ink-sunken px-4 py-3 leading-relaxed text-paper placeholder:text-paper-faint focus:border-paper focus:outline-none"
+          className="min-h-24 resize-y rounded-sm border border-line-strong bg-elevated px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
         />
         {state.fieldErrors?.notes ? (
-          <span className="text-sm text-amber">{te(state.fieldErrors.notes)}</span>
+          <span className="text-sm text-danger">{te(state.fieldErrors.notes)}</span>
         ) : null}
       </label>
 
       <div className="grid gap-6 sm:grid-cols-2">
         <label className="flex flex-col gap-2">
-          <span className="eyebrow text-paper">{t("date")}</span>
+          <span className="eyebrow">{t("date")}</span>
           <input
             type="date"
             name="added_on"
             max={today}
             defaultValue={state.values?.added_on ?? entry?.added_on ?? today}
-            className="h-11 rounded-xs border border-line-strong bg-ink-sunken px-3 text-paper [color-scheme:dark] focus:border-paper focus:outline-none"
+            className="h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg [color-scheme:dark] hover:border-fg-faint focus:border-accent focus:outline-none"
           />
           {state.fieldErrors?.added_on ? (
-            <span className="text-sm text-amber">{te(state.fieldErrors.added_on)}</span>
+            <span className="text-sm text-danger">{te(state.fieldErrors.added_on)}</span>
           ) : null}
         </label>
         <label className="flex items-start gap-3 sm:pt-7">
@@ -120,11 +126,11 @@ export function DiaryPanel({
             type="checkbox"
             name="is_private"
             defaultChecked={entry?.is_private ?? false}
-            className="mt-1 size-4 accent-moss-bright"
+            className="mt-1 size-4 accent-[var(--color-accent)]"
           />
           <span className="flex flex-col gap-1">
-            <span className="text-sm text-paper">{t("private")}</span>
-            <span className="text-xs text-paper-faint">{t("privateHint")}</span>
+            <span className="text-sm text-fg">{t("private")}</span>
+            <span className="text-xs text-fg-faint">{t("privateHint")}</span>
           </span>
         </label>
       </div>

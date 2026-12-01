@@ -29,10 +29,10 @@ export function PeopleList({
             <Link href={`/${person.username}`} className="flex min-w-0 flex-1 items-center gap-4">
               <Avatar url={person.avatar_url} name={name} size="md" />
               <span className="flex min-w-0 flex-col gap-1">
-                <span className="font-serif text-2xl leading-none">{name}</span>
-                <span className="text-xs text-paper-faint">@{person.username}</span>
+                <span className="text-body font-semibold">{name}</span>
+                <span className="text-xs text-fg-faint">@{person.username}</span>
                 {person.bio ? (
-                  <span className="truncate text-sm text-paper-muted">{person.bio}</span>
+                  <span className="truncate text-sm text-fg-muted">{person.bio}</span>
                 ) : null}
               </span>
             </Link>

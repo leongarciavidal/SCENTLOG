@@ -31,19 +31,19 @@ export default async function SettingsProfilePage({
   const ta = await getTranslations("Account");
 
   return (
-    <Container className="py-16 sm:py-24">
+    <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
-        <header className="mb-14 flex flex-col gap-6 border-b border-line pb-10 sm:flex-row sm:items-end sm:justify-between">
+        <header className="mb-8 flex flex-col gap-6 border-b border-line pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="flex flex-col gap-4">
-            <p className="eyebrow text-moss-bright">{t("eyebrow")}</p>
-            <h1 className="font-serif text-5xl leading-none sm:text-6xl">{t("title")}</h1>
+            <p className="eyebrow text-accent">{t("eyebrow")}</p>
+            <h1 className="font-serif text-h1">{t("title")}</h1>
           </div>
-          <Link href={`/${profile.username}`} className="link-underline text-sm text-paper-muted">
+          <Link href={`/${profile.username}`} className="link-underline text-sm text-fg-muted">
             {t("viewProfile")}
           </Link>
         </header>
 
-        <div className="flex flex-col gap-14">
+        <div className="flex flex-col gap-10">
           <AvatarUploader
             initialUrl={profile.avatar_url}
             name={profile.display_name || profile.username}
@@ -59,16 +59,16 @@ export default async function SettingsProfilePage({
           />
 
           <section className="flex flex-col gap-5 border-t border-line pt-10">
-            <h2 className="eyebrow text-paper">{t("topFour")}</h2>
+            <h2 className="section-title">{t("topFour")}</h2>
             <Link href="/settings/favorites" className={buttonClasses("secondary", "self-start")}>
               {t("editTopFour")}
             </Link>
           </section>
 
           <section className="flex flex-col gap-5 border-t border-line pt-10">
-            <h2 className="eyebrow text-paper">{t("security")}</h2>
+            <h2 className="section-title">{t("security")}</h2>
             {user.email ? (
-              <p className="text-sm text-paper-muted">{t("email", { email: user.email })}</p>
+              <p className="text-sm text-fg-muted">{t("email", { email: user.email })}</p>
             ) : null}
             <Link href="/reset-password" className={buttonClasses("secondary", "self-start")}>
               {t("changePassword")}
@@ -76,8 +76,8 @@ export default async function SettingsProfilePage({
           </section>
 
           <section className="flex flex-col gap-5 border-t border-line pt-10">
-            <h2 className="eyebrow text-paper">{ta("dataTitle")}</h2>
-            <p className="text-sm text-paper-muted">{ta("dataBody")}</p>
+            <h2 className="section-title">{ta("dataTitle")}</h2>
+            <p className="text-sm text-fg-muted">{ta("dataBody")}</p>
             {/* Plain link: a file download, not a page navigation. */}
             <a
               href="/api/account/export"

@@ -86,18 +86,18 @@ export default async function ProfilePage({ params }: Props) {
     <>
       {/* ------------------------------------------------------------- Header */}
       <section className="border-b border-line">
-        <Container className="flex flex-col gap-10 py-16 sm:py-20 lg:flex-row lg:items-end lg:justify-between">
+        <Container className="flex flex-col gap-10 py-10 sm:py-12 lg:flex-row lg:items-end lg:justify-between">
           <div className="flex flex-col gap-8 sm:flex-row sm:items-end">
             <Avatar url={profile.avatar_url} name={name} size="lg" />
             <div className="flex flex-col gap-4">
               <p className="eyebrow">@{profile.username}</p>
-              <h1 className="font-serif text-5xl leading-none sm:text-7xl">{name}</h1>
+              <h1 className="font-serif text-h1">{name}</h1>
               {profile.bio ? (
-                <p className="max-w-xl leading-relaxed whitespace-pre-line text-paper-muted">
+                <p className="max-w-xl leading-relaxed whitespace-pre-line text-fg-muted">
                   {profile.bio}
                 </p>
               ) : null}
-              <p className="text-xs text-paper-faint">
+              <p className="text-xs text-fg-faint">
                 {t("memberSince", {
                   date: format.dateTime(new Date(profile.created_at), {
                     month: "long",
@@ -148,18 +148,18 @@ export default async function ProfilePage({ params }: Props) {
 
       {/* ------------------------------------------------------------ Top four */}
       <section aria-labelledby="top-four">
-        <Container className="py-16 sm:py-20">
+        <Container className="py-10 sm:py-12">
           <div className="mb-8 flex items-end justify-between gap-4 border-b border-line pb-4">
             <h2 id="top-four" className="eyebrow">
               {t("topFour")}
             </h2>
             {isOwn ? (
-              <Link href="/settings/favorites" className="link-underline text-xs text-paper-muted">
+              <Link href="/settings/favorites" className="link-underline text-xs text-fg-muted">
                 {t("editTopFour")}
               </Link>
             ) : null}
           </div>
-          <ol className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+          <ol className="grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
             {[1, 2, 3, 4].map((position) => {
               const fragrance = favorites.find((f) => f.position === position)?.fragrance;
               return (
@@ -180,8 +180,8 @@ export default async function ProfilePage({ params }: Props) {
                       />
                     </Link>
                   ) : (
-                    <div className="flex aspect-[4/5] items-end border border-dashed border-line-strong p-4">
-                      <span className="font-serif text-3xl text-paper-faint">{position}</span>
+                    <div className="flex aspect-[4/5] items-end rounded-md border border-dashed border-line-strong bg-surface/40 p-3">
+                      <span className="font-serif text-h3 text-fg-faint">{position}</span>
                     </div>
                   )}
                 </li>
@@ -189,7 +189,7 @@ export default async function ProfilePage({ params }: Props) {
             })}
           </ol>
           {favorites.length === 0 ? (
-            <p className="mt-6 text-sm text-paper-faint">
+            <p className="mt-6 text-sm text-fg-faint">
               {isOwn ? t("topFourEmptyOwn") : t("topFourEmpty")}
             </p>
           ) : null}
@@ -199,19 +199,19 @@ export default async function ProfilePage({ params }: Props) {
       {/* --------------------------------------------------------------- Lists */}
       {lists.length > 0 ? (
         <section aria-labelledby="profile-lists" className="border-t border-line">
-          <Container className="py-16 sm:py-20">
+          <Container className="py-10 sm:py-12">
             <div className="mb-8 flex items-end justify-between gap-4 border-b border-line pb-4">
               <h2 id="profile-lists" className="eyebrow">
                 {t("listsTitle")}
               </h2>
               <Link
                 href={`/${profile.username}/lists`}
-                className="link-underline text-xs text-paper-muted"
+                className="link-underline text-xs text-fg-muted"
               >
                 {t("viewAllLists")}
               </Link>
             </div>
-            <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
               {lists.slice(0, 3).map((list) => (
                 <ListCard key={list.id} list={list} showAuthor={false} />
               ))}
@@ -223,14 +223,14 @@ export default async function ProfilePage({ params }: Props) {
       {/* ------------------------------------------------------------- Reviews */}
       {reviews.length > 0 ? (
         <section aria-labelledby="profile-reviews" className="border-t border-line">
-          <Container className="py-16 sm:py-20">
+          <Container className="py-10 sm:py-12">
             <div className="mb-2 flex items-end justify-between gap-4 border-b border-line pb-4">
               <h2 id="profile-reviews" className="eyebrow">
                 {t("reviewsTitle")}
               </h2>
               <Link
                 href={`/${profile.username}/reviews`}
-                className="link-underline text-xs text-paper-muted"
+                className="link-underline text-xs text-fg-muted"
               >
                 {t("viewAllReviews")}
               </Link>
@@ -252,7 +252,7 @@ export default async function ProfilePage({ params }: Props) {
 
       {/* --------------------------------------------------------------- Diary */}
       <section aria-labelledby="diary" className="border-t border-line">
-        <Container className="py-16 sm:py-20">
+        <Container className="py-10 sm:py-12">
           <div className="mb-8 flex items-end justify-between gap-4 border-b border-line pb-4">
             <h2 id="diary" className="eyebrow">
               {t("recent")}
@@ -260,7 +260,7 @@ export default async function ProfilePage({ params }: Props) {
             {recent.length > 0 ? (
               <Link
                 href={`/${profile.username}/collection`}
-                className="link-underline text-xs text-paper-muted"
+                className="link-underline text-xs text-fg-muted"
               >
                 {t("viewCollection")}
               </Link>
@@ -268,7 +268,7 @@ export default async function ProfilePage({ params }: Props) {
           </div>
           {recent.length === 0 ? (
             <div className="flex flex-col items-start gap-6">
-              <p className="max-w-lg font-serif text-2xl leading-snug text-paper-muted italic">
+              <p className="max-w-lg font-serif text-h3 text-fg-muted italic">
                 {isOwn ? t("diaryEmptyOwn") : t("diaryEmpty")}
               </p>
               {isOwn ? (
@@ -278,7 +278,7 @@ export default async function ProfilePage({ params }: Props) {
               ) : null}
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-14 sm:gap-x-6 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
               {recent.map((entry) => (
                 <FragranceCard
                   key={entry.id}
@@ -303,13 +303,13 @@ export default async function ProfilePage({ params }: Props) {
 function Stat({ label, value, href }: { label: string; value: number; href?: string }) {
   const content = (
     <>
-      <span className="font-serif text-4xl tabular-nums">{value}</span>
-      <span className="text-[0.6875rem] tracking-[0.18em] text-paper-faint uppercase">{label}</span>
+      <span className="text-h2 font-semibold tabular-nums">{value}</span>
+      <span className="text-[0.6875rem] tracking-[0.18em] text-fg-faint uppercase">{label}</span>
     </>
   );
-  const className = "flex flex-col gap-2 bg-ink px-4 py-6 sm:px-5";
+  const className = "flex flex-col gap-2 bg-canvas px-4 py-6 sm:px-5";
   return href ? (
-    <Link href={href} className={`${className} transition-colors hover:bg-ink-raised`}>
+    <Link href={href} className={`${className} transition-colors hover:bg-surface`}>
       {content}
     </Link>
   ) : (

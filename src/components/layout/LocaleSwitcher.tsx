@@ -17,9 +17,9 @@ export function LocaleSwitcher({ className }: { className?: string }) {
   const pathname = usePathname();
 
   return (
-    <nav aria-label={t("language")} className={cn("flex items-center gap-3", className)}>
+    <nav aria-label={t("language")} className={cn("flex items-center gap-2.5", className)}>
       {routing.locales.map((code, index) => (
-        <span key={code} className="flex items-center gap-3">
+        <span key={code} className="flex items-center gap-2.5">
           {index > 0 ? <span aria-hidden="true" className="h-3 w-px bg-line-strong" /> : null}
           <Link
             href={pathname}
@@ -27,8 +27,8 @@ export function LocaleSwitcher({ className }: { className?: string }) {
             hrefLang={code}
             aria-current={code === locale ? "true" : undefined}
             className={cn(
-              "text-[0.6875rem] font-medium tracking-[0.22em] uppercase transition-colors duration-200",
-              code === locale ? "text-paper" : "text-paper-faint hover:text-paper",
+              "text-meta font-semibold tracking-[0.12em] uppercase",
+              code === locale ? "text-fg" : "text-fg-faint hover:text-fg",
             )}
           >
             {code}

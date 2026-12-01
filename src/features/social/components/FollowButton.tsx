@@ -39,7 +39,7 @@ export function FollowButton({
       className={cn(
         buttonClasses(state ? "secondary" : "primary"),
         size === "small" && "h-9 px-4 text-xs",
-        state && hover && "border-amber text-amber",
+        state && hover && "border-danger text-danger",
       )}
     >
       {state ? (hover ? t("unfollow") : t("following")) : t("follow")}

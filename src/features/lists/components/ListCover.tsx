@@ -3,19 +3,19 @@ import { cn } from "@/lib/utils";
 import type { ListCardData } from "../queries";
 
 const TONES: Record<string, string> = {
-  amber: "#2a1f14",
-  gourmand: "#2a1d12",
-  leather: "#251c16",
-  floral: "#261e21",
-  chypre: "#1f2219",
-  citrus: "#24231a",
-  green: "#19221b",
-  aromatic: "#1a201d",
-  woody: "#211e19",
+  amber: "#2a2520",
+  gourmand: "#2b241e",
+  leather: "#28231f",
+  floral: "#28222a",
+  chypre: "#232823",
+  citrus: "#29281f",
+  green: "#1f2a25",
+  aromatic: "#1f2829",
+  woody: "#25252a",
 };
 function tone(slug?: string | null) {
   const key = Object.keys(TONES).find((prefix) => slug?.startsWith(prefix));
-  return key ? TONES[key] : "#1c1c19";
+  return key ? TONES[key] : "#2c3440";
 }
 
 /**
@@ -37,7 +37,7 @@ export function ListCover({
       <img
         src={list.cover_image_url}
         alt=""
-        className={cn("aspect-[3/2] w-full object-cover", className)}
+        className={cn("aspect-[3/2] w-full rounded-md object-cover", className)}
       />
     );
   }
@@ -47,7 +47,7 @@ export function ListCover({
     <div
       aria-hidden="true"
       className={cn(
-        "relative flex aspect-[3/2] w-full flex-col justify-between overflow-hidden bg-ink-raised p-5",
+        "relative flex aspect-[3/2] w-full flex-col justify-between overflow-hidden bg-surface p-5",
         large && "p-8 sm:p-10",
         className,
       )}
@@ -63,8 +63,8 @@ export function ListCover({
       </div>
       <span
         className={cn(
-          "relative max-w-[60%] font-serif leading-[0.95] text-paper/90",
-          large ? "text-4xl sm:text-6xl" : "text-2xl",
+          "relative max-w-[60%] font-serif leading-[0.95] text-fg/90",
+          large ? "text-[2rem] sm:text-[2.5rem]" : "text-xl",
         )}
       >
         {list.title}
@@ -74,7 +74,7 @@ export function ListCover({
           item.fragrance ? (
             <li
               key={index}
-              className="truncate text-[0.625rem] tracking-[0.15em] text-paper/50 uppercase"
+              className="truncate text-[0.625rem] tracking-[0.15em] text-fg/50 uppercase"
             >
               {item.fragrance.name}
             </li>

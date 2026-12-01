@@ -54,12 +54,12 @@ export default async function ReviewPage({ params }: Props) {
   ]);
 
   return (
-    <Container className="py-16 sm:py-20">
+    <Container className="py-10 sm:py-12">
       <div className="max-w-3xl">
-        <Link href={`/fragrances/${review.fragrance.slug}`} className="eyebrow hover:text-paper">
+        <Link href={`/fragrances/${review.fragrance.slug}`} className="eyebrow hover:text-fg">
           ← {review.fragrance.brand.name} · {review.fragrance.name}
         </Link>
-        <h1 className="mt-6 font-serif text-5xl leading-none sm:text-6xl">
+        <h1 className="mt-4 font-serif text-h1">
           {t("by", { name: review.author.display_name || review.author.username })}
         </h1>
 
@@ -75,11 +75,11 @@ export default async function ReviewPage({ params }: Props) {
           aria-labelledby="comments"
           className="mt-6 flex flex-col gap-8 border-t border-line pt-10"
         >
-          <h2 id="comments" className="font-serif text-3xl">
+          <h2 id="comments" className="font-serif text-h2">
             {t("commentsTitle")}
           </h2>
           {comments.length === 0 ? (
-            <p className="text-sm text-paper-faint">{t("noComments")}</p>
+            <p className="text-sm text-fg-faint">{t("noComments")}</p>
           ) : (
             <ol className="flex flex-col divide-y divide-line">
               {comments.map((comment) => {
@@ -93,11 +93,11 @@ export default async function ReviewPage({ params }: Props) {
                       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                         <Link
                           href={`/${comment.author.username}`}
-                          className="text-sm text-paper hover:text-paper-muted"
+                          className="text-sm text-fg hover:text-fg-muted"
                         >
                           {name}
                         </Link>
-                        <time dateTime={comment.created_at} className="text-xs text-paper-faint">
+                        <time dateTime={comment.created_at} className="text-xs text-fg-faint">
                           {format.relativeTime(new Date(comment.created_at))}
                         </time>
                         {viewer?.id === comment.user_id || viewerProfile?.is_admin ? (
@@ -108,7 +108,7 @@ export default async function ReviewPage({ params }: Props) {
                           />
                         ) : null}
                       </div>
-                      <p className="leading-relaxed whitespace-pre-line text-paper-muted">
+                      <p className="leading-relaxed whitespace-pre-line text-fg-muted">
                         {comment.body}
                       </p>
                     </div>
@@ -122,7 +122,7 @@ export default async function ReviewPage({ params }: Props) {
           ) : (
             <Link
               href={`/login?next=${encodeURIComponent(`/${locale}/reviews/${review.id}`)}`}
-              className="link-underline self-start text-sm text-paper"
+              className="link-underline self-start text-sm text-fg"
             >
               {t("commentSignIn")}
             </Link>

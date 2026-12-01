@@ -15,7 +15,7 @@ type Options = {
 };
 
 const CONTROL =
-  "h-11 w-full rounded-xs border border-line-strong bg-ink-sunken px-3 text-sm text-paper transition-colors hover:border-paper-faint focus:border-paper focus:outline-none";
+  "h-10 w-full rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
 
 /**
  * A plain GET form: every filter combination has its own shareable URL and the
@@ -54,9 +54,9 @@ export function CatalogueFilters({
           placeholder={t("searchPlaceholder")}
           maxLength={100}
           autoComplete="off"
-          className={`${CONTROL} h-12 flex-1 px-4 text-base`}
+          className={`${CONTROL} flex-1`}
         />
-        <button type="submit" className={buttonClasses("primary", "h-12")}>
+        <button type="submit" className={buttonClasses("primary", "h-10")}>
           {t("search")}
         </button>
       </div>
@@ -101,7 +101,7 @@ export function CatalogueFilters({
       </div>
 
       {hasFilters ? (
-        <Link href="/fragrances" className="link-underline self-start text-xs text-paper-muted">
+        <Link href="/fragrances" className="link-underline self-start text-xs text-fg-muted">
           {t("clear")}
         </Link>
       ) : null}
@@ -124,7 +124,7 @@ function Select({
 }) {
   return (
     <label className="flex flex-col gap-1.5">
-      <span className="text-[0.625rem] tracking-[0.2em] text-paper-faint uppercase">{label}</span>
+      <span className="eyebrow">{label}</span>
       <select name={name} defaultValue={value ?? ""} onChange={onChange} className={CONTROL}>
         {children}
       </select>

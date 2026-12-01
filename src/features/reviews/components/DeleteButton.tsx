@@ -20,7 +20,7 @@ export function DeleteButton({
       onClick={() => {
         if (window.confirm(confirm)) startTransition(async () => void (await action()));
       }}
-      className="relative z-10 text-xs text-paper-faint transition-colors hover:text-amber disabled:opacity-50"
+      className="relative z-10 text-xs text-fg-faint transition-colors hover:text-danger disabled:opacity-50"
     >
       {label}
     </button>

@@ -20,18 +20,25 @@ export async function UserMenu({
   const t = await getTranslations("Nav");
   const locale = await getLocale();
   const itemClass =
-    "block px-4 py-2.5 text-sm text-paper-muted transition-colors hover:bg-ink-raised hover:text-paper";
+    "block rounded-sm px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
 
   return (
     <details className="group relative">
       <summary className="flex cursor-pointer list-none items-center gap-2.5 [&::-webkit-details-marker]:hidden">
         <span className="sr-only">{t("account")}:</span>
         <Avatar url={avatarUrl} name={displayName || username} size="sm" />
-        <span className="hidden text-sm text-paper-muted transition-colors group-open:text-paper hover:text-paper md:inline">
+        <span className="hidden text-secondary font-semibold text-fg-muted group-open:text-fg hover:text-fg md:inline">
           {username}
         </span>
+        <svg
+          viewBox="0 0 12 12"
+          aria-hidden="true"
+          className="hidden size-3 text-fg-faint transition-transform duration-200 group-open:rotate-180 md:block"
+        >
+          <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
       </summary>
-      <div className="absolute right-0 z-50 mt-3 w-52 border border-line-strong bg-ink py-2 shadow-2xl shadow-black/50">
+      <div className="absolute right-0 z-50 mt-2 w-52 rounded-md border border-line bg-surface p-1.5 shadow-xl shadow-black/40">
         <Link href={`/${username}`} className={itemClass}>
           {t("profile")}
         </Link>
@@ -47,7 +54,7 @@ export async function UserMenu({
         <Link href="/settings/profile" className={itemClass}>
           {t("settings")}
         </Link>
-        <div className="my-2 h-px bg-line" />
+        <div className="my-1.5 h-px bg-line" />
         <form action={signOut.bind(null, locale)}>
           <button type="submit" className={`${itemClass} w-full text-left`}>
             {t("signOut")}

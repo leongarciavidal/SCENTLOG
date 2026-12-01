@@ -1,9 +1,9 @@
 import { cn } from "@/lib/utils";
 
 const SIZES = {
-  sm: "size-8 text-xs",
-  md: "size-14 text-lg",
-  lg: "size-28 text-4xl sm:size-36 sm:text-5xl",
+  sm: "size-7 text-xs",
+  md: "size-12 text-base",
+  lg: "size-24 text-h1 sm:size-28",
 };
 
 /**
@@ -23,7 +23,7 @@ export function Avatar({
   className?: string;
 }) {
   const base = cn(
-    "inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border border-line-strong bg-ink-raised",
+    "inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-elevated ring-1 ring-line-strong",
     SIZES[size],
     className,
   );
@@ -33,7 +33,7 @@ export function Avatar({
     return <img src={url} alt="" className={cn(base, "object-cover")} />;
   }
   return (
-    <span aria-hidden="true" className={cn(base, "font-serif text-paper-muted uppercase")}>
+    <span aria-hidden="true" className={cn(base, "font-serif text-fg-muted uppercase")}>
       {name.charAt(0)}
     </span>
   );

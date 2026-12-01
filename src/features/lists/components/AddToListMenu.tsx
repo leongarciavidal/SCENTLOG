@@ -24,23 +24,23 @@ export function AddToListMenu({ fragranceId, lists }: { fragranceId: string; lis
         + {t("addToList")}
       </summary>
       <div
-        className="absolute left-0 z-30 mt-2 w-72 border border-line-strong bg-ink py-2 shadow-2xl shadow-black/50"
+        className="absolute left-0 z-30 mt-2 w-72 rounded-md border border-line bg-surface p-1.5 shadow-xl shadow-black/40"
         role="group"
         aria-label={t("addToListTitle")}
       >
-        <p className="eyebrow px-4 py-2">{t("addToListTitle")}</p>
+        <p className="eyebrow px-3 py-2">{t("addToListTitle")}</p>
         {state.length === 0 ? (
-          <p className="px-4 py-2 text-sm text-paper-faint">{t("noLists")}</p>
+          <p className="px-4 py-2 text-sm text-fg-faint">{t("noLists")}</p>
         ) : null}
         <ul className="max-h-64 overflow-y-auto">
           {state.map((list) => (
             <li key={list.id}>
-              <label className="flex cursor-pointer items-center gap-3 px-4 py-2.5 text-sm text-paper-muted hover:bg-ink-raised hover:text-paper">
+              <label className="flex cursor-pointer items-center gap-3 rounded-sm px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg">
                 <input
                   type="checkbox"
                   checked={list.contains}
                   disabled={pending}
-                  className="size-4 accent-moss-bright"
+                  className="size-4 accent-[var(--color-accent)]"
                   onChange={() =>
                     startTransition(async () => {
                       const next = !list.contains;
@@ -58,10 +58,10 @@ export function AddToListMenu({ fragranceId, lists }: { fragranceId: string; lis
             </li>
           ))}
         </ul>
-        <div className="my-2 h-px bg-line" />
+        <div className="my-1.5 h-px bg-line" />
         <Link
           href={`/lists/new?add=${fragranceId}`}
-          className="block px-4 py-2.5 text-sm text-paper hover:bg-ink-raised"
+          className="block rounded-sm px-3 py-2 text-sm text-fg hover:bg-elevated"
         >
           + {t("createWith")}
         </Link>

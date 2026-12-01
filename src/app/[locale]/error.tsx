@@ -24,14 +24,14 @@ export default function ErrorPage({
   return (
     <Container className="flex min-h-[60vh] flex-col items-start justify-center gap-6 py-24">
       <p className="eyebrow">{t("eyebrow")}</p>
-      <h1 className="max-w-3xl font-serif text-5xl leading-none sm:text-7xl">{t("title")}</h1>
-      <p className="max-w-md text-paper-muted">{t("body")}</p>
+      <h1 className="max-w-3xl font-serif text-h1">{t("title")}</h1>
+      <p className="max-w-md text-fg-muted">{t("body")}</p>
       {error.digest ? (
-        <p className="text-xs text-paper-faint">{t("reference", { digest: error.digest })}</p>
+        <p className="text-xs text-fg-faint">{t("reference", { digest: error.digest })}</p>
       ) : null}
       <div className="flex flex-wrap items-center gap-4">
         <Button onClick={reset}>{t("retry")}</Button>
-        <Link href="/" className="link-underline text-sm text-paper-muted">
+        <Link href="/" className="link-underline text-sm text-fg-muted">
           {t("home")}
         </Link>
       </div>

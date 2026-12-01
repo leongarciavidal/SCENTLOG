@@ -34,17 +34,17 @@ export async function SiteHeader() {
   const profile = await getCurrentProfile();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/80 bg-ink/85 backdrop-blur-md">
-      <Container className="flex h-16 items-center justify-between gap-6">
+    <header className="sticky top-0 z-40 border-b border-line bg-canvas/90 backdrop-blur-md">
+      <Container className="flex h-14 items-center justify-between gap-3 sm:h-16 sm:gap-6">
         <Wordmark />
-        <div className="flex items-center gap-5 sm:gap-8">
-          <nav aria-label={t("label")} className="flex items-center gap-5 lg:gap-7">
+        <div className="flex items-center gap-3 sm:gap-6">
+          <nav aria-label={t("label")} className="flex items-center gap-3 sm:gap-4 lg:gap-6">
             {NAV.filter((item) => !item.auth || profile).map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-sm text-paper-muted transition-colors hover:text-paper",
+                  "text-xs font-semibold tracking-[0.02em] text-fg-muted uppercase hover:text-fg sm:text-secondary sm:tracking-[0.06em]",
                   !item.mobile && "hidden lg:inline",
                 )}
               >
@@ -60,15 +60,15 @@ export async function SiteHeader() {
               avatarUrl={profile.avatar_url}
             />
           ) : (
-            <div className="flex items-center gap-5 border-l border-line pl-5 sm:border-0 sm:pl-0">
+            <div className="flex items-center gap-4 border-l border-line pl-3 sm:border-0 sm:pl-0">
               <Link
                 href="/login"
-                className="text-sm text-paper-muted transition-colors hover:text-paper"
+                className="text-xs font-semibold tracking-[0.02em] text-fg-muted uppercase hover:text-fg sm:text-secondary sm:tracking-[0.06em]"
               >
                 {t("signIn")}
               </Link>
               <span className="hidden sm:inline-flex">
-                <Link href="/signup" className={buttonClasses("primary", "h-9 px-4 text-xs")}>
+                <Link href="/signup" className={buttonClasses("primary", undefined, "sm")}>
                   {t("join")}
                 </Link>
               </span>

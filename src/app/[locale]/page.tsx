@@ -1,6 +1,7 @@
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 
 import { FragranceCard } from "@/components/fragrance/FragranceCard";
+import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { getFeaturedFragrances } from "@/features/fragrances/queries";
 import type { Metadata } from "next";
@@ -24,7 +25,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
   const [t, format, fragrances, reviews] = await Promise.all([
     getTranslations("Home"),
     getFormatter(),
-    getFeaturedFragrances(9),
+    getFeaturedFragrances(11),
     getRecentReviews(3),
   ]);
 
@@ -38,33 +39,30 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
       {ta ? (
         <p
           role="status"
-          className="border-b border-line bg-ink-raised px-5 py-3 text-center text-sm text-paper-muted"
+          className="border-b border-line bg-surface px-5 py-3 text-center text-sm text-fg-muted"
         >
           {ta("deleted")}
         </p>
       ) : null}
       {/* ------------------------------------------------------------------ Hero */}
       <section className="border-b border-line">
-        <Container className="grid gap-14 pt-16 pb-20 sm:pt-24 lg:grid-cols-12 lg:gap-12 lg:pb-28">
-          <div className="flex flex-col justify-between gap-12 lg:col-span-7">
-            <div className="flex flex-col gap-8">
-              <p className="eyebrow text-moss-bright">{t("heroEyebrow")}</p>
-              <h1 className="font-serif text-[clamp(3rem,7.4vw,7.25rem)] leading-[0.92] tracking-[-0.015em] text-balance">
+        <Container className="grid items-center gap-10 py-10 sm:py-14 lg:grid-cols-12 lg:gap-12">
+          <div className="flex flex-col gap-8 lg:col-span-7">
+            <div className="flex flex-col gap-5">
+              <p className="eyebrow text-accent">{t("heroEyebrow")}</p>
+              <h1 className="font-serif text-display text-balance">
                 {t.rich("heroTitle", {
-                  em: (chunks) => <em className="text-paper-muted">{chunks}</em>,
+                  em: (chunks) => <em className="text-fg-muted">{chunks}</em>,
                 })}
               </h1>
             </div>
-            <div className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
-              <p className="max-w-md text-base leading-relaxed text-paper-muted">{t("heroBody")}</p>
-              <Link
-                href="/fragrances"
-                className="group inline-flex shrink-0 items-center gap-3 border-b border-paper/40 pb-1.5 text-sm tracking-wide transition-colors hover:border-paper"
-              >
+            <p className="max-w-md text-base leading-relaxed text-fg-muted">{t("heroBody")}</p>
+            <div className="flex flex-wrap items-center gap-4">
+              <Link href="/fragrances" className={buttonClasses("primary", "group")}>
                 {t("heroCta")}
                 <span
                   aria-hidden="true"
-                  className="transition-transform duration-300 group-hover:translate-x-0.5"
+                  className="transition-transform duration-150 group-hover:translate-x-0.5"
                 >
                   →
                 </span>
@@ -73,7 +71,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           </div>
 
           {lead ? (
-            <div className="lg:col-span-5">
+            <div className="mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none lg:pl-8">
               <FragranceCard fragrance={lead} size="large" priority />
             </div>
           ) : null}
@@ -82,19 +80,19 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
 
       {/* -------------------------------------------------------------- Pillars */}
       <section aria-labelledby="pillars-title" className="border-b border-line">
-        <Container className="py-20 sm:py-24">
-          <h2 id="pillars-title" className="eyebrow mb-12">
+        <Container className="py-10 sm:py-12">
+          <h2 id="pillars-title" className="eyebrow mb-8">
             {t("pillarsTitle")}
           </h2>
           <ol className="grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
             {PILLARS.map((key, index) => (
               <li
                 key={key}
-                className="flex flex-col gap-5 bg-ink py-8 sm:px-8 sm:first:pl-0 lg:py-2"
+                className="flex flex-col gap-5 bg-canvas py-8 sm:px-8 sm:first:pl-0 lg:py-2"
               >
-                <span className="text-xs text-paper-faint tabular-nums">0{index + 1}</span>
-                <h3 className="font-serif text-4xl">{t(`pillars.${key}.title`)}</h3>
-                <p className="max-w-xs text-sm leading-relaxed text-paper-muted">
+                <span className="text-xs text-fg-faint tabular-nums">0{index + 1}</span>
+                <h3 className="font-serif text-h2">{t(`pillars.${key}.title`)}</h3>
+                <p className="max-w-xs text-sm leading-relaxed text-fg-muted">
                   {t(`pillars.${key}.body`)}
                 </p>
               </li>
@@ -105,7 +103,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
 
       {/* ------------------------------------------------------------ Catalogue */}
       <section id="catalogue" aria-labelledby="catalogue-title" className="scroll-mt-16">
-        <Container className="py-20 sm:py-28">
+        <Container className="py-10 sm:py-12">
           <SectionHeading
             eyebrow={t("catalogueEyebrow")}
             title={t("catalogueTitle")}
@@ -124,7 +122,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           ) : null}
 
           {rest.length > 0 ? (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-14 sm:gap-x-6 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
               {rest.map((fragrance) => (
                 <FragranceCard key={fragrance.id} fragrance={fragrance} />
               ))}
@@ -134,7 +132,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           {items.length > 0 ? (
             <Link
               href="/fragrances"
-              className="link-underline mt-16 inline-block text-sm text-paper-muted"
+              className="link-underline mt-8 inline-block text-sm text-fg-muted"
             >
               {t("viewAll")} →
             </Link>
@@ -148,7 +146,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
         aria-labelledby="reviews-title"
         className="scroll-mt-16 border-t border-line"
       >
-        <Container className="py-20 sm:py-28">
+        <Container className="py-10 sm:py-12">
           <SectionHeading
             eyebrow={t("reviewsEyebrow")}
             title={t("reviewsTitle")}
@@ -160,22 +158,22 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           ) : null}
 
           {reviews.status === "ok" && reviews.data.length > 0 ? (
-            <ul className="grid gap-px bg-line lg:grid-cols-3">
+            <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {reviews.data.map((review) => (
                 <li
                   key={review.id}
-                  className="flex flex-col gap-4 bg-ink py-8 lg:px-8 lg:first:pl-0"
+                  className="flex flex-col gap-3 rounded-md border border-line bg-surface p-5"
                 >
                   <p className="eyebrow">{review.fragrance.brand.name}</p>
-                  <h3 className="font-serif text-2xl">
-                    <Link href={`/reviews/${review.id}`} className="hover:text-paper-muted">
+                  <h3 className="font-serif text-h3">
+                    <Link href={`/reviews/${review.id}`} className="hover:text-accent">
                       {review.fragrance.name}
                     </Link>
                   </h3>
-                  <p className="line-clamp-5 text-sm leading-relaxed text-paper-muted">
+                  <p className="line-clamp-5 text-sm leading-relaxed text-fg-muted">
                     {review.body}
                   </p>
-                  <p className="text-xs text-paper-faint">
+                  <p className="text-xs text-fg-faint">
                     {t("reviewBy", { username: review.author.username })} ·{" "}
                     {format.dateTime(new Date(review.created_at), { dateStyle: "medium" })}
                   </p>
@@ -201,22 +199,20 @@ function SectionHeading({
   aside?: string;
 }) {
   return (
-    <div className="mb-12 flex items-end justify-between gap-6 border-b border-line pb-6 sm:mb-16">
+    <div className="mb-8 flex items-end justify-between gap-6 border-b border-line pb-4">
       <div className="flex flex-col gap-4">
         <p className="eyebrow">{eyebrow}</p>
-        <h2 id={id} className="font-serif text-4xl leading-none sm:text-6xl">
+        <h2 id={id} className="font-serif text-h2">
           {title}
         </h2>
       </div>
-      {aside ? <p className="shrink-0 text-sm text-paper-faint tabular-nums">{aside}</p> : null}
+      {aside ? <p className="shrink-0 text-sm text-fg-faint tabular-nums">{aside}</p> : null}
     </div>
   );
 }
 
 function EmptyState({ children }: { children: React.ReactNode }) {
-  return (
-    <p className="max-w-lg font-serif text-2xl leading-snug text-paper-muted italic">{children}</p>
-  );
+  return <p className="max-w-lg font-serif text-h3 text-fg-muted italic">{children}</p>;
 }
 
 async function StatusNotice({ result }: { result: QueryResult<unknown> }) {
@@ -226,7 +222,7 @@ async function StatusNotice({ result }: { result: QueryResult<unknown> }) {
     // Developer hint only; production builds always have Supabase configured.
     if (process.env.NODE_ENV !== "development") return null;
     return (
-      <p role="status" className="mb-12 border-l border-moss-bright pl-4 text-sm text-paper-muted">
+      <p role="status" className="mb-8 border-l border-accent pl-4 text-sm text-fg-muted">
         {t("notConfigured")}
       </p>
     );
@@ -234,7 +230,7 @@ async function StatusNotice({ result }: { result: QueryResult<unknown> }) {
 
   if (result.status === "error") {
     return (
-      <p role="alert" className="mb-12 border-l border-amber pl-4 text-sm text-paper-muted">
+      <p role="alert" className="mb-8 border-l border-danger pl-4 text-sm text-fg-muted">
         {t("loadError")}
       </p>
     );

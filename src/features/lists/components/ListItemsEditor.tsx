@@ -39,7 +39,7 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
   return (
     <div className="flex flex-col gap-12">
       <section className="flex flex-col gap-4" aria-labelledby="add-title">
-        <h2 id="add-title" className="eyebrow text-paper">
+        <h2 id="add-title" className="section-title">
           {t("addTitle")}
         </h2>
         <input
@@ -54,7 +54,7 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
           }}
           placeholder={t("searchPlaceholder")}
           aria-label={t("searchPlaceholder")}
-          className="h-12 rounded-xs border border-line-strong bg-ink-sunken px-4 text-paper placeholder:text-paper-faint focus:border-paper focus:outline-none"
+          className="h-12 rounded-sm border border-line-strong bg-elevated px-4 text-fg placeholder:text-fg-faint focus:border-fg focus:outline-none"
         />
         {results.length > 0 ? (
           <ul
@@ -66,13 +66,13 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
                 <span className="min-w-0">
                   <span className="eyebrow mr-2">{result.brand.name}</span>
                   <span className="font-serif text-lg">{result.name}</span>
-                  <span className="ml-2 text-xs text-paper-faint">
+                  <span className="ml-2 text-xs text-fg-faint">
                     {result.concentration.toUpperCase()}
                     {result.release_year ? ` · ${result.release_year}` : ""}
                   </span>
                 </span>
                 {inList.has(result.id) ? (
-                  <span className="text-xs text-moss-bright">{t("added")}</span>
+                  <span className="text-xs text-accent">{t("added")}</span>
                 ) : (
                   <Button
                     variant="secondary"
@@ -90,27 +90,27 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
             ))}
           </ul>
         ) : searched ? (
-          <p className="text-sm text-paper-faint">{t("noResults")}</p>
+          <p className="text-sm text-fg-faint">{t("noResults")}</p>
         ) : null}
       </section>
 
       <section className="flex flex-col gap-4" aria-labelledby="items-title">
-        <h2 id="items-title" className="eyebrow text-paper">
+        <h2 id="items-title" className="section-title">
           {t("items")} · {t("count", { count: items.length })}
         </h2>
         {items.length === 0 ? (
-          <p className="text-sm text-paper-faint">{t("emptyListOwn")}</p>
+          <p className="text-sm text-fg-faint">{t("emptyListOwn")}</p>
         ) : (
           <ol className="flex flex-col divide-y divide-line border-y border-line">
             {items.map((item, index) => (
               <li key={item.id} className="flex items-center gap-4 py-3">
-                <span className="w-8 font-serif text-2xl text-paper-faint tabular-nums">
+                <span className="w-6 text-sm font-semibold text-fg-faint tabular-nums">
                   {index + 1}
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="eyebrow mr-2">{item.brand}</span>
                   <span className="font-serif text-lg">{item.name}</span>
-                  <span className="ml-2 text-xs text-paper-faint">
+                  <span className="ml-2 text-xs text-fg-faint">
                     {item.concentration.toUpperCase()}
                   </span>
                 </span>
@@ -166,7 +166,7 @@ function IconButton({
       title={label}
       disabled={disabled}
       onClick={onClick}
-      className="inline-flex size-9 items-center justify-center border border-line-strong text-paper-muted transition-colors hover:border-paper hover:text-paper disabled:opacity-30"
+      className="inline-flex size-9 items-center justify-center border border-line-strong text-fg-muted transition-colors hover:border-fg hover:text-fg disabled:opacity-30"
     >
       {children}
     </button>

@@ -46,18 +46,18 @@ export default async function Page({ params }: Props) {
   );
 
   return (
-    <Container className="py-16 sm:py-20">
+    <Container className="py-10 sm:py-12">
       <div className="max-w-3xl">
-        <header className="mb-10 flex flex-col gap-4">
-          <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-paper">
+        <header className="mb-6 flex flex-col gap-4">
+          <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
             ← @{profile.username}
           </Link>
-          <h1 className="font-serif text-5xl leading-none sm:text-6xl">
+          <h1 className="font-serif text-h1">
             {t("followersTitle", { name: profile.display_name || profile.username })}
           </h1>
         </header>
         {people.length === 0 ? (
-          <p className="font-serif text-2xl text-paper-muted italic">{t("emptyFollowers")}</p>
+          <p className="font-serif text-h3 text-fg-muted italic">{t("emptyFollowers")}</p>
         ) : (
           <PeopleList people={people} viewerId={viewer?.id ?? null} followedIds={followedIds} />
         )}

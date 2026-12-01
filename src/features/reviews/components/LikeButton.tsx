@@ -54,12 +54,12 @@ export function LikeButton({
     return mode === "signin" ? (
       <Link
         href="/login"
-        className="relative z-10 inline-flex items-center gap-2 text-xs text-paper-faint hover:text-paper"
+        className="relative z-10 inline-flex items-center gap-2 text-xs text-fg-faint hover:text-fg"
       >
         {content}
       </Link>
     ) : (
-      <span className="inline-flex items-center gap-2 text-xs text-paper-faint">{content}</span>
+      <span className="inline-flex items-center gap-2 text-xs text-fg-faint">{content}</span>
     );
   }
 
@@ -78,7 +78,7 @@ export function LikeButton({
       }
       className={cn(
         "relative z-10 inline-flex items-center gap-2 text-xs transition-colors",
-        state.liked ? "text-moss-bright" : "text-paper-faint hover:text-paper",
+        state.liked ? "text-accent" : "text-fg-faint hover:text-fg",
       )}
     >
       <Heart filled={state.liked} />

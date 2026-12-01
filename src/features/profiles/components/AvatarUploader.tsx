@@ -85,7 +85,7 @@ export function AvatarUploader({ initialUrl, name }: { initialUrl: string | null
 
   return (
     <div className="flex flex-col gap-4">
-      <span className="eyebrow text-paper">{t("avatar")}</span>
+      <span className="section-title">{t("avatar")}</span>
       <div className="flex items-center gap-6">
         <Avatar url={url} name={name} size="lg" className={pending ? "opacity-50" : undefined} />
         <div className="flex flex-col items-start gap-3">
@@ -103,9 +103,9 @@ export function AvatarUploader({ initialUrl, name }: { initialUrl: string | null
               </Button>
             ) : null}
           </div>
-          <p className="text-xs text-paper-faint">{t("avatarHint")}</p>
+          <p className="text-xs text-fg-faint">{t("avatarHint")}</p>
           {error ? (
-            <p role="alert" className="text-sm text-amber">
+            <p role="alert" className="text-sm text-danger">
               {te(error)}
             </p>
           ) : null}

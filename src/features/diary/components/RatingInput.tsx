@@ -23,22 +23,22 @@ export function RatingInput({ name, defaultValue }: { name: string; defaultValue
 
   return (
     <fieldset className="flex flex-col gap-3">
-      <legend className="eyebrow mb-3 text-paper">{t("rating")}</legend>
+      <legend className="eyebrow mb-2">{t("rating")}</legend>
       <div className="flex items-center gap-5">
         <div className="relative flex" onMouseLeave={() => setHover(null)}>
           {[1, 2, 3, 4, 5].map((star) => {
             const fill = Math.max(0, Math.min(1, shown - (star - 1)));
             return (
-              <span key={star} className="relative size-9 px-0.5">
-                <svg viewBox="0 0 24 24" className="size-8 text-line-strong" aria-hidden="true">
+              <span key={star} className="relative size-8 px-0.5">
+                <svg viewBox="0 0 24 24" className="size-7 text-line-strong" aria-hidden="true">
                   <path d={STAR_PATH} fill="currentColor" />
                 </svg>
                 <span
                   className="absolute inset-y-0 left-0.5 overflow-hidden"
-                  style={{ width: `${fill * 32}px` }}
+                  style={{ width: `${fill * 28}px` }}
                   aria-hidden="true"
                 >
-                  <svg viewBox="0 0 24 24" className="size-8 text-amber">
+                  <svg viewBox="0 0 24 24" className="size-7 text-accent">
                     <path d={STAR_PATH} fill="currentColor" />
                   </svg>
                 </span>
@@ -61,16 +61,16 @@ export function RatingInput({ name, defaultValue }: { name: string; defaultValue
                       className="peer sr-only"
                       aria-label={t("ratingStar", { value: v })}
                     />
-                    <span className="absolute inset-0 rounded-xs peer-focus-visible:outline peer-focus-visible:outline-1 peer-focus-visible:outline-moss-bright" />
+                    <span className="absolute inset-0 rounded-sm peer-focus-visible:outline peer-focus-visible:outline-1 peer-focus-visible:outline-accent" />
                   </label>
                 ))}
               </span>
             );
           })}
         </div>
-        <span className="min-w-14 font-serif text-2xl text-paper tabular-nums" aria-live="polite">
+        <span className="min-w-12 text-h3 font-semibold text-fg tabular-nums" aria-live="polite">
           {value === null ? (
-            <span className="font-sans text-xs text-paper-faint">{t("ratingNone")}</span>
+            <span className="font-sans text-xs text-fg-faint">{t("ratingNone")}</span>
           ) : (
             format.number(value, { minimumFractionDigits: 1, maximumFractionDigits: 1 })
           )}
@@ -79,7 +79,7 @@ export function RatingInput({ name, defaultValue }: { name: string; defaultValue
           <button
             type="button"
             onClick={() => setValue(null)}
-            className="link-underline text-xs text-paper-muted"
+            className="link-underline text-xs text-fg-muted"
           >
             {t("ratingClear")}
           </button>

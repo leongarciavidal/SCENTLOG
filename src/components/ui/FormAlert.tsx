@@ -10,14 +10,20 @@ export function FormAlert({ state }: { state: FormState }) {
 
   if (state.status === "error" && state.formError) {
     return (
-      <p role="alert" className="border-l border-amber py-1 pl-4 text-sm text-paper">
+      <p
+        role="alert"
+        className="rounded-sm border border-danger/40 bg-danger/10 px-3 py-2.5 text-sm text-fg"
+      >
         {t(`errors.${state.formError}`)}
       </p>
     );
   }
   if (state.status === "success" && state.success) {
     return (
-      <p role="status" className="border-l border-moss-bright py-1 pl-4 text-sm text-paper">
+      <p
+        role="status"
+        className="rounded-sm border border-accent/40 bg-accent/10 px-3 py-2.5 text-sm text-fg"
+      >
         {t(`success.${state.success}`)}
       </p>
     );

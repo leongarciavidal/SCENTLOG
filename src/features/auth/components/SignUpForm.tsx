@@ -56,15 +56,15 @@ export function SignUpForm() {
         error={state.fieldErrors?.password}
       />
       <SubmitButton className="mt-2">{t("submit")}</SubmitButton>
-      <p className="text-xs leading-relaxed text-paper-faint">
+      <p className="text-xs leading-relaxed text-fg-faint">
         {t.rich("terms", {
           terms: (chunks) => (
-            <Link href="/terms" className="link-underline text-paper-muted">
+            <Link href="/terms" className="link-underline text-fg-muted">
               {chunks}
             </Link>
           ),
           privacy: (chunks) => (
-            <Link href="/privacy" className="link-underline text-paper-muted">
+            <Link href="/privacy" className="link-underline text-fg-muted">
               {chunks}
             </Link>
           ),

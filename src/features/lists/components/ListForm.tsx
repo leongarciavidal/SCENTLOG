@@ -56,13 +56,13 @@ export function ListForm({
               type="checkbox"
               name={name}
               defaultChecked={initial ? initial[name] : name === "is_public"}
-              className="mt-1 size-4 accent-moss-bright"
+              className="mt-1 size-4 accent-[var(--color-accent)]"
             />
             <span className="flex flex-col gap-1">
-              <span className="text-sm text-paper">
+              <span className="text-sm text-fg">
                 {name === "is_public" ? t("public") : t("ranked")}
               </span>
-              <span className="text-xs text-paper-faint">
+              <span className="text-xs text-fg-faint">
                 {name === "is_public" ? t("publicHint") : t("rankedHint")}
               </span>
             </span>

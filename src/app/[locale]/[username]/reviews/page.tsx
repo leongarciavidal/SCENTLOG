@@ -44,19 +44,19 @@ export default async function UserReviewsPage({ params }: Props) {
   const isOwn = viewer?.id === profile.id;
 
   return (
-    <Container className="py-16 sm:py-20">
-      <header className="mb-6 flex flex-col gap-4 border-b border-line pb-8">
-        <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-paper">
+    <Container className="py-10 sm:py-12">
+      <header className="mb-6 flex flex-col gap-4 border-b border-line pb-6">
+        <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
           ← @{profile.username}
         </Link>
-        <h1 className="font-serif text-5xl leading-none sm:text-7xl">
+        <h1 className="font-serif text-h1">
           {isOwn
             ? t("userReviewsTitleOwn")
             : t("userReviewsTitle", { name: profile.display_name || profile.username })}
         </h1>
       </header>
       {reviews.length === 0 ? (
-        <p className="py-10 font-serif text-3xl text-paper-muted italic">{t("userReviewsEmpty")}</p>
+        <p className="py-10 font-serif text-h3 text-fg-muted italic">{t("userReviewsEmpty")}</p>
       ) : (
         <div className="flex max-w-3xl flex-col divide-y divide-line">
           {reviews.map((review) => (

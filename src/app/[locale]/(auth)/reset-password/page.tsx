@@ -32,7 +32,7 @@ export default async function ResetPasswordPage({ params }: PageProps<"/[locale]
         <ResetPasswordForm profileHref={`/${profile.username}`} />
       ) : (
         <div className="flex flex-col items-start gap-6">
-          <p className="leading-relaxed text-paper-muted">{t("noSession")}</p>
+          <p className="leading-relaxed text-fg-muted">{t("noSession")}</p>
           <Link href="/forgot-password" className={buttonClasses("secondary")}>
             {t("requestNew")}
           </Link>

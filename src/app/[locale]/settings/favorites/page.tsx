@@ -33,16 +33,16 @@ export default async function FavoritesPage({ params }: PageProps<"/[locale]/set
   );
 
   return (
-    <Container className="py-16 sm:py-24">
+    <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
-        <header className="mb-12 flex flex-col gap-4 border-b border-line pb-10">
-          <p className="eyebrow text-moss-bright">{t("eyebrow")}</p>
-          <h1 className="font-serif text-5xl leading-none sm:text-6xl">{t("title")}</h1>
-          <p className="leading-relaxed text-paper-muted">{t("intro")}</p>
+        <header className="mb-8 flex flex-col gap-4 border-b border-line pb-6">
+          <p className="eyebrow text-accent">{t("eyebrow")}</p>
+          <h1 className="font-serif text-h1">{t("title")}</h1>
+          <p className="leading-relaxed text-fg-muted">{t("intro")}</p>
         </header>
         {candidates.length === 0 ? (
           <div className="flex flex-col items-start gap-6">
-            <p className="text-paper-muted">{t("emptyDiary")}</p>
+            <p className="text-fg-muted">{t("emptyDiary")}</p>
             <Link href="/fragrances" className={buttonClasses("secondary")}>
               {t("browse")}
             </Link>

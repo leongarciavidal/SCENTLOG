@@ -12,7 +12,7 @@ export async function NotesPyramid({ notes }: { notes: FragranceDetail["notes"] 
   const t = await getTranslations("FragrancePage");
   const locale = await getLocale();
 
-  if (notes.length === 0) return <p className="text-sm text-paper-faint">{t("noNotes")}</p>;
+  if (notes.length === 0) return <p className="text-sm text-fg-faint">{t("noNotes")}</p>;
 
   return (
     <dl className="flex flex-col">
@@ -35,7 +35,7 @@ export async function NotesPyramid({ notes }: { notes: FragranceDetail["notes"] 
                     key={note.slug}
                     href={`/fragrances?note=${note.slug}`}
                     title={t("noteLink", { note: name })}
-                    className="font-serif text-xl text-paper transition-colors hover:text-moss-bright"
+                    className="font-serif text-xl text-fg transition-colors hover:text-accent"
                   >
                     {name}
                   </Link>

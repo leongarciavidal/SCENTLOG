@@ -57,11 +57,9 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
   return (
     <>
       <section className="border-b border-line">
-        <Container className="flex flex-col gap-5 py-16 sm:py-24">
-          <p className="eyebrow text-moss-bright">{t("eyebrow")}</p>
-          <h1 className="max-w-4xl font-serif text-5xl leading-[0.92] text-balance sm:text-8xl">
-            {t("title")}
-          </h1>
+        <Container className="flex flex-col gap-5 py-10 sm:py-12">
+          <p className="eyebrow text-accent">{t("eyebrow")}</p>
+          <h1 className="max-w-3xl font-serif text-h1 text-balance">{t("title")}</h1>
         </Container>
       </section>
 
@@ -87,7 +85,7 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
         {lists.length === 0 ? (
           <Empty>{t("noLists")}</Empty>
         ) : (
-          <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {lists.map((list) => (
               <ListCard key={list.id} list={list} />
             ))}
@@ -120,7 +118,7 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
             <li key={brand.slug}>
               <Link
                 href={`/brands/${brand.slug}`}
-                className="font-serif text-3xl text-paper-muted transition-colors hover:text-paper"
+                className="font-serif text-h2 text-fg-muted hover:text-fg"
               >
                 {brand.name}
               </Link>
@@ -147,14 +145,14 @@ function Section({
 }) {
   return (
     <section className="border-b border-line last:border-b-0">
-      <Container className="py-16 sm:py-20">
-        <div className="mb-10 flex items-end justify-between gap-6 border-b border-line pb-4">
+      <Container className="py-10 sm:py-12">
+        <div className="mb-6 flex items-end justify-between gap-6 border-b border-line pb-4">
           <div className="flex flex-col gap-2">
-            <h2 className="font-serif text-4xl leading-none sm:text-5xl">{title}</h2>
-            {hint ? <p className="text-xs text-paper-faint">{hint}</p> : null}
+            <h2 className="font-serif text-h2">{title}</h2>
+            {hint ? <p className="text-xs text-fg-faint">{hint}</p> : null}
           </div>
           {href && viewAll ? (
-            <Link href={href} className="link-underline shrink-0 text-sm text-paper-muted">
+            <Link href={href} className="link-underline shrink-0 text-sm text-fg-muted">
               {viewAll}
             </Link>
           ) : null}
@@ -166,5 +164,5 @@ function Section({
 }
 
 function Empty({ children }: { children: React.ReactNode }) {
-  return <p className="font-serif text-2xl text-paper-muted italic">{children}</p>;
+  return <p className="font-serif text-h3 text-fg-muted italic">{children}</p>;
 }

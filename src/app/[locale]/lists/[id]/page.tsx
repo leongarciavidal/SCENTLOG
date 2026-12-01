@@ -57,7 +57,7 @@ export default async function ListPage({ params }: Props) {
   return (
     <>
       <section className="border-b border-line">
-        <Container className="grid gap-10 py-12 sm:py-16 lg:grid-cols-12 lg:gap-14">
+        <Container className="grid gap-10 py-8 sm:py-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-6">
             <div className="border border-line">
               <ListCover list={list} large />
@@ -66,17 +66,15 @@ export default async function ListPage({ params }: Props) {
           <div className="flex flex-col justify-end gap-6 lg:col-span-6">
             <Link href={`/${list.author.username}`} className="flex items-center gap-3 self-start">
               <Avatar url={list.author.avatar_url} name={author} size="sm" />
-              <span className="text-sm text-paper-muted">{t("by", { name: author })}</span>
+              <span className="text-sm text-fg-muted">{t("by", { name: author })}</span>
             </Link>
-            <h1 className="font-serif text-5xl leading-[0.92] text-balance sm:text-7xl">
-              {list.title}
-            </h1>
+            <h1 className="font-serif text-h1 text-balance">{list.title}</h1>
             {list.description ? (
-              <p className="max-w-xl leading-relaxed whitespace-pre-line text-paper-muted">
+              <p className="max-w-xl leading-relaxed whitespace-pre-line text-fg-muted">
                 {list.description}
               </p>
             ) : null}
-            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-paper-faint">
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-fg-faint">
               <span>{t("count", { count: list.item_count })}</span>
               <span aria-hidden="true">·</span>
               <span>
@@ -94,7 +92,7 @@ export default async function ListPage({ params }: Props) {
               {viewer && !isOwn && list.is_public ? (
                 <ListLikeButton listId={list.id} liked={liked} count={list.like_count} />
               ) : (
-                <span className="text-sm text-paper-faint">
+                <span className="text-sm text-fg-faint">
                   {t("likes", { count: list.like_count })}
                 </span>
               )}
@@ -108,22 +106,22 @@ export default async function ListPage({ params }: Props) {
         </Container>
       </section>
 
-      <Container className="py-16 sm:py-20">
+      <Container className="py-10 sm:py-12">
         {items.length === 0 ? (
-          <p className="font-serif text-2xl text-paper-muted italic">
+          <p className="font-serif text-h3 text-fg-muted italic">
             {isOwn ? t("emptyListOwn") : t("emptyList")}
           </p>
         ) : (
-          <ol className="grid grid-cols-2 gap-x-4 gap-y-14 sm:gap-x-6 lg:grid-cols-4">
+          <ol className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
             {items.map((item, index) => (
               <li key={item.fragrance.id} className="flex flex-col gap-3">
                 {list.is_ranked ? (
-                  <span className="font-serif text-4xl text-paper-faint tabular-nums">
+                  <span className="text-h3 font-semibold text-fg-faint tabular-nums">
                     {index + 1}
                   </span>
                 ) : null}
                 <FragranceCard fragrance={item.fragrance} />
-                {item.note ? <p className="text-sm text-paper-muted italic">{item.note}</p> : null}
+                {item.note ? <p className="text-sm text-fg-muted italic">{item.note}</p> : null}
               </li>
             ))}
           </ol>

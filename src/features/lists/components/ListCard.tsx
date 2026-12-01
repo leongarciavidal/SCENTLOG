@@ -19,15 +19,15 @@ export async function ListCard({
         <ListCover list={list} />
       </div>
       <div className="flex flex-col gap-1.5">
-        <h3 className="font-serif text-2xl leading-tight">
+        <h3 className="text-body leading-snug font-semibold">
           <Link
             href={`/lists/${list.id}`}
-            className="group-hover:text-paper-muted after:absolute after:inset-0"
+            className="group-hover:text-fg-muted after:absolute after:inset-0"
           >
             {list.title}
           </Link>
         </h3>
-        <p className="flex flex-wrap items-center gap-x-2 text-xs text-paper-faint">
+        <p className="flex flex-wrap items-center gap-x-2 text-xs text-fg-faint">
           {showAuthor ? <span>{list.author.display_name || list.author.username}</span> : null}
           {showAuthor ? <span aria-hidden="true">·</span> : null}
           <span>{t("count", { count: list.item_count })}</span>

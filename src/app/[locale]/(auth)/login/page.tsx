@@ -35,14 +35,14 @@ export default async function LoginPage({ params, searchParams }: PageProps<"/[l
       footer={
         <>
           {t("noAccount")}{" "}
-          <Link href="/signup" className="link-underline text-paper">
+          <Link href="/signup" className="link-underline text-fg">
             {t("createOne")}
           </Link>
         </>
       }
     >
       {query.error === "link" ? (
-        <p role="alert" className="border-l border-amber py-1 pl-4 text-sm text-paper">
+        <p role="alert" className="border-l border-danger py-1 pl-4 text-sm text-fg">
           {t("linkError")}
         </p>
       ) : null}

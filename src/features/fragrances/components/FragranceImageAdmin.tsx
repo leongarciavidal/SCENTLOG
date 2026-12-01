@@ -79,37 +79,37 @@ export function FragranceImageAdmin({
   return (
     <form
       action={handleSubmit}
-      className="mt-4 flex flex-col gap-4 border border-dashed border-moss-bright/50 p-5"
+      className="mt-4 flex flex-col gap-4 rounded-xl border border-dashed border-accent/50 bg-surface p-5"
       aria-label={t("title")}
     >
       <div className="flex flex-col gap-1">
-        <p className="eyebrow text-moss-bright">{t("title")}</p>
-        <p className="text-xs text-paper-faint">{t("hint")}</p>
+        <p className="eyebrow text-accent">{t("title")}</p>
+        <p className="text-xs text-fg-faint">{t("hint")}</p>
       </div>
       <input type="hidden" name="fragranceId" value={fragranceId} />
       <input type="hidden" name="slug" value={slug} />
 
       <label className="flex flex-col gap-2">
-        <span className="text-xs text-paper-muted">{imageUrl ? t("replace") : t("choose")}</span>
+        <span className="text-xs text-fg-muted">{imageUrl ? t("replace") : t("choose")}</span>
         <input
           ref={fileRef}
           type="file"
           name="image"
           accept="image/jpeg,image/png,image/webp"
           onChange={(e) => setFileName(e.target.files?.[0]?.name ?? null)}
-          className="text-xs text-paper-muted file:mr-3 file:rounded-xs file:border file:border-line-strong file:bg-transparent file:px-3 file:py-2 file:text-paper"
+          className="text-xs text-fg-muted file:mr-3 file:rounded-sm file:border file:border-line-strong file:bg-transparent file:px-3 file:py-2 file:text-fg"
         />
-        {fileName ? <span className="text-xs text-paper-faint">{fileName}</span> : null}
+        {fileName ? <span className="text-xs text-fg-faint">{fileName}</span> : null}
       </label>
 
       <label className="flex flex-col gap-2">
-        <span className="text-xs text-paper-muted">{t("credit")}</span>
+        <span className="text-xs text-fg-muted">{t("credit")}</span>
         <input
           name="credit"
           defaultValue={credit ?? ""}
           maxLength={200}
           placeholder={t("creditPlaceholder")}
-          className="h-10 rounded-xs border border-line-strong bg-ink-sunken px-3 text-sm text-paper focus:border-paper focus:outline-none"
+          className="h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg focus:border-fg focus:outline-none"
         />
       </label>
 
@@ -134,7 +134,7 @@ export function FragranceImageAdmin({
       {message ? (
         <p
           role={message.kind === "error" ? "alert" : "status"}
-          className={message.kind === "error" ? "text-sm text-amber" : "text-sm text-moss-bright"}
+          className={message.kind === "error" ? "text-sm text-danger" : "text-sm text-accent"}
         >
           {message.text}
         </p>

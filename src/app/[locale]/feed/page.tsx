@@ -33,18 +33,18 @@ export default async function FeedPage({ params, searchParams }: PageProps<"/[lo
   const last = events.at(-1);
 
   return (
-    <Container className="py-16 sm:py-20">
+    <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
-        <header className="mb-10 flex flex-col gap-4 border-b border-line pb-8">
-          <p className="eyebrow text-moss-bright">{t("eyebrow")}</p>
-          <h1 className="font-serif text-5xl leading-none sm:text-7xl">{t("title")}</h1>
-          <p className="text-paper-muted">{t("intro")}</p>
+        <header className="mb-6 flex flex-col gap-4 border-b border-line pb-6">
+          <p className="eyebrow text-accent">{t("eyebrow")}</p>
+          <h1 className="font-serif text-h1">{t("title")}</h1>
+          <p className="text-fg-muted">{t("intro")}</p>
         </header>
 
         {events.length === 0 ? (
           <div className="flex flex-col items-start gap-5 py-6">
-            <p className="font-serif text-3xl leading-snug text-paper-muted italic">{t("empty")}</p>
-            <p className="text-sm text-paper-faint">{t("emptyHint")}</p>
+            <p className="font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
+            <p className="text-sm text-fg-faint">{t("emptyHint")}</p>
             <Link href="/fragrances" className={buttonClasses("secondary")}>
               {t("browse")}
             </Link>
@@ -59,7 +59,7 @@ export default async function FeedPage({ params, searchParams }: PageProps<"/[lo
             {events.length === FEED_PAGE_SIZE && last ? (
               <Link
                 href={`/feed?before=${last.id}`}
-                className="link-underline mt-10 inline-block text-sm text-paper-muted"
+                className="link-underline mt-10 inline-block text-sm text-fg-muted"
               >
                 {t("older")} →
               </Link>

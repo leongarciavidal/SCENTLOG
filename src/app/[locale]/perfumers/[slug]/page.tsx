@@ -33,13 +33,13 @@ export default async function PerfumerPage({ params }: Props) {
   return (
     <>
       <section className="border-b border-line">
-        <Container className="flex flex-col gap-6 py-16 sm:py-24">
+        <Container className="flex flex-col gap-6 py-10 sm:py-12">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h1 className="font-serif text-6xl leading-[0.9] sm:text-8xl">{perfumer.name}</h1>
-          <p className="text-paper-muted">{t("fragrances", { count: fragrances.length })}</p>
+          <h1 className="font-serif text-h1">{perfumer.name}</h1>
+          <p className="text-fg-muted">{t("fragrances", { count: fragrances.length })}</p>
         </Container>
       </section>
-      <Container className="py-16 sm:py-20">
+      <Container className="py-10 sm:py-12">
         <FragranceGrid items={fragrances} />
       </Container>
     </>

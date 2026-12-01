@@ -32,10 +32,7 @@ export function ListLikeButton({
           await setListLike(listId, next);
         })
       }
-      className={cn(
-        buttonClasses("secondary"),
-        state.liked && "border-moss-bright text-moss-bright",
-      )}
+      className={cn(buttonClasses("secondary"), state.liked && "border-accent text-accent")}
     >
       <svg
         viewBox="0 0 24 24"

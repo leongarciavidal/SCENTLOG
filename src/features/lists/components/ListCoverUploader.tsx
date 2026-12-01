@@ -33,7 +33,7 @@ export function ListCoverUploader({ listId, hasCover }: { listId: string; hasCov
 
   return (
     <div className="flex flex-col gap-3">
-      <span className="eyebrow text-paper">{t("cover")}</span>
+      <span className="section-title">{t("cover")}</span>
       <div className="flex flex-wrap items-center gap-3">
         <Button variant="secondary" disabled={pending} onClick={() => inputRef.current?.click()}>
           {pending ? t("uploading") : hasCover ? t("coverChange") : t("coverUpload")}
@@ -48,7 +48,7 @@ export function ListCoverUploader({ listId, hasCover }: { listId: string; hasCov
           </Button>
         ) : null}
       </div>
-      <p className="text-xs text-paper-faint">{t("coverHint")}</p>
+      <p className="text-xs text-fg-faint">{t("coverHint")}</p>
       <input
         ref={inputRef}
         type="file"

@@ -18,17 +18,17 @@ export function CommentForm({ reviewId }: { reviewId: string }) {
     <form action={action} className="flex flex-col gap-4">
       <FormAlert state={state} />
       <label className="flex flex-col gap-2">
-        <span className="eyebrow text-paper">{t("commentLabel")}</span>
+        <span className="eyebrow">{t("commentLabel")}</span>
         <textarea
           name="body"
           required
           maxLength={2000}
           defaultValue={state.values?.body ?? ""}
           placeholder={t("commentPlaceholder")}
-          className="min-h-24 resize-y rounded-xs border border-line-strong bg-ink-sunken px-4 py-3 leading-relaxed text-paper placeholder:text-paper-faint focus:border-paper focus:outline-none"
+          className="min-h-24 resize-y rounded-sm border border-line-strong bg-elevated px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
         />
         {state.fieldErrors?.body ? (
-          <span className="text-sm text-amber">{te(state.fieldErrors.body)}</span>
+          <span className="text-sm text-danger">{te(state.fieldErrors.body)}</span>
         ) : null}
       </label>
       <SubmitButton className="self-start">{t("postComment")}</SubmitButton>

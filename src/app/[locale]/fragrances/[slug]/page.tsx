@@ -85,7 +85,7 @@ export default async function FragrancePage({ params }: Props) {
   return (
     <>
       <section className="border-b border-line">
-        <Container className="grid gap-12 py-12 sm:py-16 lg:grid-cols-12 lg:gap-16">
+        <Container className="grid gap-12 py-8 sm:py-10 lg:grid-cols-12 lg:gap-16">
           {/* ---------------------------------------------------------- Visual */}
           <div className="flex flex-col gap-3 lg:col-span-5">
             <FragranceArtwork
@@ -99,7 +99,7 @@ export default async function FragrancePage({ params }: Props) {
               priority
             />
             {fragrance.image_url && fragrance.image_credit ? (
-              <p className="text-xs text-paper-faint">
+              <p className="text-xs text-fg-faint">
                 {t("imageCredit", { credit: fragrance.image_credit })}
               </p>
             ) : null}
@@ -118,14 +118,14 @@ export default async function FragrancePage({ params }: Props) {
             <header className="flex flex-col gap-5">
               <Link
                 href={`/brands/${fragrance.brand.slug}`}
-                className="eyebrow self-start transition-colors hover:text-paper"
+                className="eyebrow self-start transition-colors hover:text-fg"
               >
                 {fragrance.brand.name}
               </Link>
-              <h1 className="font-serif text-6xl leading-[0.9] text-balance sm:text-8xl">
+              <h1 className="font-serif text-h1 text-balance sm:text-[2.25rem]">
                 {fragrance.name}
               </h1>
-              <p className="text-lg text-paper-muted">
+              <p className="text-lg text-fg-muted">
                 {tc(fragrance.concentration)}
                 {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
               </p>
@@ -134,20 +134,20 @@ export default async function FragrancePage({ params }: Props) {
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-y border-line py-5">
               <span className="eyebrow">{t("communityRating")}</span>
               {rating === null ? (
-                <span className="text-sm text-paper-faint">{tr("notRated")}</span>
+                <span className="text-sm text-fg-faint">{tr("notRated")}</span>
               ) : (
                 <span className="flex items-center gap-3">
-                  <span className="font-serif text-3xl tabular-nums">{oneDecimal(rating)}</span>
+                  <span className="text-h2 font-semibold tabular-nums">{oneDecimal(rating)}</span>
                   <RatingStars
                     rating={rating}
                     label={tr("ratingLabel", { rating: oneDecimal(rating) })}
                   />
-                  <span className="text-xs text-paper-faint">
+                  <span className="text-xs text-fg-faint">
                     {tr("ratingCount", { count: fragrance.rating_count })}
                   </span>
                 </span>
               )}
-              <span className="text-xs text-paper-faint sm:ml-auto">
+              <span className="text-xs text-fg-faint sm:ml-auto">
                 {t("inDiaries", { count: fragrance.diary_count })}
               </span>
             </div>
@@ -155,9 +155,7 @@ export default async function FragrancePage({ params }: Props) {
             {profile ? <AddToListMenu fragranceId={fragrance.id} lists={myLists} /> : null}
 
             {description ? (
-              <p className="max-w-2xl font-serif text-2xl leading-snug text-paper/90">
-                {description}
-              </p>
+              <p className="max-w-2xl font-serif text-h3 leading-snug text-fg/90">{description}</p>
             ) : null}
 
             <dl className="grid gap-6 sm:grid-cols-3">
@@ -192,7 +190,7 @@ export default async function FragrancePage({ params }: Props) {
             </dl>
 
             <section aria-labelledby="notes-title" className="flex flex-col gap-5">
-              <h2 id="notes-title" className="eyebrow border-b border-line pb-3 text-paper">
+              <h2 id="notes-title" className="section-title border-b border-line pb-3">
                 {t("notes")}
               </h2>
               <NotesPyramid notes={fragrance.notes} />
@@ -206,9 +204,9 @@ export default async function FragrancePage({ params }: Props) {
                 today={new Date().toISOString().slice(0, 10)}
               />
             ) : (
-              <div className="flex flex-col items-start gap-5 border border-line-strong p-6 sm:p-8">
-                <h2 className="font-serif text-3xl">{td("title")}</h2>
-                <p className="text-paper-muted">{td("signInPrompt")}</p>
+              <div className="flex flex-col items-start gap-4 rounded-xl border border-line bg-surface p-5 sm:p-6">
+                <h2 className="font-serif text-h2">{td("title")}</h2>
+                <p className="text-fg-muted">{td("signInPrompt")}</p>
                 <div className="flex flex-wrap gap-3">
                   <Link
                     href={`/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`}
@@ -239,19 +237,17 @@ export default async function FragrancePage({ params }: Props) {
           {profile ? (
             <ReviewEditor fragranceId={fragrance.id} existing={myReview} />
           ) : (
-            <p className="text-sm text-paper-muted">
+            <p className="text-sm text-fg-muted">
               <Link
                 href={`/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`}
-                className="link-underline text-paper"
+                className="link-underline text-fg"
               >
                 {tReviews("signInPrompt")}
               </Link>
             </p>
           )}
           {reviews.length === 0 ? (
-            <p className="max-w-lg font-serif text-2xl leading-snug text-paper-muted italic">
-              {t("reviewsEmpty")}
-            </p>
+            <p className="max-w-lg font-serif text-h3 text-fg-muted italic">{t("reviewsEmpty")}</p>
           ) : (
             <div className="flex flex-col divide-y divide-line border-t border-line">
               {reviews.map((review) => (
@@ -274,7 +270,7 @@ export default async function FragrancePage({ params }: Props) {
           aside={
             <Link
               href={`/brands/${fragrance.brand.slug}`}
-              className="link-underline text-sm text-paper-muted"
+              className="link-underline text-sm text-fg-muted"
             >
               {t("viewBrand", { brand: fragrance.brand.name })}
             </Link>
@@ -291,7 +287,7 @@ function Fact({ label, children }: { label: string; children: React.ReactNode })
   return (
     <div className="flex flex-col gap-2">
       <dt className="eyebrow">{label}</dt>
-      <dd className="text-paper">{children}</dd>
+      <dd className="text-fg">{children}</dd>
     </div>
   );
 }
@@ -307,9 +303,9 @@ function Section({
 }) {
   return (
     <section className="border-b border-line last:border-b-0">
-      <Container className="py-16 sm:py-20">
-        <div className="mb-10 flex items-end justify-between gap-6 border-b border-line pb-4">
-          <h2 className="font-serif text-4xl leading-none sm:text-5xl">{title}</h2>
+      <Container className="py-10 sm:py-12">
+        <div className="mb-6 flex items-end justify-between gap-6 border-b border-line pb-4">
+          <h2 className="font-serif text-h2">{title}</h2>
           {aside}
         </div>
         {children}

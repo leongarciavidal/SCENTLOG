@@ -83,17 +83,15 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   ];
 
   return (
-    <Container className="py-16 sm:py-20">
-      <header className="mb-10 flex flex-col gap-4 border-b border-line pb-8">
-        <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-paper">
+    <Container className="py-10 sm:py-12">
+      <header className="mb-6 flex flex-col gap-4 border-b border-line pb-6">
+        <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
           ← @{profile.username}
         </Link>
-        <h1 className="font-serif text-5xl leading-none sm:text-7xl">
-          {isOwn ? t("titleOwn") : t("title", { name })}
-        </h1>
+        <h1 className="font-serif text-h1">{isOwn ? t("titleOwn") : t("title", { name })}</h1>
       </header>
 
-      <div className="mb-12 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+      <div className="mb-8 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <nav aria-label={t("eyebrow")} className="flex flex-wrap gap-2">
           {tabs.map((tab) => {
             const active = query.status === tab.key;
@@ -105,12 +103,12 @@ export default async function CollectionPage({ params, searchParams }: Props) {
                 className={cn(
                   "inline-flex h-10 items-center gap-2 border px-4 text-sm transition-colors",
                   active
-                    ? "border-paper bg-paper text-ink"
-                    : "border-line-strong text-paper-muted hover:text-paper",
+                    ? "border-fg bg-accent text-canvas"
+                    : "border-line-strong text-fg-muted hover:text-fg",
                 )}
               >
                 {tab.label}
-                <span className={cn("tabular-nums", active ? "text-ink/60" : "text-paper-faint")}>
+                <span className={cn("tabular-nums", active ? "text-canvas/70" : "text-fg-faint")}>
                   {tab.count}
                 </span>
               </Link>
@@ -118,7 +116,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
           })}
         </nav>
         <div className="flex items-center gap-4 text-sm">
-          <span className="text-[0.625rem] tracking-[0.2em] text-paper-faint uppercase">
+          <span className="text-[0.625rem] tracking-[0.2em] text-fg-faint uppercase">
             {t("sort")}
           </span>
           {COLLECTION_SORTS.map((sort) => (
@@ -126,7 +124,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
               key={sort}
               href={href({ sort, page: 1 })}
               aria-current={query.sort === sort ? "true" : undefined}
-              className={query.sort === sort ? "text-paper" : "text-paper-faint hover:text-paper"}
+              className={query.sort === sort ? "text-fg" : "text-fg-faint hover:text-fg"}
             >
               {isOwn && sort === "rating" ? t("sortsOwn.rating") : t(`sorts.${sort}`)}
             </Link>
@@ -136,7 +134,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
 
       {collection.items.length === 0 ? (
         <div className="flex flex-col items-start gap-6 py-10">
-          <p className="max-w-lg font-serif text-3xl leading-snug text-paper-muted italic">
+          <p className="max-w-lg font-serif text-h3 text-fg-muted italic">
             {isOwn ? t("emptyOwn") : t("empty")}
           </p>
           {isOwn ? (
@@ -146,8 +144,8 @@ export default async function CollectionPage({ params, searchParams }: Props) {
           ) : null}
         </div>
       ) : (
-        <div className="flex flex-col gap-16">
-          <div className="grid grid-cols-2 gap-x-4 gap-y-14 sm:gap-x-6 lg:grid-cols-4">
+        <div className="flex flex-col gap-10">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
             {collection.items.map((entry) => (
               <FragranceCard
                 key={entry.id}

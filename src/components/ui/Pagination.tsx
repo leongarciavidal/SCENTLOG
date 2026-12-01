@@ -40,7 +40,7 @@ export async function Pagination({
         <Link
           href={hrefForPage(page - 1)}
           rel="prev"
-          className="link-underline text-sm text-paper-muted"
+          className="link-underline text-sm text-fg-muted"
         >
           ← {t("previous")}
         </Link>
@@ -50,7 +50,7 @@ export async function Pagination({
       <ol className="hidden items-center gap-1 sm:flex">
         {visiblePages(page, pageCount).map((item, index) =>
           item === "gap" ? (
-            <li key={`gap-${index}`} className="px-2 text-paper-faint" aria-hidden="true">
+            <li key={`gap-${index}`} className="px-2 text-fg-faint" aria-hidden="true">
               …
             </li>
           ) : (
@@ -61,8 +61,8 @@ export async function Pagination({
                 className={cn(
                   linkClass,
                   item === page
-                    ? "border border-line-strong text-paper"
-                    : "text-paper-faint hover:text-paper",
+                    ? "border border-line-strong text-fg"
+                    : "text-fg-faint hover:text-fg",
                 )}
               >
                 {item}
@@ -71,14 +71,14 @@ export async function Pagination({
           ),
         )}
       </ol>
-      <span className="text-xs text-paper-faint sm:hidden">
+      <span className="text-xs text-fg-faint sm:hidden">
         {t("pageOf", { page, pages: pageCount })}
       </span>
       {page < pageCount ? (
         <Link
           href={hrefForPage(page + 1)}
           rel="next"
-          className="link-underline text-sm text-paper-muted"
+          className="link-underline text-sm text-fg-muted"
         >
           {t("next")} →
         </Link>

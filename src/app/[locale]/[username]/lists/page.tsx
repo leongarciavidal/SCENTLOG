@@ -41,13 +41,13 @@ export default async function UserListsPage({ params }: Props) {
   const isOwn = viewer?.id === profile.id;
 
   return (
-    <Container className="py-16 sm:py-20">
-      <header className="mb-12 flex flex-col gap-6 border-b border-line pb-8 sm:flex-row sm:items-end sm:justify-between">
+    <Container className="py-10 sm:py-12">
+      <header className="mb-8 flex flex-col gap-6 border-b border-line pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div className="flex flex-col gap-4">
-          <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-paper">
+          <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
             ← @{profile.username}
           </Link>
-          <h1 className="font-serif text-5xl leading-none sm:text-7xl">
+          <h1 className="font-serif text-h1">
             {isOwn
               ? t("userListsTitleOwn")
               : t("userListsTitle", { name: profile.display_name || profile.username })}
@@ -60,9 +60,9 @@ export default async function UserListsPage({ params }: Props) {
         ) : null}
       </header>
       {lists.length === 0 ? (
-        <p className="font-serif text-3xl text-paper-muted italic">{t("userListsEmpty")}</p>
+        <p className="font-serif text-h3 text-fg-muted italic">{t("userListsEmpty")}</p>
       ) : (
-        <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {lists.map((list) => (
             <ListCard key={list.id} list={list} showAuthor={false} />
           ))}

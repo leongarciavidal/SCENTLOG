@@ -39,10 +39,7 @@ export function LoginForm({ next }: { next?: string }) {
           required
           error={state.fieldErrors?.password}
         />
-        <Link
-          href="/forgot-password"
-          className="link-underline self-start text-xs text-paper-muted"
-        >
+        <Link href="/forgot-password" className="link-underline self-start text-xs text-fg-muted">
           {t("forgot")}
         </Link>
       </div>

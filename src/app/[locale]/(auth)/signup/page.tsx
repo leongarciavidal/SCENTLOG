@@ -32,7 +32,7 @@ export default async function SignUpPage({ params }: PageProps<"/[locale]/signup
       footer={
         <>
           {t("haveAccount")}{" "}
-          <Link href="/login" className="link-underline text-paper">
+          <Link href="/login" className="link-underline text-fg">
             {t("signIn")}
           </Link>
         </>

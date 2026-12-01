@@ -6,10 +6,11 @@ export function Wordmark({ className }: { className?: string }) {
     <Link
       href="/"
       className={cn(
-        "font-sans text-[0.8125rem] font-semibold tracking-[0.42em] text-paper uppercase transition-opacity hover:opacity-70",
+        "inline-flex items-center gap-2 font-sans text-sm font-bold tracking-[0.2em] text-fg uppercase hover:text-accent sm:tracking-[0.32em]",
         className,
       )}
     >
+      <span aria-hidden="true" className="size-2 rounded-full bg-accent" />
       Scentlog
     </Link>
   );

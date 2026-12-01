@@ -36,7 +36,7 @@ export function RatingStars({
     <span role="img" aria-label={label} className={cn("relative inline-flex", className)}>
       <StarRow className="text-line-strong" />
       <span className="absolute inset-y-0 left-0 overflow-hidden" style={{ width }}>
-        <StarRow className="text-amber" />
+        <StarRow className="text-accent" />
       </span>
     </span>
   );
