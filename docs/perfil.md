@@ -33,6 +33,13 @@ etiquetas. Se registra desde la ficha del perfume con «Registrar uso».
   `favorite`, generados por disparadores. Al deshacer la acción, el evento se borra.
 - Pruebas: `supabase/tests/database/08_profile_evolution.test.sql`.
 
+## Valoraciones (migración `20261204100000_rating_activity.sql`)
+
+Cambiar o poner la nota de un perfume que ya está en la colección crea un evento
+«valoró». Solo se guarda la última valoración de cada perfume, para no llenar el feed.
+Las entradas privadas no generan eventos. Filtro: Actividad → Valoraciones.
+Pruebas: `supabase/tests/database/09_rating_activity.test.sql`.
+
 ## Publicar
 
 1. Llevar las migraciones a producción:
@@ -45,7 +52,5 @@ etiquetas. Se registra desde la ficha del perfume con «Registrar uso».
 
 ## Pendiente o mejorable
 
-- Valorar un perfume no genera un evento propio: la nota aparece en el evento de
-  colección o de diario.
 - Las etiquetas existen solo en el diario, no en la colección ni en las reseñas.
 - `FavoritesForm.tsx` ya no se usa (lo sustituye `FavoritesPicker.tsx`). Se puede borrar.

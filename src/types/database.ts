@@ -587,7 +587,7 @@ isOneToOne: false
                            }
           }
           Enums: {
-            "activity_type": "diary_entry"|"review"|"list"|"follow"|"diary_log"|"fragrance_like"|"review_like"|"list_like"|"favorite","diary_status": "owned"|"tested"|"wishlist"|"finished","fragrance_concentration": "edc"|"edt"|"edp"|"parfum"|"extrait"|"other","note_layer": "top"|"heart"|"base"
+            "activity_type": "diary_entry"|"review"|"list"|"follow"|"diary_log"|"fragrance_like"|"review_like"|"list_like"|"favorite"|"rating","diary_status": "owned"|"tested"|"wishlist"|"finished","fragrance_concentration": "edc"|"edt"|"edp"|"parfum"|"extrait"|"other","note_layer": "top"|"heart"|"base"
           }
           CompositeTypes: {
             [_ in never]: never
@@ -707,7 +707,7 @@ export const Constants = {
           }
         },"public": {
           Enums: {
-            "activity_type": ["diary_entry", "review", "list", "follow", "diary_log", "fragrance_like", "review_like", "list_like", "favorite"],"diary_status": ["owned", "tested", "wishlist", "finished"],"fragrance_concentration": ["edc", "edt", "edp", "parfum", "extrait", "other"],"note_layer": ["top", "heart", "base"]
+            "activity_type": ["diary_entry", "review", "list", "follow", "diary_log", "fragrance_like", "review_like", "list_like", "favorite", "rating"],"diary_status": ["owned", "tested", "wishlist", "finished"],"fragrance_concentration": ["edc", "edt", "edp", "parfum", "extrait", "other"],"note_layer": ["top", "heart", "base"]
           }
         }
 } as const

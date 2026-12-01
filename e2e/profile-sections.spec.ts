@@ -30,6 +30,16 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   await page.getByRole("button", { name: "Like" }).click();
   await expect(page.getByRole("button", { name: "Liked" })).toHaveAttribute("aria-pressed", "true");
 
+  // Re-rating a fragrance in the collection appears as its own activity.
+  const collection = page.getByRole("form", { name: "Your collection" });
+  await collection.getByText("Owned", { exact: true }).click();
+  await collection.getByLabel("3 stars", { exact: true }).check({ force: true });
+  await collection.getByRole("button", { name: "Add to collection" }).click();
+  await expect(collection.getByRole("status")).toHaveText("Saved to your collection.");
+  await collection.getByLabel("5 stars", { exact: true }).check({ force: true });
+  await collection.getByRole("button", { name: "Update" }).click();
+  await expect(collection.getByRole("status")).toHaveText("Saved to your collection.");
+
   // --- Profile header and navigation -----------------------------------------
   await page.goto(`/en/${user.username}`);
   await expect(page.getByText("Málaga, Spain")).toBeVisible();
@@ -72,6 +82,11 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   await nav.getByRole("link", { name: "Activity", exact: true }).click();
   await expect(page.getByText(/You logged a wear of/)).toBeVisible();
   await expect(page.getByText(/You liked/)).toBeVisible();
+  await expect(page.getByText(/You rated/)).toBeVisible();
+  await page.getByRole("link", { name: "Ratings", exact: true }).click();
+  await expect(page).toHaveURL(/type=ratings/);
+  await expect(page.getByText(/You rated/)).toBeVisible();
+  await expect(page.getByText(/You liked/)).toHaveCount(0);
   await page.getByRole("link", { name: "Diary", exact: true }).last().click();
   await expect(page).toHaveURL(/type=diary/);
   await expect(page.getByText(/You liked/)).toHaveCount(0);

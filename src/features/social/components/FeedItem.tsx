@@ -54,6 +54,12 @@ export async function FeedItem({
         rating = event.entry.rating === null ? null : Number(event.entry.rating);
       }
       break;
+    case "rating":
+      if (event.entry && fragranceValues && event.entry.rating !== null) {
+        sentence = t.rich(key("rating") as "rating", fragranceValues);
+        rating = Number(event.entry.rating);
+      }
+      break;
     case "review":
       if (fragranceValues) sentence = t.rich(key("review") as "review", fragranceValues);
       break;

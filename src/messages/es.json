@@ -587,13 +587,15 @@
       "fragranceLike": "diste me gusta a <f>{fragrance}</f>",
       "favorite": "añadiste <f>{fragrance}</f> a tus favoritos",
       "reviewLike": "te gustó <r>la reseña de {user}</r> sobre <f>{fragrance}</f>",
-      "listLike": "te gustó la lista <l>{title}</l>"
+      "listLike": "te gustó la lista <l>{title}</l>",
+      "rating": "valoraste <f>{fragrance}</f>"
     },
     "log": "registró un uso de <f>{fragrance}</f>",
     "fragranceLike": "le dio me gusta a <f>{fragrance}</f>",
     "favorite": "añadió <f>{fragrance}</f> a sus favoritos",
     "reviewLike": "le gustó <r>la reseña de {user}</r> sobre <f>{fragrance}</f>",
-    "listLike": "le gustó la lista <l>{title}</l>"
+    "listLike": "le gustó la lista <l>{title}</l>",
+    "rating": "valoró <f>{fragrance}</f>"
   },
   "Lists": {
     "metaTitle": "Listas",
@@ -781,6 +783,7 @@
       "all": "Todo",
       "collection": "Colección",
       "diary": "Diario",
+      "ratings": "Valoraciones",
       "reviews": "Reseñas",
       "lists": "Listas",
       "likes": "Me gusta",

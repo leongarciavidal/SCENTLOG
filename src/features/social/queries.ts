@@ -82,6 +82,7 @@ export const ACTIVITY_FILTERS = {
   all: null,
   collection: ["diary_entry"],
   diary: ["diary_log"],
+  ratings: ["rating"],
   reviews: ["review"],
   lists: ["list"],
   likes: ["fragrance_like", "review_like", "list_like"],
