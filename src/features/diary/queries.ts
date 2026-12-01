@@ -90,3 +90,24 @@ export async function getFavoriteCandidates(userId: string) {
     .map((row) => row.fragrance)
     .sort((a, b) => `${a.brand.name} ${a.name}`.localeCompare(`${b.brand.name} ${b.name}`));
 }
+
+/**
+ * Every entry of one status (owned / wishlist) for a user, for the profile
+ * Collection and Wishlist pages. Personal collections are small, so search,
+ * filters and sorting run on this list in memory.
+ */
+export async function getEntriesByStatus(userId: string, status: "owned" | "wishlist") {
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("user_fragrances")
+    .select(ENTRY_COLUMNS)
+    .eq("user_id", userId)
+    .eq("status", status)
+    .order("added_on", { ascending: false })
+    .order("created_at", { ascending: false })
+    .limit(2000);
+  if (error) throw new Error(error.message);
+  return data ?? [];
+}
+
+export type StatusEntry = Awaited<ReturnType<typeof getEntriesByStatus>>[number];

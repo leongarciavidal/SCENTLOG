@@ -181,18 +181,20 @@
       "quantityInvalid": "Enter a number between 1 and 99.",
       "sizesInvalid": "Write sizes in ml as whole numbers, e.g. 100, 50.",
       "sizesTooMany": "There are more sizes than bottles.",
-      "locationTooLong": "Use at most 60 characters."
+      "locationTooLong": "Use at most 60 characters.",
+      "tagsInvalid": "Tags: up to 10, each a word or words joined by hyphens (max. 30 characters)."
     },
     "success": {
       "checkEmail": "Almost there. We have sent a confirmation link to your email — open it to activate your account.",
       "resetEmailSent": "If an account exists for that email, a link to reset your password is on its way.",
       "passwordUpdated": "Your password has been updated.",
       "profileSaved": "Profile saved.",
-      "diarySaved": "Saved to your diary.",
+      "diarySaved": "Saved to your collection.",
       "favoritesSaved": "Top four saved.",
       "reviewSaved": "Review published.",
       "commentAdded": "Comment posted.",
-      "listSaved": "List saved."
+      "listSaved": "List saved.",
+      "logSaved": "Saved to your diary."
     },
     "submitting": "One moment…"
   },
@@ -261,7 +263,20 @@
     "reviewsTitle": "Recent reviews",
     "viewAllReviews": "All reviews",
     "listsTitle": "Lists",
-    "viewAllLists": "All lists"
+    "viewAllLists": "All lists",
+    "options": "More options",
+    "copyLink": "Copy profile link",
+    "linkCopied": "Link copied",
+    "settings": "Settings",
+    "exportData": "Download my data",
+    "locationLabel": "Location",
+    "addFavorite": "Add",
+    "diaryTitle": "Diary",
+    "viewDiary": "Full diary",
+    "logsEmptyOwn": "Log a wear from any fragrance page to start your diary.",
+    "logsEmpty": "No diary entries yet.",
+    "tagsTitle": "Tags",
+    "viewAllTags": "All tags"
   },
   "Settings": {
     "metaTitle": "Edit profile",
@@ -393,7 +408,7 @@
     "forbidden": "Only admins can change catalogue images."
   },
   "Diary": {
-    "title": "Your diary",
+    "title": "Your collection",
     "signInPrompt": "Sign in to add this fragrance to your diary.",
     "signIn": "Sign in",
     "join": "Create an account",
@@ -413,11 +428,11 @@
     "date": "Date added",
     "private": "Keep this entry private",
     "privateHint": "Private entries only appear to you and are not shared in activity feeds.",
-    "save": "Add to diary",
-    "update": "Update entry",
-    "remove": "Remove from diary",
-    "removeConfirm": "Remove this fragrance from your diary? Its review (if any) will be deleted too.",
-    "inDiary": "In your diary",
+    "save": "Add to collection",
+    "update": "Update",
+    "remove": "Remove from collection",
+    "removeConfirm": "Remove this fragrance from your collection?",
+    "inDiary": "In your collection",
     "private_badge": "Private",
     "quantity": "Bottles",
     "sizes": "Size of each bottle (ml)",
@@ -433,8 +448,9 @@
     "sort": "Sort by",
     "sorts": {
       "recent": "Recently added",
-      "rating": "Their rating",
-      "az": "A–Z"
+      "name": "Name",
+      "brand": "House",
+      "rating": "Rating"
     },
     "sortsOwn": {
       "rating": "Your rating"
@@ -442,8 +458,19 @@
     "count": "{count, plural, =0 {No fragrances} one {# fragrance} other {# fragrances}}",
     "empty": "Nothing here yet.",
     "emptyOwn": "Nothing here yet. Find a fragrance in the catalogue and add it to your diary.",
-    "browse": "Browse the catalogue",
-    "backToProfile": "Back to profile"
+    "browse": "Browse fragrances",
+    "backToProfile": "Back to profile",
+    "ownedCount": "{count, plural, =0 {No fragrances} one {# fragrance} other {# fragrances}}",
+    "shown": "{count} shown",
+    "searchLabel": "Search the collection",
+    "searchPlaceholder": "Search…",
+    "family": "Family",
+    "allFamilies": "All families",
+    "apply": "Apply",
+    "clear": "Clear",
+    "yearFilter": "Added in {year}",
+    "removeFilter": "Show all",
+    "noMatches": "Nothing in the collection matches."
   },
   "Favorites": {
     "metaTitle": "Top four",
@@ -454,7 +481,21 @@
     "none": "— Empty —",
     "save": "Save top four",
     "emptyDiary": "Your diary is empty. Add fragrances to your diary first, then pick your favourites here.",
-    "browse": "Browse the catalogue"
+    "browse": "Browse the catalogue",
+    "empty": "Empty",
+    "replace": "Replace",
+    "choose": "Choose",
+    "remove": "Remove",
+    "removeLabel": "Remove {name}",
+    "moveLeft": "Move favourite {position} left",
+    "moveRight": "Move favourite {position} right",
+    "searchLabel": "Search the catalogue",
+    "searchFor": "Choose favourite {position}",
+    "searchPlaceholder": "Name, house or concentration…",
+    "searching": "Searching…",
+    "results": "{count, plural, =0 {No results} one {# result} other {# results}}",
+    "fromCollection": "From your collection (or search the whole catalogue above)",
+    "add": "Add"
   },
   "Reviews": {
     "write": "Write a review",
@@ -494,7 +535,9 @@
     "metaTitle": "{name}’s review of {fragrance}",
     "userReviewsTitle": "{name}’s reviews",
     "userReviewsTitleOwn": "Your reviews",
-    "userReviewsEmpty": "No reviews yet."
+    "userReviewsEmpty": "No reviews yet.",
+    "userReviewsCount": "{count, plural, =0 {No reviews} one {# review} other {# reviews}}",
+    "userReviewsEmptyOwn": "You haven’t written any reviews yet."
   },
   "Social": {
     "follow": "Follow",
@@ -506,7 +549,10 @@
     "followingPageTitle": "People {name} follows",
     "emptyFollowers": "No followers yet.",
     "emptyFollowing": "Not following anyone yet.",
-    "followsYou": "Follows you"
+    "followsYou": "Follows you",
+    "networkLabel": "Network",
+    "followersTab": "Followers",
+    "followingTab": "Following"
   },
   "Feed": {
     "metaTitle": "Activity",
@@ -536,8 +582,18 @@
       },
       "review": "reviewed <f>{fragrance}</f>",
       "follow": "started following <u>{user}</u>",
-      "list": "created the list <l>{title}</l>"
-    }
+      "list": "created the list <l>{title}</l>",
+      "log": "logged a wear of <f>{fragrance}</f>",
+      "fragranceLike": "liked <f>{fragrance}</f>",
+      "favorite": "added <f>{fragrance}</f> to your favourites",
+      "reviewLike": "liked <r>{user}’s review</r> of <f>{fragrance}</f>",
+      "listLike": "liked the list <l>{title}</l>"
+    },
+    "log": "logged a wear of <f>{fragrance}</f>",
+    "fragranceLike": "liked <f>{fragrance}</f>",
+    "favorite": "added <f>{fragrance}</f> to their favourites",
+    "reviewLike": "liked <r>{user}’s review</r> of <f>{fragrance}</f>",
+    "listLike": "liked the list <l>{title}</l>"
   },
   "Lists": {
     "metaTitle": "Lists",
@@ -595,7 +651,9 @@
     "userListsTitle": "{name}’s lists",
     "userListsTitleOwn": "Your lists",
     "userListsEmpty": "No lists yet.",
-    "updated": "Updated {date}"
+    "updated": "Updated {date}",
+    "userListsCount": "{count, plural, =0 {No lists} one {# list} other {# lists}}",
+    "userListsEmptyOwn": "You haven’t made any lists yet."
   },
   "Discover": {
     "metaTitle": "Discover",
@@ -638,5 +696,116 @@
     "retry": "Try again",
     "home": "Back to the homepage",
     "reference": "Reference: {digest}"
+  },
+  "ProfileNav": {
+    "label": "Profile sections",
+    "overview": "Overview",
+    "activity": "Activity",
+    "collection": "Collection",
+    "diary": "Diary",
+    "reviews": "Reviews",
+    "wishlist": "Wishlist",
+    "lists": "Lists",
+    "likes": "Likes",
+    "tags": "Tags",
+    "network": "Network"
+  },
+  "ProfileStats": {
+    "collection": "Collection",
+    "thisYear": "This year",
+    "diary": "Diary",
+    "reviews": "Reviews",
+    "ratings": "Ratings",
+    "lists": "Lists",
+    "following": "Following",
+    "followers": "Followers"
+  },
+  "Wishlist": {
+    "metaTitle": "{name}’s wishlist",
+    "count": "{count, plural, =0 {Nothing wished for} one {# fragrance wished for} other {# fragrances wished for}}",
+    "emptyOwn": "Mark fragrances as “Wishlist” to keep track of what you want.",
+    "empty": "Nothing on the wishlist yet.",
+    "browse": "Browse fragrances",
+    "added": "Added {date}",
+    "remove": "Remove",
+    "removing": "Removing…",
+    "removeLabel": "Remove {name} from the wishlist",
+    "private": "Private"
+  },
+  "Logs": {
+    "title": "Log a wear",
+    "editTitle": "Edit diary entry",
+    "intro": "Your diary records each day you wear or try a fragrance — separate from what you own.",
+    "date": "Date",
+    "occasion": "Context",
+    "noOccasion": "Not specified",
+    "occasions": {
+      "daily": "Day to day",
+      "work": "Work",
+      "evening": "Evening out",
+      "date": "Date",
+      "special": "Special occasion",
+      "sport": "Sport",
+      "travel": "Travel",
+      "home": "At home"
+    },
+    "note": "Comment",
+    "notePlaceholder": "How did it wear today?",
+    "tags": "Tags",
+    "tagsPlaceholder": "e.g. summer, office",
+    "tagsHint": "Optional. Separate with commas; up to 10.",
+    "private": "Keep this log private",
+    "save": "Log it",
+    "update": "Save changes",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteConfirm": "Delete this diary entry?",
+    "ratingLabel": "Rated {rating} out of 5",
+    "privateBadge": "Private",
+    "metaTitle": "{name}’s diary",
+    "count": "{count, plural, =0 {No entries} one {# entry} other {# entries}}",
+    "explain": "Each day a fragrance was worn or tried. The collection lists what is owned.",
+    "emptyOwn": "Your diary is empty. Log a wear from any fragrance page.",
+    "empty": "No diary entries yet.",
+    "emptyCta": "Find a fragrance",
+    "like": "Like",
+    "liked": "Liked",
+    "likeCount": "{count, plural, one {# like} other {# likes}}",
+    "yourLogs": "{count, plural, one {You logged it once} other {You logged it # times}}",
+    "viewDiary": "View diary"
+  },
+  "ProfileActivity": {
+    "metaTitle": "{name}’s activity",
+    "filtersLabel": "Filter activity",
+    "filters": {
+      "all": "All",
+      "collection": "Collection",
+      "diary": "Diary",
+      "reviews": "Reviews",
+      "lists": "Lists",
+      "likes": "Likes",
+      "favorites": "Favourites",
+      "follows": "Follows"
+    },
+    "empty": "No activity here yet.",
+    "older": "Older activity"
+  },
+  "Likes": {
+    "metaTitle": "{name}’s likes",
+    "empty": "No likes yet.",
+    "fragrances": "{count, plural, one {# fragrance} other {# fragrances}}",
+    "reviews": "{count, plural, one {# review} other {# reviews}}",
+    "lists": "{count, plural, one {# list} other {# lists}}"
+  },
+  "Tags": {
+    "metaTitle": "{name}’s tags",
+    "count": "{count, plural, =0 {No tags} one {# tag} other {# tags}}",
+    "explain": "Tags added to diary entries. Bigger means used more often.",
+    "emptyOwn": "Add tags when you log a wear (e.g. summer, office).",
+    "empty": "No tags yet.",
+    "tagTitle": "#{tag} · {name}",
+    "allTags": "All tags",
+    "logsWithTag": "{count, plural, one {# diary entry} other {# diary entries}}",
+    "tagEmpty": "No visible entries with this tag."
   }
 }

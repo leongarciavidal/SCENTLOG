@@ -23,7 +23,7 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   );
   // A review does not add the fragrance to the collection.
   await expect(
-    ana.getByRole("form", { name: "Your diary" }).getByText("In your diary"),
+    ana.getByRole("form", { name: "Your collection" }).getByText("In your collection"),
   ).toHaveCount(0);
   const anaReview = ana.locator("article", { hasText: "A soft desert haze" });
   await expect(anaReview.getByText("Longevity")).toBeVisible();
@@ -39,8 +39,13 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   );
   await ben.reload();
   await expect(ben.getByRole("button", { name: /Following|Unfollow/ })).toBeVisible();
-  await ben.getByRole("link", { name: /^1\s*Followers$/ }).click();
-  await expect(ben.getByRole("link", { name: new RegExp(benUser.username) })).toBeVisible();
+  const followersStat = ben.locator(`dl a[href="/en/${anaUser.username}/followers"]`);
+  await expect(followersStat).toHaveText("1");
+  await followersStat.click();
+  await expect(ben.getByRole("navigation", { name: "Network" })).toBeVisible();
+  await expect(
+    ben.locator("main").getByRole("link", { name: new RegExp(benUser.username) }),
+  ).toBeVisible();
 
   // --- Ben's feed shows Ana's activity -----------------------------------
   await ben.goto("/en/feed");
@@ -111,7 +116,9 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   // Deleting the review also removed the hidden entry it had created.
   await ana.goto(`/en/fragrances/${slug}`);
   await expect(
-    ana.getByRole("form", { name: "Your diary" }).getByRole("button", { name: "Add to diary" }),
+    ana
+      .getByRole("form", { name: "Your collection" })
+      .getByRole("button", { name: "Add to collection" }),
   ).toBeVisible();
   await expect(ana.getByText(/In \d+ diar/)).toHaveCount(0);
 

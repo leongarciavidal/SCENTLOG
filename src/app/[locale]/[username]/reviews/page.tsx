@@ -3,20 +3,13 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Container } from "@/components/ui/Container";
-import { USERNAME_PATTERN } from "@/features/auth/constants";
 import { getCurrentUser } from "@/features/auth/session";
-import { getProfileByUsername } from "@/features/profiles/queries";
+import { loadProfile } from "@/features/profiles/load";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { getLikedReviewIds, getUserReviews } from "@/features/reviews/queries";
-import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 
 type Props = PageProps<"/[locale]/[username]/reviews">;
-
-async function loadProfile(username: string) {
-  if (!USERNAME_PATTERN.test(username.toLowerCase())) return null;
-  return getProfileByUsername(username);
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, username } = await params;
@@ -44,32 +37,29 @@ export default async function UserReviewsPage({ params }: Props) {
   const isOwn = viewer?.id === profile.id;
 
   return (
-    <Container className="py-10 sm:py-12">
-      <header className="mb-6 flex flex-col gap-4 border-b border-line pb-6">
-        <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
-          ← @{profile.username}
-        </Link>
-        <h1 className="font-serif text-h1">
-          {isOwn
-            ? t("userReviewsTitleOwn")
-            : t("userReviewsTitle", { name: profile.display_name || profile.username })}
-        </h1>
-      </header>
-      {reviews.length === 0 ? (
-        <p className="py-10 font-serif text-h3 text-fg-muted italic">{t("userReviewsEmpty")}</p>
-      ) : (
-        <div className="flex max-w-3xl flex-col divide-y divide-line">
-          {reviews.map((review) => (
-            <ReviewCard
-              key={review.id}
-              review={review}
-              liked={liked.has(review.id)}
-              viewerId={viewer?.id ?? null}
-              showFragrance
-            />
-          ))}
-        </div>
-      )}
+    <Container className="py-10">
+      <div className="flex max-w-4xl flex-col gap-2">
+        <h2 className="section-title border-b border-line pb-5">
+          {t("userReviewsCount", { count: reviews.length })}
+        </h2>
+        {reviews.length === 0 ? (
+          <p className="py-6 font-serif text-h3 text-fg-muted italic">
+            {isOwn ? t("userReviewsEmptyOwn") : t("userReviewsEmpty")}
+          </p>
+        ) : (
+          <div className="flex flex-col divide-y divide-line">
+            {reviews.map((review) => (
+              <ReviewCard
+                key={review.id}
+                review={review}
+                liked={liked.has(review.id)}
+                viewerId={viewer?.id ?? null}
+                showFragrance
+              />
+            ))}
+          </div>
+        )}
+      </div>
     </Container>
   );
 }

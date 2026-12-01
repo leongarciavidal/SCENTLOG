@@ -99,3 +99,19 @@ export async function getMyListsFor(userId: string, fragranceId: string) {
   const inList = new Set((memberships ?? []).map((m) => m.list_id));
   return (lists ?? []).map((list) => ({ ...list, contains: inList.has(list.id) }));
 }
+
+/** Lists a user has liked (only those the viewer may see), newest like first. */
+export async function getLikedLists(userId: string, limit = 50) {
+  const supabase = await createClient();
+  const { data: likes } = await supabase
+    .from("list_likes")
+    .select("list_id")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(limit);
+  const ids = (likes ?? []).map((like) => like.list_id);
+  if (ids.length === 0) return [];
+  const { data } = await listCards(supabase).in("id", ids);
+  const order = new Map(ids.map((id, index) => [id, index]));
+  return (data ?? []).sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
+}

@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { requireUser } from "@/features/auth/session";
-import { FavoritesForm } from "@/features/diary/components/FavoritesForm";
+import { FavoritesPicker } from "@/features/diary/components/FavoritesPicker";
 import { getFavoriteCandidates } from "@/features/diary/queries";
 import { getProfileFavorites } from "@/features/profiles/queries";
-import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 
 export async function generateMetadata({
@@ -28,9 +26,10 @@ export default async function FavoritesPage({ params }: PageProps<"/[locale]/set
     getFavoriteCandidates(user.id),
     getProfileFavorites(user.id),
   ]);
-  const current = [1, 2, 3, 4].map(
-    (p) => favorites.find((f) => f.position === p)?.fragrance?.id ?? null,
-  );
+  const current = [1, 2, 3, 4].map((p) => {
+    const f = favorites.find((fav) => fav.position === p)?.fragrance;
+    return f ? { id: f.id, name: f.name, concentration: f.concentration, brand: f.brand } : null;
+  });
 
   return (
     <Container className="py-10 sm:py-12">
@@ -40,16 +39,7 @@ export default async function FavoritesPage({ params }: PageProps<"/[locale]/set
           <h1 className="font-serif text-h1">{t("title")}</h1>
           <p className="leading-relaxed text-fg-muted">{t("intro")}</p>
         </header>
-        {candidates.length === 0 ? (
-          <div className="flex flex-col items-start gap-6">
-            <p className="text-fg-muted">{t("emptyDiary")}</p>
-            <Link href="/fragrances" className={buttonClasses("secondary")}>
-              {t("browse")}
-            </Link>
-          </div>
-        ) : (
-          <FavoritesForm candidates={candidates} current={current} />
-        )}
+        <FavoritesPicker initial={current} collection={candidates} />
       </div>
     </Container>
   );

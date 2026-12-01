@@ -4,20 +4,14 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { USERNAME_PATTERN } from "@/features/auth/constants";
 import { getCurrentUser } from "@/features/auth/session";
 import { ListCard } from "@/features/lists/components/ListCard";
 import { getUserLists } from "@/features/lists/queries";
-import { getProfileByUsername } from "@/features/profiles/queries";
+import { loadProfile } from "@/features/profiles/load";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 
 type Props = PageProps<"/[locale]/[username]/lists">;
-
-async function loadProfile(username: string) {
-  if (!USERNAME_PATTERN.test(username.toLowerCase())) return null;
-  return getProfileByUsername(username);
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, username } = await params;
@@ -41,26 +35,19 @@ export default async function UserListsPage({ params }: Props) {
   const isOwn = viewer?.id === profile.id;
 
   return (
-    <Container className="py-10 sm:py-12">
-      <header className="mb-8 flex flex-col gap-6 border-b border-line pb-6 sm:flex-row sm:items-end sm:justify-between">
-        <div className="flex flex-col gap-4">
-          <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
-            ← @{profile.username}
-          </Link>
-          <h1 className="font-serif text-h1">
-            {isOwn
-              ? t("userListsTitleOwn")
-              : t("userListsTitle", { name: profile.display_name || profile.username })}
-          </h1>
-        </div>
+    <Container className="flex flex-col gap-8 py-10">
+      <div className="flex items-end justify-between gap-4 border-b border-line pb-5">
+        <h2 className="section-title">{t("userListsCount", { count: lists.length })}</h2>
         {isOwn ? (
-          <Link href="/lists/new" className={buttonClasses("primary", "self-start sm:self-end")}>
+          <Link href="/lists/new" className={buttonClasses("primary", undefined, "sm")}>
             + {t("new")}
           </Link>
         ) : null}
-      </header>
+      </div>
       {lists.length === 0 ? (
-        <p className="font-serif text-h3 text-fg-muted italic">{t("userListsEmpty")}</p>
+        <p className="font-serif text-h3 text-fg-muted italic">
+          {isOwn ? t("userListsEmptyOwn") : t("userListsEmpty")}
+        </p>
       ) : (
         <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {lists.map((list) => (

@@ -45,7 +45,7 @@ for (const path of PUBLIC_PAGES) {
 }
 
 test("accessible: signed-in pages", async ({ page }) => {
-  test.setTimeout(90_000);
+  test.setTimeout(180_000);
   const user = await signUpAndConfirm(page);
   for (const path of [
     `/en/${user.username}`,
@@ -53,6 +53,14 @@ test("accessible: signed-in pages", async ({ page }) => {
     "/en/settings/favorites",
     "/en/feed",
     `/en/${user.username}/collection`,
+    `/en/${user.username}/activity`,
+    `/en/${user.username}/diary`,
+    `/en/${user.username}/reviews`,
+    `/en/${user.username}/wishlist`,
+    `/en/${user.username}/lists`,
+    `/en/${user.username}/likes`,
+    `/en/${user.username}/tags`,
+    `/en/${user.username}/followers`,
     "/en/lists/new",
     "/en/fragrances/dior-sauvage-edt",
   ]) {

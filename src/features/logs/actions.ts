@@ -30,7 +30,10 @@ export async function saveLog(
     occasion: text(formData, "occasion"),
     tags: text(formData, "tags"),
   };
-  const parsed = logSchema.safeParse({ ...values, is_private: formData.get("is_private") === "on" });
+  const parsed = logSchema.safeParse({
+    ...values,
+    is_private: formData.get("is_private") === "on",
+  });
   if (!parsed.success) return { status: "error", fieldErrors: toFieldErrors(parsed.error), values };
   if (!uuid.safeParse(fragranceId).success || (logId && !uuid.safeParse(logId).success)) {
     return { status: "error", formError: "unknown", values };

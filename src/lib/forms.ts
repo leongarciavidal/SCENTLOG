@@ -29,6 +29,7 @@ export type ErrorCode =
   | "quantityInvalid"
   | "sizesInvalid"
   | "sizesTooMany"
+  | "tagsInvalid"
   | "favoritesDuplicate"
   | "reviewTooLong"
   | "commentTooLong"
@@ -47,7 +48,8 @@ export type SuccessCode =
   | "favoritesSaved"
   | "reviewSaved"
   | "commentAdded"
-  | "listSaved";
+  | "listSaved"
+  | "logSaved";
 
 /** State returned by every form Server Action (used with React's useActionState). */
 export type FormState<Field extends string = string> = {

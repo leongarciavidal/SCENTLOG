@@ -90,3 +90,19 @@ export async function getReviewComments(reviewId: string) {
     .order("created_at", { ascending: true });
   return data ?? [];
 }
+
+/** Reviews a user has liked, most recently liked first. */
+export async function getLikedReviews(userId: string, limit = 50) {
+  const supabase = await createClient();
+  const { data: likes } = await supabase
+    .from("review_likes")
+    .select("review_id")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(limit);
+  const ids = (likes ?? []).map((like) => like.review_id);
+  if (ids.length === 0) return [];
+  const { data } = await reviews(supabase).in("id", ids);
+  const order = new Map(ids.map((id, index) => [id, index]));
+  return (data ?? []).sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
+}

@@ -55,23 +55,52 @@ export async function getFollowedIds(viewerId: string | null | undefined, ids: s
 // ---------------------------------------------------------------------------
 export const FEED_PAGE_SIZE = 30;
 
-export async function getFeed(beforeId?: number) {
-  const supabase = await createClient();
-  const { data, error } = await supabase
-    .rpc("feed_events", { page_size: FEED_PAGE_SIZE, before_id: beforeId ?? undefined })
-    .select(
-      `
+const EVENT_COLUMNS = `
       id, type, created_at, actor_id,
       actor:profiles!activity_events_actor_id_fkey ( username, display_name, avatar_url ),
       target:profiles!activity_events_target_user_id_fkey ( username, display_name ),
       fragrance:fragrances!activity_events_fragrance_id_fkey ( slug, name, image_url, concentration, release_year, brand:brands!inner ( name ), family:fragrance_families ( slug ) ),
       entry:user_fragrances!activity_events_user_fragrance_id_fkey ( status, rating ),
       review:reviews!activity_events_review_id_fkey ( id, body ),
-      list:lists!activity_events_list_id_fkey ( id, title )
-    `,
-    );
+      list:lists!activity_events_list_id_fkey ( id, title ),
+      log:diary_logs!activity_events_diary_log_id_fkey ( rating, note )
+    ` as const;
+
+export async function getFeed(beforeId?: number) {
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .rpc("feed_events", { page_size: FEED_PAGE_SIZE, before_id: beforeId ?? undefined })
+    .select(EVENT_COLUMNS);
   if (error) throw new Error(error.message);
   return data ?? [];
 }
 
 export type FeedEvent = Awaited<ReturnType<typeof getFeed>>[number];
+
+/** Activity filters on a profile, each mapped to the event types it covers. */
+export const ACTIVITY_FILTERS = {
+  all: null,
+  collection: ["diary_entry"],
+  diary: ["diary_log"],
+  reviews: ["review"],
+  lists: ["list"],
+  likes: ["fragrance_like", "review_like", "list_like"],
+  favorites: ["favorite"],
+  follows: ["follow"],
+} as const;
+export type ActivityFilter = keyof typeof ACTIVITY_FILTERS;
+
+/** One user's own activity, newest first. RLS hides private subjects. */
+export async function getUserActivity(
+  userId: string,
+  { filter = "all", beforeId }: { filter?: ActivityFilter; beforeId?: number } = {},
+) {
+  const supabase = await createClient();
+  let query = supabase.from("activity_events").select(EVENT_COLUMNS).eq("actor_id", userId);
+  const types = ACTIVITY_FILTERS[filter];
+  if (types) query = query.in("type", [...types]);
+  if (beforeId) query = query.lt("id", beforeId);
+  const { data, error } = await query.order("id", { ascending: false }).limit(FEED_PAGE_SIZE);
+  if (error) throw new Error(error.message);
+  return data ?? [];
+}

@@ -98,7 +98,7 @@ test("create, fill, reorder, like and delete a list", async ({ browser }) => {
   owner.once("dialog", (d) => d.accept());
   await owner.getByRole("button", { name: "Delete list" }).click();
   await expect(owner).toHaveURL(new RegExp(`/en/${ownerUser.username}/lists$`));
-  await expect(owner.getByText("No lists yet.")).toBeVisible();
+  await expect(owner.getByText("You haven’t made any lists yet.")).toBeVisible();
 
   await ownerContext.close();
   await fanContext.close();

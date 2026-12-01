@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 import { accountMenu, signOut, signUpAndConfirm } from "./helpers";
 
-const diaryForm = (page: Page) => page.getByRole("form", { name: "Your diary" });
+const diaryForm = (page: Page) => page.getByRole("form", { name: "Your collection" });
 
 test("visitors are invited to sign in and come back to the fragrance", async ({ page }) => {
   const user = await signUpAndConfirm(page);
@@ -36,9 +36,9 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await form.getByLabel("4.5 stars").check({ force: true });
   await expect(form.getByText("4.5", { exact: true })).toBeVisible();
   await form.getByLabel("Personal notes").fill("Grandfather's coat, in the best way.");
-  await form.getByRole("button", { name: "Add to diary" }).click();
-  await expect(form.getByRole("status")).toHaveText("Saved to your diary.");
-  await expect(form.getByRole("button", { name: "Update entry" })).toBeVisible();
+  await form.getByRole("button", { name: "Add to collection" }).click();
+  await expect(form.getByRole("status")).toHaveText("Saved to your collection.");
+  await expect(form.getByRole("button", { name: "Update" })).toBeVisible();
   await expect(page.getByText(/In \d+ diar(y|ies)/)).toBeVisible();
 
   // --- Profile and collection --------------------------------------------
@@ -60,32 +60,35 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await page.locator("main").click({ position: { x: 5, y: 5 } });
   await expect(menu).not.toHaveAttribute("open", "");
 
-  await expect(page.getByRole("link", { name: /^1\s*Owned$/ })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Tested|Finished/ })).toHaveCount(0);
+  const collectionStat = page.locator(`dl a[href="/en/${user.username}/collection"]`);
+  await expect(collectionStat).toHaveText("1");
+  await expect(page.getByText(/Tested|Finished/)).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Habit Rouge" })).toBeVisible();
 
   await page.getByRole("link", { name: "View full collection" }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Your collection");
+  await expect(page).toHaveURL(new RegExp(`/en/${user.username}/collection$`));
   await expect(page.locator("main article")).toHaveCount(1);
-  await page.getByRole("link", { name: /^Wishlist/ }).click();
+  const profileNav = page.getByRole("navigation", { name: "Profile sections" });
+  await profileNav.getByRole("link", { name: "Wishlist" }).click();
+  await expect(page).toHaveURL(new RegExp(`/en/${user.username}/wishlist$`));
   await expect(page.locator("main article")).toHaveCount(0);
 
   // --- Validation: a future date is rejected by the server ----------------
   await page.goto(`/en/fragrances/${slug}`);
   await form.getByLabel("Date added").evaluate((el) => el.removeAttribute("max"));
   await form.getByLabel("Date added").fill("2999-01-01");
-  await form.getByRole("button", { name: "Update entry" }).click();
+  await form.getByRole("button", { name: "Update" }).click();
   await expect(form.getByText("Choose a valid date that is not in the future.")).toBeVisible();
 
   // --- Make it a private wishlist entry -----------------------------------
   await page.reload();
   await form.getByText("Wishlist", { exact: true }).click();
   await form.getByLabel("Keep this entry private").check();
-  await form.getByRole("button", { name: "Update entry" }).click();
-  await expect(form.getByRole("status")).toHaveText("Saved to your diary.");
+  await form.getByRole("button", { name: "Update" }).click();
+  await expect(form.getByRole("status")).toHaveText("Saved to your collection.");
 
   // The owner still sees it (marked private)…
-  await page.goto(`/en/${user.username}/collection?status=wishlist`);
+  await page.goto(`/en/${user.username}/wishlist`);
   await expect(page.locator("main article")).toHaveCount(1);
   await expect(page.locator("main article").getByText("Private")).toBeVisible();
 
@@ -93,13 +96,22 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   const visitor = await browser.newPage();
   await visitor.goto(`/en/${user.username}/collection`);
   await expect(visitor.getByText("Nothing here yet.")).toBeVisible();
-  await visitor.goto(`/en/${user.username}`);
-  await expect(visitor.getByRole("link", { name: /^0\s*Wishlist$/ })).toBeVisible();
+  await visitor.goto(`/en/${user.username}/wishlist`);
+  await expect(visitor.locator("main article")).toHaveCount(0);
   await visitor.close();
 
   // --- Top four --------------------------------------------------------------
   await page.goto("/en/settings/favorites");
-  await page.getByLabel("Favourite 1").selectOption({ label: "Guerlain — Habit Rouge (EDT)" });
+  // Search the whole catalogue, add two, reorder, remove one and save.
+  await page.getByLabel("Search the catalogue").fill("habit rouge");
+  await page.getByRole("button", { name: /Guerlain — Habit Rouge/ }).click();
+  await page.getByLabel("Search the catalogue").fill("aventus creed");
+  await page
+    .getByRole("button", { name: /Creed — Aventus/ })
+    .first()
+    .click();
+  await page.getByRole("button", { name: "Move favourite 2 left" }).click();
+  await page.getByRole("button", { name: "Remove Aventus" }).click();
   await page.getByRole("button", { name: "Save top four" }).click();
   await expect(page.getByRole("status")).toHaveText("Top four saved.");
   await page.goto(`/en/${user.username}`);
@@ -108,8 +120,8 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   // --- Remove from diary ---------------------------------------------------
   await page.goto(`/en/fragrances/${slug}`);
   page.once("dialog", (dialog) => dialog.accept());
-  await form.getByRole("button", { name: "Remove from diary" }).click();
-  await expect(form.getByRole("button", { name: "Add to diary" })).toBeVisible();
+  await form.getByRole("button", { name: "Remove from collection" }).click();
+  await expect(form.getByRole("button", { name: "Add to collection" })).toBeVisible();
   await page.goto(`/en/${user.username}/collection`);
   await expect(page.getByText("Nothing here yet.")).toBeVisible();
 });
@@ -121,12 +133,12 @@ test("several bottles of one fragrance are one entry with quantity and sizes", a
   await form.getByText("Owned", { exact: true }).click();
   await form.getByLabel("Bottles", { exact: true }).fill("1");
   await form.getByLabel("Size of each bottle (ml)").fill("200, 60");
-  await form.getByRole("button", { name: "Add to diary" }).click();
+  await form.getByRole("button", { name: "Add to collection" }).click();
   await expect(form.getByText("There are more sizes than bottles.")).toBeVisible();
 
   await form.getByLabel("Bottles", { exact: true }).fill("2");
-  await form.getByRole("button", { name: "Add to diary" }).click();
-  await expect(form.getByRole("status")).toHaveText("Saved to your diary.");
+  await form.getByRole("button", { name: "Add to collection" }).click();
+  await expect(form.getByRole("status")).toHaveText("Saved to your collection.");
 
   await page.reload();
   await expect(diaryForm(page).getByLabel("Bottles", { exact: true })).toHaveValue("2");

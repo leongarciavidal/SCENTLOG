@@ -1,39 +1,28 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { FragranceCard } from "@/components/fragrance/FragranceCard";
-import { Avatar } from "@/components/profile/Avatar";
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { USERNAME_PATTERN } from "@/features/auth/constants";
 import { getCurrentUser } from "@/features/auth/session";
 import { DiaryEntryMeta } from "@/features/diary/components/DiaryEntryMeta";
 import { getRecentEntries } from "@/features/diary/queries";
 import { ListCard } from "@/features/lists/components/ListCard";
 import { getUserLists } from "@/features/lists/queries";
+import { LogItem } from "@/features/logs/components/LogItem";
+import { getUserLogs, getUserTags } from "@/features/logs/queries";
+import { ProfileEmpty, ProfileSection } from "@/features/profiles/components/ProfileSection";
+import { loadProfile } from "@/features/profiles/load";
+import { getProfileFavorites } from "@/features/profiles/queries";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { getLikedReviewIds, getUserReviews } from "@/features/reviews/queries";
-import { FollowButton } from "@/features/social/components/FollowButton";
-import { isFollowing } from "@/features/social/queries";
-import {
-  getProfileByUsername,
-  getProfileFavorites,
-  getProfileStats,
-  type ProfileStats,
-} from "@/features/profiles/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { alternatesFor, openGraphFor } from "@/lib/seo";
 
 type Props = PageProps<"/[locale]/[username]">;
-
-async function loadProfile(username: string) {
-  // Skip the database for values that can never be a username.
-  if (!USERNAME_PATTERN.test(username.toLowerCase())) return null;
-  return getProfileByUsername(username);
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, username } = await params;
@@ -52,114 +41,41 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-const DIARY_STATS = ["owned", "wishlist"] as const;
-const SOCIAL_STATS = ["reviews", "lists", "followers", "following"] as const;
-
-export default async function ProfilePage({ params }: Props) {
+export default async function ProfileOverviewPage({ params }: Props) {
   const { locale, username } = await params;
   setRequestLocale(locale as Locale);
-
   const profile = await loadProfile(username);
   if (!profile) notFound();
 
-  const [t, format, viewer, stats, favorites, recent, reviews, lists] = await Promise.all([
+  const [t, viewer, favorites, recent, reviews, lists, logs, tags] = await Promise.all([
     getTranslations("Profile"),
-    getFormatter(),
     getCurrentUser(),
-    getProfileStats(profile.id),
     getProfileFavorites(profile.id),
-    getRecentEntries(profile.id, 8),
+    getRecentEntries(profile.id, 4),
     getUserReviews(profile.id),
     getUserLists(profile.id),
+    getUserLogs(profile.id, { page: 1 }),
+    getUserTags(profile.id),
   ]);
-  const [following, likedReviewIds] = await Promise.all([
-    isFollowing(viewer?.id, profile.id),
-    getLikedReviewIds(
-      viewer?.id,
-      reviews.slice(0, 3).map((r) => r.id),
-    ),
-  ]);
+  const likedReviewIds = await getLikedReviewIds(
+    viewer?.id,
+    reviews.slice(0, 2).map((r) => r.id),
+  );
   const isOwn = viewer?.id === profile.id;
-  const name = profile.display_name || profile.username;
+  const base = `/${profile.username}`;
+  const today = new Date().toISOString().slice(0, 10);
 
   return (
-    <>
-      {/* ------------------------------------------------------------- Header */}
-      <section className="border-b border-line">
-        <Container className="flex flex-col gap-10 py-10 sm:py-12 lg:flex-row lg:items-end lg:justify-between">
-          <div className="flex flex-col gap-8 sm:flex-row sm:items-end">
-            <Avatar url={profile.avatar_url} name={name} size="lg" />
-            <div className="flex flex-col gap-4">
-              <p className="eyebrow">@{profile.username}</p>
-              <h1 className="font-serif text-h1">{name}</h1>
-              {profile.bio ? (
-                <p className="max-w-xl leading-relaxed whitespace-pre-line text-fg-muted">
-                  {profile.bio}
-                </p>
-              ) : null}
-              <p className="text-xs text-fg-faint">
-                {t("memberSince", {
-                  date: format.dateTime(new Date(profile.created_at), {
-                    month: "long",
-                    year: "numeric",
-                  }),
-                })}
-              </p>
-            </div>
-          </div>
-          {isOwn ? (
-            <Link
-              href="/settings/profile"
-              className={buttonClasses("secondary", "self-start lg:self-end")}
-            >
-              {t("edit")}
-            </Link>
-          ) : viewer ? (
-            <div className="self-start lg:self-end">
-              <FollowButton targetId={profile.id} following={following} />
-            </div>
-          ) : null}
-        </Container>
-      </section>
-
-      {/* -------------------------------------------------------------- Stats */}
-      <section className="border-b border-line">
-        <Container>
-          <div className="grid grid-cols-3 gap-px bg-line lg:grid-cols-6">
-            {DIARY_STATS.map((key) => (
-              <Stat
-                key={key}
-                label={t(`stats.${key}`)}
-                value={stats[key]}
-                href={`/${profile.username}/collection?status=${key}`}
-              />
-            ))}
-            {SOCIAL_STATS.map((key) => (
-              <Stat
-                key={key}
-                label={t(`stats.${key}`)}
-                value={stats[key as keyof ProfileStats]}
-                href={`/${profile.username}/${key}`}
-              />
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      {/* ------------------------------------------------------------ Top four */}
-      <section aria-labelledby="top-four">
-        <Container className="py-10 sm:py-12">
-          <div className="mb-8 flex items-end justify-between gap-4 border-b border-line pb-4">
-            <h2 id="top-four" className="eyebrow">
-              {t("topFour")}
-            </h2>
-            {isOwn ? (
-              <Link href="/settings/favorites" className="link-underline text-xs text-fg-muted">
-                {t("editTopFour")}
-              </Link>
-            ) : null}
-          </div>
-          <ol className="grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+    <Container className="grid gap-12 py-10 lg:grid-cols-12 lg:gap-14">
+      {/* ------------------------------------------------------------ Main */}
+      <div className="flex flex-col gap-12 lg:col-span-8">
+        <ProfileSection
+          id="top-four"
+          title={t("topFour")}
+          href={isOwn ? "/settings/favorites" : undefined}
+          linkLabel={isOwn ? t("editTopFour") : undefined}
+        >
+          <ol className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
             {[1, 2, 3, 4].map((position) => {
               const fragrance = favorites.find((f) => f.position === position)?.fragrance;
               return (
@@ -179,6 +95,16 @@ export default async function ProfilePage({ params }: Props) {
                         familySlug={fragrance.family?.slug}
                       />
                     </Link>
+                  ) : isOwn ? (
+                    <Link
+                      href="/settings/favorites"
+                      className="flex aspect-[4/5] flex-col items-center justify-center gap-2 rounded-md border border-dashed border-line-strong bg-surface/40 text-fg-faint hover:border-accent hover:text-accent"
+                    >
+                      <span className="text-h2 leading-none">+</span>
+                      <span className="text-meta font-semibold tracking-[0.12em] uppercase">
+                        {t("addFavorite")}
+                      </span>
+                    </Link>
                   ) : (
                     <div className="flex aspect-[4/5] items-end rounded-md border border-dashed border-line-strong bg-surface/40 p-3">
                       <span className="font-serif text-h3 text-fg-faint">{position}</span>
@@ -188,89 +114,20 @@ export default async function ProfilePage({ params }: Props) {
               );
             })}
           </ol>
-          {favorites.length === 0 ? (
-            <p className="mt-6 text-sm text-fg-faint">
-              {isOwn ? t("topFourEmptyOwn") : t("topFourEmpty")}
-            </p>
+          {favorites.length === 0 && !isOwn ? (
+            <p className="text-sm text-fg-faint">{t("topFourEmpty")}</p>
           ) : null}
-        </Container>
-      </section>
+        </ProfileSection>
 
-      {/* --------------------------------------------------------------- Lists */}
-      {lists.length > 0 ? (
-        <section aria-labelledby="profile-lists" className="border-t border-line">
-          <Container className="py-10 sm:py-12">
-            <div className="mb-8 flex items-end justify-between gap-4 border-b border-line pb-4">
-              <h2 id="profile-lists" className="eyebrow">
-                {t("listsTitle")}
-              </h2>
-              <Link
-                href={`/${profile.username}/lists`}
-                className="link-underline text-xs text-fg-muted"
-              >
-                {t("viewAllLists")}
-              </Link>
-            </div>
-            <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-              {lists.slice(0, 3).map((list) => (
-                <ListCard key={list.id} list={list} showAuthor={false} />
-              ))}
-            </div>
-          </Container>
-        </section>
-      ) : null}
-
-      {/* ------------------------------------------------------------- Reviews */}
-      {reviews.length > 0 ? (
-        <section aria-labelledby="profile-reviews" className="border-t border-line">
-          <Container className="py-10 sm:py-12">
-            <div className="mb-2 flex items-end justify-between gap-4 border-b border-line pb-4">
-              <h2 id="profile-reviews" className="eyebrow">
-                {t("reviewsTitle")}
-              </h2>
-              <Link
-                href={`/${profile.username}/reviews`}
-                className="link-underline text-xs text-fg-muted"
-              >
-                {t("viewAllReviews")}
-              </Link>
-            </div>
-            <div className="flex max-w-3xl flex-col divide-y divide-line">
-              {reviews.slice(0, 3).map((review) => (
-                <ReviewCard
-                  key={review.id}
-                  review={review}
-                  liked={likedReviewIds.has(review.id)}
-                  viewerId={viewer?.id ?? null}
-                  showFragrance
-                />
-              ))}
-            </div>
-          </Container>
-        </section>
-      ) : null}
-
-      {/* --------------------------------------------------------------- Diary */}
-      <section aria-labelledby="diary" className="border-t border-line">
-        <Container className="py-10 sm:py-12">
-          <div className="mb-8 flex items-end justify-between gap-4 border-b border-line pb-4">
-            <h2 id="diary" className="eyebrow">
-              {t("recent")}
-            </h2>
-            {recent.length > 0 ? (
-              <Link
-                href={`/${profile.username}/collection`}
-                className="link-underline text-xs text-fg-muted"
-              >
-                {t("viewCollection")}
-              </Link>
-            ) : null}
-          </div>
+        <ProfileSection
+          id="recent"
+          title={t("recent")}
+          href={recent.length > 0 ? `${base}/collection` : undefined}
+          linkLabel={t("viewCollection")}
+        >
           {recent.length === 0 ? (
-            <div className="flex flex-col items-start gap-6">
-              <p className="max-w-lg font-serif text-h3 text-fg-muted italic">
-                {isOwn ? t("diaryEmptyOwn") : t("diaryEmpty")}
-              </p>
+            <div className="flex flex-col items-start gap-5">
+              <ProfileEmpty>{isOwn ? t("diaryEmptyOwn") : t("diaryEmpty")}</ProfileEmpty>
               {isOwn ? (
                 <Link href="/fragrances" className={buttonClasses("secondary")}>
                   {t("browseCatalogue")}
@@ -278,7 +135,7 @@ export default async function ProfilePage({ params }: Props) {
               ) : null}
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
+            <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-4">
               {recent.map((entry) => (
                 <FragranceCard
                   key={entry.id}
@@ -294,25 +151,94 @@ export default async function ProfilePage({ params }: Props) {
               ))}
             </div>
           )}
-        </Container>
-      </section>
-    </>
-  );
-}
+        </ProfileSection>
 
-function Stat({ label, value, href }: { label: string; value: number; href?: string }) {
-  const content = (
-    <>
-      <span className="text-h2 font-semibold tabular-nums">{value}</span>
-      <span className="text-[0.6875rem] tracking-[0.18em] text-fg-faint uppercase">{label}</span>
-    </>
-  );
-  const className = "flex flex-col gap-2 bg-canvas px-4 py-6 sm:px-5";
-  return href ? (
-    <Link href={href} className={`${className} transition-colors hover:bg-surface`}>
-      {content}
-    </Link>
-  ) : (
-    <div className={className}>{content}</div>
+        {reviews.length > 0 ? (
+          <ProfileSection
+            id="recent-reviews"
+            title={t("reviewsTitle")}
+            href={`${base}/reviews`}
+            linkLabel={t("viewAllReviews")}
+          >
+            <div className="-mt-5 flex flex-col divide-y divide-line">
+              {reviews.slice(0, 2).map((review) => (
+                <ReviewCard
+                  key={review.id}
+                  review={review}
+                  liked={likedReviewIds.has(review.id)}
+                  viewerId={viewer?.id ?? null}
+                  showFragrance
+                />
+              ))}
+            </div>
+          </ProfileSection>
+        ) : null}
+      </div>
+
+      {/* --------------------------------------------------------- Sidebar */}
+      <aside className="flex flex-col gap-12 lg:col-span-4">
+        <ProfileSection
+          id="recent-diary"
+          title={t("diaryTitle")}
+          href={logs.total > 0 ? `${base}/diary` : undefined}
+          linkLabel={t("viewDiary")}
+        >
+          {logs.items.length === 0 ? (
+            <p className="text-sm text-fg-faint">{isOwn ? t("logsEmptyOwn") : t("logsEmpty")}</p>
+          ) : (
+            <ul className="-my-3 flex flex-col divide-y divide-line">
+              {logs.items.slice(0, 5).map((log) => (
+                <LogItem
+                  key={log.id}
+                  log={log}
+                  username={profile.username}
+                  isOwn={isOwn}
+                  today={today}
+                  compact
+                />
+              ))}
+            </ul>
+          )}
+        </ProfileSection>
+
+        {lists.length > 0 ? (
+          <ProfileSection
+            id="profile-lists"
+            title={t("listsTitle")}
+            href={`${base}/lists`}
+            linkLabel={t("viewAllLists")}
+          >
+            <div className="flex flex-col gap-8">
+              {lists.slice(0, 2).map((list) => (
+                <ListCard key={list.id} list={list} showAuthor={false} />
+              ))}
+            </div>
+          </ProfileSection>
+        ) : null}
+
+        {tags.length > 0 ? (
+          <ProfileSection
+            id="profile-tags"
+            title={t("tagsTitle")}
+            href={`${base}/tags`}
+            linkLabel={t("viewAllTags")}
+          >
+            <ul className="flex flex-wrap gap-2">
+              {tags.slice(0, 12).map(({ tag, count }) => (
+                <li key={tag}>
+                  <Link
+                    href={`${base}/tags/${encodeURIComponent(tag)}`}
+                    className="inline-flex h-7 items-center gap-1.5 rounded-sm bg-elevated px-2.5 text-xs text-fg-muted hover:text-fg"
+                  >
+                    #{tag}
+                    <span className="text-fg-faint tabular-nums">{count}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </ProfileSection>
+        ) : null}
+      </aside>
+    </Container>
   );
 }

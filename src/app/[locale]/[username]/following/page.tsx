@@ -3,20 +3,14 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Container } from "@/components/ui/Container";
-import { USERNAME_PATTERN } from "@/features/auth/constants";
 import { getCurrentUser } from "@/features/auth/session";
-import { getProfileByUsername } from "@/features/profiles/queries";
+import { loadProfile } from "@/features/profiles/load";
+import { NetworkTabs } from "@/features/social/components/NetworkTabs";
 import { PeopleList } from "@/features/social/components/PeopleList";
 import { getFollowing, getFollowedIds } from "@/features/social/queries";
-import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 
 type Props = PageProps<"/[locale]/[username]/following">;
-
-async function loadProfile(username: string) {
-  if (!USERNAME_PATTERN.test(username.toLowerCase())) return null;
-  return getProfileByUsername(username);
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, username } = await params;
@@ -46,21 +40,16 @@ export default async function Page({ params }: Props) {
   );
 
   return (
-    <Container className="py-10 sm:py-12">
-      <div className="max-w-3xl">
-        <header className="mb-6 flex flex-col gap-4">
-          <Link href={`/${profile.username}`} className="eyebrow self-start hover:text-fg">
-            ← @{profile.username}
-          </Link>
-          <h1 className="font-serif text-h1">
-            {t("followingPageTitle", { name: profile.display_name || profile.username })}
-          </h1>
-        </header>
-        {people.length === 0 ? (
-          <p className="font-serif text-h3 text-fg-muted italic">{t("emptyFollowing")}</p>
-        ) : (
-          <PeopleList people={people} viewerId={viewer?.id ?? null} followedIds={followedIds} />
-        )}
+    <Container className="py-10">
+      <div className="flex max-w-3xl flex-col gap-6">
+        <NetworkTabs username={profile.username} active="following" />
+        <div>
+          {people.length === 0 ? (
+            <p className="font-serif text-h3 text-fg-muted italic">{t("emptyFollowing")}</p>
+          ) : (
+            <PeopleList people={people} viewerId={viewer?.id ?? null} followedIds={followedIds} />
+          )}
+        </div>
       </div>
     </Container>
   );

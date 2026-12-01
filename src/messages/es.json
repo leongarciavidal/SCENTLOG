@@ -181,18 +181,20 @@
       "quantityInvalid": "Escribe un número entre 1 y 99.",
       "sizesInvalid": "Escribe los tamaños en ml como números enteros, p. ej. 100, 50.",
       "sizesTooMany": "Hay más tamaños que unidades.",
-      "locationTooLong": "Usa como máximo 60 caracteres."
+      "locationTooLong": "Usa como máximo 60 caracteres.",
+      "tagsInvalid": "Etiquetas: hasta 10, cada una una palabra o palabras unidas por guiones (máx. 30 caracteres)."
     },
     "success": {
       "checkEmail": "Casi listo. Te hemos enviado un enlace de confirmación por email: ábrelo para activar tu cuenta.",
       "resetEmailSent": "Si existe una cuenta con ese email, te llegará un enlace para restablecer la contraseña.",
       "passwordUpdated": "Tu contraseña se ha actualizado.",
       "profileSaved": "Perfil guardado.",
-      "diarySaved": "Guardado en tu diario.",
+      "diarySaved": "Guardado en tu colección.",
       "favoritesSaved": "Top cuatro guardado.",
       "reviewSaved": "Reseña publicada.",
       "commentAdded": "Comentario publicado.",
-      "listSaved": "Lista guardada."
+      "listSaved": "Lista guardada.",
+      "logSaved": "Guardado en tu diario."
     },
     "submitting": "Un momento…"
   },
@@ -261,7 +263,20 @@
     "reviewsTitle": "Reseñas recientes",
     "viewAllReviews": "Todas las reseñas",
     "listsTitle": "Listas",
-    "viewAllLists": "Todas las listas"
+    "viewAllLists": "Todas las listas",
+    "options": "Más opciones",
+    "copyLink": "Copiar enlace del perfil",
+    "linkCopied": "Enlace copiado",
+    "settings": "Ajustes",
+    "exportData": "Descargar mis datos",
+    "locationLabel": "Ubicación",
+    "addFavorite": "Añadir",
+    "diaryTitle": "Diario",
+    "viewDiary": "Diario completo",
+    "logsEmptyOwn": "Registra un uso desde la ficha de cualquier perfume para empezar tu diario.",
+    "logsEmpty": "Todavía no hay registros en el diario.",
+    "tagsTitle": "Etiquetas",
+    "viewAllTags": "Todas"
   },
   "Settings": {
     "metaTitle": "Editar perfil",
@@ -393,7 +408,7 @@
     "forbidden": "Solo los administradores pueden cambiar las imágenes del catálogo."
   },
   "Diary": {
-    "title": "Tu diario",
+    "title": "Tu colección",
     "signInPrompt": "Entra para añadir este perfume a tu diario.",
     "signIn": "Entrar",
     "join": "Crear una cuenta",
@@ -413,11 +428,11 @@
     "date": "Fecha",
     "private": "Mantener esta entrada privada",
     "privateHint": "Las entradas privadas solo las ves tú y no aparecen en la actividad.",
-    "save": "Añadir al diario",
-    "update": "Actualizar entrada",
-    "remove": "Quitar del diario",
-    "removeConfirm": "¿Quitar este perfume de tu diario? Su reseña (si la hay) también se borrará.",
-    "inDiary": "En tu diario",
+    "save": "Añadir a la colección",
+    "update": "Actualizar",
+    "remove": "Quitar de la colección",
+    "removeConfirm": "¿Quitar este perfume de tu colección?",
+    "inDiary": "En tu colección",
     "private_badge": "Privado",
     "quantity": "Unidades",
     "sizes": "Tamaño de cada frasco (ml)",
@@ -433,8 +448,9 @@
     "sort": "Ordenar por",
     "sorts": {
       "recent": "Añadidos recientemente",
-      "rating": "Su puntuación",
-      "az": "A–Z"
+      "name": "Nombre",
+      "brand": "Casa",
+      "rating": "Valoración"
     },
     "sortsOwn": {
       "rating": "Tu puntuación"
@@ -442,8 +458,19 @@
     "count": "{count, plural, =0 {Ningún perfume} one {# perfume} other {# perfumes}}",
     "empty": "Todavía no hay nada aquí.",
     "emptyOwn": "Todavía no hay nada aquí. Busca un perfume en el catálogo y añádelo a tu diario.",
-    "browse": "Explorar el catálogo",
-    "backToProfile": "Volver al perfil"
+    "browse": "Explorar perfumes",
+    "backToProfile": "Volver al perfil",
+    "ownedCount": "{count, plural, =0 {Ningún perfume} one {# perfume} other {# perfumes}}",
+    "shown": "{count} mostrados",
+    "searchLabel": "Buscar en la colección",
+    "searchPlaceholder": "Buscar…",
+    "family": "Familia",
+    "allFamilies": "Todas las familias",
+    "apply": "Aplicar",
+    "clear": "Quitar filtros",
+    "yearFilter": "Añadidos en {year}",
+    "removeFilter": "Ver todos",
+    "noMatches": "Nada en la colección coincide."
   },
   "Favorites": {
     "metaTitle": "Top cuatro",
@@ -454,7 +481,21 @@
     "none": "— Vacío —",
     "save": "Guardar top cuatro",
     "emptyDiary": "Tu diario está vacío. Primero añade perfumes a tu diario y luego elige aquí tus favoritos.",
-    "browse": "Explorar el catálogo"
+    "browse": "Explorar el catálogo",
+    "empty": "Vacío",
+    "replace": "Cambiar",
+    "choose": "Elegir",
+    "remove": "Quitar",
+    "removeLabel": "Quitar {name}",
+    "moveLeft": "Mover el favorito {position} a la izquierda",
+    "moveRight": "Mover el favorito {position} a la derecha",
+    "searchLabel": "Buscar en el catálogo",
+    "searchFor": "Elige el favorito {position}",
+    "searchPlaceholder": "Nombre, casa o concentración…",
+    "searching": "Buscando…",
+    "results": "{count, plural, =0 {Sin resultados} one {# resultado} other {# resultados}}",
+    "fromCollection": "De tu colección (o busca en todo el catálogo arriba)",
+    "add": "Añadir"
   },
   "Reviews": {
     "write": "Escribe una reseña",
@@ -494,7 +535,9 @@
     "metaTitle": "Reseña de {name} sobre {fragrance}",
     "userReviewsTitle": "Reseñas de {name}",
     "userReviewsTitleOwn": "Tus reseñas",
-    "userReviewsEmpty": "Todavía no hay reseñas."
+    "userReviewsEmpty": "Todavía no hay reseñas.",
+    "userReviewsCount": "{count, plural, =0 {Ninguna reseña} one {# reseña} other {# reseñas}}",
+    "userReviewsEmptyOwn": "Todavía no has escrito ninguna reseña."
   },
   "Social": {
     "follow": "Seguir",
@@ -506,7 +549,10 @@
     "followingPageTitle": "Personas que sigue {name}",
     "emptyFollowers": "Todavía no tiene seguidores.",
     "emptyFollowing": "Todavía no sigue a nadie.",
-    "followsYou": "Te sigue"
+    "followsYou": "Te sigue",
+    "networkLabel": "Red",
+    "followersTab": "Seguidores",
+    "followingTab": "Siguiendo"
   },
   "Feed": {
     "metaTitle": "Actividad",
@@ -536,8 +582,18 @@
       },
       "review": "reseñaste <f>{fragrance}</f>",
       "follow": "empezaste a seguir a <u>{user}</u>",
-      "list": "creaste la lista <l>{title}</l>"
-    }
+      "list": "creaste la lista <l>{title}</l>",
+      "log": "registraste un uso de <f>{fragrance}</f>",
+      "fragranceLike": "diste me gusta a <f>{fragrance}</f>",
+      "favorite": "añadiste <f>{fragrance}</f> a tus favoritos",
+      "reviewLike": "te gustó <r>la reseña de {user}</r> sobre <f>{fragrance}</f>",
+      "listLike": "te gustó la lista <l>{title}</l>"
+    },
+    "log": "registró un uso de <f>{fragrance}</f>",
+    "fragranceLike": "le dio me gusta a <f>{fragrance}</f>",
+    "favorite": "añadió <f>{fragrance}</f> a sus favoritos",
+    "reviewLike": "le gustó <r>la reseña de {user}</r> sobre <f>{fragrance}</f>",
+    "listLike": "le gustó la lista <l>{title}</l>"
   },
   "Lists": {
     "metaTitle": "Listas",
@@ -595,7 +651,9 @@
     "userListsTitle": "Listas de {name}",
     "userListsTitleOwn": "Tus listas",
     "userListsEmpty": "Todavía no hay listas.",
-    "updated": "Actualizada {date}"
+    "updated": "Actualizada {date}",
+    "userListsCount": "{count, plural, =0 {Ninguna lista} one {# lista} other {# listas}}",
+    "userListsEmptyOwn": "Todavía no has creado ninguna lista."
   },
   "Discover": {
     "metaTitle": "Descubrir",
@@ -638,5 +696,116 @@
     "retry": "Reintentar",
     "home": "Volver a la portada",
     "reference": "Referencia: {digest}"
+  },
+  "ProfileNav": {
+    "label": "Secciones del perfil",
+    "overview": "Resumen",
+    "activity": "Actividad",
+    "collection": "Colección",
+    "diary": "Diario",
+    "reviews": "Reseñas",
+    "wishlist": "Deseados",
+    "lists": "Listas",
+    "likes": "Me gusta",
+    "tags": "Etiquetas",
+    "network": "Red"
+  },
+  "ProfileStats": {
+    "collection": "Colección",
+    "thisYear": "Este año",
+    "diary": "Diario",
+    "reviews": "Reseñas",
+    "ratings": "Valoraciones",
+    "lists": "Listas",
+    "following": "Siguiendo",
+    "followers": "Seguidores"
+  },
+  "Wishlist": {
+    "metaTitle": "Deseados de {name}",
+    "count": "{count, plural, =0 {Ningún deseado} one {# perfume deseado} other {# perfumes deseados}}",
+    "emptyOwn": "Marca perfumes como «Deseado» para no perder de vista lo que quieres.",
+    "empty": "Todavía no hay nada en la lista de deseos.",
+    "browse": "Explorar perfumes",
+    "added": "Añadido el {date}",
+    "remove": "Quitar",
+    "removing": "Quitando…",
+    "removeLabel": "Quitar {name} de deseados",
+    "private": "Privado"
+  },
+  "Logs": {
+    "title": "Registrar uso",
+    "editTitle": "Editar registro",
+    "intro": "Tu diario guarda cada día que llevas o pruebas un perfume, aparte de lo que tienes.",
+    "date": "Fecha",
+    "occasion": "Contexto",
+    "noOccasion": "Sin especificar",
+    "occasions": {
+      "daily": "Día a día",
+      "work": "Trabajo",
+      "evening": "Salir de noche",
+      "date": "Cita",
+      "special": "Ocasión especial",
+      "sport": "Deporte",
+      "travel": "Viaje",
+      "home": "En casa"
+    },
+    "note": "Comentario",
+    "notePlaceholder": "¿Qué tal ha ido hoy?",
+    "tags": "Etiquetas",
+    "tagsPlaceholder": "p. ej. verano, oficina",
+    "tagsHint": "Opcional. Sepáralas con comas; hasta 10.",
+    "private": "Mantener este registro privado",
+    "save": "Registrar",
+    "update": "Guardar cambios",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Eliminar este registro del diario?",
+    "ratingLabel": "Puntuación: {rating} de 5",
+    "privateBadge": "Privado",
+    "metaTitle": "Diario de {name}",
+    "count": "{count, plural, =0 {Ningún registro} one {# registro} other {# registros}}",
+    "explain": "Cada día en que se llevó o probó un perfume. La colección muestra lo que se tiene.",
+    "emptyOwn": "Tu diario está vacío. Registra un uso desde la ficha de un perfume.",
+    "empty": "Todavía no hay registros.",
+    "emptyCta": "Buscar un perfume",
+    "like": "Me gusta",
+    "liked": "Te gusta",
+    "likeCount": "{count, plural, one {# me gusta} other {# me gusta}}",
+    "yourLogs": "{count, plural, one {Lo has registrado una vez} other {Lo has registrado # veces}}",
+    "viewDiary": "Ver diario"
+  },
+  "ProfileActivity": {
+    "metaTitle": "Actividad de {name}",
+    "filtersLabel": "Filtrar actividad",
+    "filters": {
+      "all": "Todo",
+      "collection": "Colección",
+      "diary": "Diario",
+      "reviews": "Reseñas",
+      "lists": "Listas",
+      "likes": "Me gusta",
+      "favorites": "Favoritos",
+      "follows": "Seguimientos"
+    },
+    "empty": "Todavía no hay actividad aquí.",
+    "older": "Actividad anterior"
+  },
+  "Likes": {
+    "metaTitle": "Me gusta de {name}",
+    "empty": "Todavía no hay «me gusta».",
+    "fragrances": "{count, plural, one {# perfume} other {# perfumes}}",
+    "reviews": "{count, plural, one {# reseña} other {# reseñas}}",
+    "lists": "{count, plural, one {# lista} other {# listas}}"
+  },
+  "Tags": {
+    "metaTitle": "Etiquetas de {name}",
+    "count": "{count, plural, =0 {Ninguna etiqueta} one {# etiqueta} other {# etiquetas}}",
+    "explain": "Etiquetas añadidas a los registros del diario. Más grande, más usada.",
+    "emptyOwn": "Añade etiquetas al registrar un uso (p. ej. verano, oficina).",
+    "empty": "Todavía no hay etiquetas.",
+    "tagTitle": "#{tag} · {name}",
+    "allTags": "Todas las etiquetas",
+    "logsWithTag": "{count, plural, one {# registro} other {# registros}}",
+    "tagEmpty": "No hay registros visibles con esta etiqueta."
   }
 }

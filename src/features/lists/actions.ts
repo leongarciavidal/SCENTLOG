@@ -163,22 +163,31 @@ export async function reorderList(
   return { ok: true };
 }
 
-/** Fragrance search for the list editor ("add a fragrance" box). */
+/** Fragrance search for the list editor and the top-four picker. */
 export async function searchFragrancesForList(query: string) {
-  const q = query
+  const words = query
     .normalize("NFD")
     .replace(/\p{Diacritic}/gu, "")
     .toLowerCase()
     .trim()
-    .slice(0, 100);
-  if (q.length < 2) return [];
+    .slice(0, 100)
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 6);
+  if (words.join("").length < 2) return [];
   const supabase = await createClient();
-  const { data } = await supabase
+  let request = supabase
     .from("fragrances")
-    .select("id, name, concentration, release_year, brand:brands!inner ( name )")
-    .ilike("search_text", `%${q.replace(/[\\%_]/g, (c) => `\\${c}`)}%`)
-    .order("diary_count", { ascending: false })
-    .limit(8);
+    .select("id, slug, name, concentration, release_year, brand:brands!inner ( name )");
+  // Every word must appear; single letters ("y") only as whole words.
+  for (const word of words) {
+    const w = word.replace(/[\\%_]/g, (c) => `\\${c}`);
+    request =
+      word.length === 1
+        ? request.or(`search_text.ilike.${w} %,search_text.ilike.% ${w} %`)
+        : request.ilike("search_text", `%${w}%`);
+  }
+  const { data } = await request.order("diary_count", { ascending: false }).limit(8);
   return data ?? [];
 }
 

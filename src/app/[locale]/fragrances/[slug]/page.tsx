@@ -10,6 +10,9 @@ import { buttonClasses } from "@/components/ui/Button";
 import { getCurrentProfile } from "@/features/auth/session";
 import { DiaryPanel } from "@/features/diary/components/DiaryPanel";
 import { getMyDiaryEntry } from "@/features/diary/queries";
+import { FragranceLikeButton } from "@/features/logs/components/FragranceLikeButton";
+import { LogForm } from "@/features/logs/components/LogForm";
+import { getFragranceLikeCount, getMyLogsFor, isFragranceLiked } from "@/features/logs/queries";
 import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-params";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
@@ -76,7 +79,14 @@ export default async function FragrancePage({ params }: Props) {
     profile ? getMyListsFor(profile.id, fragrance.id) : [],
   ]);
 
-  const format = await getFormatter();
+  const [format, liked, likeCount, myLogs, tl] = await Promise.all([
+    getFormatter(),
+    isFragranceLiked(profile?.id, fragrance.id),
+    getFragranceLikeCount(fragrance.id),
+    profile ? getMyLogsFor(profile.id, fragrance.id) : [],
+    getTranslations("Logs"),
+  ]);
+  const today = new Date().toISOString().slice(0, 10);
   const oneDecimal = (n: number) =>
     format.number(n, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const description = localized(fragrance, "description", locale);
@@ -153,7 +163,18 @@ export default async function FragrancePage({ params }: Props) {
               </span>
             </div>
 
-            {profile ? <AddToListMenu fragranceId={fragrance.id} lists={myLists} /> : null}
+            <div className="flex flex-wrap items-start gap-3">
+              {profile ? (
+                <>
+                  <FragranceLikeButton fragranceId={fragrance.id} liked={liked} count={likeCount} />
+                  <AddToListMenu fragranceId={fragrance.id} lists={myLists} />
+                </>
+              ) : likeCount > 0 ? (
+                <span className="text-xs text-fg-faint">
+                  {tl("likeCount", { count: likeCount })}
+                </span>
+              ) : null}
+            </div>
 
             {description ? (
               <p className="max-w-2xl font-serif text-h3 leading-snug text-fg/90">{description}</p>
@@ -276,11 +297,18 @@ export default async function FragrancePage({ params }: Props) {
 
             {/* -------------------------------------------------------- Diary */}
             {profile ? (
-              <DiaryPanel
-                fragranceId={fragrance.id}
-                entry={diaryEntry}
-                today={new Date().toISOString().slice(0, 10)}
-              />
+              <div className="flex flex-col gap-6">
+                <DiaryPanel fragranceId={fragrance.id} entry={diaryEntry} today={today} />
+                <LogForm fragranceId={fragrance.id} today={today} />
+                {myLogs.length > 0 ? (
+                  <p className="text-xs text-fg-faint">
+                    {tl("yourLogs", { count: myLogs.length })} ·{" "}
+                    <Link href={`/${profile.username}/diary`} className="link-underline">
+                      {tl("viewDiary")}
+                    </Link>
+                  </p>
+                ) : null}
+              </div>
             ) : (
               <div className="flex flex-col items-start gap-4 rounded-xl border border-line bg-surface p-5 sm:p-6">
                 <h2 className="font-serif text-h2">{td("title")}</h2>

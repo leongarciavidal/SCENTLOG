@@ -17,9 +17,9 @@ test("export my data, then delete my account", async ({ page }) => {
 
   // Log something so the export has content.
   await page.goto("/en/fragrances/creed-aventus-edp");
-  const diary = page.getByRole("form", { name: "Your diary" });
-  await diary.getByRole("button", { name: "Add to diary" }).click();
-  await expect(diary.getByRole("status")).toHaveText("Saved to your diary.");
+  const diary = page.getByRole("form", { name: "Your collection" });
+  await diary.getByRole("button", { name: "Add to collection" }).click();
+  await expect(diary.getByRole("status")).toHaveText("Saved to your collection.");
 
   // --- Export ------------------------------------------------------------------
   const exportResponse = await page.request.get("/api/account/export");

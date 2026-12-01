@@ -4,10 +4,7 @@ import { usernameSchema } from "@/features/auth/schemas";
 import { routing } from "@/i18n/routing";
 
 /** Empty strings become null so optional fields can be cleared. */
-const optionalText = (
-  max: number,
-  code: "displayNameTooLong" | "bioTooLong" | "locationTooLong",
-) =>
+const optionalText = (max: number, code: "displayNameTooLong" | "bioTooLong" | "locationTooLong") =>
   z
     .string()
     .trim()
