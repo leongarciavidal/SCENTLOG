@@ -115,8 +115,8 @@ test("discover page and navigation", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Popular this season" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Highest rated" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Houses" })).toBeVisible();
-  await page.getByRole("link", { name: "Hermès", exact: true }).click();
-  await expect(page).toHaveURL(/\/en\/brands\/hermes$/);
+  await page.getByRole("link", { name: "Dior", exact: true }).click();
+  await expect(page).toHaveURL(/\/en\/brands\/dior$/);
 
   await page.goto("/es/lists");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Listas");

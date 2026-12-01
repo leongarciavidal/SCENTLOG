@@ -7,7 +7,14 @@ import { buttonClasses } from "@/components/ui/Button";
 import { Link } from "@/i18n/navigation";
 import { localized } from "@/lib/localized";
 
-import { CONCENTRATIONS, SORT_OPTIONS, type CatalogueParams } from "../search-params";
+import {
+  ACCORDS,
+  CONCENTRATIONS,
+  GENDERS,
+  SEGMENTS,
+  SORT_OPTIONS,
+  type CatalogueParams,
+} from "../search-params";
 
 type Options = {
   families: { slug: string; name_en: string; name_es: string }[];
@@ -31,11 +38,19 @@ export function CatalogueFilters({
 }) {
   const t = useTranslations("Catalogue");
   const tc = useTranslations("Fragrance.concentration");
+  const tf = useTranslations("Fragrance");
   const locale = useLocale();
   const formRef = useRef<HTMLFormElement>(null);
   const submit = () => formRef.current?.requestSubmit();
   const hasFilters = Boolean(
-    params.q || params.family || params.brand || params.concentration || params.note,
+    params.q ||
+    params.family ||
+    params.brand ||
+    params.concentration ||
+    params.note ||
+    params.segment ||
+    params.accord ||
+    params.gender,
   );
 
   return (
@@ -61,7 +76,7 @@ export function CatalogueFilters({
         </button>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
         <Select label={t("family")} name="family" value={params.family} onChange={submit}>
           <option value="">{t("allFamilies")}</option>
           {options.families.map((family) => (
@@ -88,6 +103,33 @@ export function CatalogueFilters({
           {options.brands.map((brand) => (
             <option key={brand.slug} value={brand.slug}>
               {brand.name}
+            </option>
+          ))}
+        </Select>
+        <Select label={t("segment")} name="segment" value={params.segment} onChange={submit}>
+          <option value="">{t("allSegments")}</option>
+          {SEGMENTS.map((code) => (
+            <option key={code} value={code}>
+              {tf(`segments.${code}`)}
+            </option>
+          ))}
+        </Select>
+        <Select label={t("accord")} name="accord" value={params.accord} onChange={submit}>
+          <option value="">{t("allAccords")}</option>
+          {[...ACCORDS]
+            .map((code) => ({ code, label: tf(`accords.${code}`) }))
+            .sort((a, b) => a.label.localeCompare(b.label, locale))
+            .map(({ code, label }) => (
+              <option key={code} value={code}>
+                {label}
+              </option>
+            ))}
+        </Select>
+        <Select label={t("gender")} name="gender" value={params.gender} onChange={submit}>
+          <option value="">{t("allGenders")}</option>
+          {GENDERS.map((code) => (
+            <option key={code} value={code}>
+              {tf(`genders.${code}`)}
             </option>
           ))}
         </Select>

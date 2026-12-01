@@ -91,3 +91,25 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await page.goto(`/en/${user.username}/collection`);
   await expect(page.getByText("Nothing here yet.")).toBeVisible();
 });
+
+test("several bottles of one fragrance are one entry with quantity and sizes", async ({ page }) => {
+  await signUpAndConfirm(page);
+  await page.goto("/en/fragrances/ysl-y-edp");
+  const form = diaryForm(page);
+  await form.getByText("Owned", { exact: true }).click();
+  await form.getByLabel("Bottles", { exact: true }).fill("1");
+  await form.getByLabel("Size of each bottle (ml)").fill("200, 60");
+  await form.getByRole("button", { name: "Add to diary" }).click();
+  await expect(form.getByText("There are more sizes than bottles.")).toBeVisible();
+
+  await form.getByLabel("Bottles", { exact: true }).fill("2");
+  await form.getByRole("button", { name: "Add to diary" }).click();
+  await expect(form.getByRole("status")).toHaveText("Saved to your diary.");
+
+  await page.reload();
+  await expect(diaryForm(page).getByLabel("Bottles", { exact: true })).toHaveValue("2");
+  await expect(diaryForm(page).getByLabel("Size of each bottle (ml)")).toHaveValue("200, 60");
+  // Wishlist entries have no bottles, so the fields are hidden.
+  await diaryForm(page).getByText("Wishlist", { exact: true }).click();
+  await expect(diaryForm(page).getByLabel("Bottles", { exact: true })).toHaveCount(0);
+});

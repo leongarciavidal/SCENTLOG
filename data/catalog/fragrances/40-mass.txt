@@ -1,0 +1,50 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# Concentration "other" = not stated reliably by the sources consulted.
+# --- Zara ---------------------------------------------------------------------------------------------------
+zara|Tobacco Collection Rich Warm Addictive|edt|2016|amber|m|||||sweet,honey,tobacco,vanilla||src=https://www.zara.com/ie/en/-tobacco-intense-dark-exclusive-rich-warm-addictive-100-ml---3-38-oz-p20210474.html;verified=2026-12-01;conf=medium
+zara|Tobacco Collection Intense Dark Exclusive|edt|2016|amber|m|||||warm-spicy,sweet,tobacco,woody||src=https://www.zara.com/bh/en/-tobacco-collection-intense-dark-exclusive-edt-100-ml---3-38-oz-p20210916.html;verified=2026-12-01;conf=medium
+zara|For Him Black Edition|edt|2016|woody-spicy|m|||||fresh-spicy,woody,aromatic||src=https://www.parfumo.com/Perfumes/Zara/For_Him_Black_Edition/reviews/347341;verified=2026-12-01;conf=medium
+zara|For Him Black Edition Intense|parfum|2025|woody-spicy|m||grapefruit,cardamom,pepper,chili|orange-blossom,sage,mastic|sandalwood,cedar,pistachio,labdanum,patchouli|warm-spicy,woody,citrus|zara-for-him-black-edition-edt|src=https://www.zara.com/ie/en/for-him-black-edition-intense-parfum-90-ml--3-04-fl--oz--p20210597.html;verified=2026-12-01;conf=medium
+zara|Sole di Bergamotto|edp||citrus||||||citrus,fresh||sizes=100;src=https://www.zara.com/es/en/sole-di-bergamotto-edp-100ml---3-38-oz-p20213023.html;verified=2026-12-01;conf=high
+zara|Shamanilla|edp|2024|amber|m||coconut-water,cardamom,bergamot|sandalwood,carrot,peach-blossom|vanilla,cotton-candy,amyris|vanilla,coconut,sweet,powdery||sizes=100;src=https://www.zara.com/ca/en/-shamanilla--100-ml-p20230008.html;verified=2026-12-01;conf=high
+zara|Vibrant Leather|edt||leather|m|||||leather,warm-spicy,woody||
+zara|Orchid|edp||floral|f|||||floral,sweet,vanilla||src=https://www.zara.com/ec/en/orchid-edp-90-ml--3-04-fl--oz---p20120820.html;verified=2026-12-01;conf=medium
+zara|Amalfi Sunray|edp||citrus||||||citrus,fresh||src=https://www.zara.com/ae/en/amalfi-sunray-edp-100ml--3-4-fl-oz---p20110890.html;verified=2026-12-01;conf=medium
+zara|Caviar Bergamot|edp||citrus||||||citrus,fresh||src=https://www.zara.com/nz/en/caviar-bergamot-edp-100ml--3-4-fl--oz---p20110920.html;verified=2026-12-01;conf=medium
+# --- Mercadona ----------------------------------------------------------------------------------------------
+mercadona|Borealia Shine for Him|other|2020|aromatic|m|||||fresh,fruity||src=https://www.parfumo.com/Perfumes/Mercadona/borealia-shine-for-him;verified=2026-12-01;conf=medium
+mercadona|Borealia Shine for Her|other||floral|f|||||floral,citrus,aquatic||src=https://www.marie-claire.es/?p=504988;verified=2026-12-01;conf=medium
+mercadona|Cuir|other||leather|m|||||leather||src=https://www.parfumo.com/Perfumes/Mercadona/cuir;verified=2026-12-01;conf=medium
+# --- Adolfo Domínguez -----------------------------------------------------------------------------------------
+adolfo-dominguez|Agua Fresca|edt||aromatic|m|||||fresh,aromatic,citrus||
+adolfo-dominguez|Agua Fresca Citrus Cedro|edt||citrus|m|||||citrus,woody,fresh||
+adolfo-dominguez|Agua Fresca de Rosas|edt||floral|f|||||rose,fresh,floral||
+adolfo-dominguez|Bambú|edt||floral|f|||||green,floral,fresh||conf=low
+# --- Tous ---------------------------------------------------------------------------------------------------
+tous|Tous|edt||floral-fruity|f|||||fruity,floral,fresh||
+tous|Tous Man|edt||aromatic|m|||||aromatic,fresh,woody||
+tous|Tous Man Intense|edt||amber|m|||||warm-spicy,sweet,woody|tous-tous-man-edt|
+tous|LoveMe|edp||floral|f|||||floral,sweet,powdery||conf=low
+# --- Halloween ----------------------------------------------------------------------------------------------
+halloween|Halloween|edt|1997|floral|f|||||floral,fruity,sweet||
+halloween|Halloween Man|edt||aromatic|m|||||aromatic,fresh-spicy,woody||
+halloween|Halloween Man X|edt||aromatic|m|||||fresh,aromatic,citrus|halloween-halloween-man-edt|
+# --- Antonio Banderas ---------------------------------------------------------------------------------------
+antonio-banderas|The Secret|edt|2010|aromatic|m|||||aromatic,fresh,woody||
+antonio-banderas|The Golden Secret|edt||aromatic|m|||||fruity,aromatic,woody|antonio-banderas-the-secret-edt|
+antonio-banderas|Blue Seduction|edt||aquatic|m|||||fresh,fruity,marine||
+antonio-banderas|Seduction in Black|edt||aromatic|m|||||aromatic,fresh,woody||
+antonio-banderas|King of Seduction|edt||aromatic|m|||||fresh,citrus,aromatic||
+# --- Rochas / Police / Nautica / Guess / STR8 ------------------------------------------------------------------
+rochas|Eau de Rochas|edt|1970|citrus|f|||||citrus,fresh,aromatic||
+rochas|Eau de Rochas Homme|edt||citrus|m|||||citrus,aromatic,fresh||
+rochas|Rochas Man|edt|1999|amber|m|||||coffee,sweet,warm-spicy||
+police|To Be|edt||amber|m|||||sweet,warm-spicy||conf=low
+nautica|Voyage|edt|2006|aquatic|m||apple,green-leaves|lotus,mimosa|cedar,oakmoss,amber,musk|aquatic,fresh,green,marine||src=https://www.fashionbeans.com/article/nautica-voyage-review/;verified=2026-12-01;conf=high
+nautica|Nautica Blue|edt||aquatic|m|||||aquatic,fresh,marine||
+nautica|Classic|edt||aromatic|m|||||aromatic,fresh,citrus||conf=low
+guess|Seductive Homme|edt||amber|m|||||warm-spicy,sweet,woody||
+guess|Seductive|edt||floral-fruity|f|||||fruity,floral,sweet||
+guess|Guess 1981|edt||floral|f|||||floral,powdery,woody||
+str8|Original|edt||aromatic|m|||||aromatic,fresh,woody||conf=low
+str8|Red Code|edt||amber|m|||||sweet,warm-spicy||conf=low

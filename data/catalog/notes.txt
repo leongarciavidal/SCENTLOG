@@ -1,0 +1,141 @@
+# slug | English | Español
+akigalawood|Akigalawood|Akigalawood
+aldehydes|Aldehydes|Aldehídos
+almond|Almond|Almendra
+amber|Amber|Ámbar
+ambergris|Ambergris|Ámbar gris
+amberwood|Amberwood|Madera ambarada
+ambrette|Ambrette|Ambreta
+ambroxan|Ambroxan|Ambroxan
+amyris|Amyris|Amyris
+apple|Apple|Manzana
+apricot|Apricot|Albaricoque
+basil|Basil|Albahaca
+bay-leaf|Bay leaf|Laurel
+benzoin|Benzoin|Benjuí
+bergamot|Bergamot|Bergamota
+birch|Birch|Abedul
+blackcurrant|Blackcurrant|Grosella negra
+brown-sugar|Brown sugar|Azúcar moreno
+cacao|Cacao|Cacao
+caramel|Caramel|Caramelo
+caraway|Caraway|Alcaravea
+cardamom|Cardamom|Cardamomo
+carrot|Carrot|Zanahoria
+cashmeran|Cashmeran|Cashmeran
+cedar|Cedar|Cedro
+cherry|Cherry|Cereza
+chestnut|Chestnut|Castaña
+chili|Chili pepper|Guindilla
+cinnamon|Cinnamon|Canela
+citrus|Citrus|Cítricos
+clary-sage|Clary sage|Salvia esclarea
+clove|Clove|Clavo
+coconut|Coconut|Coco
+coconut-water|Coconut water|Agua de coco
+coffee|Coffee|Café
+coriander|Coriander|Cilantro
+cotton-candy|Cotton candy|Algodón de azúcar
+cucumber|Cucumber|Pepino
+cumin|Cumin|Comino
+cypress|Cypress|Ciprés
+dates|Dates|Dátiles
+dried-fruits|Dried fruits|Frutos secos
+dry-wood|Dry wood|Madera seca
+elemi|Elemi|Elemí
+fig|Fig|Higo
+fig-leaf|Fig leaf|Hoja de higuera
+fir-resin|Fir resin|Resina de abeto
+freesia|Freesia|Fresia
+gardenia|Gardenia|Gardenia
+geranium|Geranium|Geranio
+ginger|Ginger|Jengibre
+grapefruit|Grapefruit|Pomelo
+green-leaves|Green leaves|Hojas verdes
+guaiac-wood|Guaiac wood|Madera de guayaco
+hazelnut|Hazelnut|Avellana
+honey|Honey|Miel
+hyacinth|Hyacinth|Jacinto
+incense|Incense|Incienso
+iris|Iris|Iris
+jasmine|Jasmine|Jazmín
+juniper|Juniper|Enebro
+labdanum|Labdanum|Ládano
+lavender|Lavender|Lavanda
+leather|Leather|Cuero
+lemon|Lemon|Limón
+licorice|Licorice|Regaliz
+lily-of-the-valley|Lily of the valley|Lirio de los valles
+lime|Lime|Lima
+lotus|Lotus|Loto
+magnolia|Magnolia|Magnolia
+mahonial|Mahonial|Mahonial
+mandarin|Mandarin|Mandarina
+mango|Green mango|Mango verde
+mango-ripe|Mango|Mango
+maninka|Maninka|Maninka
+marine-notes|Marine notes|Notas marinas
+mastic|Mastic|Lentisco
+melon|Melon|Melón
+mimosa|Mimosa|Mimosa
+mint|Mint|Menta
+moss|Moss|Musgo
+musk|Musk|Almizcle
+myrrh|Myrrh|Mirra
+myrtle|Myrtle|Mirto
+neroli|Neroli|Neroli
+nutmeg|Nutmeg|Nuez moscada
+oakmoss|Oakmoss|Musgo de roble
+olive-blossom|Olive blossom|Flor de olivo
+opoponax|Opoponax|Opopónaco
+orange|Orange|Naranja
+orange-blossom|Orange blossom|Flor de azahar
+oud|Oud|Oud
+papyrus|Papyrus|Papiro
+patchouli|Patchouli|Pachulí
+peach-blossom|Peach blossom|Flor de melocotonero
+pear|Pear|Pera
+peony|Peony|Peonía
+pepper|Black pepper|Pimienta negra
+peru-balsam|Peru balsam|Bálsamo de Perú
+pine-needles|Pine needles|Agujas de pino
+pineapple|Pineapple|Piña
+pineapple-leaf|Pineapple leaf|Hoja de piña
+pink-pepper|Pink pepper|Pimienta rosa
+pistachio|Pistachio|Pistacho
+plum|Plum|Ciruela
+pomegranate|Pomegranate|Granada
+praline|Praline|Praliné
+raspberry|Raspberry|Frambuesa
+red-berries|Red berries|Frutos rojos
+rhubarb|Rhubarb|Ruibarbo
+rose|Rose|Rosa
+rosemary|Rosemary|Romero
+rosewood|Rosewood|Palo de rosa
+rum|Rum|Ron
+saffron|Saffron|Azafrán
+sage|Sage|Salvia
+salt|Salt|Sal
+sandalwood|Sandalwood|Sándalo
+sichuan-pepper|Sichuan pepper|Pimienta de Sichuan
+spices|Spices|Especias
+star-anise|Star anise|Anís estrellado
+strawberry|Strawberry|Fresa
+styrax|Styrax|Estoraque
+suede|Suede|Ante
+tagetes|Tagetes|Tagetes
+thyme|Thyme|Tomillo
+tobacco|Tobacco|Tabaco
+toffee|Toffee|Toffee
+tonka-bean|Tonka bean|Haba tonka
+tuberose|Tuberose|Nardo
+vanilla|Vanilla|Vainilla
+vetiver|Vetiver|Vetiver
+violet|Violet|Violeta
+violet-leaf|Violet leaf|Hoja de violeta
+water-lily|Water lily|Nenúfar
+woody-notes|Woody notes|Notas amaderadas
+ylang-ylang|Ylang-ylang|Ylang-ylang
+yuzu|Yuzu|Yuzu
+sea-water|Sea water|Agua de mar
+soap|Soap|Jabón

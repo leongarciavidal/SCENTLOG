@@ -19,6 +19,8 @@ type Entry = {
   notes: string | null;
   is_private: boolean;
   added_on: string;
+  quantity: number;
+  bottle_sizes_ml: number[];
 };
 
 export function DiaryPanel({
@@ -90,6 +92,49 @@ export function DiaryPanel({
           ))}
         </div>
       </fieldset>
+
+      {status === "owned" || status === "finished" ? (
+        <div className="grid gap-6 sm:grid-cols-[8rem_1fr]">
+          <label className="flex flex-col gap-2">
+            <span className="eyebrow">{t("quantity")}</span>
+            <input
+              type="number"
+              name="quantity"
+              min={1}
+              max={99}
+              inputMode="numeric"
+              defaultValue={state.values?.quantity ?? entry?.quantity ?? 1}
+              aria-invalid={state.fieldErrors?.quantity ? true : undefined}
+              className="h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg tabular-nums hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+            />
+            {state.fieldErrors?.quantity ? (
+              <span className="text-sm text-danger">{te(state.fieldErrors.quantity)}</span>
+            ) : null}
+          </label>
+          <label className="flex flex-col gap-2">
+            <span className="eyebrow">{t("sizes")}</span>
+            <input
+              type="text"
+              name="bottle_sizes_ml"
+              inputMode="numeric"
+              autoComplete="off"
+              placeholder={t("sizesPlaceholder")}
+              defaultValue={
+                state.values?.bottle_sizes_ml ?? entry?.bottle_sizes_ml.join(", ") ?? ""
+              }
+              aria-invalid={state.fieldErrors?.bottle_sizes_ml ? true : undefined}
+              aria-describedby="diary-sizes-hint"
+              className="h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+            />
+            <span id="diary-sizes-hint" className="text-xs text-fg-faint">
+              {t("sizesHint")}
+            </span>
+            {state.fieldErrors?.bottle_sizes_ml ? (
+              <span className="text-sm text-danger">{te(state.fieldErrors.bottle_sizes_ml)}</span>
+            ) : null}
+          </label>
+        </div>
+      ) : null}
 
       <RatingInput name="rating" defaultValue={entry?.rating ?? null} />
 

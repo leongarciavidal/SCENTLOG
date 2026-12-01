@@ -4,6 +4,44 @@ export const SORT_OPTIONS = ["popular", "rating", "newest", "az"] as const;
 export type SortOption = (typeof SORT_OPTIONS)[number];
 
 export const CONCENTRATIONS = ["edc", "edt", "edp", "parfum", "extrait", "other"] as const;
+export const SEGMENTS = ["designer", "niche", "middle_eastern", "mass"] as const;
+export const GENDERS = ["masculine", "feminine", "unisex"] as const;
+/** Same controlled vocabulary as the fragrances_accords_valid constraint. */
+export const ACCORDS = [
+  "amber",
+  "animalic",
+  "aquatic",
+  "aromatic",
+  "balsamic",
+  "citrus",
+  "coconut",
+  "coffee",
+  "earthy",
+  "floral",
+  "fresh",
+  "fresh-spicy",
+  "fruity",
+  "gourmand",
+  "green",
+  "honey",
+  "iris",
+  "lavender",
+  "leather",
+  "marine",
+  "musky",
+  "oud",
+  "powdery",
+  "rose",
+  "smoky",
+  "sweet",
+  "tobacco",
+  "tropical",
+  "vanilla",
+  "warm-spicy",
+  "white-floral",
+  "woody",
+] as const;
+export type Accord = (typeof ACCORDS)[number];
 
 const slug = z
   .string()
@@ -17,6 +55,9 @@ const catalogueSchema = z.object({
   brand: slug.optional().catch(undefined),
   note: slug.optional().catch(undefined),
   concentration: z.enum(CONCENTRATIONS).optional().catch(undefined),
+  segment: z.enum(SEGMENTS).optional().catch(undefined),
+  accord: z.enum(ACCORDS).optional().catch(undefined),
+  gender: z.enum(GENDERS).optional().catch(undefined),
   sort: z.enum(SORT_OPTIONS).catch("popular"),
   page: z.coerce.number().int().min(1).max(1000).catch(1),
 });
@@ -31,6 +72,9 @@ export function parseCatalogueParams(raw: Record<string, string | string[] | und
     brand: first(raw.brand) || undefined,
     note: first(raw.note) || undefined,
     concentration: first(raw.concentration) || undefined,
+    segment: first(raw.segment) || undefined,
+    accord: first(raw.accord) || undefined,
+    gender: first(raw.gender) || undefined,
     sort: first(raw.sort) ?? "popular",
     page: first(raw.page) ?? 1,
   });
@@ -44,6 +88,9 @@ export function catalogueQuery(params: Partial<CatalogueParams>): string {
   if (params.brand) search.set("brand", params.brand);
   if (params.note) search.set("note", params.note);
   if (params.concentration) search.set("concentration", params.concentration);
+  if (params.segment) search.set("segment", params.segment);
+  if (params.accord) search.set("accord", params.accord);
+  if (params.gender) search.set("gender", params.gender);
   if (params.sort && params.sort !== "popular") search.set("sort", params.sort);
   if (params.page && params.page > 1) search.set("page", String(params.page));
   const value = search.toString();

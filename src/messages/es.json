@@ -73,6 +73,51 @@
       "parfum": "Parfum",
       "extrait": "Extrait de Parfum",
       "other": "Otra"
+    },
+    "accords": {
+      "amber": "Ámbar",
+      "animalic": "Animal",
+      "aquatic": "Acuático",
+      "aromatic": "Aromático",
+      "balsamic": "Balsámico",
+      "citrus": "Cítrico",
+      "coconut": "Coco",
+      "coffee": "Café",
+      "earthy": "Terroso",
+      "floral": "Floral",
+      "fresh": "Fresco",
+      "fresh-spicy": "Especiado fresco",
+      "fruity": "Afrutado",
+      "gourmand": "Gourmand",
+      "green": "Verde",
+      "honey": "Miel",
+      "iris": "Iris",
+      "lavender": "Lavanda",
+      "leather": "Cuero",
+      "marine": "Marino",
+      "musky": "Almizclado",
+      "oud": "Oud",
+      "powdery": "Atalcado",
+      "rose": "Rosa",
+      "smoky": "Ahumado",
+      "sweet": "Dulce",
+      "tobacco": "Tabaco",
+      "tropical": "Tropical",
+      "vanilla": "Vainilla",
+      "warm-spicy": "Especiado cálido",
+      "white-floral": "Flores blancas",
+      "woody": "Amaderado"
+    },
+    "segments": {
+      "designer": "Diseñador",
+      "niche": "Nicho",
+      "middle_eastern": "Árabe",
+      "mass": "Comercial"
+    },
+    "genders": {
+      "masculine": "Masculino",
+      "feminine": "Femenino",
+      "unisex": "Unisex"
     }
   },
   "Footer": {
@@ -130,7 +175,10 @@
       "commentTooLong": "Usa como máximo 2.000 caracteres.",
       "titleTooLong": "Usa como máximo 120 caracteres.",
       "descriptionTooLong": "Usa como máximo 2.000 caracteres.",
-      "confirmMismatch": "Escribe tu nombre de usuario exactamente para confirmar."
+      "confirmMismatch": "Escribe tu nombre de usuario exactamente para confirmar.",
+      "quantityInvalid": "Escribe un número entre 1 y 99.",
+      "sizesInvalid": "Escribe los tamaños en ml como números enteros, p. ej. 100, 50.",
+      "sizesTooMany": "Hay más tamaños que unidades."
     },
     "success": {
       "checkEmail": "Casi listo. Te hemos enviado un enlace de confirmación por email: ábrelo para activar tu cuenta.",
@@ -241,7 +289,7 @@
     "title": "Perfumes",
     "count": "{count, plural, =0 {Ningún perfume} one {# perfume} other {# perfumes}}",
     "searchLabel": "Buscar",
-    "searchPlaceholder": "Nombre o casa…",
+    "searchPlaceholder": "Nombre, casa o concentración…",
     "search": "Buscar",
     "family": "Familia",
     "allFamilies": "Todas las familias",
@@ -264,7 +312,13 @@
     "pagination": "Páginas",
     "previous": "Anterior",
     "next": "Siguiente",
-    "pageOf": "Página {page} de {pages}"
+    "pageOf": "Página {page} de {pages}",
+    "segment": "Categoría",
+    "allSegments": "Todas las categorías",
+    "accord": "Acorde",
+    "allAccords": "Todos los acordes",
+    "gender": "Género",
+    "allGenders": "Todos"
   },
   "FragrancePage": {
     "by": "de",
@@ -289,7 +343,22 @@
     "reviewsEmpty": "Todavía no hay reseñas. Sé la primera persona en escribir una.",
     "imageCredit": "Imagen: {credit}",
     "originalOf": "Original",
-    "flanker": "Edición de {name}"
+    "flanker": "Edición de {name}",
+    "accords": "Acordes principales",
+    "gender": "Género comercial",
+    "category": "Categoría",
+    "sizes": "Tamaños",
+    "sizesValue": "{sizes} ml",
+    "discontinued": "Descatalogado",
+    "sourceVerified": "Comprobado en <source>fuente</source> el {date}.",
+    "sourceEditorial": "Ficha editorial de SCENTLOG, aún sin contrastar con una fuente externa.",
+    "confidence": "Fiabilidad de los datos: {level}",
+    "confidenceLevels": {
+      "high": "alta",
+      "medium": "media",
+      "low": "baja"
+    },
+    "performanceNote": "La duración, proyección y estela salen de las reseñas de la comunidad y varían de una persona a otra."
   },
   "Brands": {
     "metaTitle": "Marcas",
@@ -346,7 +415,11 @@
     "remove": "Quitar del diario",
     "removeConfirm": "¿Quitar este perfume de tu diario? Su reseña (si la hay) también se borrará.",
     "inDiary": "En tu diario",
-    "private_badge": "Privado"
+    "private_badge": "Privado",
+    "quantity": "Unidades",
+    "sizes": "Tamaño de cada frasco (ml)",
+    "sizesPlaceholder": "p. ej. 200, 60",
+    "sizesHint": "Opcional. Separa los tamaños con comas."
   },
   "Collection": {
     "metaTitle": "Colección de {name}",

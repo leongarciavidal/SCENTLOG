@@ -10,6 +10,7 @@ import { buttonClasses } from "@/components/ui/Button";
 import { getCurrentProfile } from "@/features/auth/session";
 import { DiaryPanel } from "@/features/diary/components/DiaryPanel";
 import { getMyDiaryEntry } from "@/features/diary/queries";
+import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-params";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
@@ -187,7 +188,50 @@ export default async function FragrancePage({ params }: Props) {
               {fragrance.release_year ? (
                 <Fact label={t("released")}>{fragrance.release_year}</Fact>
               ) : null}
+              {fragrance.gender ? (
+                <Fact label={t("gender")}>
+                  <Link href={`/fragrances?gender=${fragrance.gender}`} className="link-underline">
+                    {tr(`genders.${fragrance.gender as Gender}`)}
+                  </Link>
+                </Fact>
+              ) : null}
+              {fragrance.brand.segment ? (
+                <Fact label={t("category")}>
+                  <Link
+                    href={`/fragrances?segment=${fragrance.brand.segment}`}
+                    className="link-underline"
+                  >
+                    {tr(`segments.${fragrance.brand.segment as Segment}`)}
+                  </Link>
+                </Fact>
+              ) : null}
+              {fragrance.sizes_ml.length > 0 ? (
+                <Fact label={t("sizes")}>
+                  {t("sizesValue", { sizes: fragrance.sizes_ml.join(" · ") })}
+                  {fragrance.discontinued ? ` · ${t("discontinued")}` : null}
+                </Fact>
+              ) : null}
             </dl>
+
+            {fragrance.accords.length > 0 ? (
+              <section aria-labelledby="accords-title" className="flex flex-col gap-4">
+                <h2 id="accords-title" className="section-title border-b border-line pb-3">
+                  {t("accords")}
+                </h2>
+                <ul className="flex flex-wrap gap-2">
+                  {fragrance.accords.map((accord) => (
+                    <li key={accord}>
+                      <Link
+                        href={`/fragrances?accord=${accord}`}
+                        className="inline-flex h-8 items-center rounded-sm border border-line-strong bg-elevated px-3 text-secondary font-semibold text-fg-muted hover:border-accent hover:text-fg"
+                      >
+                        {tr(`accords.${accord as Accord}`)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ) : null}
 
             <section aria-labelledby="notes-title" className="flex flex-col gap-5">
               <h2 id="notes-title" className="section-title border-b border-line pb-3">
@@ -195,6 +239,40 @@ export default async function FragrancePage({ params }: Props) {
               </h2>
               <NotesPyramid notes={fragrance.notes} />
             </section>
+
+            <div className="flex flex-col gap-1 text-xs text-fg-faint">
+              <p>
+                {fragrance.data_source === "verified" && fragrance.source_url
+                  ? t.rich("sourceVerified", {
+                      source: () => (
+                        <a
+                          href={fragrance.source_url ?? undefined}
+                          rel="noopener noreferrer nofollow"
+                          target="_blank"
+                          className="link-underline"
+                        >
+                          {new URL(fragrance.source_url ?? "").hostname.replace(/^www\./, "")}
+                        </a>
+                      ),
+                      date: fragrance.verified_on
+                        ? format.dateTime(new Date(`${fragrance.verified_on}T00:00:00Z`), {
+                            dateStyle: "medium",
+                            timeZone: "UTC",
+                          })
+                        : "—",
+                    })
+                  : t("sourceEditorial")}
+              </p>
+              {fragrance.confidence ? (
+                <p>
+                  {t("confidence", {
+                    level: t(
+                      `confidenceLevels.${fragrance.confidence as "high" | "medium" | "low"}`,
+                    ),
+                  })}
+                </p>
+              ) : null}
+            </div>
 
             {/* -------------------------------------------------------- Diary */}
             {profile ? (
@@ -234,6 +312,7 @@ export default async function FragrancePage({ params }: Props) {
       {/* ---------------------------------------------------------- Reviews */}
       <Section title={t("reviews")}>
         <div className="flex flex-col gap-10">
+          <p className="-mt-4 text-xs text-fg-faint">{t("performanceNote")}</p>
           {profile ? (
             <ReviewEditor fragranceId={fragrance.id} existing={myReview} />
           ) : (
@@ -282,6 +361,9 @@ export default async function FragrancePage({ params }: Props) {
     </>
   );
 }
+
+type Gender = (typeof GENDERS)[number];
+type Segment = (typeof SEGMENTS)[number];
 
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (

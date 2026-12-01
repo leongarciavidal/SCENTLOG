@@ -18,12 +18,12 @@ insert into public.fragrances (id, slug, brand_id, name, concentration) values
 
 select is(
   (select search_text from public.fragrances where id = 'dddddddd-0000-0000-0000-000000000001'),
-  'reverie d''ambre maison ete', 'search text is lower-case, accent-free and includes the brand');
+  'reverie d''ambre maison ete edp eau de parfum maison ete reverie', 'search text is lower-case, accent-free and includes brand and concentration');
 
 update public.brands set name = 'Maison Hiver' where id = 'cccccccc-0000-0000-0000-000000000001';
 select is(
   (select search_text from public.fragrances where id = 'dddddddd-0000-0000-0000-000000000001'),
-  'reverie d''ambre maison hiver', 'renaming a brand refreshes its fragrances');
+  'reverie d''ambre maison hiver edp eau de parfum maison ete reverie', 'renaming a brand refreshes its fragrances');
 
 select is(
   (select count(*)::int from public.fragrances where search_text like '%' || public.normalize_search('RÊVERIE') || '%'),

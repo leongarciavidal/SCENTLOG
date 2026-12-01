@@ -73,6 +73,51 @@
       "parfum": "Parfum",
       "extrait": "Extrait de Parfum",
       "other": "Other"
+    },
+    "accords": {
+      "amber": "Amber",
+      "animalic": "Animalic",
+      "aquatic": "Aquatic",
+      "aromatic": "Aromatic",
+      "balsamic": "Balsamic",
+      "citrus": "Citrus",
+      "coconut": "Coconut",
+      "coffee": "Coffee",
+      "earthy": "Earthy",
+      "floral": "Floral",
+      "fresh": "Fresh",
+      "fresh-spicy": "Fresh spicy",
+      "fruity": "Fruity",
+      "gourmand": "Gourmand",
+      "green": "Green",
+      "honey": "Honey",
+      "iris": "Iris",
+      "lavender": "Lavender",
+      "leather": "Leather",
+      "marine": "Marine",
+      "musky": "Musky",
+      "oud": "Oud",
+      "powdery": "Powdery",
+      "rose": "Rose",
+      "smoky": "Smoky",
+      "sweet": "Sweet",
+      "tobacco": "Tobacco",
+      "tropical": "Tropical",
+      "vanilla": "Vanilla",
+      "warm-spicy": "Warm spicy",
+      "white-floral": "White floral",
+      "woody": "Woody"
+    },
+    "segments": {
+      "designer": "Designer",
+      "niche": "Niche",
+      "middle_eastern": "Middle Eastern",
+      "mass": "High street"
+    },
+    "genders": {
+      "masculine": "Masculine",
+      "feminine": "Feminine",
+      "unisex": "Unisex"
     }
   },
   "Footer": {
@@ -130,7 +175,10 @@
       "commentTooLong": "Use at most 2,000 characters.",
       "titleTooLong": "Use at most 120 characters.",
       "descriptionTooLong": "Use at most 2,000 characters.",
-      "confirmMismatch": "Type your username exactly to confirm."
+      "confirmMismatch": "Type your username exactly to confirm.",
+      "quantityInvalid": "Enter a number between 1 and 99.",
+      "sizesInvalid": "Write sizes in ml as whole numbers, e.g. 100, 50.",
+      "sizesTooMany": "There are more sizes than bottles."
     },
     "success": {
       "checkEmail": "Almost there. We have sent a confirmation link to your email — open it to activate your account.",
@@ -241,7 +289,7 @@
     "title": "Fragrances",
     "count": "{count, plural, =0 {No fragrances} one {# fragrance} other {# fragrances}}",
     "searchLabel": "Search",
-    "searchPlaceholder": "Name or house…",
+    "searchPlaceholder": "Name, house or concentration…",
     "search": "Search",
     "family": "Family",
     "allFamilies": "All families",
@@ -264,7 +312,13 @@
     "pagination": "Pages",
     "previous": "Previous",
     "next": "Next",
-    "pageOf": "Page {page} of {pages}"
+    "pageOf": "Page {page} of {pages}",
+    "segment": "Category",
+    "allSegments": "All categories",
+    "accord": "Accord",
+    "allAccords": "All accords",
+    "gender": "Marketed for",
+    "allGenders": "Any"
   },
   "FragrancePage": {
     "by": "by",
@@ -289,7 +343,22 @@
     "reviewsEmpty": "No reviews yet. Be the first to write one.",
     "imageCredit": "Image: {credit}",
     "originalOf": "Original",
-    "flanker": "Edition of {name}"
+    "flanker": "Edition of {name}",
+    "accords": "Main accords",
+    "gender": "Marketed for",
+    "category": "Category",
+    "sizes": "Bottle sizes",
+    "sizesValue": "{sizes} ml",
+    "discontinued": "Discontinued",
+    "sourceVerified": "Checked against <source>source</source> on {date}.",
+    "sourceEditorial": "SCENTLOG editorial record, not yet checked against an external source.",
+    "confidence": "Data confidence: {level}",
+    "confidenceLevels": {
+      "high": "high",
+      "medium": "medium",
+      "low": "low"
+    },
+    "performanceNote": "Longevity, projection and sillage come from community reviews and vary from person to person."
   },
   "Brands": {
     "metaTitle": "Brands",
@@ -346,7 +415,11 @@
     "remove": "Remove from diary",
     "removeConfirm": "Remove this fragrance from your diary? Its review (if any) will be deleted too.",
     "inDiary": "In your diary",
-    "private_badge": "Private"
+    "private_badge": "Private",
+    "quantity": "Bottles",
+    "sizes": "Size of each bottle (ml)",
+    "sizesPlaceholder": "e.g. 200, 60",
+    "sizesHint": "Optional. Separate sizes with commas."
   },
   "Collection": {
     "metaTitle": "{name}'s collection",

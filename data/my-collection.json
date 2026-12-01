@@ -1,0 +1,76 @@
+{
+  "$comment": "Personal collection to import with `npm run collection:import`. Each item points to a catalogue slug. Several bottles of the same fragrance are ONE entry with a quantity. Items under `pending` are NOT imported until they are identified.",
+  "items": [
+    { "slug": "tom-ford-ombre-leather-edp", "status": "owned", "quantity": 1 },
+    { "slug": "ysl-y-edp", "status": "owned", "quantity": 2, "bottle_sizes_ml": [200, 60] },
+    { "slug": "ysl-myslf-edp", "status": "owned", "quantity": 1 },
+    { "slug": "armani-stronger-with-you-intensely-edp", "status": "owned", "quantity": 1 },
+    { "slug": "montale-arabians-tonka-edp", "status": "owned", "quantity": 1 },
+    { "slug": "jpg-ultra-male-edt", "status": "owned", "quantity": 1 },
+    { "slug": "issey-l-eau-d-issey-pour-homme-edt", "status": "owned", "quantity": 1 },
+    { "slug": "armaf-odyssey-mandarin-sky-edp", "status": "owned", "quantity": 1 },
+    { "slug": "nautica-voyage-edt", "status": "owned", "quantity": 2 },
+    { "slug": "french-avenue-liquid-brun-edp", "status": "owned", "quantity": 1 },
+    { "slug": "french-avenue-vulcan-feu-edp", "status": "owned", "quantity": 1 },
+    { "slug": "zara-for-him-black-edition-edt", "status": "owned", "quantity": 1 },
+    { "slug": "zara-sole-di-bergamotto-edp", "status": "owned", "quantity": 1 },
+    { "slug": "zara-shamanilla-edp", "status": "owned", "quantity": 1 },
+    { "slug": "lattafa-khamrah-edp", "status": "owned", "quantity": 1 },
+    { "slug": "lattafa-khamrah-waha-edp", "status": "owned", "quantity": 1 },
+    { "slug": "lattafa-asad-zanzibar-edp", "status": "owned", "quantity": 1 },
+    { "slug": "lattafa-asad-edp", "status": "owned", "quantity": 1 }
+  ],
+  "pending": [
+    {
+      "listed_as": "Ralph Lauren Polo Blue",
+      "reason": "Polo Blue exists as EDT (2003), EDP (2016) and Parfum (2020). Which one?",
+      "candidates": ["rl-polo-blue-edt", "rl-polo-blue-edp", "rl-polo-blue-parfum"]
+    },
+    {
+      "listed_as": "Zara Tobacco Collection",
+      "reason": "Zara sells two Tobacco Collection fragrances.",
+      "candidates": [
+        "zara-tobacco-collection-rich-warm-addictive-edt",
+        "zara-tobacco-collection-intense-dark-exclusive-edt"
+      ]
+    },
+    {
+      "listed_as": "Lattafa Fakhar x3",
+      "reason": "Fakhar has several versions (men's black bottle, Gold Extrait, Platin, women's). Which one, and are the 3 units the same fragrance?",
+      "candidates": [
+        "lattafa-fakhar-edp",
+        "lattafa-fakhar-gold-extrait-edp",
+        "lattafa-fakhar-platin-edp"
+      ],
+      "quantity": 3
+    },
+    {
+      "listed_as": "Lattafa Khalt Al Fursan",
+      "reason": "No fragrance with this exact name was found. The closest real Lattafa product is Qaed Al Fursan.",
+      "candidates": ["lattafa-qaed-al-fursan-edp", "lattafa-qaed-al-fursan-unlimited-edp"]
+    },
+    {
+      "listed_as": "Mercadona Borealia",
+      "reason": "Borealia exists as Shine for Him and Shine for Her.",
+      "candidates": [
+        "mercadona-borealia-shine-for-him-other",
+        "mercadona-borealia-shine-for-her-other"
+      ]
+    },
+    {
+      "listed_as": "Snif The Ideal Lover",
+      "reason": "Snif is a real brand, but no fragrance called 'The Ideal Lover' was found. Exact name on the bottle needed.",
+      "candidates": []
+    },
+    {
+      "listed_as": "Perfumarte Perfume",
+      "reason": "Perfumarte (Spain) sells many fragrances; the specific one is not identified.",
+      "candidates": []
+    },
+    {
+      "listed_as": "Illo Juan Colonia",
+      "reason": "No product with this name was found. Exact name/brand on the bottle needed.",
+      "candidates": []
+    }
+  ]
+}

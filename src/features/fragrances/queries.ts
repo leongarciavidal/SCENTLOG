@@ -65,7 +65,7 @@ export async function searchCatalogue(
   const supabase = await createClient();
 
   // Filters by slug are resolved to ids first (small lookups, all indexed).
-  const [family, brand, noteIds] = await Promise.all([
+  const [family, brand, noteIds, segmentBrands] = await Promise.all([
     params.family
       ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
       : null,
@@ -73,18 +73,33 @@ export async function searchCatalogue(
       ? supabase.from("brands").select("id").eq("slug", params.brand).maybeSingle()
       : null,
     params.note ? fragranceIdsWithNote(params.note) : null,
+    params.segment ? supabase.from("brands").select("id").eq("segment", params.segment) : null,
   ]);
 
   const empty = { status: "ok" as const, data: { items: [], total: 0, pageCount: 0 } };
   if ((params.family && !family?.data) || (params.brand && !brand?.data)) return empty;
   if (noteIds && noteIds.length === 0) return empty;
+  const segmentBrandIds = segmentBrands ? (segmentBrands.data ?? []).map((b) => b.id) : null;
+  if (segmentBrandIds && segmentBrandIds.length === 0) return empty;
 
   let query = cards(supabase);
-  if (params.q) query = query.ilike("search_text", `%${escapeLike(normalizeSearch(params.q))}%`);
+  // Every word must appear (in any order): "y edp", "terre hermes parfum".
+  const words = normalizeSearch(params.q).split(/\s+/).filter(Boolean).slice(0, 6);
+  for (const word of words) {
+    const w = escapeLike(word);
+    // Single letters ("y" in "YSL Y") only match as whole words.
+    query =
+      word.length === 1
+        ? query.or(`search_text.ilike.${w} %,search_text.ilike.% ${w} %`)
+        : query.ilike("search_text", `%${w}%`);
+  }
   if (family?.data) query = query.eq("family_id", family.data.id);
   if (brand?.data) query = query.eq("brand_id", brand.data.id);
   if (params.concentration) query = query.eq("concentration", params.concentration);
   if (noteIds) query = query.in("id", noteIds);
+  if (segmentBrandIds) query = query.in("brand_id", segmentBrandIds);
+  if (params.accord) query = query.contains("accords", [params.accord]);
+  if (params.gender) query = query.eq("gender", params.gender);
 
   switch (params.sort) {
     case "rating":
@@ -161,8 +176,9 @@ export const getFragranceBySlug = cache(async (slug: string) => {
       `
       id, slug, name, concentration, release_year, image_url, image_credit,
       description_en, description_es, rating_avg, rating_count, review_count, diary_count,
-      parent_id, brand_id,
-      brand:brands!inner ( slug, name, country ),
+      parent_id, brand_id, gender, accords, sizes_ml, discontinued,
+      data_source, source_url, verified_on, confidence,
+      brand:brands!inner ( slug, name, country, segment ),
       family:fragrance_families ( slug, name_en, name_es ),
       perfumers:fragrance_perfumers ( perfumer:perfumers ( slug, name ) ),
       notes:fragrance_notes ( layer, position, note:notes ( slug, name_en, name_es ) )

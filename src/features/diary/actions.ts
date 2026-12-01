@@ -9,7 +9,8 @@ import { createClient } from "@/lib/supabase/server";
 
 import { diaryEntrySchema } from "./schemas";
 
-type DiaryField = "status" | "rating" | "notes" | "is_private" | "added_on";
+type DiaryField =
+  "status" | "rating" | "notes" | "is_private" | "added_on" | "quantity" | "bottle_sizes_ml";
 
 async function currentUserId() {
   const supabase = await createClient();
@@ -32,6 +33,8 @@ export async function saveDiaryEntry(
     rating: text(formData, "rating"),
     notes: text(formData, "notes"),
     added_on: text(formData, "added_on"),
+    quantity: text(formData, "quantity"),
+    bottle_sizes_ml: text(formData, "bottle_sizes_ml"),
   };
   const parsed = diaryEntrySchema.safeParse({
     ...values,

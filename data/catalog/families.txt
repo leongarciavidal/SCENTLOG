@@ -1,0 +1,20 @@
+# slug | English | Español
+amber|Amber|Ámbar
+amber-floral|Amber Floral|Ámbar floral
+amber-spicy|Amber Spicy|Ámbar especiada
+amber-woody|Amber Woody|Ámbar amaderado
+aquatic|Aquatic|Acuática
+aromatic|Aromatic|Aromática
+aromatic-fougere|Aromatic Fougère|Fougère aromática
+chypre|Chypre|Chipre
+chypre-fruity|Chypre Fruity|Chipre afrutada
+citrus|Citrus|Cítrica
+floral|Floral|Floral
+floral-aldehyde|Floral Aldehyde|Floral aldehídica
+floral-fruity|Floral Fruity|Floral afrutada
+gourmand|Gourmand|Gourmand
+green|Green|Verde
+leather|Leather|Cuero
+woody|Woody|Amaderada
+woody-aromatic|Woody Aromatic|Amaderada aromática
+woody-spicy|Woody Spicy|Amaderada especiada

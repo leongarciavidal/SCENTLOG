@@ -10,7 +10,7 @@ export async function getMyDiaryEntry(userId: string, fragranceId: string) {
   const supabase = await createClient();
   const { data } = await supabase
     .from("user_fragrances")
-    .select("id, status, rating, notes, is_private, added_on")
+    .select("id, status, rating, notes, is_private, added_on, quantity, bottle_sizes_ml")
     .eq("user_id", userId)
     .eq("fragrance_id", fragranceId)
     .maybeSingle();
@@ -22,7 +22,7 @@ export type CollectionSort = (typeof COLLECTION_SORTS)[number];
 export const COLLECTION_PAGE_SIZE = 24;
 
 const ENTRY_COLUMNS =
-  `id, status, rating, notes, is_private, added_on, fragrance:fragrances!inner ( ${FRAGRANCE_CARD_COLUMNS} )` as const;
+  `id, status, rating, notes, is_private, added_on, quantity, fragrance:fragrances!inner ( ${FRAGRANCE_CARD_COLUMNS} )` as const;
 
 /**
  * A user's diary, optionally filtered by status. RLS hides private entries

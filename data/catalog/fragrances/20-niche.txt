@@ -1,0 +1,140 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# --- Creed -----------------------------------------------------------------------------------------------
+creed|Aventus|edp|2010|chypre-fruity|m|Olivier Creed,Erwin Creed|pineapple,bergamot,blackcurrant,apple|birch,patchouli,jasmine|musk,oakmoss,ambergris,vanilla|fruity,smoky,woody,citrus||slug=creed-aventus-edp
+creed|Absolu Aventus|edp|2023|chypre-fruity|m|||||fruity,smoky,woody,citrus|creed-aventus-edp|
+creed|Aventus for Her|edp|2016|chypre-fruity|f|||||fruity,floral,woody||
+creed|Green Irish Tweed|edp|1985|aromatic-fougere|m|||||green,aromatic,fresh,woody||
+creed|Silver Mountain Water|edp|1995|citrus|m|||||fresh,citrus,green,musky||
+creed|Viking|edp|2017|aromatic|m|||||fresh-spicy,aromatic,woody||
+creed|Millésime Impérial|edp|1995|citrus|u|||||citrus,marine,fresh||
+creed|Royal Oud|edp|2011|woody|u|||||woody,oud,fresh-spicy||
+creed|Himalaya|edp|2002|woody|m|||||woody,citrus,fresh||
+creed|Original Vetiver|edp|2004|woody|m|||||woody,earthy,citrus,green||
+creed|Love in White|edp|2005|floral|f|||||floral,powdery,fresh||
+# --- Xerjoff --------------------------------------------------------------------------------------------
+xerjoff|Naxos|edp|2015|aromatic-fougere|u|||||honey,tobacco,lavender,sweet||
+xerjoff|Erba Pura|edp|2019|floral-fruity|u|||||fruity,sweet,musky,citrus||
+xerjoff|1888|edp||amber|u|||||amber,citrus,warm-spicy||
+xerjoff|Alexandria II|edp||woody|u|||||oud,woody,rose,amber||
+# --- Parfums de Marly ------------------------------------------------------------------------------------
+parfums-de-marly|Layton|edp|2016|amber|m|Hamid Merati-Kashani|apple,lavender,bergamot,mandarin|geranium,violet,jasmine|vanilla,cardamom,sandalwood,pepper|sweet,lavender,warm-spicy,vanilla,fruity||
+parfums-de-marly|Herod|edp|2012|amber|m|||||tobacco,warm-spicy,vanilla,sweet||
+parfums-de-marly|Pegasus|edp|2011|amber|m|||||sweet,powdery,vanilla,aromatic||
+parfums-de-marly|Sedley|edp|2019|aromatic|m|||||fresh,citrus,aromatic,green||
+parfums-de-marly|Greenley|edp|2020|citrus|m|||||citrus,green,fruity,fresh||
+parfums-de-marly|Percival|edp|2018|aromatic|m|||||fresh,aromatic,citrus,musky||
+parfums-de-marly|Carlisle|edp|2015|amber|u|||||sweet,fruity,amber,warm-spicy||
+parfums-de-marly|Oajan|edp|2013|amber|u|||||honey,sweet,warm-spicy,amber||
+parfums-de-marly|Haltane|edp|2021|woody|m|||||woody,oud,warm-spicy||
+parfums-de-marly|Althaïr|edp|2023|amber|m|||||vanilla,sweet,warm-spicy||
+parfums-de-marly|Delina|edp|2017|floral|f|Quentin Bisch||||rose,fruity,floral,powdery||
+parfums-de-marly|Valaya|edp|2023|floral|f|||||musky,floral,fresh||
+# --- Maison Francis Kurkdjian ---------------------------------------------------------------------------
+maison-francis-kurkdjian|Baccarat Rouge 540|edp|2015|amber-floral|u|Francis Kurkdjian|saffron|jasmine,amberwood|ambergris,fir-resin,cedar|amber,woody,sweet,floral||slug=mfk-baccarat-rouge-540-edp
+maison-francis-kurkdjian|Baccarat Rouge 540|extrait|2017|amber-floral|u|Francis Kurkdjian||||amber,woody,sweet,fruity|mfk-baccarat-rouge-540-edp|
+maison-francis-kurkdjian|Grand Soir|edp|2016|amber|u|Francis Kurkdjian||||amber,balsamic,vanilla,warm-spicy||
+maison-francis-kurkdjian|Oud Satin Mood|edp|2015|amber|u|Francis Kurkdjian||||oud,rose,vanilla,sweet||
+maison-francis-kurkdjian|Aqua Universalis|edt|2009|citrus|u|Francis Kurkdjian||||citrus,fresh,musky,white-floral||
+maison-francis-kurkdjian|Gentle Fluidity Gold|edp|2019|amber|u|Francis Kurkdjian||||vanilla,musky,amber,sweet||
+maison-francis-kurkdjian|Gentle Fluidity Silver|edp|2019|aromatic|u|Francis Kurkdjian||||aromatic,fresh-spicy,musky||
+maison-francis-kurkdjian|À la Rose|edp|2014|floral|f|Francis Kurkdjian||||rose,fresh,floral||
+maison-francis-kurkdjian|724|edp|2021|floral|u|Francis Kurkdjian||||musky,fresh,white-floral||
+# --- Amouage --------------------------------------------------------------------------------------------
+amouage|Interlude Man|edp|2012|amber|m|Pierre Negrin||||smoky,amber,balsamic,warm-spicy||
+amouage|Reflection Man|edp|2007|floral|m|Lucas Sieuzac||||white-floral,powdery,woody,fresh||
+amouage|Jubilation XXV|edp|2008|amber|m|Bertrand Duchaufour||||amber,fruity,smoky,woody||
+amouage|Epic Man|edp|2009|amber|m|||||warm-spicy,smoky,woody||
+amouage|Memoir Man|edp|2010|aromatic|m|||||aromatic,smoky,leather||
+amouage|Guidance|edp|2022|amber|u|||||sweet,fruity,amber||
+# --- Initio ---------------------------------------------------------------------------------------------
+initio|Oud for Greatness|edp|2018|woody|u|||||oud,warm-spicy,woody,smoky||
+initio|Side Effect|edp|2016|amber|u|||||tobacco,vanilla,warm-spicy,sweet||
+initio|Rehab|edp|2018|aromatic|u|||||lavender,musky,woody||
+initio|Musk Therapy|edp|2018|floral|u|||||musky,fresh,powdery||
+initio|Atomic Rose|edp||floral|u|||||rose,fruity,musky||
+# --- Nishane --------------------------------------------------------------------------------------------
+nishane|Hacivat|extrait|2017|chypre-fruity|u|Jorge Lee||||fruity,woody,citrus||
+nishane|Ani|extrait|2019|amber|u|Cécile Zarokian||||vanilla,warm-spicy,sweet||
+nishane|Wulong Cha|extrait|2018|aromatic|u|||||green,citrus,fresh||
+nishane|Fan Your Flames|extrait||amber|u|||||tobacco,coconut,sweet||
+# --- Montale --------------------------------------------------------------------------------------------
+montale|Arabians Tonka|edp|2019|amber|u||bergamot,saffron|rose,oud|amber,tonka-bean,brown-sugar,musk,oakmoss|sweet,oud,rose,amber,warm-spicy||src=https://www.harrods.com/en-lt/p/montale-arabians-tonka-eau-de-parfum-100ml-000000000006534453;verified=2026-12-01;conf=high
+montale|Intense Cafe|edp|2013|amber|u|||||coffee,rose,vanilla,sweet||
+montale|Black Aoud|edp|2006|woody|u|||||oud,rose,woody||
+montale|Chocolate Greedy|edp||gourmand|u|||||gourmand,sweet,vanilla||
+montale|Roses Musk|edp||floral|f|||||rose,musky,powdery||
+montale|Starry Nights|edp||amber|u|||||fruity,amber,sweet||
+# --- Mancera --------------------------------------------------------------------------------------------
+mancera|Cedrat Boise|edp|2011|woody|u|||||citrus,woody,fruity||
+mancera|Red Tobacco|edp|2017|amber|u|||||tobacco,warm-spicy,oud,sweet||
+mancera|Instant Crush|edp||amber|u|||||amber,sweet,warm-spicy||
+mancera|Roses Vanille|edp||floral|f|||||rose,vanilla,sweet||
+# --- Byredo ---------------------------------------------------------------------------------------------
+byredo|Gypsy Water|edp|2008|woody-aromatic|u|Jérôme Epinette|bergamot,lemon,pepper,juniper|incense,pine-needles,iris|vanilla,sandalwood|woody,aromatic,fresh-spicy,citrus||slug=byredo-gypsy-water-edp
+byredo|Mojave Ghost|edp|2014|woody|u|Jérôme Epinette|ambrette|magnolia,violet|sandalwood,cedar,musk|woody,musky,floral,powdery||slug=byredo-mojave-ghost-edp
+byredo|Bal d'Afrique|edp|2009|woody|u|Jérôme Epinette||||citrus,woody,floral,musky||
+byredo|Blanche|edp|2009|floral|f|Jérôme Epinette||||musky,fresh,floral,powdery||
+byredo|Super Cedar|edp|2016|woody|u|||||woody,powdery,musky||
+byredo|Rose of No Man's Land|edp|2015|floral|u|||||rose,fresh-spicy,woody||
+# --- Le Labo --------------------------------------------------------------------------------------------
+le-labo|Santal 33|edp|2011|woody|u|Frank Voelkl|cardamom,violet|iris,ambroxan,papyrus|sandalwood,cedar,leather|woody,leather,iris,warm-spicy||slug=le-labo-santal-33-edp
+le-labo|Another 13|edp|2010|woody|u|Nathalie Feisthauer||ambroxan|musk,oakmoss|musky,woody,amber||slug=le-labo-another-13-edp
+le-labo|Rose 31|edp|2006|floral|u|Daphné Bugey||||rose,warm-spicy,woody||
+le-labo|Bergamote 22|edp|2006|citrus|u|Daphné Bugey||||citrus,musky,fresh||
+le-labo|Thé Noir 29|edp|2015|woody|u|Frank Voelkl||||woody,fruity,smoky||
+# --- Diptyque -------------------------------------------------------------------------------------------
+diptyque|Philosykos|edt|1996|green|u|Olivia Giacobetti|fig-leaf|fig|cedar|green,fruity,woody,coconut||slug=diptyque-philosykos-edt
+diptyque|Tam Dao|edt|2003|woody|u|Daniel Molière|cypress|sandalwood,cedar|musk|woody,powdery,aromatic||slug=diptyque-tam-dao-edt
+diptyque|Do Son|edt|2005|floral|f|Fabrice Pellegrin||||white-floral,marine,fresh||
+diptyque|Eau Duelle|edt|2010|amber|u|||||vanilla,warm-spicy,amber||
+diptyque|Fleur de Peau|edp|2016|floral|u|||||musky,iris,powdery||
+diptyque|Orphéon|edp|2021|woody|u|||||woody,powdery,white-floral||
+# --- Kilian Paris ---------------------------------------------------------------------------------------
+kilian-paris|Angels' Share|edp|2020|amber|u|Benoist Lapouza||||sweet,warm-spicy,vanilla,amber||
+kilian-paris|Black Phantom|edp|2017|gourmand|u|||||coffee,sweet,amber,gourmand||
+kilian-paris|Good Girl Gone Bad|edp|2012|floral|f|Alberto Morillas||||white-floral,fruity,floral||
+kilian-paris|Love, Don't Be Shy|edp|2007|amber-floral|u|Calice Becker||||sweet,white-floral,vanilla||
+kilian-paris|Straight to Heaven|edp|2007|amber|m|||||woody,sweet,warm-spicy||
+kilian-paris|Roses on Ice|edp||floral|u|||||rose,fresh,citrus||
+kilian-paris|Intoxicated|edp||amber|u|||||coffee,warm-spicy,sweet||
+# --- Frédéric Malle --------------------------------------------------------------------------------------
+frederic-malle|Portrait of a Lady|edp|2010|amber|f|Dominique Ropion||||rose,warm-spicy,woody,balsamic||
+frederic-malle|Musc Ravageur|edp|2000|amber|u|Maurice Roucel||||musky,vanilla,warm-spicy,amber||
+frederic-malle|Carnal Flower|edp|2005|floral|f|Dominique Ropion||||white-floral,green,coconut||
+frederic-malle|Géranium pour Monsieur|edp|2009|aromatic|m|Dominique Ropion||||aromatic,fresh-spicy,musky||
+frederic-malle|Vetiver Extraordinaire|edp|2002|woody|m|Dominique Ropion||||woody,earthy,citrus||
+frederic-malle|Monsieur.|edp|2016|woody|m|Bruno Jovanovic||||woody,earthy,amber||
+frederic-malle|French Lover|edp|2007|woody|m|Pierre Bourdon||||woody,green,fresh-spicy||
+# --- Orto Parisi / Nasomatto (Alessandro Gualtieri) ---------------------------------------------------------
+orto-parisi|Megamare|parfum||aquatic|u|Alessandro Gualtieri||||marine,aquatic,fresh||
+orto-parisi|Terroni|parfum||woody|u|Alessandro Gualtieri||||smoky,earthy,woody||
+orto-parisi|Boccanera|parfum||amber|u|Alessandro Gualtieri||||coffee,woody,sweet||
+orto-parisi|Brutale|parfum||aromatic|u|Alessandro Gualtieri||||aromatic,fresh-spicy,woody||
+nasomatto|Black Afgano|extrait|2009|woody|u|Alessandro Gualtieri||||smoky,woody,oud,earthy||
+nasomatto|Baraonda|extrait||woody|u|Alessandro Gualtieri||||woody,musky,amber||
+nasomatto|Pardon|extrait||amber|u|Alessandro Gualtieri||||sweet,woody,gourmand||
+nasomatto|Duro|extrait||woody|u|Alessandro Gualtieri||||woody,leather,smoky||
+# --- Tiziana Terenzi ------------------------------------------------------------------------------------
+tiziana-terenzi|Kirke|extrait||chypre-fruity|u|||||fruity,sweet,musky||
+tiziana-terenzi|Andromeda|extrait||amber|u|||||sweet,fruity,amber||
+tiziana-terenzi|Orion|extrait||amber|u|||||fruity,warm-spicy,sweet||
+# --- Maison Crivelli ------------------------------------------------------------------------------------
+maison-crivelli|Oud Maracujá|extrait||woody|u|||||oud,fruity,tropical,leather||conf=low
+maison-crivelli|Hibiscus Mahajad|extrait||floral|u|||||floral,fruity,leather||conf=low
+# --- Roja Parfums ---------------------------------------------------------------------------------------
+roja-parfums|Elysium Pour Homme|other|2017|citrus|m|||||citrus,fresh,aromatic||conf=low
+roja-parfums|Enigma Pour Homme|parfum||amber|m|||||tobacco,sweet,warm-spicy||conf=low
+# --- Clive Christian ------------------------------------------------------------------------------------
+clive-christian|1872 for Men|parfum||citrus|m|||||citrus,aromatic,fresh||
+clive-christian|X for Men|parfum||amber|m|||||warm-spicy,woody,amber||
+clive-christian|No. 1 for Men|parfum||amber|m|||||warm-spicy,woody,amber||
+# --- BDK Parfums ----------------------------------------------------------------------------------------
+bdk-parfums|Gris Charnel|edp||woody|u|||||woody,iris,warm-spicy||
+bdk-parfums|Rouge Smoking|edp||amber|u|||||fruity,sweet,vanilla||
+bdk-parfums|Pas ce Soir|edp||amber|f|||||sweet,white-floral,vanilla||
+# --- Acqua di Parma / Jo Malone London ------------------------------------------------------------------
+acqua-di-parma|Colonia|edc|1916|citrus|u|||||citrus,aromatic,fresh||
+acqua-di-parma|Blu Mediterraneo Fico di Amalfi|edt|2006|green|u|||||green,fruity,citrus||
+jo-malone-london|Wood Sage & Sea Salt|edc|2014|aromatic|u|Christine Nagel||||marine,aromatic,woody,fresh||
+jo-malone-london|English Pear & Freesia|edc|2010|floral-fruity|u|||||fruity,floral,fresh||
+jo-malone-london|Lime Basil & Mandarin|edc|1999|citrus|u|||||citrus,aromatic,fresh||

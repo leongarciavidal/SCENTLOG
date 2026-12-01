@@ -17,7 +17,10 @@
     "db:test": "supabase test db",
     "db:types": "supabase gen types typescript --local > src/types/database.ts",
     "db:push": "supabase db push --remote",
-    "test:e2e": "playwright test --trace off"
+    "test:e2e": "playwright test --trace off",
+    "catalog:build": "node scripts/catalog/build.mjs --out supabase/migrations/20261202110000_catalogue_expansion.sql",
+    "catalog:check": "node scripts/catalog/build.mjs",
+    "collection:import": "node scripts/collection/import.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

@@ -1,0 +1,80 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# Second batch: established references, editions and flankers.
+# --- Designer ---------------------------------------------------------------------------------------------
+dior|Miss Dior|edp||floral|f|||||floral,rose,fresh||
+chanel|N°5|edt||floral-aldehyde|f|||||floral,powdery,white-floral|chanel-no-5-edp|slug=chanel-no-5-edt
+chanel|N°5 L'Eau|edt|2016|floral-aldehyde|f|Olivier Polge||||floral,citrus,fresh|chanel-no-5-edp|
+chanel|Coco Mademoiselle|edt||chypre|f|||||citrus,rose,woody|chanel-coco-mademoiselle-edp|
+chanel|Chance Eau Fraîche|edt|2007|floral|f|||||citrus,fresh,floral|chanel-chance-edt|
+giorgio-armani|Acqua di Gioia|edp|2010|aquatic|f|||||aquatic,citrus,fresh||
+prada|Luna Rossa|edt|2012|aromatic|m|||||lavender,aromatic,fresh||
+versace|Eros Pour Femme|edp|2014|floral|f|||||citrus,floral,woody||
+versace|Man Eau Fraîche|edt|2006|aromatic|m|||||citrus,aromatic,fresh,woody||
+rabanne|Invictus Legend|edp|2019|aquatic|m|||||marine,amber,fresh|rabanne-invictus-edt|
+rabanne|Invictus Platinum|edp|2022|aromatic|m|||||aromatic,fresh,woody|rabanne-invictus-edt|
+givenchy|Gentleman Réserve Privée|edp|2022|woody|m|||||iris,woody,warm-spicy|givenchy-gentleman-edp|
+givenchy|Gentleman Society|edp|2023|woody|m|||||floral,woody,amber|givenchy-gentleman-edp|
+dolce-gabbana|Light Blue Eau Intense|edp|2017|floral-fruity|f|||||citrus,fresh,musky|dg-light-blue-edt|
+dolce-gabbana|Light Blue Eau Intense Pour Homme|edp|2017|citrus|m|||||citrus,marine,fresh|dg-light-blue-pour-homme-edt|
+burberry|Brit for Him|edt|2004|amber|m|||||warm-spicy,amber,woody||
+ralph-lauren|Ralph's Club|edp|2021|woody|m|||||woody,aromatic,fresh||
+carolina-herrera|212 VIP Rosé|edp||floral-fruity|f|||||fruity,floral,fresh||
+carolina-herrera|Bad Boy Cobalt|edp||amber|m|||||warm-spicy,amber,aromatic|ch-bad-boy-edt|
+tom-ford|Ombré Leather|parfum|2021|leather|u|||||leather,floral,woody|tom-ford-ombre-leather-edp|
+tom-ford|Rose Prick|edp|2020|floral|u|||||rose,warm-spicy,fresh||
+tom-ford|Tobacco Oud|edp|2013|woody|u|||||tobacco,oud,warm-spicy,woody||
+guerlain|Shalimar|edt||amber|f|||||amber,citrus,vanilla,powdery|guerlain-shalimar-edp|
+montblanc|Legend|edp|2020|aromatic|m|||||aromatic,woody,fresh|montblanc-legend-edt|
+montblanc|Individuel|edt||amber|m|||||sweet,warm-spicy,woody||
+hugo-boss|Boss Bottled Night|edt|2010|woody|m|||||woody,aromatic,musky|boss-boss-bottled-edt|
+hugo-boss|Boss Bottled Unlimited|edt|2014|aromatic|m|||||fresh,aromatic,fruity|boss-boss-bottled-edt|
+lacoste|L.12.12 Noir|edt||aromatic|m|||||aromatic,fruity,woody||
+lacoste|L'Homme Lacoste|edt||aromatic|m|||||fresh-spicy,citrus,woody||
+issey-miyake|L'Eau d'Issey Pour Homme Intense|edt|2007|woody|m|||||warm-spicy,woody,citrus|issey-l-eau-d-issey-pour-homme-edt|
+issey-miyake|L'Eau Majeure d'Issey|edt||aquatic|m|||||marine,woody,fresh||
+calvin-klein|Defy|edt|2021|aromatic|m|||||aromatic,fresh,woody||
+calvin-klein|Obsession|edp|1985|amber|f|||||amber,warm-spicy,balsamic||
+calvin-klein|Euphoria Men|edt|2006|woody|m|||||woody,warm-spicy,fresh||
+bvlgari|Bvlgari Man|edt|2010|woody|m|||||woody,fresh,musky||
+mugler|A*Men Pure Havane|edt|2011|amber|m|||||tobacco,honey,sweet,amber|mugler-a-men-edt|
+gucci|Guilty Pour Femme|edt|2010|floral|f|||||floral,fruity,woody||
+davidoff|Silver Shadow|edt|1995|woody|m|||||woody,fresh-spicy,aromatic||
+marc-jacobs|Perfect|edp|2020|floral|f|||||floral,woody,fresh||
+narciso-rodriguez|For Her|edp|2006|floral|f|||||musky,rose,powdery|narciso-rodriguez-for-her-edt|
+narciso-rodriguez|Narciso|edp|2014|floral|f|||||musky,floral,woody||
+# --- Niche ------------------------------------------------------------------------------------------------
+creed|Bois du Portugal|edp|1987|woody|m|||||woody,aromatic,lavender||
+creed|Virgin Island Water|edp|2007|citrus|u|||||citrus,coconut,tropical,fresh||
+creed|Erolfa|edp|1992|aquatic|m|||||marine,citrus,fresh||
+parfums-de-marly|Kalan|edp|2019|amber|u|||||warm-spicy,amber,citrus||
+parfums-de-marly|Galloway|edp|2018|citrus|u|||||citrus,floral,fresh||
+maison-francis-kurkdjian|Amyris Homme|edt|2012|woody|m|Francis Kurkdjian||||woody,iris,citrus||
+byredo|Mixed Emotions|edp|2021|woody|u|||||woody,smoky,fruity||
+le-labo|Patchouli 24|edp|2006|leather|u|||||smoky,leather,vanilla||
+le-labo|Vetiver 46|edp|2006|woody|u|||||woody,smoky,warm-spicy||
+diptyque|Philosykos|edp||green|u|||||green,fruity,woody|diptyque-philosykos-edt|
+diptyque|Eau Rose|edt|2012|floral|f|||||rose,fresh,floral||
+diptyque|Tempo|edp|2018|woody|u|||||earthy,woody,green||
+kilian-paris|Moonlight in Heaven|edp||citrus|u|||||citrus,coconut,tropical||
+frederic-malle|Lipstick Rose|edp|2000|floral|f|||||rose,powdery,floral||
+frederic-malle|Une Rose|edp|2003|floral|f|||||rose,earthy,woody||
+# --- Middle Eastern ---------------------------------------------------------------------------------------
+lattafa|Asad Elixir|edp|2025|amber|m|||||warm-spicy,citrus,amber|lattafa-asad-edp|src=https://www.fragrancenet.com/cologne/lattafa/lattafa-asad-elixir/eau-de-parfum;verified=2026-12-01;conf=medium
+lattafa|Asad Bourbon|edp|2025|amber|m|||||sweet,warm-spicy,woody|lattafa-asad-edp|src=https://www.fridaycharm.com/collections/aromatic/products/lattafa-asad-bourbon-eau-de-parfum-for-men-new-release-2025;verified=2026-12-01;conf=medium
+lattafa|Asad Zanzibar Limited Edition|edp|2025|aromatic|m||sea-water,lavender,pink-pepper|soap,cinnamon,cashmeran|amber,cedar,sandalwood,tonka-bean|aromatic,fresh,warm-spicy|lattafa-asad-zanzibar-edp|src=https://scentverdict.com/perfume/lattafa-asad-zanzibar-limited-edition-eau-de-parfum;verified=2026-12-01;conf=medium
+lattafa|Qaed Al Fursan Unlimited|edp|2025|chypre-fruity|u|||||fruity,woody,fresh|lattafa-qaed-al-fursan-edp|
+lattafa|Fakhar Platin|edp||aromatic|u|||||fresh,aromatic,woody||conf=medium
+armaf|Club de Nuit Woman|edp||chypre|f|||||rose,citrus,woody||
+armaf|Odyssey Mandarin Sky Elixir|edp|2025|amber|m|||||warm-spicy,lavender,vanilla,amber|armaf-odyssey-mandarin-sky-edp|src=https://www.fragrancenet.com/cologne/armaf/armaf-odyssey-mandarin-sky-elixir/eau-de-parfum;verified=2026-12-01;conf=medium
+maison-alhambra|Jean Lowe Noir|edp||amber|m|||||warm-spicy,amber,woody||
+maison-alhambra|Salvo Elixir|edp||aromatic-fougere|m|||||fresh-spicy,amber,warm-spicy|maison-alhambra-salvo-edp|
+maison-alhambra|Kismet Moscow|edp||amber|u|||||sweet,warm-spicy,amber||
+zimaya|Sharaf The Club|edp||amber|u|||||sweet,amber,woody|zimaya-sharaf-blend-edp|
+zimaya|Sharaf Divine|edp|2025|amber|u|||||sweet,amber,floral|zimaya-sharaf-blend-edp|
+paris-corner|Qissa Pink|edp||floral-fruity|f|||||fruity,sweet,floral||
+paris-corner|Qissa Blue|edp||aquatic|u|||||fresh,marine,citrus||
+# --- Mass market ------------------------------------------------------------------------------------------
+zara|For Him Red Edition|edp||amber|m|||||sweet,warm-spicy,fruity||src=https://www.parfumo.com/Perfumes/Zara/for-him-red-edition-eau-de-parfum;verified=2026-12-01;conf=medium
+zara|For Him Red Edition Intense|parfum|2024|amber|m|||||sweet,warm-spicy,amber|zara-for-him-red-edition-edp|src=https://www.parfumo.com/Parfums/Zara/for-him-red-edition-intense;verified=2026-12-01;conf=medium
+antonio-banderas|Her Golden Secret|edt||floral-fruity|f|||||fruity,floral,sweet||
+halloween|Halloween Kiss|edt||floral-fruity|f|||||fruity,sweet,floral|halloween-halloween-edt|

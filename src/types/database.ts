@@ -75,14 +75,14 @@ isOneToOne: false
                   ]
                 },"brands": {
                   Row: {
-                    "country": string | null,"created_at": string,"description_en": string | null,"description_es": string | null,"founded_year": number | null,"id": string,"logo_url": string | null,"name": string,"slug": string,"updated_at": string,"website_url": string | null
+                    "country": string | null,"created_at": string,"description_en": string | null,"description_es": string | null,"founded_year": number | null,"id": string,"logo_url": string | null,"name": string,"segment": string | null,"slug": string,"updated_at": string,"website_url": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_url"?: string | null,"name": string,"slug": string,"updated_at"?: string,"website_url"?: string | null
+                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_url"?: string | null,"name": string,"segment"?: string | null,"slug": string,"updated_at"?: string,"website_url"?: string | null
                   }
                   Update: {
-                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_url"?: string | null,"name"?: string,"slug"?: string,"updated_at"?: string,"website_url"?: string | null
+                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_url"?: string | null,"name"?: string,"segment"?: string | null,"slug"?: string,"updated_at"?: string,"website_url"?: string | null
                   }
                   Relationships: [
                     
@@ -181,14 +181,14 @@ isOneToOne: false
                   ]
                 },"fragrances": {
                   Row: {
-                    "brand_id": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"created_at": string,"description_en": string | null,"description_es": string | null,"diary_count": number,"family_id": number | null,"id": string,"image_credit": string | null,"image_url": string | null,"name": string,"parent_id": string | null,"rating_avg": number | null,"rating_count": number,"release_year": number | null,"review_count": number,"search_text": string,"slug": string,"updated_at": string
+                    "accords": (string)[],"brand_id": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence": string | null,"created_at": string,"data_source": string | null,"description_en": string | null,"description_es": string | null,"diary_count": number,"discontinued": boolean | null,"family_id": number | null,"gender": string | null,"id": string,"image_credit": string | null,"image_url": string | null,"name": string,"parent_id": string | null,"rating_avg": number | null,"rating_count": number,"release_year": number | null,"review_count": number,"search_text": string,"sizes_ml": (number)[],"slug": string,"source_url": string | null,"updated_at": string,"verified_on": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "brand_id": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"family_id"?: number | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name": string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"slug": string,"updated_at"?: string
+                    "accords"?: (string)[],"brand_id": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name": string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug": string,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
                   }
                   Update: {
-                    "brand_id"?: string,"concentration"?: Database["public"]['Enums']["fragrance_concentration"],"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"family_id"?: number | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name"?: string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"slug"?: string,"updated_at"?: string
+                    "accords"?: (string)[],"brand_id"?: string,"concentration"?: Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name"?: string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug"?: string,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
                   }
                   Relationships: [
                     {
@@ -443,14 +443,14 @@ isOneToOne: false
                   ]
                 },"user_fragrances": {
                   Row: {
-                    "added_on": string,"created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"notes": string | null,"rating": number | null,"status": Database["public"]['Enums']["diary_status"],"updated_at": string,"user_id": string
+                    "added_on": string,"bottle_sizes_ml": (number)[],"created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"notes": string | null,"quantity": number,"rating": number | null,"status": Database["public"]['Enums']["diary_status"],"updated_at": string,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "added_on"?: string,"created_at"?: string,"fragrance_id": string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"rating"?: number | null,"status": Database["public"]['Enums']["diary_status"],"updated_at"?: string,"user_id": string
+                    "added_on"?: string,"bottle_sizes_ml"?: (number)[],"created_at"?: string,"fragrance_id": string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"quantity"?: number,"rating"?: number | null,"status": Database["public"]['Enums']["diary_status"],"updated_at"?: string,"user_id": string
                   }
                   Update: {
-                    "added_on"?: string,"created_at"?: string,"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"rating"?: number | null,"status"?: Database["public"]['Enums']["diary_status"],"updated_at"?: string,"user_id"?: string
+                    "added_on"?: string,"bottle_sizes_ml"?: (number)[],"created_at"?: string,"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"notes"?: string | null,"quantity"?: number,"rating"?: number | null,"status"?: Database["public"]['Enums']["diary_status"],"updated_at"?: string,"user_id"?: string
                   }
                   Relationships: [
                     {

@@ -8,14 +8,14 @@ const cards = (page: import("@playwright/test").Page) => page.locator("main arti
 
 test("catalogue lists, searches accent-insensitively and filters", async ({ page }) => {
   await page.goto("/en/fragrances");
-  await expect(page.getByText("23 fragrances")).toBeVisible();
-  await expect(cards(page)).toHaveCount(23);
+  await expect(page.getByText("528 fragrances")).toBeVisible();
+  await expect(cards(page)).toHaveCount(24); // first page
 
   // "hermes" (no accent) finds "Hermès" fragrances; brand name is searchable.
   await page.getByRole("searchbox").fill("hermes");
   await page.getByRole("button", { name: "Search" }).click();
   await expect(page).toHaveURL(/q=hermes/);
-  await expect(cards(page)).toHaveCount(3);
+  await expect(cards(page)).toHaveCount(8);
   await expect(page.getByRole("link", { name: "Un Jardin sur le Nil" })).toBeVisible();
 
   // Selecting a concentration submits immediately and narrows the results.
@@ -25,19 +25,37 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await expect(page.getByText("Parfum · 2009")).toBeVisible();
 
   await page.getByRole("link", { name: "Clear filters" }).click();
-  await expect(cards(page)).toHaveCount(23);
+  await expect(page.getByText("528 fragrances")).toBeVisible();
+
+  // Every word must match, in any order; single letters match whole words.
+  await page.goto("/en/fragrances?q=edp+y");
+  await expect(cards(page)).toHaveCount(1);
+  await expect(cards(page).first()).toContainText("Yves Saint Laurent");
+  // Short brand names work through the slug prefix.
+  await page.goto("/en/fragrances?q=ysl+myslf");
+  await expect(cards(page)).toHaveCount(1);
+
+  // Category, accord and gender filters.
+  await page.goto("/en/fragrances");
+  await page.getByLabel("Category").selectOption("middle_eastern");
+  await expect(page).toHaveURL(/segment=middle_eastern/);
+  await expect(page.getByText("94 fragrances")).toBeVisible();
+  await page.goto("/en/fragrances?accord=tobacco&gender=masculine");
+  await expect(page.getByText("15 fragrances")).toBeVisible();
 
   await page.goto("/en/fragrances?q=zzzz");
   await expect(page.getByText("No fragrances match these filters.")).toBeVisible();
 
-  // Sorting A–Z puts "Another 13" first.
+  // Sorting A–Z puts "001 Man" first.
   await page.goto("/en/fragrances?sort=az");
-  await expect(cards(page).first()).toContainText("Another 13");
+  await expect(cards(page).first()).toContainText("001 Man");
 
   // Invalid parameters are ignored instead of breaking the page.
-  const response = await page.goto("/en/fragrances?sort=hack&page=-4&concentration=x");
+  const response = await page.goto(
+    "/en/fragrances?sort=hack&page=-4&concentration=x&segment=y&accord=z",
+  );
   expect(response?.status()).toBe(200);
-  await expect(cards(page)).toHaveCount(23);
+  await expect(page.getByText("528 fragrances")).toBeVisible();
 });
 
 test("fragrance page: details, notes, editions, perfumer and brand links", async ({ page }) => {
@@ -56,23 +74,33 @@ test("fragrance page: details, notes, editions, perfumer and brand links", async
   await page.getByRole("link", { name: "Ambroxan" }).click();
   await expect(page).toHaveURL(/note=ambroxan/);
   await expect(page.getByRole("link", { name: "Remove filter" })).toContainText("Ambroxan");
-  await expect(cards(page)).toHaveCount(4);
+  await expect(cards(page)).toHaveCount(13);
 
   await page.goto("/en/fragrances/dior-sauvage-edt");
+  // Accords link to the filtered catalogue; gender and category are shown.
+  await expect(page.getByRole("link", { name: "Fresh spicy" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Masculine" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Designer" })).toBeVisible();
+  await expect(page.getByText(/SCENTLOG editorial record/)).toBeVisible();
   await page.getByRole("link", { name: "François Demachy" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("François Demachy");
-  await expect(page.getByText("2 fragrances in the catalogue")).toBeVisible();
+  await expect(page.getByText("6 fragrances in the catalogue")).toBeVisible();
 
   await page.goto("/en/fragrances/dior-sauvage-edt");
   await page.locator("main").getByRole("link", { name: "Dior", exact: true }).first().click();
   await expect(page).toHaveURL(/\/en\/brands\/dior$/);
-  await expect(cards(page)).toHaveCount(3);
+  await expect(cards(page)).toHaveCount(15);
+
+  // Records checked against a source show where and when.
+  await page.goto("/en/fragrances/ysl-y-edp");
+  await expect(page.getByRole("link", { name: "yslbeauty.ca" })).toBeVisible();
+  await expect(page.getByText("Data confidence: high")).toBeVisible();
 });
 
 test("brand index and Spanish fragrance page", async ({ page }) => {
   await page.goto("/en/brands");
   await expect(page.getByRole("link", { name: /Maison Francis Kurkdjian/ })).toBeVisible();
-  await expect(page.locator("main li")).toHaveCount(12);
+  await expect(page.locator("main li")).toHaveCount(83);
 
   await page.goto("/es/fragrances/chanel-no-5-edp");
   await expect(page.getByText("Salida")).toBeVisible();

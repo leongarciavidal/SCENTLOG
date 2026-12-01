@@ -26,16 +26,45 @@ const addedOn = z
     { error: "dateInvalid" },
   );
 
-export const diaryEntrySchema = z.object({
-  status: z.enum(DIARY_STATUSES, { error: "required" }),
-  rating,
-  notes: z
-    .string()
-    .trim()
-    .max(2000, { error: "notesTooLong" })
-    .transform((value) => (value === "" ? null : value)),
-  is_private: z.boolean(),
-  added_on: addedOn,
-});
+/** Number of bottles owned: "" → 1, otherwise 1–99. */
+const quantity = z
+  .string()
+  .transform((value) => (value.trim() === "" ? 1 : Number(value)))
+  .refine((value) => Number.isInteger(value) && value >= 1 && value <= 99, {
+    error: "quantityInvalid",
+  });
+
+/** Bottle sizes in ml, typed as "200, 60" (commas or spaces). */
+const bottleSizes = z
+  .string()
+  .transform((value) =>
+    value
+      .split(/[\s,;]+/)
+      .filter(Boolean)
+      .map(Number),
+  )
+  .refine((sizes) => sizes.every((ml) => Number.isInteger(ml) && ml > 0 && ml <= 2000), {
+    error: "sizesInvalid",
+  });
+
+export const diaryEntrySchema = z
+  .object({
+    status: z.enum(DIARY_STATUSES, { error: "required" }),
+    rating,
+    notes: z
+      .string()
+      .trim()
+      .max(2000, { error: "notesTooLong" })
+      .transform((value) => (value === "" ? null : value)),
+    is_private: z.boolean(),
+    added_on: addedOn,
+    quantity,
+    bottle_sizes_ml: bottleSizes,
+  })
+  // Same rule as the database: never more sizes than bottles.
+  .refine((entry) => entry.bottle_sizes_ml.length <= entry.quantity, {
+    error: "sizesTooMany",
+    path: ["bottle_sizes_ml"],
+  });
 
 export type DiaryEntryInput = z.infer<typeof diaryEntrySchema>;

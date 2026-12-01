@@ -1,0 +1,244 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# Empty cell = unknown. Flags: slug=… src=https://… verified=YYYY-MM-DD conf=high|medium|low sizes=50/100
+# --- Dior ---------------------------------------------------------------------------------------------
+dior|Sauvage|edt|2015|aromatic-fougere|m|François Demachy|bergamot,pepper|sichuan-pepper,lavender,geranium|ambroxan,cedar,labdanum|fresh-spicy,aromatic,citrus,woody||slug=dior-sauvage-edt
+dior|Sauvage|edp|2018|aromatic-fougere|m|François Demachy|bergamot|sichuan-pepper,lavender,star-anise,nutmeg|ambroxan,vanilla|fresh-spicy,aromatic,amber,citrus|dior-sauvage-edt|slug=dior-sauvage-edp
+dior|Sauvage|parfum|2019|amber-woody|m|François Demachy||||woody,amber,citrus,warm-spicy|dior-sauvage-edt|
+dior|Sauvage Elixir|parfum|2021|amber-spicy|m|François Demachy|grapefruit|cinnamon,nutmeg,cardamom,lavender|licorice,sandalwood,amber,patchouli,vetiver|warm-spicy,aromatic,lavender,woody,amber|dior-sauvage-edt|
+dior|Dior Homme|edt|2005|woody|m|Olivier Polge|lavender,sage,bergamot|iris,cacao,amber|vetiver,leather,patchouli|iris,powdery,woody,leather||slug=dior-homme-edt
+dior|Dior Homme Intense|edp|2007|woody|m|Olivier Polge|lavender|iris,ambrette,pear|vetiver,cedar|iris,powdery,woody,lavender|dior-homme-edt|slug=dior-homme-intense-edp
+dior|Dior Homme Parfum|parfum|2014|leather|m|François Demachy||||leather,iris,woody,powdery|dior-homme-edt|slug=dior-homme-parfum
+dior|Fahrenheit|edt|1988|leather|m|Jean-Louis Sieuzac,Michel Almairac|violet-leaf,bergamot|nutmeg,violet|leather,vetiver,musk|leather,warm-spicy,woody,green||slug=dior-fahrenheit-edt
+dior|Eau Sauvage|edt|1966|citrus|m|Edmond Roudnitska|lemon,bergamot,basil,rosemary|jasmine|vetiver,oakmoss|citrus,aromatic,fresh||
+dior|J'adore|edp|1999|floral|f|Calice Becker|pear,bergamot|jasmine,rose,ylang-ylang,tuberose|musk,vanilla|white-floral,floral,fruity||
+dior|Miss Dior Blooming Bouquet|edt|2014|floral|f|François Demachy||||floral,rose,fresh,musky||
+dior|Hypnotic Poison|edt|1998|amber|f|Annick Menardo|coconut,plum,apricot|tuberose,jasmine,caraway|vanilla,almond,musk,sandalwood|vanilla,sweet,amber,powdery||
+dior|Poison|edt|1985|amber|f|Édouard Fléchier||||fruity,warm-spicy,amber,sweet||
+dior|Dune|edt|1991|amber|f|Jean-Louis Sieuzac||||amber,woody,floral||
+# --- Chanel -------------------------------------------------------------------------------------------
+chanel|Bleu de Chanel|edt|2010|woody-aromatic|m|Jacques Polge|grapefruit,lemon,mint,pink-pepper|ginger,nutmeg,jasmine|incense,cedar,vetiver,sandalwood|citrus,woody,aromatic,fresh-spicy||slug=chanel-bleu-de-chanel-edt
+chanel|Bleu de Chanel|edp|2014|woody-aromatic|m|Jacques Polge|grapefruit,lemon,mint|ginger,nutmeg,jasmine|sandalwood,cedar,incense|woody,citrus,amber,aromatic|chanel-bleu-de-chanel-edt|slug=chanel-bleu-de-chanel-edp
+chanel|Bleu de Chanel|parfum|2018|woody-aromatic|m|Olivier Polge||||woody,citrus,amber,aromatic|chanel-bleu-de-chanel-edt|
+chanel|Allure Homme Sport|edt|2004|aquatic|m|Jacques Polge|orange,mandarin,marine-notes|pepper,neroli,cedar|tonka-bean,vanilla,musk,vetiver|citrus,marine,fresh,musky||
+chanel|Allure Homme|edt|1999|amber|m|Jacques Polge||||amber,woody,citrus,vanilla||
+chanel|Égoïste|edt|1990|woody-spicy|m|Jacques Polge||||woody,warm-spicy,rose,vanilla||
+chanel|Égoïste Platinum|edt|1993|aromatic-fougere|m|Jacques Polge||||aromatic,lavender,green,woody||
+chanel|Pour Monsieur|edt|1955|chypre|m|Henri Robert||||citrus,aromatic,woody,powdery||
+chanel|Antaeus|edt|1981|leather|m|Jacques Polge||||leather,woody,animalic,aromatic||
+chanel|Coco Mademoiselle|edp|2001|chypre|f|Jacques Polge|orange,bergamot|rose,jasmine|patchouli,vetiver,vanilla,musk|citrus,rose,woody,musky||slug=chanel-coco-mademoiselle-edp
+chanel|N°5|edp|1986|floral-aldehyde|f|Jacques Polge|aldehydes,bergamot,neroli|jasmine,rose,ylang-ylang,iris|sandalwood,vanilla,vetiver|floral,powdery,white-floral,woody||slug=chanel-no-5-edp
+chanel|Coco|edp|1984|amber|f|Jacques Polge||||amber,warm-spicy,floral,balsamic||
+chanel|Coco Noir|edp|2012|amber|f|Jacques Polge||||amber,rose,woody,warm-spicy||
+chanel|Chance|edt|2003|floral|f|Jacques Polge||||floral,citrus,musky,woody||
+chanel|Chance Eau Tendre|edt|2010|floral-fruity|f|Jacques Polge||||fruity,floral,fresh,musky||
+chanel|Allure|edp|1996|floral|f|Jacques Polge||||floral,citrus,woody,vanilla||
+chanel|Gabrielle|edp|2017|floral|f|Olivier Polge||||white-floral,floral,citrus,musky||
+# --- Yves Saint Laurent -------------------------------------------------------------------------------
+yves-saint-laurent|Y|edt|2017|aromatic-fougere|m|Dominique Ropion||||fresh-spicy,aromatic,citrus,woody||
+yves-saint-laurent|Y|edp|2018|aromatic-fougere|m|Dominique Ropion|apple,ginger,bergamot|sage,juniper,geranium|amberwood,tonka-bean,cedar,vetiver,incense|aromatic,fresh-spicy,fruity,amber,woody|ysl-y-edt|src=https://www.yslbeauty.ca/en/fragrance/men/y/y-eau-de-parfum/WW-50194YSL.html;verified=2026-12-01;conf=high
+yves-saint-laurent|Y Le Parfum|parfum|2021|aromatic-fougere|m|||||aromatic,lavender,woody,amber|ysl-y-edt|
+yves-saint-laurent|Y Elixir|parfum|2022|amber-spicy|m|||||aromatic,lavender,amber,warm-spicy|ysl-y-edt|
+yves-saint-laurent|MYSLF|edp|2023|woody|m||bergamot|orange-blossom|woody-notes,patchouli,ambroxan|floral,white-floral,woody,citrus||src=https://www.yslbeautyus.com/fragrance/mens-fragrance/myslf-eau-de-parfum/WW-51115YSL.html;verified=2026-12-01;conf=high
+yves-saint-laurent|L'Homme|edt|2006|woody-spicy|m|Anne Flipo,Pierre Wargnye,Dominique Ropion|ginger,bergamot,lemon|pepper,violet,basil|cedar,vetiver,tonka-bean|fresh-spicy,citrus,woody,aromatic||
+yves-saint-laurent|La Nuit de L'Homme|edt|2009|amber-spicy|m|Anne Flipo,Pierre Wargnye,Dominique Ropion|cardamom|lavender,cedar,bergamot|vetiver,caraway|warm-spicy,lavender,woody,aromatic||
+yves-saint-laurent|Kouros|edt|1981|aromatic-fougere|m|Pierre Bourdon||||aromatic,animalic,powdery,warm-spicy||
+yves-saint-laurent|Black Opium|edp|2014|gourmand|f|Nathalie Lorson,Marie Salamagne,Olivier Cresp,Honorine Blanc|pink-pepper,orange|coffee,jasmine|vanilla,patchouli,cedar|coffee,vanilla,sweet,white-floral||slug=ysl-black-opium-edp
+yves-saint-laurent|Libre|edp|2019|amber-floral|f|Anne Flipo,Carlos Benaïm|lavender,mandarin|orange-blossom,jasmine|vanilla,musk,cedar|lavender,white-floral,vanilla,citrus||
+yves-saint-laurent|Mon Paris|edp|2016|chypre-fruity|f|Olivier Cresp,Harry Fremont,Dora Baghriche|strawberry,raspberry,pear|peony,jasmine|patchouli,musk|fruity,sweet,floral,woody||
+yves-saint-laurent|Opium|edp|1977|amber|f|Jean Amic,Jean-Louis Sieuzac||||amber,warm-spicy,balsamic,woody||
+# --- Giorgio Armani ------------------------------------------------------------------------------------
+giorgio-armani|Acqua di Giò|edt|1996|aquatic|m|Alberto Morillas|lime,lemon,bergamot|marine-notes,jasmine,rosemary|musk,cedar,patchouli|citrus,aquatic,marine,aromatic,fresh||
+giorgio-armani|Acqua di Giò Profumo|parfum|2015|aquatic|m|Alberto Morillas|bergamot,marine-notes|geranium,sage,rosemary|incense,patchouli|aquatic,aromatic,smoky,citrus|armani-acqua-di-gio-edt|
+giorgio-armani|Acqua di Giò Profondo|edp|2020|aquatic|m|Alberto Morillas|marine-notes,bergamot,mandarin|rosemary,lavender,cypress|musk,patchouli,amber|aquatic,marine,aromatic,citrus|armani-acqua-di-gio-edt|
+giorgio-armani|Acqua di Giò|parfum|2023|aquatic|m|||||aquatic,aromatic,woody,citrus|armani-acqua-di-gio-edt|
+giorgio-armani|Stronger With You|edt|2017|amber-spicy|m||cardamom,pink-pepper,violet-leaf|sage|chestnut,vanilla|warm-spicy,sweet,aromatic,vanilla||
+giorgio-armani|Stronger With You Intensely|edp|2019|amber-spicy|m||pink-pepper,juniper,violet|toffee,cinnamon,lavender,sage|vanilla,amber,tonka-bean,suede|sweet,vanilla,warm-spicy,amber,lavender|armani-stronger-with-you-edt|src=https://www.scento.com/perfumes/emporio-armani-stronger-with-you-intensely-giorgio-armani;verified=2026-12-01;conf=high
+giorgio-armani|Stronger With You Absolutely|parfum|2021|amber|m|||||sweet,amber,warm-spicy,vanilla|armani-stronger-with-you-edt|
+giorgio-armani|Code|edt|2004|amber-spicy|m|Antoine Lie,Antoine Maisondieu|lemon,bergamot|star-anise,olive-blossom,guaiac-wood|leather,tonka-bean,tobacco|warm-spicy,citrus,tobacco,leather||
+giorgio-armani|Code Profumo|parfum|2016|amber|m|||||amber,sweet,warm-spicy,leather|armani-code-edt|
+giorgio-armani|Code Absolu|edp||amber|m|||||sweet,amber,warm-spicy,vanilla|armani-code-edt|
+giorgio-armani|Sì|edp|2013|chypre-fruity|f|Christine Nagel|blackcurrant|rose,freesia|vanilla,patchouli,ambroxan|fruity,sweet,vanilla,woody||
+giorgio-armani|My Way|edp|2020|floral|f||orange-blossom,bergamot|tuberose,jasmine|vanilla,musk,cedar|white-floral,floral,vanilla,citrus||
+# --- Prada ---------------------------------------------------------------------------------------------
+prada|Luna Rossa Carbon|edt|2017|aromatic-fougere|m|Daniela Andrier|bergamot,pepper|lavender|ambroxan,patchouli|fresh-spicy,aromatic,lavender,citrus||
+prada|Luna Rossa Black|edp|2018|amber|m|Daniela Andrier|bergamot|patchouli|amber,tonka-bean,musk|amber,woody,powdery,musky||
+prada|Luna Rossa Ocean|edt|2021|aromatic|m|||||fresh,citrus,aromatic,iris||
+prada|L'Homme|edt|2016|woody|m|Daniela Andrier|neroli,pepper,cardamom|iris,violet,geranium|amber,cedar,patchouli|iris,powdery,fresh-spicy,woody||
+prada|Paradoxe|edp|2022|amber-floral|f|Antoine Maisondieu,Nadège Le Garlantezec,Shyamala Maisondieu|neroli,bergamot|orange-blossom,jasmine|amber,vanilla,musk|white-floral,amber,musky,vanilla||
+prada|Candy|edp|2011|amber|f|Daniela Andrier||caramel|benzoin,musk|sweet,balsamic,powdery,vanilla||
+prada|Infusion d'Iris|edp|2007|floral|f|Daniela Andrier||||iris,powdery,citrus,woody||
+# --- Versace -------------------------------------------------------------------------------------------
+versace|Eros|edt|2012|aromatic-fougere|m|Aurélien Guichard|mint,apple,lemon|tonka-bean,ambroxan,geranium|vanilla,vetiver,oakmoss,cedar|fresh,sweet,vanilla,aromatic||
+versace|Eros|edp|2020|aromatic-fougere|m|||||sweet,vanilla,aromatic,fresh-spicy|versace-eros-edt|
+versace|Eros Flame|edp|2018|amber-spicy|m|Olivier Pescheux||||citrus,warm-spicy,sweet,woody|versace-eros-edt|
+versace|Pour Homme Dylan Blue|edt|2016|aromatic-fougere|m|Alberto Morillas|bergamot,grapefruit,fig-leaf|violet-leaf,pepper,papyrus,ambroxan|musk,tonka-bean,saffron,incense|fresh-spicy,aromatic,citrus,amber||
+versace|Pour Homme|edt|2008|aromatic-fougere|m|Alberto Morillas|neroli,bergamot,lemon|hyacinth,clary-sage,cedar,geranium|tonka-bean,musk,amber|citrus,aromatic,fresh,musky||
+versace|Bright Crystal|edt|2006|floral-fruity|f|Alberto Morillas|yuzu,pomegranate|peony,magnolia,lotus|musk,amber|fruity,floral,fresh,musky||
+versace|Crystal Noir|edt|2004|amber|f|Antoine Lie|ginger,cardamom,pepper|gardenia,orange-blossom,peony|coconut,sandalwood,amber,musk|white-floral,amber,coconut,warm-spicy||
+# --- Jean Paul Gaultier --------------------------------------------------------------------------------
+jean-paul-gaultier|Le Male|edt|1995|aromatic-fougere|m|Francis Kurkdjian|lavender,mint,cardamom,bergamot|cinnamon,orange-blossom,cumin|vanilla,tonka-bean,sandalwood,cedar|lavender,vanilla,aromatic,warm-spicy,sweet||
+jean-paul-gaultier|Ultra Male|edt|2015|amber|m|Francis Kurkdjian|bergamot,pear,lavender,mint|cinnamon,clary-sage|vanilla,amber,cedar,patchouli|sweet,vanilla,fruity,lavender,aromatic|jpg-le-male-edt|src=https://jeanpaulgaultier.com/ww/en/fragrances/range-le-male/ultra-male-eau-de-toilette-intense;verified=2026-12-01;conf=high
+jean-paul-gaultier|Le Male Le Parfum|edp|2020|amber|m|Quentin Bisch,Natalie Gracia-Cetto|cardamom|lavender,iris|vanilla,woody-notes|vanilla,lavender,iris,warm-spicy,powdery|jpg-le-male-edt|
+jean-paul-gaultier|Le Male Elixir|parfum|2023|amber|m|||||sweet,honey,vanilla,lavender,tobacco|jpg-le-male-edt|
+jean-paul-gaultier|Le Beau|edt|2019|woody|m|Quentin Bisch,Sonia Constant|bergamot|coconut|tonka-bean|coconut,tropical,sweet,woody||
+jean-paul-gaultier|Le Beau Le Parfum|edp|2022|amber|m|||||coconut,tropical,sweet,woody|jpg-le-beau-edt|
+jean-paul-gaultier|Scandal Pour Homme|edt|2021|amber|m||mandarin,clary-sage|caramel|tonka-bean,vetiver|sweet,amber,aromatic||
+jean-paul-gaultier|Scandal|edp|2017|chypre|f|||||honey,sweet,white-floral||
+jean-paul-gaultier|La Belle|edp|2019|amber|f|||||sweet,fruity,vanilla||
+jean-paul-gaultier|Classique|edt|1993|amber|f|Jacques Cavallier||||powdery,vanilla,floral,amber||
+# --- Rabanne -------------------------------------------------------------------------------------------
+rabanne|1 Million|edt|2008|woody-spicy|m|Christophe Raynaud,Olivier Pescheux,Michel Girard|grapefruit,mint,mandarin|rose,cinnamon|leather,amber,woody-notes,patchouli|warm-spicy,sweet,leather,amber||
+rabanne|1 Million|parfum|2020|amber|m|||||sweet,amber,leather,warm-spicy|rabanne-1-million-edt|
+rabanne|1 Million Lucky|edt|2018|amber|m|||||sweet,woody,fruity|rabanne-1-million-edt|
+rabanne|Invictus|edt|2013|aquatic|m|Véronique Nyberg,Anne Flipo,Olivier Polge,Dominique Ropion|grapefruit,marine-notes,mandarin|bay-leaf,jasmine|guaiac-wood,oakmoss,patchouli,ambergris|fresh,marine,citrus,woody,sweet||
+rabanne|Invictus Victory Elixir|parfum|2023|amber|m|||||amber,warm-spicy,sweet,vanilla|rabanne-invictus-edt|
+rabanne|Phantom|edt|2021|aromatic|m||lemon|lavender|vanilla|lavender,citrus,aromatic,vanilla||
+rabanne|Pure XS|edt|2017|amber-spicy|m|||||warm-spicy,sweet,vanilla||
+rabanne|Lady Million|edp|2010|floral-fruity|f|Béatrice Piquet,Dominique Ropion,Anne Flipo|neroli,raspberry,lemon|jasmine,orange-blossom,gardenia|patchouli,honey,amber|honey,white-floral,fruity,sweet||
+rabanne|Olympéa|edp|2015|amber|f|Loc Dong,Anne Flipo,Dominique Ropion||||vanilla,sweet,white-floral,marine||
+# --- Valentino (catalogue only) --------------------------------------------------------------------------
+valentino|Uomo|edt|2014|amber|m||bergamot,myrtle|coffee,hazelnut|leather,cedar|coffee,sweet,leather,woody||
+valentino|Uomo Intense|edp|2016|amber|m|||||iris,leather,vanilla,powdery|valentino-uomo-edt|
+valentino|Uomo Born in Roma|edt|2019|woody-aromatic|m|||||aromatic,woody,fresh-spicy||
+valentino|Uomo Born in Roma Intense|edp|2022|amber|m|||||vanilla,lavender,woody|valentino-uomo-born-in-roma-edt|
+valentino|Donna Born in Roma|edp|2019|amber-floral|f|||||vanilla,white-floral,sweet||
+# --- Givenchy ------------------------------------------------------------------------------------------
+givenchy|Gentleman|edt|1974|chypre|m|Paul Léger||||woody,animalic,aromatic||
+givenchy|Gentleman|edp|2018|woody|m|||||iris,powdery,woody||
+givenchy|Pi|edt|1998|amber|m|Alberto Morillas||||vanilla,sweet,powdery,amber||
+givenchy|L'Interdit|edp|2018|floral|f|Dominique Ropion,Anne Flipo,Fanny Bal|orange-blossom|tuberose,jasmine|patchouli,vetiver,ambroxan|white-floral,woody,floral||
+givenchy|Irresistible|edp|2020|floral-fruity|f|Dominique Ropion,Fanny Bal|pear|rose|musk|rose,fruity,musky||
+# --- Dolce & Gabbana -------------------------------------------------------------------------------------
+dolce-gabbana|Light Blue|edt|2001|floral-fruity|f|Olivier Cresp|lemon,apple,cedar|jasmine,rose|amber,musk|citrus,fresh,fruity,woody||
+dolce-gabbana|Light Blue Pour Homme|edt|2007|citrus|m|Alberto Morillas|grapefruit,bergamot,mandarin,juniper|pepper,rosemary,rosewood|musk,incense,oakmoss|citrus,fresh,aromatic,woody||
+dolce-gabbana|The One for Men|edt|2008|amber|m|Olivier Polge|grapefruit,coriander,basil|cardamom,ginger,orange-blossom|tobacco,amber,cedar|warm-spicy,tobacco,amber,citrus||
+dolce-gabbana|The One for Men|edp|2015|amber|m|||||warm-spicy,tobacco,amber|dg-the-one-for-men-edt|
+dolce-gabbana|The One|edp|2006|amber-floral|f|||||amber,fruity,floral,vanilla||
+dolce-gabbana|K by Dolce & Gabbana|edt|2019|woody-aromatic|m|||||citrus,aromatic,woody||
+dolce-gabbana|Pour Homme|edt|1994|aromatic-fougere|m|||||aromatic,lavender,citrus||
+# --- Burberry ------------------------------------------------------------------------------------------
+burberry|Hero|edt|2021|woody|m|Antoine Maisondieu|bergamot,pepper|juniper|cedar|woody,fresh-spicy,aromatic||
+burberry|Her|edp|2018|floral-fruity|f|Francis Kurkdjian|red-berries|jasmine,violet|amber,musk|fruity,sweet,musky||
+burberry|Goddess|edp|2023|amber|f|||||vanilla,lavender,sweet||
+burberry|Mr. Burberry|edt|2016|woody-aromatic|m|||||aromatic,woody,citrus||
+burberry|London for Men|edt|2006|amber-spicy|m|||||warm-spicy,tobacco,leather||
+burberry|Touch for Men|edt|2000|woody|m|||||woody,fresh,powdery||
+# --- Ralph Lauren --------------------------------------------------------------------------------------
+ralph-lauren|Polo Blue|edt|2003|aquatic|m||melon,cucumber,bergamot|clary-sage,geranium,basil|suede,patchouli,musk|aquatic,fresh,aromatic,green||src=https://www.ralphlaurenfragrances.com/en_US/men/polo-blue/polo-blue-eau-de-toilette/RLFE001.html;verified=2026-12-01;conf=high
+ralph-lauren|Polo Blue|edp|2016|aromatic|m|||||aromatic,fresh,citrus,woody|rl-polo-blue-edt|
+ralph-lauren|Polo Blue|parfum|2020|aromatic|m|||||aromatic,woody,fresh,amber|rl-polo-blue-edt|
+ralph-lauren|Polo|edt|1978|woody-aromatic|m|Carlos Benaïm||||green,aromatic,woody,leather||
+ralph-lauren|Polo Red|edt|2013|woody-spicy|m|||||warm-spicy,fruity,woody||
+ralph-lauren|Polo Black|edt|2005|woody|m|||||fruity,woody,fresh||
+ralph-lauren|Romance|edp|1998|floral|f|Harry Fremont||||floral,rose,fresh||
+# --- Carolina Herrera ------------------------------------------------------------------------------------
+carolina-herrera|212 Men|edt|1999|aromatic|m|||||fresh,green,warm-spicy||
+carolina-herrera|212 VIP Men|edt|2011|amber|m|||||sweet,warm-spicy,fresh||
+carolina-herrera|212 VIP Black|edp|2017|aromatic-fougere|m|||||lavender,aromatic,sweet,musky||
+carolina-herrera|Bad Boy|edt|2019|amber-spicy|m||pepper,bergamot|sage,cedar|tonka-bean,cacao,amber|warm-spicy,sweet,amber,aromatic||
+carolina-herrera|Good Girl|edp|2016|amber-floral|f|Louise Turner|almond,coffee|tuberose,jasmine|tonka-bean,cacao|sweet,white-floral,coffee,vanilla||
+# --- Tom Ford -------------------------------------------------------------------------------------------
+tom-ford|Tobacco Vanille|edp|2007|amber|u|Olivier Gillotin|tobacco,cinnamon|tonka-bean,cacao|vanilla,dried-fruits|tobacco,vanilla,sweet,warm-spicy||slug=tom-ford-tobacco-vanille-edp
+tom-ford|Ombré Leather|edp|2018|leather|u|Sonia Constant|cardamom|leather,jasmine|amber,moss,patchouli|leather,animalic,warm-spicy,woody||src=https://www.parfumo.com/Perfumes/Tom_Ford/ombre-leather-2018-eau-de-parfum;verified=2026-12-01;conf=high
+tom-ford|Oud Wood|edp|2007|woody|u|Richard Herpin|rosewood,cardamom,pepper|oud,sandalwood,vetiver|tonka-bean,vanilla,amber|oud,woody,warm-spicy,amber||
+tom-ford|Noir Extreme|edp|2015|amber|m||cardamom,mandarin,nutmeg|rose,orange-blossom|vanilla,amber,sandalwood|sweet,warm-spicy,vanilla,amber||
+tom-ford|Lost Cherry|edp|2018|amber|u|Louise Turner|cherry,almond|rose,jasmine|peru-balsam,tonka-bean,sandalwood|fruity,sweet,balsamic,amber||
+tom-ford|Tuscan Leather|edp|2007|leather|u||raspberry,saffron,thyme|jasmine,incense|leather,suede,amber|leather,fruity,animalic,smoky||
+tom-ford|Fucking Fabulous|edp|2017|leather|u|||||leather,lavender,powdery,vanilla||
+tom-ford|Black Orchid|edp|2006|amber|f|David Apel,Pierre Negrin||||amber,warm-spicy,earthy,sweet||
+tom-ford|Neroli Portofino|edp|2011|citrus|u|Rodrigo Flores-Roux||||citrus,aromatic,fresh,white-floral||
+tom-ford|Bitter Peach|edp|2020|amber|u|||||fruity,sweet,warm-spicy||
+tom-ford|Soleil Blanc|edp|2016|amber-floral|u|||||coconut,white-floral,tropical,amber||
+tom-ford|Grey Vetiver|edp|2009|woody|m|||||woody,earthy,citrus,aromatic||
+tom-ford|Noir|edp|2012|amber|m|||||amber,powdery,warm-spicy,aromatic||
+tom-ford|Beau de Jour|edp|2019|aromatic-fougere|m|||||lavender,aromatic,woody||
+# --- Hermès ----------------------------------------------------------------------------------------------
+hermes|Terre d'Hermès|edt|2006|woody-spicy|m|Jean-Claude Ellena|orange,grapefruit|pepper,geranium|vetiver,cedar,benzoin|woody,citrus,earthy,fresh-spicy||slug=hermes-terre-d-hermes-edt
+hermes|Terre d'Hermès|parfum|2009|woody-spicy|m|Jean-Claude Ellena|orange,grapefruit|pepper|vetiver,cedar,benzoin|woody,citrus,earthy,amber|hermes-terre-d-hermes-edt|slug=hermes-terre-d-hermes-parfum
+hermes|Terre d'Hermès Eau Intense Vétiver|edp|2018|woody|m|Christine Nagel||||woody,earthy,citrus|hermes-terre-d-hermes-edt|
+hermes|Un Jardin sur le Nil|edt|2005|green|u|Jean-Claude Ellena|mango,grapefruit|lotus|incense,musk|green,fruity,citrus,fresh||slug=hermes-un-jardin-sur-le-nil-edt
+hermes|H24|edt|2021|aromatic|m|Christine Nagel||||aromatic,green,fresh||
+hermes|Twilly d'Hermès|edp|2017|floral|f|Christine Nagel||||white-floral,warm-spicy,woody||
+hermes|Eau d'Orange Verte|edc|1979|citrus|u|Françoise Caron||||citrus,green,aromatic,fresh||
+hermes|Voyage d'Hermès|edt|2010|woody-aromatic|u|Jean-Claude Ellena||||fresh-spicy,woody,musky||
+# --- Guerlain -------------------------------------------------------------------------------------------
+guerlain|Shalimar|edp|1925|amber|f|Jacques Guerlain|bergamot,lemon|iris,jasmine,rose|vanilla,tonka-bean,opoponax,incense|vanilla,amber,powdery,balsamic||slug=guerlain-shalimar-edp
+guerlain|Habit Rouge|edt|1965|amber|m|Jean-Paul Guerlain|bergamot,lemon|rose,cinnamon|vanilla,leather,benzoin|amber,citrus,powdery,leather||slug=guerlain-habit-rouge-edt
+guerlain|L'Homme Idéal|edt|2014|amber|m|Thierry Wasser||||sweet,citrus,leather,woody||
+guerlain|L'Homme Idéal|edp|2016|amber|m|Thierry Wasser||||sweet,leather,vanilla,warm-spicy|guerlain-l-homme-ideal-edt|
+guerlain|Vetiver|edt|1959|woody|m|Jean-Paul Guerlain||||woody,earthy,citrus,aromatic||
+guerlain|Mon Guerlain|edp|2017|amber|f|Thierry Wasser,Delphine Jelk||||lavender,vanilla,powdery,sweet||
+guerlain|La Petite Robe Noire|edp|2012|chypre-fruity|f|Thierry Wasser,Delphine Jelk||||fruity,sweet,rose,powdery||
+# --- Azzaro ---------------------------------------------------------------------------------------------
+azzaro|Pour Homme|edt|1978|aromatic-fougere|m|||||aromatic,lavender,green,citrus||
+azzaro|Chrome|edt|1996|citrus|m|||||citrus,fresh,aquatic,musky||
+azzaro|Wanted|edt|2016|woody-spicy|m|||||fresh-spicy,citrus,woody||
+azzaro|Wanted by Night|edp|2018|amber-spicy|m|||||warm-spicy,tobacco,sweet,amber||
+azzaro|The Most Wanted|edp|2021|amber|m|||||sweet,warm-spicy,amber|azzaro-wanted-edt|
+azzaro|The Most Wanted|parfum|2022|amber|m|||||sweet,amber,woody|azzaro-wanted-edt|
+# --- Montblanc ------------------------------------------------------------------------------------------
+montblanc|Legend|edt|2011|aromatic-fougere|m|Olivier Pescheux|bergamot,lavender,pineapple-leaf|oakmoss,geranium,apple,rose|tonka-bean,sandalwood|aromatic,fresh,lavender,fruity||
+montblanc|Legend Spirit|edt|2016|aromatic|m|||||fresh,aromatic,musky|montblanc-legend-edt|
+montblanc|Explorer|edp|2019|woody|m|Jordi Fernández,Antoine Maisondieu,Olivier Pescheux|bergamot,pink-pepper,clary-sage|vetiver,leather|patchouli,ambroxan|woody,earthy,leather,aromatic||
+montblanc|Explorer Ultra Blue|edp|2021|aquatic|m|||||marine,fresh,woody|montblanc-explorer-edp|
+# --- Hugo Boss ------------------------------------------------------------------------------------------
+hugo-boss|Boss Bottled|edt|1998|woody-spicy|m|Annick Menardo|apple,plum,bergamot,lemon|cinnamon,geranium,clove|vanilla,sandalwood,cedar,vetiver|fruity,warm-spicy,woody,sweet||
+hugo-boss|Boss Bottled Infinite|edp|2019|aromatic|m|||||aromatic,fruity,woody|boss-boss-bottled-edt|
+hugo-boss|Boss The Scent|edt|2015|amber|m||ginger|maninka|leather|warm-spicy,leather,sweet||
+hugo-boss|Hugo Man|edt|1995|green|m|||||green,aromatic,fresh||
+hugo-boss|Boss Alive|edp|2020|amber-floral|f|||||fruity,vanilla,woody||
+# --- Lacoste ---------------------------------------------------------------------------------------------
+lacoste|L.12.12 Blanc|edt|2011|aromatic|m|||||fresh,aromatic,citrus||
+lacoste|Essential|edt|2005|aromatic|m|||||fresh,green,citrus||
+lacoste|Pour Femme|edp|2003|floral|f|||||floral,powdery,fruity||
+# --- Issey Miyake -----------------------------------------------------------------------------------------
+issey-miyake|L'Eau d'Issey Pour Homme|edt|1994|woody-aromatic|m|Jacques Cavallier|yuzu,bergamot,lemon|water-lily,nutmeg,saffron,geranium,cinnamon|tobacco,musk,sandalwood,vetiver|citrus,aquatic,fresh-spicy,woody||src=https://www.theperfumeshop.com/issey-miyake/leau-dissey-pour-homme/eau-de-toilette-spray/p/70550EDTJU;verified=2026-12-01;conf=high
+issey-miyake|L'Eau d'Issey|edt|1992|floral|f|Jacques Cavallier||||aquatic,floral,fresh||
+issey-miyake|Nuit d'Issey|edt|2014|woody|m|||||leather,woody,warm-spicy||
+# --- Calvin Klein -----------------------------------------------------------------------------------------
+calvin-klein|CK One|edt|1994|citrus|u|Alberto Morillas,Harry Fremont||||citrus,fresh,musky,green||
+calvin-klein|CK Be|edt|1996|aromatic|u|||||musky,fresh,aromatic||
+calvin-klein|Eternity for Men|edt|1990|aromatic-fougere|m|Carlos Benaïm||||aromatic,lavender,fresh,woody||
+calvin-klein|Obsession for Men|edt|1986|amber|m|||||amber,warm-spicy,sweet||
+calvin-klein|Eternity|edp|1988|floral|f|||||floral,fresh,powdery||
+calvin-klein|Euphoria|edp|2005|amber|f|||||fruity,amber,floral,sweet||
+# --- Bvlgari ---------------------------------------------------------------------------------------------
+bvlgari|Man in Black|edp|2014|amber|m|Alberto Morillas|rum,cinnamon|tuberose,leather,iris|benzoin,tonka-bean,guaiac-wood|warm-spicy,leather,amber,sweet||
+bvlgari|Aqva Pour Homme|edt|2005|aquatic|m|Jacques Cavallier||||marine,aquatic,fresh,green||
+bvlgari|Aqva Amara|edt|2014|citrus|m|||||citrus,marine,woody||
+bvlgari|Man Wood Essence|edp|2018|woody|m|Alberto Morillas||||woody,citrus,earthy||
+bvlgari|Omnia Crystalline|edt|2005|floral|f|Alberto Morillas||||fresh,floral,woody||
+# --- Loewe -----------------------------------------------------------------------------------------------
+loewe|Solo Loewe|edt|2004|woody-spicy|m|||||citrus,woody,warm-spicy||
+loewe|Esencia|edt|1988|aromatic|m|||||aromatic,woody,leather||
+loewe|001 Man|edp|2016|woody|m|||||woody,musky,warm-spicy||
+loewe|001 Woman|edp|2016|floral|f|||||musky,floral,woody||
+# --- Maison Margiela --------------------------------------------------------------------------------------
+maison-margiela|Replica Jazz Club|edt|2013|amber|m|Alienor Massenet|pink-pepper,neroli,lemon|rum,clary-sage,vetiver|tobacco,vanilla,styrax|tobacco,sweet,vanilla,warm-spicy||slug=margiela-replica-jazz-club-edt
+maison-margiela|Replica By the Fireplace|edt|2015|amber-woody|u|Marie Salamagne|chestnut,clove,pink-pepper||vanilla,cashmeran|smoky,woody,vanilla,sweet||
+maison-margiela|Replica Lazy Sunday Morning|edt|2013|floral|u|||||musky,fresh,floral,powdery||
+maison-margiela|Replica Beach Walk|edt|2012|floral|u|||||coconut,citrus,musky,tropical||
+# --- Other designer houses ----------------------------------------------------------------------------------
+mugler|A*Men|edt|1996|amber|m|Jacques Huclier||||gourmand,coffee,warm-spicy,amber||
+mugler|Angel|edp|1992|gourmand|f|Olivier Cresp,Yves de Chiris||||gourmand,sweet,vanilla,woody||
+mugler|Alien|edp|2005|amber-floral|f|Dominique Ropion,Laurent Bruyère||||white-floral,amber,woody||
+viktor-rolf|Spicebomb|edt|2012|amber-spicy|m|Olivier Polge||||warm-spicy,tobacco,leather,sweet||
+viktor-rolf|Spicebomb Extreme|edp|2015|amber-spicy|m|||||warm-spicy,tobacco,vanilla,sweet|viktor-rolf-spicebomb-edt|
+viktor-rolf|Flowerbomb|edp|2005|floral|f|Olivier Polge,Carlos Benaïm,Domitille Bertier,Dominique Ropion||||floral,sweet,powdery||
+viktor-rolf|Bonbon|edp|2014|gourmand|f|||||sweet,fruity,gourmand||
+gucci|Guilty Pour Homme|edt|2011|aromatic|m|Aurélien Guichard||||aromatic,lavender,citrus,woody||
+gucci|Guilty Absolute|edp|2017|woody|m|||||woody,leather,earthy||
+gucci|Bloom|edp|2017|floral|f|Alberto Morillas||||white-floral,floral,green||
+gucci|Flora by Gucci|edt|2009|floral|f|||||floral,citrus,fresh||
+narciso-rodriguez|For Her|edt|2003|floral|f|Francis Kurkdjian,Christine Nagel||||musky,floral,powdery||
+narciso-rodriguez|For Him|edt|2007|woody|m|||||musky,woody,powdery||
+lancome|La Vie est Belle|edp|2012|gourmand|f|Olivier Polge,Dominique Ropion,Anne Flipo||||sweet,vanilla,iris,gourmand||
+lancome|Trésor|edp|1990|floral|f|Sophia Grojsman||||rose,powdery,fruity||
+lancome|Idôle|edp|2019|floral|f|||||rose,musky,fresh||
+kenzo|Kenzo Homme|edt|1991|aquatic|m|||||marine,aromatic,woody||
+kenzo|Flower by Kenzo|edp|2000|floral|f|Alberto Morillas||||powdery,floral,vanilla||
+davidoff|Cool Water|edt|1988|aquatic|m|Pierre Bourdon||||aquatic,aromatic,fresh,lavender||
+davidoff|Cool Water Woman|edt|1996|floral-fruity|f|||||aquatic,fruity,fresh||
+marc-jacobs|Daisy|edt|2007|floral|f|Alberto Morillas||||floral,fruity,fresh||
+jimmy-choo|Man|edt|2014|aromatic|m|||||aromatic,lavender,fruity||
+jimmy-choo|Jimmy Choo|edp|2011|chypre-fruity|f|||||fruity,sweet,woody||

@@ -1,0 +1,89 @@
+# slug | name | country (ISO) | segment | founded | slug prefix (optional)
+# segment: designer · niche · middle_eastern · mass. Empty = unknown.
+# --- Designer ---------------------------------------------------------------
+dior|Dior|FR|designer|1946|
+chanel|Chanel|FR|designer|1910|
+yves-saint-laurent|Yves Saint Laurent|FR|designer|1961|ysl
+giorgio-armani|Giorgio Armani|IT|designer|1975|armani
+prada|Prada|IT|designer|1913|
+versace|Versace|IT|designer|1978|
+jean-paul-gaultier|Jean Paul Gaultier|FR|designer|1982|jpg
+rabanne|Rabanne|FR|designer|1966|
+valentino|Valentino|IT|designer|1960|
+givenchy|Givenchy|FR|designer|1952|
+dolce-gabbana|Dolce & Gabbana|IT|designer|1985|dg
+burberry|Burberry|GB|designer|1856|
+ralph-lauren|Ralph Lauren|US|designer|1967|rl
+carolina-herrera|Carolina Herrera|US|designer|1981|ch
+tom-ford|Tom Ford|US|designer|2005|
+hermes|Hermès|FR|designer|1837|
+guerlain|Guerlain|FR|designer|1828|
+azzaro|Azzaro|FR|designer|1967|
+montblanc|Montblanc|DE|designer|1906|
+hugo-boss|Hugo Boss|DE|designer|1924|boss
+lacoste|Lacoste|FR|designer|1933|
+issey-miyake|Issey Miyake|JP|designer||issey
+calvin-klein|Calvin Klein|US|designer|1968|ck
+bvlgari|Bvlgari|IT|designer|1884|
+loewe|Loewe|ES|designer|1846|
+maison-margiela|Maison Margiela|FR|designer|1988|margiela
+mugler|Mugler|FR|designer|1974|
+viktor-rolf|Viktor&Rolf|NL|designer|1993|
+gucci|Gucci|IT|designer|1921|
+narciso-rodriguez|Narciso Rodriguez|US|designer||
+lancome|Lancôme|FR|designer|1935|
+kenzo|Kenzo|FR|designer|1970|
+davidoff|Davidoff|CH|designer||
+marc-jacobs|Marc Jacobs|US|designer|1984|
+jimmy-choo|Jimmy Choo|GB|designer|1996|
+# --- Niche ------------------------------------------------------------------
+creed|Creed|FR|niche|1760|
+xerjoff|Xerjoff|IT|niche|2003|
+parfums-de-marly|Parfums de Marly|FR|niche|2009|pdm
+maison-francis-kurkdjian|Maison Francis Kurkdjian|FR|niche|2009|mfk
+amouage|Amouage|OM|niche|1983|
+initio|Initio Parfums Privés|FR|niche|2015|
+nishane|Nishane|TR|niche|2012|
+montale|Montale|FR|niche|2003|
+mancera|Mancera|FR|niche|2008|
+byredo|Byredo|SE|niche|2006|
+le-labo|Le Labo|US|niche|2006|
+diptyque|Diptyque|FR|niche|1961|
+kilian-paris|Kilian Paris|FR|niche|2007|kilian
+frederic-malle|Frédéric Malle|FR|niche|2000|malle
+orto-parisi|Orto Parisi|IT|niche||
+tiziana-terenzi|Tiziana Terenzi|IT|niche||
+nasomatto|Nasomatto|NL|niche|2007|
+maison-crivelli|Maison Crivelli|FR|niche||
+roja-parfums|Roja Parfums|GB|niche||roja
+clive-christian|Clive Christian|GB|niche||
+bdk-parfums|BDK Parfums|FR|niche||bdk
+acqua-di-parma|Acqua di Parma|IT|niche|1916|adp
+jo-malone-london|Jo Malone London|GB|niche|1994|jo-malone
+# --- Middle Eastern -----------------------------------------------------------
+lattafa|Lattafa|AE|middle_eastern||
+armaf|Armaf|AE|middle_eastern||
+afnan|Afnan|AE|middle_eastern||
+rasasi|Rasasi|AE|middle_eastern||
+fragrance-world|Fragrance World|AE|middle_eastern||
+french-avenue|French Avenue|AE|middle_eastern||
+al-haramain|Al Haramain|AE|middle_eastern||
+paris-corner|Paris Corner|AE|middle_eastern||
+maison-alhambra|Maison Alhambra|AE|middle_eastern||
+swiss-arabian|Swiss Arabian|AE|middle_eastern||
+zimaya|Zimaya|AE|middle_eastern||
+riiffs|Riiffs|AE|middle_eastern||
+khadlaj|Khadlaj|AE|middle_eastern||
+ajmal|Ajmal|AE|middle_eastern||
+# --- Mass market --------------------------------------------------------------
+zara|Zara|ES|mass|1975|
+mercadona|Mercadona|ES|mass||
+adolfo-dominguez|Adolfo Domínguez|ES|mass||
+tous|Tous|ES|mass||
+halloween|Halloween|ES|mass||
+antonio-banderas|Antonio Banderas|ES|mass||
+rochas|Rochas|FR|mass|1925|
+police|Police|IT|mass||
+nautica|Nautica|US|mass||
+guess|Guess|US|mass|1981|
+str8|STR8|GR|mass||

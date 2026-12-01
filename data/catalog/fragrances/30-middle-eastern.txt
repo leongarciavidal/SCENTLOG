@@ -1,0 +1,90 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# --- Lattafa ------------------------------------------------------------------------------------------------
+lattafa|Khamrah|edp|2022|amber|u||cinnamon,nutmeg,bergamot|dates,praline,tuberose,mahonial|vanilla,tonka-bean,amberwood,myrrh,benzoin,akigalawood|sweet,warm-spicy,vanilla,amber,gourmand||src=https://www.scento.com/perfumes/khamrah-lattafa;verified=2026-12-01;conf=high
+lattafa|Khamrah Qahwa|edp|2023|amber|u|||||coffee,sweet,warm-spicy,vanilla|lattafa-khamrah-edp|
+lattafa|Khamrah Dukhan|edp|2024|amber|u|||||smoky,warm-spicy,sweet|lattafa-khamrah-edp|
+lattafa|Khamrah Waha|edp||citrus|u||bergamot,yuzu,juniper|||citrus,fresh|lattafa-khamrah-edp|src=https://www.parfumo.com/Perfumes/Lattafa/khamrah-waha;verified=2026-12-01;conf=medium
+lattafa|Asad|edp|2021|amber|m||pepper,pineapple,tobacco|coffee,iris,patchouli|vanilla,amber,dry-wood,benzoin,labdanum|warm-spicy,sweet,tobacco,amber,vanilla||src=https://www.scento.com/perfumes/asad-lattafa;verified=2026-12-01;conf=high
+lattafa|Asad Zanzibar|edp|2024|aromatic|m||pepper,lavender|coconut-water,iris,salt|vanilla,incense|aromatic,coconut,marine,sweet|lattafa-asad-edp|src=https://www.fragrancenet.com/cologne/lattafa/lattafa-asad-zanzibar/eau-de-parfum;verified=2026-12-01;conf=high
+lattafa|Fakhar|edp||woody-aromatic|m|||||fresh,fruity,woody,amber||conf=medium
+lattafa|Fakhar Gold Extrait|edp|2023|amber-floral|u|||||white-floral,amber,fruity||conf=medium
+lattafa|Qaed Al Fursan|edp|2016|chypre-fruity|u||pineapple,citrus|jasmine,spices|oud,cedar,musk,amber|fruity,woody,sweet||src=https://www.superdrug.com/fragrance/unisex-perfume/lattafa-qaed-al-fursan-edp-90ml/p/mp-00403188;verified=2026-12-01;conf=medium
+lattafa|Yara|edp|2020|floral-fruity|f|||||sweet,fruity,vanilla,powdery||
+lattafa|Yara Moi|edp||floral|f|||||floral,fruity,sweet|lattafa-yara-edp|
+lattafa|Yara Tous|edp||floral-fruity|f|||||tropical,fruity,sweet|lattafa-yara-edp|
+lattafa|Bade'e Al Oud Oud for Glory|edp||woody|u|||||oud,warm-spicy,smoky,woody||
+lattafa|Bade'e Al Oud Sublime|edp||chypre-fruity|u|||||fruity,sweet,woody||
+lattafa|Bade'e Al Oud Amethyst|edp||floral|u|||||rose,sweet,woody||
+lattafa|Ana Abiyedh|edp||floral|u|||||musky,powdery,fresh||
+lattafa|Hayaati|edp||aromatic|m|||||fresh,fruity,woody||
+lattafa|Ajwad|edp||floral-fruity|u|||||fruity,sweet,floral||
+lattafa|Raghba|edp||gourmand|u|||||vanilla,sweet,woody||
+lattafa|Nebras|edp||gourmand|u|||||sweet,vanilla,fruity||
+lattafa|Eclaire|edp||gourmand|f|||||gourmand,sweet,vanilla||
+lattafa|Mayar|edp||floral-fruity|f|||||fruity,floral,sweet||
+lattafa|Teriaq|edp||amber|u|||||sweet,warm-spicy,amber||
+# --- Armaf ------------------------------------------------------------------------------------------------
+armaf|Club de Nuit Intense Man|edt|2015|chypre-fruity|m|||||fruity,smoky,citrus,woody||
+armaf|Club de Nuit Intense Man|parfum||chypre-fruity|m|||||fruity,smoky,woody|armaf-club-de-nuit-intense-man-edt|
+armaf|Club de Nuit Milestone|edp||aquatic|u|||||marine,fruity,fresh||
+armaf|Club de Nuit Iconic|edp||aromatic|m|||||fresh,citrus,aromatic||
+armaf|Club de Nuit Untold|edp||amber-floral|u|||||amber,woody,sweet||
+armaf|Club de Nuit Sillage|edp||citrus|u|||||citrus,fresh,musky||
+armaf|Odyssey Homme|edp||amber|m|||||warm-spicy,sweet,woody||
+armaf|Odyssey Mandarin Sky|edp|2023|amber|m||mandarin,orange,saffron,sage|caramel,tonka-bean,tagetes|ambroxan,cedar,vetiver|citrus,sweet,amber,woody|armaf-odyssey-homme-edp|src=https://www.fragplace.com/en-IT/fragrances/2698/armaf/odyssey-mandarin-sky;verified=2026-12-01;conf=high
+armaf|Odyssey Mega|edp||aromatic|m|||||fresh,aromatic,citrus|armaf-odyssey-homme-edp|
+armaf|Tres Nuit|edt||aromatic|m|||||green,aromatic,fresh||
+# --- Afnan ------------------------------------------------------------------------------------------------
+afnan|9pm|edp||amber|m|||||sweet,vanilla,warm-spicy,fruity||
+afnan|9pm Rebel|edp||amber|m|||||fruity,sweet,fresh|afnan-9pm-edp|
+afnan|9am Dive|edp||aromatic|u|||||fresh,citrus,aromatic||
+afnan|Supremacy Silver|edp||chypre-fruity|m|||||fruity,smoky,woody||
+afnan|Turathi Blue|edp||citrus|m|||||citrus,fresh,amber||
+# --- Rasasi -----------------------------------------------------------------------------------------------
+rasasi|Hawas for Him|edp||aquatic|m|||||marine,fruity,fresh,sweet||
+rasasi|Hawas Ice|edp||aquatic|m|||||fresh,citrus,marine|rasasi-hawas-for-him-edp|
+rasasi|Shuhrah Pour Homme|edp||aromatic|m|||||aromatic,fresh-spicy,woody||
+rasasi|La Yuqawam Pour Homme|edp||leather|m|||||leather,fruity,woody||
+rasasi|Daarej Pour Homme|edp||amber|m|||||warm-spicy,woody,amber||
+# --- Fragrance World / French Avenue ------------------------------------------------------------------------
+fragrance-world|Barakkat Rouge 540|edp||amber-floral|u|||||amber,sweet,woody,floral||
+fragrance-world|Barakkat Rouge 540 Extrait|extrait||amber-floral|u|||||amber,sweet,woody,fruity||
+french-avenue|Liquid Brun|edp|2024|amber|m||cinnamon,orange-blossom,cardamom,bergamot|vanilla,elemi|praline,ambroxan,musk,guaiac-wood|sweet,vanilla,warm-spicy,amber||src=https://www.scento.com/perfumes/liquid-brun-french-avenue;verified=2026-12-01;conf=high
+french-avenue|Vulcan Feu|edp|2025|amber|u||ginger,lemon,mango-ripe,rhubarb|||fruity,warm-spicy,sweet||src=https://www.notino.co.uk/-/pd/FRV00050;verified=2026-12-01;conf=medium
+french-avenue|Vulcan Sable|edp||amber|u|||||sweet,warm-spicy,amber||
+french-avenue|Musc d'Prive|edp||floral|u|||||musky,powdery,fresh||
+# --- Al Haramain --------------------------------------------------------------------------------------------
+al-haramain|Amber Oud Gold Edition|edp||amber|u|||||sweet,fruity,amber,musky||
+al-haramain|Amber Oud Rouge|edp||amber|u|||||amber,warm-spicy,sweet||
+al-haramain|Amber Oud Aqua Dubai|edp||aquatic|u|||||fresh,marine,citrus||
+al-haramain|L'Aventure|edp||chypre-fruity|m|||||fruity,smoky,citrus||
+al-haramain|Detour Noir|edp||amber|u|||||warm-spicy,amber,woody||
+# --- Paris Corner ---------------------------------------------------------------------------------------------
+paris-corner|Khair Confection|edp||gourmand|u|||||gourmand,sweet,vanilla||
+paris-corner|Khair Pistachio|edp||gourmand|u|||||gourmand,sweet||
+paris-corner|Qissa Delicious|edp||gourmand|u|||||sweet,fruity||
+paris-corner|Taskeen Caramel Cascade|edp||gourmand|u|||||sweet,gourmand,vanilla||
+# --- Maison Alhambra ------------------------------------------------------------------------------------------
+maison-alhambra|Jean Lowe Immortel|edp||aromatic|m|||||aromatic,fresh-spicy,woody||
+maison-alhambra|Salvo|edp||aromatic-fougere|m|||||fresh-spicy,aromatic,amber||
+maison-alhambra|Salvo Intense|edp||aromatic-fougere|m|||||fresh-spicy,amber,aromatic|maison-alhambra-salvo-edp|
+maison-alhambra|Kismet Magic|edp||amber|u|||||sweet,warm-spicy,amber||
+maison-alhambra|Kismet Angel|edp||gourmand|u|||||sweet,vanilla,gourmand||
+# --- Swiss Arabian / Zimaya / Riiffs / Khadlaj / Ajmal ----------------------------------------------------------
+swiss-arabian|Shaghaf Oud|edp||amber|u|||||oud,sweet,rose,warm-spicy||
+swiss-arabian|Kashkha|edp||amber|u|||||sweet,warm-spicy,amber||
+swiss-arabian|Layali|edp||amber|u|||||amber,sweet,woody||conf=low
+zimaya|Taraf White|edp||floral-fruity|f|||||floral,fruity,sweet||
+zimaya|Taraf Black|edp||woody|m|||||oud,sweet,woody||
+zimaya|Sharaf Blend|edp|2023|amber|u|||||sweet,amber,warm-spicy||
+zimaya|Fatima|edp||floral|f|||||floral,sweet,musky||
+riiffs|Valiance|edp||aromatic|m|||||fresh,aromatic,woody||conf=low
+riiffs|Infamous|edp||amber|m|||||sweet,warm-spicy,amber||conf=low
+riiffs|Imperial Rouge|edp||amber-floral|f|||||amber,sweet,floral||conf=low
+riiffs|Noble Oud|edp||woody|u|||||oud,woody,warm-spicy||conf=low
+khadlaj|Island|extrait||gourmand|u|||||sweet,tropical,vanilla||conf=low
+khadlaj|Hareem Al Sultan Gold|edp||amber|u|||||amber,sweet,fruity||conf=low
+ajmal|Evoke for Him|edp||aromatic|m|||||fresh-spicy,woody,aromatic||
+ajmal|Aristocrat for Him|edp||chypre-fruity|m|||||fruity,woody,fresh||
+ajmal|Wisal|edp||floral|f|||||floral,powdery,sweet||
+ajmal|Amber Wood|edp||amber-woody|u|||||amber,woody,warm-spicy||
