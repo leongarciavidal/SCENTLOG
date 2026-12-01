@@ -8,7 +8,7 @@ const cards = (page: import("@playwright/test").Page) => page.locator("main arti
 
 test("catalogue lists, searches accent-insensitively and filters", async ({ page }) => {
   await page.goto("/en/fragrances");
-  await expect(page.getByText("528 fragrances")).toBeVisible();
+  await expect(page.getByText("529 fragrances")).toBeVisible();
   await expect(cards(page)).toHaveCount(24); // first page
 
   // "hermes" (no accent) finds "Hermès" fragrances; brand name is searchable.
@@ -25,7 +25,7 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await expect(page.getByText("Parfum · 2009")).toBeVisible();
 
   await page.getByRole("link", { name: "Clear filters" }).click();
-  await expect(page.getByText("528 fragrances")).toBeVisible();
+  await expect(page.getByText("529 fragrances")).toBeVisible();
 
   // Every word must match, in any order; single letters match whole words.
   await page.goto("/en/fragrances?q=edp+y");
@@ -55,7 +55,7 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
     "/en/fragrances?sort=hack&page=-4&concentration=x&segment=y&accord=z",
   );
   expect(response?.status()).toBe(200);
-  await expect(page.getByText("528 fragrances")).toBeVisible();
+  await expect(page.getByText("529 fragrances")).toBeVisible();
 });
 
 test("fragrance page: details, notes, editions, perfumer and brand links", async ({ page }) => {

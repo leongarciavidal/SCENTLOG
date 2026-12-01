@@ -14,6 +14,7 @@ zara|Caviar Bergamot|edp||citrus||||||citrus,fresh||src=https://www.zara.com/nz/
 # --- Mercadona ----------------------------------------------------------------------------------------------
 mercadona|Borealia Shine for Him|other|2020|aromatic|m|||||fresh,fruity||src=https://www.parfumo.com/Perfumes/Mercadona/borealia-shine-for-him;verified=2026-12-01;conf=medium
 mercadona|Borealia Shine for Her|other||floral|f|||||floral,citrus,aquatic||src=https://www.marie-claire.es/?p=504988;verified=2026-12-01;conf=medium
+mercadona|Eau de IlloJuan|other||aromatic|m||violet-leaf|sage|sandalwood|green,aromatic,woody||src=https://www.3djuegos.com/eventos/noticias/bustamante-aparta-hippie-nuevo-proyecto-illojuan-mercadona-viene-intenciones-arrasar-a-sus-competidores/amp;verified=2026-12-02;conf=medium
 mercadona|Cuir|other||leather|m|||||leather||src=https://www.parfumo.com/Perfumes/Mercadona/cuir;verified=2026-12-01;conf=medium
 # --- Adolfo Domínguez -----------------------------------------------------------------------------------------
 adolfo-dominguez|Agua Fresca|edt||aromatic|m|||||fresh,aromatic,citrus||
