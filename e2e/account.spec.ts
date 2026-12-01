@@ -27,8 +27,8 @@ test("export my data, then delete my account", async ({ page }) => {
   expect(exportResponse.headers()["content-disposition"]).toContain("attachment");
   const data = await exportResponse.json();
   expect(data.profile.username).toBe(user.username);
-  expect(data.diary).toHaveLength(1);
-  expect(data.diary[0].fragrance.name).toBe("Aventus");
+  expect(data.collection).toHaveLength(1);
+  expect(data.collection[0].fragrance.name).toBe("Aventus");
 
   // Visitors cannot export anything.
   const anonymous = await page.context().browser()!.newContext();

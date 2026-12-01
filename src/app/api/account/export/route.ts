@@ -24,15 +24,19 @@ export async function GET() {
     favorites,
     likedReviews,
     likedLists,
+    diaryLogs,
+    likedFragrances,
   ] = await Promise.all([
     supabase
       .from("profiles")
-      .select("username, display_name, bio, avatar_url, locale, created_at")
+      .select("username, display_name, bio, location, avatar_url, locale, created_at")
       .eq("id", userId)
       .single(),
     supabase
       .from("user_fragrances")
-      .select(`status, rating, notes, is_private, added_on, created_at, ${fragrance}`)
+      .select(
+        `status, rating, notes, is_private, added_on, quantity, bottle_sizes_ml, created_at, ${fragrance}`,
+      )
       .eq("user_id", userId),
     supabase
       .from("reviews")
@@ -58,13 +62,20 @@ export async function GET() {
     supabase.from("profile_favorites").select(`position, ${fragrance}`).eq("user_id", userId),
     supabase.from("review_likes").select("review_id, created_at").eq("user_id", userId),
     supabase.from("list_likes").select("list_id, created_at").eq("user_id", userId),
+    supabase
+      .from("diary_logs")
+      .select(`worn_on, rating, note, occasion, tags, is_private, created_at, ${fragrance}`)
+      .eq("user_id", userId),
+    supabase.from("fragrance_likes").select(`created_at, ${fragrance}`).eq("user_id", userId),
   ]);
 
   const body = {
     exported_at: new Date().toISOString(),
     account: { id: userId, email: auth?.claims?.email ?? null },
     profile: profile.data,
-    diary: diary.data,
+    collection: diary.data,
+    diary_logs: diaryLogs.data,
+    liked_fragrances: likedFragrances.data,
     reviews: reviews.data,
     comments: comments.data,
     lists: lists.data,

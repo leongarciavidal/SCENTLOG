@@ -21,6 +21,7 @@ export type ErrorCode =
   | "sessionExpired"
   | "displayNameTooLong"
   | "bioTooLong"
+  | "locationTooLong"
   | "avatarInvalid"
   | "avatarTooLarge"
   | "notesTooLong"

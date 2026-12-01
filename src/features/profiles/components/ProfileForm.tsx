@@ -11,7 +11,13 @@ import type { FormState } from "@/lib/forms";
 
 import { updateProfile } from "../actions";
 
-type Values = { username: string; display_name: string; bio: string; locale: string };
+type Values = {
+  username: string;
+  display_name: string;
+  bio: string;
+  location: string;
+  locale: string;
+};
 
 export function ProfileForm({ initial }: { initial: Values }) {
   const locale = useLocale();
@@ -57,6 +63,15 @@ export function ProfileForm({ initial }: { initial: Values }) {
         maxLength={500}
         defaultValue={values.bio}
         error={state.fieldErrors?.bio}
+      />
+      <Field
+        label={tl("location")}
+        hint={th("location")}
+        name="location"
+        autoComplete="address-level2"
+        maxLength={60}
+        defaultValue={values.location}
+        error={state.fieldErrors?.location}
       />
       <SelectField
         label={tl("locale")}

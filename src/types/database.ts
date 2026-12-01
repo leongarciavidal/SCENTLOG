@@ -25,14 +25,14 @@ export type Database = {
           Tables: {
             "activity_events": {
                   Row: {
-                    "actor_id": string,"created_at": string,"fragrance_id": string | null,"id": number,"list_id": string | null,"review_id": string | null,"target_user_id": string | null,"type": Database["public"]['Enums']["activity_type"],"user_fragrance_id": string | null
+                    "actor_id": string,"created_at": string,"diary_log_id": string | null,"fragrance_id": string | null,"id": number,"list_id": string | null,"review_id": string | null,"target_user_id": string | null,"type": Database["public"]['Enums']["activity_type"],"user_fragrance_id": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "actor_id": string,"created_at"?: string,"fragrance_id"?: string | null,"id"?: never,"list_id"?: string | null,"review_id"?: string | null,"target_user_id"?: string | null,"type": Database["public"]['Enums']["activity_type"],"user_fragrance_id"?: string | null
+                    "actor_id": string,"created_at"?: string,"diary_log_id"?: string | null,"fragrance_id"?: string | null,"id"?: never,"list_id"?: string | null,"review_id"?: string | null,"target_user_id"?: string | null,"type": Database["public"]['Enums']["activity_type"],"user_fragrance_id"?: string | null
                   }
                   Update: {
-                    "actor_id"?: string,"created_at"?: string,"fragrance_id"?: string | null,"id"?: never,"list_id"?: string | null,"review_id"?: string | null,"target_user_id"?: string | null,"type"?: Database["public"]['Enums']["activity_type"],"user_fragrance_id"?: string | null
+                    "actor_id"?: string,"created_at"?: string,"diary_log_id"?: string | null,"fragrance_id"?: string | null,"id"?: never,"list_id"?: string | null,"review_id"?: string | null,"target_user_id"?: string | null,"type"?: Database["public"]['Enums']["activity_type"],"user_fragrance_id"?: string | null
                   }
                   Relationships: [
                     {
@@ -40,6 +40,12 @@ export type Database = {
       columns: ["actor_id"]
 isOneToOne: false
       referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "activity_events_diary_log_id_fkey"
+      columns: ["diary_log_id"]
+isOneToOne: false
+      referencedRelation: "diary_logs"
       referencedColumns: ["id"]
     },{
       foreignKeyName: "activity_events_fragrance_id_fkey"
@@ -87,6 +93,32 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"diary_logs": {
+                  Row: {
+                    "created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"note": string | null,"occasion": string | null,"rating": number | null,"tags": (string)[],"updated_at": string,"user_id": string,"worn_on": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"fragrance_id": string,"id"?: string,"is_private"?: boolean,"note"?: string | null,"occasion"?: string | null,"rating"?: number | null,"tags"?: (string)[],"updated_at"?: string,"user_id": string,"worn_on"?: string
+                  }
+                  Update: {
+                    "created_at"?: string,"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"note"?: string | null,"occasion"?: string | null,"rating"?: number | null,"tags"?: (string)[],"updated_at"?: string,"user_id"?: string,"worn_on"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "diary_logs_fragrance_id_fkey"
+      columns: ["fragrance_id"]
+isOneToOne: false
+      referencedRelation: "fragrances"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "diary_logs_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"follows": {
                   Row: {
                     "created_at": string,"follower_id": string,"following_id": string
@@ -126,6 +158,32 @@ isOneToOne: false
                   }
                   Relationships: [
                     
+                  ]
+                },"fragrance_likes": {
+                  Row: {
+                    "created_at": string,"fragrance_id": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"fragrance_id": string,"user_id": string
+                  }
+                  Update: {
+                    "created_at"?: string,"fragrance_id"?: string,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "fragrance_likes_fragrance_id_fkey"
+      columns: ["fragrance_id"]
+isOneToOne: false
+      referencedRelation: "fragrances"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "fragrance_likes_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
                   ]
                 },"fragrance_notes": {
                   Row: {
@@ -345,14 +403,14 @@ isOneToOne: false
                   ]
                 },"profiles": {
                   Row: {
-                    "avatar_url": string | null,"bio": string | null,"created_at": string,"display_name": string | null,"id": string,"is_admin": boolean,"locale": string,"updated_at": string,"username": string
+                    "avatar_url": string | null,"bio": string | null,"created_at": string,"display_name": string | null,"id": string,"is_admin": boolean,"locale": string,"location": string | null,"updated_at": string,"username": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "avatar_url"?: string | null,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id": string,"is_admin"?: boolean,"locale"?: string,"updated_at"?: string,"username": string
+                    "avatar_url"?: string | null,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id": string,"is_admin"?: boolean,"locale"?: string,"location"?: string | null,"updated_at"?: string,"username": string
                   }
                   Update: {
-                    "avatar_url"?: string | null,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id"?: string,"is_admin"?: boolean,"locale"?: string,"updated_at"?: string,"username"?: string
+                    "avatar_url"?: string | null,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id"?: string,"is_admin"?: boolean,"locale"?: string,"location"?: string | null,"updated_at"?: string,"username"?: string
                   }
                   Relationships: [
                     
@@ -491,6 +549,7 @@ isOneToOne: false
 { Args: { "before_id"?: number,"page_size"?: number }; Returns: {
               "actor_id": string,
 "created_at": string,
+"diary_log_id": string | null,
 "fragrance_id": string | null,
 "id": number,
 "list_id": string | null,
@@ -522,10 +581,13 @@ isOneToOne: false
                            },
 "set_profile_favorites":
 { Args: { "fragrance_ids": (string)[] }; Returns: undefined
+                           },
+"tags_are_valid":
+{ Args: { "tags": (string)[] }; Returns: boolean
                            }
           }
           Enums: {
-            "activity_type": "diary_entry"|"review"|"list"|"follow","diary_status": "owned"|"tested"|"wishlist"|"finished","fragrance_concentration": "edc"|"edt"|"edp"|"parfum"|"extrait"|"other","note_layer": "top"|"heart"|"base"
+            "activity_type": "diary_entry"|"review"|"list"|"follow"|"diary_log"|"fragrance_like"|"review_like"|"list_like"|"favorite","diary_status": "owned"|"tested"|"wishlist"|"finished","fragrance_concentration": "edc"|"edt"|"edp"|"parfum"|"extrait"|"other","note_layer": "top"|"heart"|"base"
           }
           CompositeTypes: {
             [_ in never]: never
@@ -645,7 +707,7 @@ export const Constants = {
           }
         },"public": {
           Enums: {
-            "activity_type": ["diary_entry", "review", "list", "follow"],"diary_status": ["owned", "tested", "wishlist", "finished"],"fragrance_concentration": ["edc", "edt", "edp", "parfum", "extrait", "other"],"note_layer": ["top", "heart", "base"]
+            "activity_type": ["diary_entry", "review", "list", "follow", "diary_log", "fragrance_like", "review_like", "list_like", "favorite"],"diary_status": ["owned", "tested", "wishlist", "finished"],"fragrance_concentration": ["edc", "edt", "edp", "parfum", "extrait", "other"],"note_layer": ["top", "heart", "base"]
           }
         }
 } as const

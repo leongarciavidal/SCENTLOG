@@ -139,14 +139,16 @@
       "confirmPassword": "Repite la nueva contraseña",
       "displayName": "Nombre visible",
       "bio": "Biografía",
-      "locale": "Idioma preferido"
+      "locale": "Idioma preferido",
+      "location": "Ubicación"
     },
     "hints": {
       "username": "De 3 a 30 caracteres: minúsculas, números y guiones bajos.",
       "password": "Mínimo 8 caracteres.",
       "displayName": "Opcional. Cómo aparece tu nombre en tu perfil.",
       "bio": "Opcional. Hasta 500 caracteres.",
-      "locale": "Se usa para la interfaz y los emails."
+      "locale": "Se usa para la interfaz y los emails.",
+      "location": "Opcional. Se muestra en tu perfil, p. ej. «Málaga, España»."
     },
     "errors": {
       "required": "Este campo es obligatorio.",
@@ -178,7 +180,8 @@
       "confirmMismatch": "Escribe tu nombre de usuario exactamente para confirmar.",
       "quantityInvalid": "Escribe un número entre 1 y 99.",
       "sizesInvalid": "Escribe los tamaños en ml como números enteros, p. ej. 100, 50.",
-      "sizesTooMany": "Hay más tamaños que unidades."
+      "sizesTooMany": "Hay más tamaños que unidades.",
+      "locationTooLong": "Usa como máximo 60 caracteres."
     },
     "success": {
       "checkEmail": "Casi listo. Te hemos enviado un enlace de confirmación por email: ábrelo para activar tu cuenta.",

@@ -8,7 +8,7 @@ import { createClient } from "@/lib/supabase/server";
 
 import { AVATAR_MAX_BYTES, AVATAR_MIME_TYPES, profileSchema } from "./schemas";
 
-type ProfileField = "username" | "display_name" | "bio" | "locale";
+type ProfileField = "username" | "display_name" | "bio" | "location" | "locale";
 
 export async function updateProfile(
   _prev: FormState<ProfileField>,
@@ -18,6 +18,7 @@ export async function updateProfile(
     username: text(formData, "username"),
     display_name: text(formData, "display_name"),
     bio: text(formData, "bio"),
+    location: text(formData, "location"),
     locale: text(formData, "locale"),
   };
   const parsed = profileSchema.safeParse(values);

@@ -139,14 +139,16 @@
       "confirmPassword": "Repeat new password",
       "displayName": "Display name",
       "bio": "Biography",
-      "locale": "Preferred language"
+      "locale": "Preferred language",
+      "location": "Location"
     },
     "hints": {
       "username": "3–30 characters: lowercase letters, numbers and underscores.",
       "password": "At least 8 characters.",
       "displayName": "Optional. How your name appears on your profile.",
       "bio": "Optional. Up to 500 characters.",
-      "locale": "Used for the interface and emails."
+      "locale": "Used for the interface and emails.",
+      "location": "Optional. Shown on your profile, e.g. “Málaga, Spain”."
     },
     "errors": {
       "required": "This field is required.",
@@ -178,7 +180,8 @@
       "confirmMismatch": "Type your username exactly to confirm.",
       "quantityInvalid": "Enter a number between 1 and 99.",
       "sizesInvalid": "Write sizes in ml as whole numbers, e.g. 100, 50.",
-      "sizesTooMany": "There are more sizes than bottles."
+      "sizesTooMany": "There are more sizes than bottles.",
+      "locationTooLong": "Use at most 60 characters."
     },
     "success": {
       "checkEmail": "Almost there. We have sent a confirmation link to your email — open it to activate your account.",

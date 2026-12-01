@@ -54,6 +54,7 @@ export default async function SettingsProfilePage({
               username: profile.username,
               display_name: profile.display_name ?? "",
               bio: profile.bio ?? "",
+              location: profile.location ?? "",
               locale: profile.locale,
             }}
           />
