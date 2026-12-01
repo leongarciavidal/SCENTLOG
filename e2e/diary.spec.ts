@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-import { signOut, signUpAndConfirm } from "./helpers";
+import { accountMenu, signOut, signUpAndConfirm } from "./helpers";
 
 const diaryForm = (page: Page) => page.getByRole("form", { name: "Your diary" });
 
@@ -28,6 +28,10 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   // --- Log it as Owned with 4.5 stars ------------------------------------
   await page.goto(`/en/fragrances/${slug}`);
   const form = diaryForm(page);
+  // Only "Owned" and "Wishlist" are offered.
+  await expect(form.locator(`input[name="status"]`)).toHaveCount(2);
+  await expect(form.getByText("Tested", { exact: true })).toHaveCount(0);
+  await expect(form.getByText("Finished", { exact: true })).toHaveCount(0);
   await form.getByText("Owned", { exact: true }).click();
   await form.getByLabel("4.5 stars").check({ force: true });
   await expect(form.getByText("4.5", { exact: true })).toBeVisible();
@@ -38,8 +42,26 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await expect(page.getByText(/In \d+ diar(y|ies)/)).toBeVisible();
 
   // --- Profile and collection --------------------------------------------
-  await page.goto(`/en/${user.username}`);
+  // The account menu closes after choosing an item, even on the same page.
+  const menu = page.locator("header details");
+  await accountMenu(page).click();
+  await expect(menu).toHaveAttribute("open", "");
+  await page.locator("header").getByRole("link", { name: "Profile", exact: true }).click();
+  await expect(page).toHaveURL(new RegExp(`/en/${user.username}$`));
+  await expect(menu).not.toHaveAttribute("open", "");
+  await accountMenu(page).click();
+  await page.locator("header").getByRole("link", { name: "Profile", exact: true }).click();
+  await expect(menu).not.toHaveAttribute("open", "");
+  // Escape and clicks outside close it too.
+  await accountMenu(page).click();
+  await page.keyboard.press("Escape");
+  await expect(menu).not.toHaveAttribute("open", "");
+  await accountMenu(page).click();
+  await page.locator("main").click({ position: { x: 5, y: 5 } });
+  await expect(menu).not.toHaveAttribute("open", "");
+
   await expect(page.getByRole("link", { name: /^1\s*Owned$/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Tested|Finished/ })).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Habit Rouge" })).toBeVisible();
 
   await page.getByRole("link", { name: "View full collection" }).click();

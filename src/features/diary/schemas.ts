@@ -2,6 +2,15 @@ import { z } from "zod";
 
 export const DIARY_STATUSES = ["owned", "tested", "wishlist", "finished"] as const;
 export type DiaryStatus = (typeof DIARY_STATUSES)[number];
+/**
+ * Statuses offered in the interface. "tested" and "finished" stay in the
+ * database (a review of a fragrance you don't own still needs a diary entry,
+ * stored as "tested") but are not shown or selectable.
+ */
+export const VISIBLE_STATUSES = ["owned", "wishlist"] as const;
+export type VisibleStatus = (typeof VISIBLE_STATUSES)[number];
+export const isVisibleStatus = (status: string): status is VisibleStatus =>
+  (VISIBLE_STATUSES as readonly string[]).includes(status);
 
 /** "" → null; otherwise 0–5 in steps of 0.5 (same rule as the database). */
 const rating = z
@@ -49,7 +58,7 @@ const bottleSizes = z
 
 export const diaryEntrySchema = z
   .object({
-    status: z.enum(DIARY_STATUSES, { error: "required" }),
+    status: z.enum(VISIBLE_STATUSES, { error: "required" }),
     rating,
     notes: z
       .string()

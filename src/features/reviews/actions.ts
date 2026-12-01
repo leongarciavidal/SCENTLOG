@@ -82,8 +82,23 @@ export async function deleteReview(reviewId: string): Promise<{ ok: boolean }> {
   const { supabase, userId } = await session();
   if (!userId) return { ok: false };
   // RLS allows the author or an admin.
-  const { error } = await supabase.from("reviews").delete().eq("id", reviewId);
+  const { data: deleted, error } = await supabase
+    .from("reviews")
+    .delete()
+    .eq("id", reviewId)
+    .select("user_id, fragrance_id")
+    .maybeSingle();
   if (error) return { ok: false };
+  // The hidden "tested" entry created for the review has no other purpose:
+  // remove it too (only the author's own, never an owned/wishlist entry).
+  if (deleted && deleted.user_id === userId) {
+    await supabase
+      .from("user_fragrances")
+      .delete()
+      .eq("user_id", userId)
+      .eq("fragrance_id", deleted.fragrance_id)
+      .eq("status", "tested");
+  }
   revalidatePath("/", "layout");
   return { ok: true };
 }

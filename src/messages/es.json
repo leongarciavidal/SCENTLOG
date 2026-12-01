@@ -471,7 +471,7 @@
     "update": "Actualizar reseña",
     "delete": "Borrar reseña",
     "deleteConfirm": "¿Borrar esta reseña? Se perderán sus likes y comentarios.",
-    "autoDiary": "Al publicarla, el perfume se añade a tu diario como «Probado» si aún no está.",
+    "autoDiary": "Publicar una reseña no añade el perfume a tu colección.",
     "signInPrompt": "Entra para escribir una reseña.",
     "by": "Reseña de {name}",
     "edited": "editada",

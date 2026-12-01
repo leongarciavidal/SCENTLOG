@@ -11,7 +11,7 @@ import { USERNAME_PATTERN } from "@/features/auth/constants";
 import { getCurrentUser } from "@/features/auth/session";
 import { DiaryEntryMeta } from "@/features/diary/components/DiaryEntryMeta";
 import { COLLECTION_SORTS, getCollection } from "@/features/diary/queries";
-import { DIARY_STATUSES } from "@/features/diary/schemas";
+import { VISIBLE_STATUSES } from "@/features/diary/schemas";
 import { getProfileByUsername, getProfileStats } from "@/features/profiles/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils";
 type Props = PageProps<"/[locale]/[username]/collection">;
 
 const querySchema = z.object({
-  status: z.enum(DIARY_STATUSES).optional().catch(undefined),
+  status: z.enum(VISIBLE_STATUSES).optional().catch(undefined),
   sort: z.enum(COLLECTION_SORTS).catch("recent"),
   page: z.coerce.number().int().min(1).max(1000).catch(1),
 });
@@ -72,10 +72,10 @@ export default async function CollectionPage({ params, searchParams }: Props) {
     const value = search.toString();
     return value ? `${base}?${value}` : base;
   };
-  const total = stats.owned + stats.tested + stats.wishlist + stats.finished;
+  const total = stats.owned + stats.wishlist;
   const tabs = [
     { key: undefined, label: t("all"), count: total },
-    ...DIARY_STATUSES.map((status) => ({
+    ...VISIBLE_STATUSES.map((status) => ({
       key: status,
       label: td(`statuses.${status}`),
       count: stats[status],

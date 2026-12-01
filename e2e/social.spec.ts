@@ -11,7 +11,7 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   const benUser = await signUpAndConfirm(ben);
   const slug = "byredo-mojave-ghost-edp";
 
-  // --- Ana writes a review (no diary entry yet → created as "Tested") ------
+  // --- Ana writes a review (no diary entry yet → hidden "tested" entry) ------
   await ana.goto(`/en/fragrances/${slug}`);
   const editor = ana.getByRole("form", { name: "Write a review" });
   await editor.getByLabel("Review").fill("A soft desert haze: ambrette, magnolia and clean woods.");
@@ -21,9 +21,10 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   await expect(ana.getByRole("form", { name: "Your review" }).getByRole("status")).toHaveText(
     "Review published.",
   );
+  // A review does not add the fragrance to the collection.
   await expect(
     ana.getByRole("form", { name: "Your diary" }).getByText("In your diary"),
-  ).toBeVisible();
+  ).toHaveCount(0);
   const anaReview = ana.locator("article", { hasText: "A soft desert haze" });
   await expect(anaReview.getByText("Longevity")).toBeVisible();
   // You cannot like your own review.
@@ -99,19 +100,20 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   await ben.goto(`/en/${anaUser.username}`);
   await ben.getByRole("button", { name: /Following|Unfollow/ }).click();
   await expect(ben.getByRole("button", { name: "Follow" })).toBeVisible();
+  // The button updates optimistically: reload to be sure the server saved it.
+  await expect(async () => {
+    await ben.reload();
+    await expect(ben.getByRole("button", { name: "Follow" })).toBeVisible({ timeout: 1000 });
+  }).toPass();
   await ben.goto("/en/feed");
   await expect(ben.getByText("Your feed is quiet.", { exact: false })).toBeVisible();
 
-  // Clean up Ana's auto-created diary entry so the catalogue stays tidy.
+  // Deleting the review also removed the hidden entry it had created.
   await ana.goto(`/en/fragrances/${slug}`);
-  ana.once("dialog", (d) => d.accept());
-  await ana
-    .getByRole("form", { name: "Your diary" })
-    .getByRole("button", { name: "Remove from diary" })
-    .click();
   await expect(
     ana.getByRole("form", { name: "Your diary" }).getByRole("button", { name: "Add to diary" }),
   ).toBeVisible();
+  await expect(ana.getByText(/In \d+ diar/)).toHaveCount(0);
 
   await anaContext.close();
   await benContext.close();

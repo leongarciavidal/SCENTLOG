@@ -10,7 +10,12 @@ import type { FormState } from "@/lib/forms";
 import { cn } from "@/lib/utils";
 
 import { removeDiaryEntry, saveDiaryEntry } from "../actions";
-import { DIARY_STATUSES, type DiaryStatus } from "../schemas";
+import {
+  isVisibleStatus,
+  VISIBLE_STATUSES,
+  type DiaryStatus,
+  type VisibleStatus,
+} from "../schemas";
 import { RatingInput } from "./RatingInput";
 
 type Entry = {
@@ -37,9 +42,13 @@ export function DiaryPanel({
   const [state, action] = useActionState(saveDiaryEntry.bind(null, fragranceId), {
     status: "idle",
   } as FormState);
-  const [status, setStatus] = useState<DiaryStatus>(entry?.status ?? "owned");
+  // Entries created by a review ("tested") are not part of the collection.
+  const visibleEntry = entry && isVisibleStatus(entry.status) ? entry : null;
+  const [status, setStatus] = useState<VisibleStatus>(
+    visibleEntry && isVisibleStatus(visibleEntry.status) ? visibleEntry.status : "owned",
+  );
   const [removing, startRemoving] = useTransition();
-  const exists = Boolean(entry);
+  const exists = Boolean(visibleEntry);
 
   function handleRemove() {
     if (!window.confirm(t("removeConfirm"))) return;
@@ -67,8 +76,8 @@ export function DiaryPanel({
 
       <fieldset className="flex flex-col gap-3">
         <legend className="eyebrow mb-2">{t("status")}</legend>
-        <div className="grid grid-cols-2 gap-1 rounded-md bg-elevated p-1 sm:grid-cols-4">
-          {DIARY_STATUSES.map((code) => (
+        <div className="grid grid-cols-2 gap-1 rounded-md bg-elevated p-1">
+          {VISIBLE_STATUSES.map((code) => (
             <label key={code} className="relative">
               <input
                 type="radio"
@@ -93,7 +102,7 @@ export function DiaryPanel({
         </div>
       </fieldset>
 
-      {status === "owned" || status === "finished" ? (
+      {status === "owned" ? (
         <div className="grid gap-6 sm:grid-cols-[8rem_1fr]">
           <label className="flex flex-col gap-2">
             <span className="eyebrow">{t("quantity")}</span>

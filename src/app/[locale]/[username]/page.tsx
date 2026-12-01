@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-const DIARY_STATS = ["owned", "tested", "wishlist", "finished"] as const;
+const DIARY_STATS = ["owned", "wishlist"] as const;
 const SOCIAL_STATS = ["reviews", "lists", "followers", "following"] as const;
 
 export default async function ProfilePage({ params }: Props) {
@@ -125,7 +125,7 @@ export default async function ProfilePage({ params }: Props) {
       {/* -------------------------------------------------------------- Stats */}
       <section className="border-b border-line">
         <Container>
-          <div className="grid grid-cols-2 gap-px bg-line sm:grid-cols-4 lg:grid-cols-8">
+          <div className="grid grid-cols-3 gap-px bg-line lg:grid-cols-6">
             {DIARY_STATS.map((key) => (
               <Stat
                 key={key}

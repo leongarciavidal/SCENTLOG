@@ -4,9 +4,11 @@ import { Avatar } from "@/components/profile/Avatar";
 import { signOut } from "@/features/auth/actions";
 import { Link } from "@/i18n/navigation";
 
+import { DropdownDetails } from "./DropdownDetails";
+
 /**
  * Account menu built on <details>/<summary>: keyboard accessible and works
- * without JavaScript. Sign out is a real form POST (Server Action).
+ * without JavaScript; with JavaScript it closes after choosing an item. Sign out is a real form POST (Server Action).
  */
 export async function UserMenu({
   username,
@@ -23,7 +25,7 @@ export async function UserMenu({
     "block rounded-sm px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
 
   return (
-    <details className="group relative">
+    <DropdownDetails className="group relative">
       <summary className="flex cursor-pointer list-none items-center gap-2.5 [&::-webkit-details-marker]:hidden">
         <span className="sr-only">{t("account")}:</span>
         <Avatar url={avatarUrl} name={displayName || username} size="sm" />
@@ -61,6 +63,6 @@ export async function UserMenu({
           </button>
         </form>
       </div>
-    </details>
+    </DropdownDetails>
   );
 }

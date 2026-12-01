@@ -3,7 +3,7 @@ import "server-only";
 import { FRAGRANCE_CARD_COLUMNS } from "@/features/fragrances/queries";
 import { createClient } from "@/lib/supabase/server";
 
-import type { DiaryStatus } from "./schemas";
+import { VISIBLE_STATUSES, type DiaryStatus } from "./schemas";
 
 /** The signed-in user's entry for a fragrance (or null). */
 export async function getMyDiaryEntry(userId: string, fragranceId: string) {
@@ -37,7 +37,7 @@ export async function getCollection(
     .from("user_fragrances")
     .select(ENTRY_COLUMNS, { count: "exact" })
     .eq("user_id", userId);
-  if (status) query = query.eq("status", status);
+  query = status ? query.eq("status", status) : query.in("status", [...VISIBLE_STATUSES]);
 
   if (sort === "rating") {
     query = query
@@ -71,6 +71,7 @@ export async function getRecentEntries(userId: string, limit = 8) {
     .from("user_fragrances")
     .select(ENTRY_COLUMNS)
     .eq("user_id", userId)
+    .in("status", [...VISIBLE_STATUSES])
     .order("added_on", { ascending: false })
     .order("created_at", { ascending: false })
     .limit(limit);
@@ -83,7 +84,8 @@ export async function getFavoriteCandidates(userId: string) {
   const { data } = await supabase
     .from("user_fragrances")
     .select("fragrance:fragrances!inner ( id, name, concentration, brand:brands!inner ( name ) )")
-    .eq("user_id", userId);
+    .eq("user_id", userId)
+    .in("status", [...VISIBLE_STATUSES]);
   return (data ?? [])
     .map((row) => row.fragrance)
     .sort((a, b) => `${a.brand.name} ${a.name}`.localeCompare(`${b.brand.name} ${b.name}`));

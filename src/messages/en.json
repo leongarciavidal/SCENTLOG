@@ -471,7 +471,7 @@
     "update": "Update review",
     "delete": "Delete review",
     "deleteConfirm": "Delete this review? Likes and comments will be lost.",
-    "autoDiary": "Publishing adds this fragrance to your diary as “Tested” if it isn’t there yet.",
+    "autoDiary": "Publishing a review does not add the fragrance to your collection.",
     "signInPrompt": "Sign in to write a review.",
     "by": "Review by {name}",
     "edited": "edited",
