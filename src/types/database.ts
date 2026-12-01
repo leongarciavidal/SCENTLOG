@@ -195,6 +195,12 @@ isOneToOne: false
       foreignKeyName: "fragrances_brand_id_fkey"
       columns: ["brand_id"]
 isOneToOne: false
+      referencedRelation: "brand_stats"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "fragrances_brand_id_fkey"
+      columns: ["brand_id"]
+isOneToOne: false
       referencedRelation: "brands"
       referencedColumns: ["id"]
     },{
@@ -464,7 +470,15 @@ isOneToOne: false
                 }
           }
           Views: {
-            [_ in never]: never
+            "brand_stats": {
+                  Row: {
+                    "country": string | null,"fragrance_count": number | null,"id": string,"name": string,"slug": string
+                  }
+                  ComputedFields: never
+                  Relationships: [
+                    
+                  ]
+                }
           }
           Functions: {
             "add_list_item":

@@ -204,12 +204,28 @@ export async function getMoreFromBrand(brandId: string, excludeIds: string[], li
 // ---------------------------------------------------------------------------
 export async function getBrandsWithCounts() {
   const supabase = await createClient();
+  // brand_stats is a view (migration 20261201100000) so counts do not depend
+  // on Data API aggregates, which hosted projects may have disabled.
   const { data, error } = await supabase
+    .from("brand_stats")
+    .select("slug, name, country, fragrance_count")
+    .order("name");
+  if (!error) {
+    return (data ?? []).map((brand) => ({
+      slug: brand.slug ?? "",
+      name: brand.name ?? "",
+      country: brand.country,
+      count: brand.fragrance_count ?? 0,
+    }));
+  }
+
+  // Fallback while the view has not been created yet (migration not pushed).
+  const fallback = await supabase
     .from("brands")
     .select("slug, name, country, fragrances ( count )")
     .order("name");
-  if (error) throw new Error(error.message);
-  return (data ?? []).map((brand) => ({
+  if (fallback.error) throw new Error(`${error.message} / ${fallback.error.message}`);
+  return (fallback.data ?? []).map((brand) => ({
     slug: brand.slug,
     name: brand.name,
     country: brand.country,
