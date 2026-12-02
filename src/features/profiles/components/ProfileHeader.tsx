@@ -16,6 +16,7 @@ type Profile = {
   location: string | null;
   avatar_url: string | null;
   created_at: string;
+  is_founder: boolean;
 };
 
 export const PROFILE_STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path: string }[] = [
@@ -88,7 +89,25 @@ export async function ProfileHeader({
 
       <div className="flex flex-col gap-7 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
         <div className="flex min-w-0 flex-1 flex-col items-center gap-2 text-center sm:flex-row sm:gap-7 sm:text-left">
-          <Avatar url={profile.avatar_url} name={name} size="lg" />
+          {profile.is_founder ? (
+            <span className="relative inline-flex shrink-0" title={t("founderTitle")}>
+              <span className="rounded-full bg-gradient-to-br from-accent-hover via-accent to-accent/60 p-[3px]">
+                <span className="block rounded-full bg-surface p-[2px]">
+                  <Avatar url={profile.avatar_url} name={name} size="lg" />
+                </span>
+              </span>
+              <span
+                aria-hidden="true"
+                className="absolute -right-0.5 -bottom-0.5 flex size-6 items-center justify-center rounded-full bg-accent text-canvas ring-2 ring-surface sm:size-7"
+              >
+                <svg viewBox="0 0 24 24" className="size-3.5 sm:size-4" fill="currentColor">
+                  <path d="M12 2.5l2.94 6.26 6.81.83-5.02 4.7 1.3 6.76L12 17.77l-6.03 3.28 1.3-6.76-5.02-4.7 6.81-.83L12 2.5z" />
+                </svg>
+              </span>
+            </span>
+          ) : (
+            <Avatar url={profile.avatar_url} name={name} size="lg" />
+          )}
           <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2">
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-start">
               <h1 className="font-serif text-h2 break-words sm:text-h1">{name}</h1>
@@ -106,7 +125,25 @@ export async function ProfileHeader({
                 <ProfileOptions username={profile.username} isOwn={isOwn} />
               </div>
             </div>
-            <p className="text-secondary text-fg-faint">@{profile.username}</p>
+            <p className="flex items-center gap-2 text-secondary text-fg-faint">
+              @{profile.username}
+              {profile.is_founder ? (
+                <span
+                  title={t("founderTitle")}
+                  className="inline-flex items-center gap-1 rounded-sm bg-accent/15 px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-accent uppercase"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="size-2.5"
+                    aria-hidden="true"
+                    fill="currentColor"
+                  >
+                    <path d="M12 2.5l2.94 6.26 6.81.83-5.02 4.7 1.3 6.76L12 17.77l-6.03 3.28 1.3-6.76-5.02-4.7 6.81-.83L12 2.5z" />
+                  </svg>
+                  {t("founder")}
+                </span>
+              ) : null}
+            </p>
             {profile.bio ? (
               <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted max-sm:order-last">
                 {profile.bio}

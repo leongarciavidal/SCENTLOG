@@ -9,7 +9,7 @@ export const getProfileByUsername = cache(async (username: string) => {
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("profiles")
-    .select("id, username, display_name, bio, location, avatar_url, created_at")
+    .select("id, username, display_name, bio, location, avatar_url, created_at, is_founder")
     .eq("username", username.toLowerCase())
     .maybeSingle();
   if (error) throw new Error(error.message);

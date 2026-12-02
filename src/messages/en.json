@@ -277,7 +277,9 @@
     "logsEmpty": "No diary entries yet.",
     "tagsTitle": "Tags",
     "viewAllTags": "All tags",
-    "statsTitle": "Stats"
+    "statsTitle": "Stats",
+    "founder": "Founder",
+    "founderTitle": "Founder of SCENTLOG"
   },
   "Settings": {
     "metaTitle": "Edit profile",

@@ -277,7 +277,9 @@
     "logsEmpty": "Todavía no hay registros en el diario.",
     "tagsTitle": "Etiquetas",
     "viewAllTags": "Todas",
-    "statsTitle": "Estadísticas"
+    "statsTitle": "Estadísticas",
+    "founder": "Founder",
+    "founderTitle": "Founder de SCENTLOG"
   },
   "Settings": {
     "metaTitle": "Editar perfil",
