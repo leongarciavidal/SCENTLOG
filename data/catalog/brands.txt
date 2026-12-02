@@ -87,3 +87,7 @@ police|Police|IT|mass||
 nautica|Nautica|US|mass||
 guess|Guess|US|mass|1981|
 str8|STR8|GR|mass||
+# --- Added 2026-12 (official sites; founding year / country left empty when not verified) ---
+carner-barcelona|Carner Barcelona|ES|niche||carner
+etat-libre-d-orange|Etat Libre d'Orange|FR|niche||elo
+rayhaan|Rayhaan||middle_eastern||rayhaan

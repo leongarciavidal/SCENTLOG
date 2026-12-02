@@ -264,6 +264,52 @@ console.log(JSON.stringify(stats, null, 2));
 // ---------------------------------------------------------------------------
 // SQL
 // ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// Possible duplicates (warnings, for manual review — never merged automatically)
+// Same house + same concentration + names that differ only by a typo or
+// punctuation/accents ("Lattafa Asad" vs "Lattafa Asaad"). Different
+// concentrations of one name are separate products and are not reported.
+// ---------------------------------------------------------------------------
+function distance(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 3;
+  const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let last = prev[0];
+    prev[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const tmp = prev[j];
+      prev[j] = Math.min(prev[j] + 1, prev[j - 1] + 1, last + (a[i - 1] === b[j - 1] ? 0 : 1));
+      last = tmp;
+    }
+  }
+  return prev[b.length];
+}
+const reviewList = [];
+const byHouse = new Map();
+for (const f of fragrances) {
+  const key = `${f.brandSlug}|${f.conc}`;
+  const name = slugify(f.name).replace(/-/g, "");
+  for (const other of byHouse.get(key) ?? []) {
+    // Numbered siblings (Torino21 / Torino22, Cruz del Sur I / II) are different products.
+    const bare = (x) => x.replace(/\d+/g, "#").replace(/(i{1,3}|iv|v|vi{0,3}|x)$/, "#");
+    const numbered = bare(other.name) === bare(name);
+    if (
+      !numbered &&
+      other.name !== name &&
+      distance(other.name, name) <= 1 &&
+      Math.min(name.length, other.name.length) > 4
+    ) {
+      reviewList.push(`${other.slug} ~ ${f.slug}`);
+    }
+  }
+  byHouse.set(key, [...(byHouse.get(key) ?? []), { name, slug: f.slug }]);
+}
+if (reviewList.length) {
+  console.warn(
+    `Possible duplicates to review (${reviewList.length}):\n  ${reviewList.join("\n  ")}`,
+  );
+}
+
 const outIndex = process.argv.indexOf("--out");
 if (outIndex === -1) process.exit(0);
 const outFile = path.resolve(ROOT, process.argv[outIndex + 1]);

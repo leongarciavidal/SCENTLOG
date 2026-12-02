@@ -8,7 +8,7 @@ const cards = (page: import("@playwright/test").Page) => page.locator("main arti
 
 test("catalogue lists, searches accent-insensitively and filters", async ({ page }) => {
   await page.goto("/en/fragrances");
-  await expect(page.getByText("529 fragrances")).toBeVisible();
+  await expect(page.getByText("802 fragrances")).toBeVisible();
   await expect(cards(page)).toHaveCount(24); // first page
 
   // "hermes" (no accent) finds "Hermès" fragrances; brand name is searchable.
@@ -25,10 +25,10 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await expect(page.getByText("Parfum · 2009")).toBeVisible();
 
   await page.getByRole("link", { name: "Clear filters" }).click();
-  await expect(page.getByText("529 fragrances")).toBeVisible();
+  await expect(page.getByText("802 fragrances")).toBeVisible();
 
   // Every word must match, in any order; single letters match whole words.
-  await page.goto("/en/fragrances?q=edp+y");
+  await page.goto("/en/fragrances?q=edp+y+laurent");
   await expect(cards(page)).toHaveCount(1);
   await expect(cards(page).first()).toContainText("Yves Saint Laurent");
   // Short brand names work through the slug prefix.
@@ -39,23 +39,23 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await page.goto("/en/fragrances");
   await page.getByLabel("Category").selectOption("middle_eastern");
   await expect(page).toHaveURL(/segment=middle_eastern/);
-  await expect(page.getByText("94 fragrances")).toBeVisible();
+  await expect(page.getByText("139 fragrances")).toBeVisible();
   await page.goto("/en/fragrances?accord=tobacco&gender=masculine");
   await expect(page.getByText("15 fragrances")).toBeVisible();
 
   await page.goto("/en/fragrances?q=zzzz");
   await expect(page.getByText("No fragrances match these filters.")).toBeVisible();
 
-  // Sorting A–Z puts "001 Man" first.
+  // Sorting A–Z: names are sorted as written (Xerjoff's official "'Ilm" comes first).
   await page.goto("/en/fragrances?sort=az");
-  await expect(cards(page).first()).toContainText("001 Man");
+  await expect(cards(page).first()).toContainText("'Ilm");
 
   // Invalid parameters are ignored instead of breaking the page.
   const response = await page.goto(
     "/en/fragrances?sort=hack&page=-4&concentration=x&segment=y&accord=z",
   );
   expect(response?.status()).toBe(200);
-  await expect(page.getByText("529 fragrances")).toBeVisible();
+  await expect(page.getByText("802 fragrances")).toBeVisible();
 });
 
 test("fragrance page: details, notes, editions, perfumer and brand links", async ({ page }) => {
@@ -100,7 +100,7 @@ test("fragrance page: details, notes, editions, perfumer and brand links", async
 test("brand index and Spanish fragrance page", async ({ page }) => {
   await page.goto("/en/brands");
   await expect(page.getByRole("link", { name: /Maison Francis Kurkdjian/ })).toBeVisible();
-  await expect(page.locator("main li")).toHaveCount(83);
+  await expect(page.locator("main li")).toHaveCount(86);
 
   await page.goto("/es/fragrances/chanel-no-5-edp");
   await expect(page.getByText("Salida")).toBeVisible();

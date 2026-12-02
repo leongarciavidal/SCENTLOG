@@ -139,3 +139,10 @@ ylang-ylang|Ylang-ylang|Ylang-ylang
 yuzu|Yuzu|Yuzu
 sea-water|Sea water|Agua de mar
 soap|Soap|Jabón
+galbanum|Galbanum|Gálbano
+heliotrope|Heliotrope|Heliotropo
+lychee|Lychee|Lichi
+milk|Milk|Leche
+peach|Peach|Melocotón
+petitgrain|Petitgrain|Petitgrain
+tangerine|Tangerine|Tangerina

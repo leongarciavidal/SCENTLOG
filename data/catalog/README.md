@@ -49,3 +49,28 @@ empty one and never touches images, descriptions or ratings, so it can be applie
 number of times. Once a version of the migration has been applied to the hosted project,
 write later expansions to a **new** migration file (change the `--out` path in
 `package.json`) so the database records the new version.
+
+## Importing from official brand stores (Shopify)
+
+Many brands sell on Shopify, which publishes the store's own catalogue at
+`<collection URL>/products.json`. That is the brand's official, public data.
+
+```bash
+curl -s "https://brand.example/collections/perfumes/products.json?limit=250" -o /tmp/brand.json
+npm run catalog:shopify -- /tmp/brand.json --brand <slug> --source <collection URL> --conc auto
+```
+
+It prints candidate lines (stderr lists skipped products and unknown notes).
+Review them, remove anything that already exists or is only packaging, paste
+them into a `fragrances/*.txt` file, then generate a **new** migration:
+
+```bash
+npm run catalog:build -- supabase/migrations/<timestamp>_catalogue_<batch>.sql
+```
+
+Never overwrite a migration that has already been pushed. `catalog:check` also
+lists possible duplicates (same house and concentration, names one letter apart)
+for manual review; numbered siblings (Torino21 / Torino22) are not reported.
+
+Do not use the importer (or any script) on sites that block automated access
+or whose terms forbid reuse.
