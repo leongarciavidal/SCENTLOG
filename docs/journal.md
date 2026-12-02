@@ -32,12 +32,12 @@ pending ──► approved ──► published ──► archived
 
 ## Tables
 
-| Table | Who can read | Who can write |
-|---|---|---|
-| `news_articles` | everyone (published only); admins (all) | admins |
-| `news_article_fragrances`, `news_article_brands` | same as the article | admins |
-| `news_sources` | admins | admins |
-| `news_fetch_logs` | admins | server (service role) |
+| Table                                            | Who can read                            | Who can write         |
+| ------------------------------------------------ | --------------------------------------- | --------------------- |
+| `news_articles`                                  | everyone (published only); admins (all) | admins                |
+| `news_article_fragrances`, `news_article_brands` | same as the article                     | admins                |
+| `news_sources`                                   | admins                                  | admins                |
+| `news_fetch_logs`                                | admins                                  | server (service role) |
 
 Texts live in `_en` / `_es` columns, like the catalogue. Body = plain text,
 paragraphs separated by a blank line.
