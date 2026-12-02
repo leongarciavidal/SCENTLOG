@@ -9,6 +9,7 @@ import type { Metadata } from "next";
 import { JournalHomeSection } from "@/features/journal/components/JournalHomeSection";
 import { getJournalHighlights } from "@/features/journal/queries";
 import { getRecentReviews } from "@/features/reviews/queries";
+import { ReviewText } from "@/features/translations/components/ReviewText";
 import { Link } from "@/i18n/navigation";
 import { alternatesFor } from "@/lib/seo";
 import type { QueryResult } from "@/lib/result";
@@ -180,9 +181,13 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
                       {review.fragrance.name}
                     </Link>
                   </h3>
-                  <p className="line-clamp-5 text-sm leading-relaxed text-fg-muted">
-                    {review.body}
-                  </p>
+                  <ReviewText
+                    reviewId={review.id}
+                    body={review.body}
+                    language={review.language}
+                    translations={review.translations}
+                    className="line-clamp-5 text-sm leading-relaxed text-fg-muted"
+                  />
                   <p className="text-xs text-fg-faint">
                     {t("reviewBy", { username: review.author.username })} ·{" "}
                     {format.dateTime(new Date(review.created_at), { dateStyle: "medium" })}

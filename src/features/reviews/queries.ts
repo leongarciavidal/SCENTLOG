@@ -8,7 +8,8 @@ import { createClient } from "@/lib/supabase/server";
 
 /** Everything needed to render a review card. */
 export const REVIEW_COLUMNS = `
-  id, user_id, fragrance_id, body, created_at, updated_at, like_count, comment_count,
+  id, user_id, fragrance_id, body, language, created_at, updated_at, like_count, comment_count,
+  translations:review_translations ( target_language, translated_body ),
   longevity, projection, sillage, versatility, value,
   author:profiles!reviews_user_id_fkey ( username, display_name, avatar_url ),
   entry:user_fragrances!reviews_diary_entry_fk ( rating ),

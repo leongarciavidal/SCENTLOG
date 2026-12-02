@@ -599,16 +599,36 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
-                },"reviews": {
+                },"review_translations": {
                   Row: {
-                    "body": string,"comment_count": number,"created_at": string,"fragrance_id": string,"id": string,"like_count": number,"longevity": number | null,"projection": number | null,"sillage": number | null,"updated_at": string,"user_id": string,"value": number | null,"versatility": number | null
+                    "attempts": number,"created_at": string,"error": string | null,"model": string | null,"review_id": string,"source_language": string | null,"status": string,"target_language": string,"translated_body": string | null,"updated_at": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "body": string,"comment_count"?: number,"created_at"?: string,"fragrance_id": string,"id"?: string,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"sillage"?: number | null,"updated_at"?: string,"user_id": string,"value"?: number | null,"versatility"?: number | null
+                    "attempts"?: number,"created_at"?: string,"error"?: string | null,"model"?: string | null,"review_id": string,"source_language"?: string | null,"status"?: string,"target_language": string,"translated_body"?: string | null,"updated_at"?: string
                   }
                   Update: {
-                    "body"?: string,"comment_count"?: number,"created_at"?: string,"fragrance_id"?: string,"id"?: string,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"sillage"?: number | null,"updated_at"?: string,"user_id"?: string,"value"?: number | null,"versatility"?: number | null
+                    "attempts"?: number,"created_at"?: string,"error"?: string | null,"model"?: string | null,"review_id"?: string,"source_language"?: string | null,"status"?: string,"target_language"?: string,"translated_body"?: string | null,"updated_at"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "review_translations_review_id_fkey"
+      columns: ["review_id"]
+isOneToOne: false
+      referencedRelation: "reviews"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"reviews": {
+                  Row: {
+                    "body": string,"comment_count": number,"created_at": string,"fragrance_id": string,"id": string,"language": string | null,"like_count": number,"longevity": number | null,"projection": number | null,"sillage": number | null,"updated_at": string,"user_id": string,"value": number | null,"versatility": number | null
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "body": string,"comment_count"?: number,"created_at"?: string,"fragrance_id": string,"id"?: string,"language"?: string | null,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"sillage"?: number | null,"updated_at"?: string,"user_id": string,"value"?: number | null,"versatility"?: number | null
+                  }
+                  Update: {
+                    "body"?: string,"comment_count"?: number,"created_at"?: string,"fragrance_id"?: string,"id"?: string,"language"?: string | null,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"sillage"?: number | null,"updated_at"?: string,"user_id"?: string,"value"?: number | null,"versatility"?: number | null
                   }
                   Relationships: [
                     {

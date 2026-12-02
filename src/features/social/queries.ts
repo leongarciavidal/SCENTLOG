@@ -61,7 +61,7 @@ const EVENT_COLUMNS = `
       target:profiles!activity_events_target_user_id_fkey ( username, display_name ),
       fragrance:fragrances!activity_events_fragrance_id_fkey ( slug, name, image_url, concentration, release_year, brand:brands!inner ( name ), family:fragrance_families ( slug ) ),
       entry:user_fragrances!activity_events_user_fragrance_id_fkey ( status, rating ),
-      review:reviews!activity_events_review_id_fkey ( id, body ),
+      review:reviews!activity_events_review_id_fkey ( id, body, language, translations:review_translations ( target_language, translated_body ) ),
       list:lists!activity_events_list_id_fkey ( id, title ),
       log:diary_logs!activity_events_diary_log_id_fkey ( rating, note )
     ` as const;

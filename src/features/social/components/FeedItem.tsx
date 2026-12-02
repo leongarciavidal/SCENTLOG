@@ -3,6 +3,7 @@ import { getFormatter, getTranslations } from "next-intl/server";
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { Avatar } from "@/components/profile/Avatar";
 import { RatingStars } from "@/components/ui/RatingStars";
+import { ReviewText } from "@/features/translations/components/ReviewText";
 import { Link } from "@/i18n/navigation";
 
 import type { FeedEvent } from "../queries";
@@ -151,7 +152,13 @@ export async function FeedItem({
             href={`/reviews/${event.review.id}`}
             className="line-clamp-3 border-l border-line-strong pl-4 font-serif text-lg leading-snug text-fg/80 italic hover:text-fg"
           >
-            {event.review.body}
+            <ReviewText
+              reviewId={event.review.id}
+              body={event.review.body}
+              language={event.review.language}
+              translations={event.review.translations}
+              inline
+            />
           </Link>
         ) : null}
         {event.type === "diary_log" && event.log?.note ? (

@@ -1007,5 +1007,11 @@
     "clear": "Clear filters",
     "empty": "Not enough ratings for this ranking yet.",
     "emptyFiltered": "No rated fragrance matches these filters."
+  },
+  "ReviewTranslation": {
+    "translated": "Translated automatically",
+    "original": "Original text",
+    "seeOriginal": "See original",
+    "seeTranslation": "See translation"
   }
 }

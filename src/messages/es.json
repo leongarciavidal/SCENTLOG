@@ -1007,5 +1007,11 @@
     "clear": "Quitar filtros",
     "empty": "Todavía no hay valoraciones suficientes para este ranking.",
     "emptyFiltered": "Ningún perfume valorado coincide con estos filtros."
+  },
+  "ReviewTranslation": {
+    "translated": "Traducido automáticamente",
+    "original": "Texto original",
+    "seeOriginal": "Ver original",
+    "seeTranslation": "Ver traducción"
   }
 }

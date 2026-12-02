@@ -5,6 +5,7 @@ import { RatingStars } from "@/components/ui/RatingStars";
 import { getCurrentProfile } from "@/features/auth/session";
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { Link } from "@/i18n/navigation";
+import { ReviewText } from "@/features/translations/components/ReviewText";
 import { cn } from "@/lib/utils";
 
 import { deleteReview } from "../actions";
@@ -95,14 +96,16 @@ export async function ReviewCard({
         </div>
       ) : null}
 
-      <p
+      <ReviewText
+        reviewId={review.id}
+        body={review.body}
+        language={review.language}
+        translations={review.translations}
         className={cn(
           "max-w-3xl leading-relaxed whitespace-pre-line text-fg/90",
           !full && "line-clamp-6",
         )}
-      >
-        {review.body}
-      </p>
+      />
 
       {dimensions.length > 0 ? (
         <dl className="flex flex-wrap gap-x-6 gap-y-3">

@@ -50,6 +50,7 @@ const CLIENT_NAMESPACES = [
   "Profile",
   "ProfileNav",
   "Ratings",
+  "ReviewTranslation",
   "Reviews",
   "Settings",
   "Social",
