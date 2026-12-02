@@ -30,21 +30,19 @@ const STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path: string }[] = 
 ];
 
 /**
- * Letterboxd-style header: identity on the left, section navigation at the
- * top right (below the name on small screens), counters underneath.
+ * Letterboxd-style header: identity on the left, counters at the top right
+ * (below the name on small screens). Section tabs come right after it.
  */
 export async function ProfileHeader({
   profile,
   stats,
   viewerId,
   following,
-  nav,
 }: {
   profile: Profile;
   stats: ProfileStats;
   viewerId: string | null;
   following: boolean;
-  nav: React.ReactNode;
 }) {
   const [t, ts, format] = await Promise.all([
     getTranslations("Profile"),
@@ -55,8 +53,8 @@ export async function ProfileHeader({
   const name = profile.display_name || profile.username;
 
   return (
-    <div className="flex flex-col gap-7 py-8 sm:py-10">
-      <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
+    <div className="py-8 sm:py-10">
+      <div className="flex flex-col gap-7 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
         <div className="flex min-w-0 flex-1 gap-5 sm:items-center sm:gap-7">
           <Avatar url={profile.avatar_url} name={name} size="lg" />
           <div className="flex min-w-0 flex-1 flex-col gap-2">
@@ -111,29 +109,27 @@ export async function ProfileHeader({
             </p>
           </div>
         </div>
-        <div className="min-w-0 lg:max-w-[34rem] lg:shrink-0 lg:pt-1">{nav}</div>
+        <dl className="grid grid-cols-4 gap-y-5 border-t border-line pt-6 lg:w-[30rem] lg:shrink-0 lg:border-t-0 lg:pt-1">
+          {STATS.map(({ key, path }) => (
+            <div
+              key={key}
+              className="flex flex-col items-center text-center lg:border-l lg:border-line lg:[&:nth-child(4n+1)]:border-l-0"
+            >
+              <dt className="order-2 text-[0.625rem] font-semibold tracking-[0.12em] text-fg-faint uppercase">
+                {ts(key)}
+              </dt>
+              <dd className="order-1">
+                <Link
+                  href={`/${profile.username}${path}`}
+                  className="text-h2 font-semibold text-fg tabular-nums hover:text-accent"
+                >
+                  {format.number(stats[key])}
+                </Link>
+              </dd>
+            </div>
+          ))}
+        </dl>
       </div>
-
-      <dl className="grid grid-cols-4 gap-y-5 border-t border-line pt-6 sm:flex sm:flex-wrap">
-        {STATS.map(({ key, path }) => (
-          <div
-            key={key}
-            className="flex flex-col items-center sm:items-start sm:border-l sm:border-line sm:px-6 sm:first:border-l-0 sm:first:pl-0"
-          >
-            <dt className="order-2 text-[0.625rem] font-semibold tracking-[0.12em] text-fg-faint uppercase">
-              {ts(key)}
-            </dt>
-            <dd className="order-1">
-              <Link
-                href={`/${profile.username}${path}`}
-                className="text-h2 font-semibold text-fg tabular-nums hover:text-accent"
-              >
-                {format.number(stats[key])}
-              </Link>
-            </dd>
-          </div>
-        ))}
-      </dl>
     </div>
   );
 }

@@ -11,8 +11,8 @@ import { isFollowing } from "@/features/social/queries";
 import type { Locale } from "@/i18n/routing";
 
 /**
- * Shared shell for every profile section (Letterboxd-style): identity and
- * actions on the left, section navigation at the top right, counters below.
+ * Shared shell for every profile section (Letterboxd-style): header with
+ * identity, actions and counters, then the secondary navigation.
  */
 export default async function ProfileLayout({
   params,
@@ -35,8 +35,8 @@ export default async function ProfileLayout({
             stats={stats}
             viewerId={viewer?.id ?? null}
             following={following}
-            nav={<ProfileNav username={profile.username} />}
           />
+          <ProfileNav username={profile.username} />
         </Container>
       </div>
       {children}

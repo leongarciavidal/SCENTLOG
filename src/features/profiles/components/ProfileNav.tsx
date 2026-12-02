@@ -18,10 +18,7 @@ export const PROFILE_TABS = [
   { key: "network", path: "/followers", also: ["/following"] },
 ] as const;
 
-/**
- * Profile sections. Top right of the header on large screens (wrapping onto a
- * second line if needed); a horizontally scrolling row on phones.
- */
+/** Secondary navigation inside a profile; scrolls horizontally on phones. */
 export function ProfileNav({ username }: { username: string }) {
   const t = useTranslations("ProfileNav");
   const pathname = usePathname();
@@ -35,7 +32,7 @@ export function ProfileNav({ username }: { username: string }) {
 
   return (
     <nav aria-label={t("label")}>
-      <ul className="-mx-4 flex [scrollbar-width:none] gap-x-5 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:flex-wrap lg:justify-end lg:gap-y-1 lg:overflow-visible lg:px-0 [&::-webkit-scrollbar]:hidden">
+      <ul className="-mb-px flex [scrollbar-width:none] gap-6 overflow-x-auto [&::-webkit-scrollbar]:hidden">
         {PROFILE_TABS.map((tab) => {
           const active = isActive(tab);
           return (
@@ -44,7 +41,7 @@ export function ProfileNav({ username }: { username: string }) {
                 href={`${base}${tab.path}`}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "-mb-px inline-flex h-10 items-center border-b-2 text-secondary font-semibold tracking-[0.06em] uppercase lg:mb-0 lg:h-8",
+                  "inline-flex h-11 items-center border-b-2 text-secondary font-semibold tracking-[0.06em] uppercase",
                   active
                     ? "border-accent text-fg"
                     : "border-transparent text-fg-muted hover:border-line-strong hover:text-fg",
