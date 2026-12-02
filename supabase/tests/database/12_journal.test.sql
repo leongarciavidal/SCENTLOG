@@ -41,9 +41,9 @@ select throws_ok(
 
 -- ---------------------------------------------------------------- visitors
 set local role anon;
-select is((select count(*) from public.news_articles)::int, 1,
+select is((select count(*) from public.news_articles where slug in ('draft-story', 'live-story'))::int, 1,
   'visitors only see published articles');
-select is((select slug from public.news_articles), 'live-story', 'the published one');
+select is((select slug from public.news_articles where slug in ('draft-story', 'live-story')), 'live-story', 'the published one');
 select throws_ok($$ select * from public.news_sources $$, '42501', null,
   'visitors cannot read sources');
 select throws_ok($$ select * from public.news_fetch_logs $$, '42501', null,
@@ -53,7 +53,7 @@ select throws_ok($$ select * from public.news_fetch_logs $$, '42501', null,
 reset role;
 set local role authenticated;
 set local request.jwt.claims = '{"sub":"a1111111-0000-0000-0000-00000000aa02","role":"authenticated"}';
-select is((select count(*) from public.news_articles)::int, 1,
+select is((select count(*) from public.news_articles where slug in ('draft-story', 'live-story'))::int, 1,
   'regular users only see published articles');
 select is((select count(*) from public.news_sources)::int, 0, 'regular users see no sources');
 select throws_ok(
@@ -67,7 +67,7 @@ select is((select status::text from public.news_articles where slug = 'draft-sto
 -- ------------------------------------------------------------------ admins
 set local role authenticated;
 set local request.jwt.claims = '{"sub":"a1111111-0000-0000-0000-00000000aa01","role":"authenticated"}';
-select is((select count(*) from public.news_articles)::int, 2, 'admins see drafts too');
+select is((select count(*) from public.news_articles where slug in ('draft-story', 'live-story'))::int, 2, 'admins see drafts too');
 select lives_ok(
   $$ update public.news_articles set status = 'approved' where slug = 'draft-story' $$,
   'admins move articles through the workflow');

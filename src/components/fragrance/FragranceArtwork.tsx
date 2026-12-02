@@ -32,8 +32,11 @@ type Props = {
   year: number | null;
   imageUrl: string | null;
   familySlug?: string | null;
-  /** "compact": poster-sized on phones (4 in a row), normal from sm up. */
-  size?: "default" | "large" | "compact";
+  /**
+   * "compact": poster-sized on phones (4 in a row), normal from sm up.
+   * "thumb": small at every width (list rows): only the name.
+   */
+  size?: "default" | "large" | "compact" | "thumb";
   priority?: boolean;
   className?: string;
 };
@@ -98,12 +101,15 @@ export function FragranceArtwork({
             ? "inset-5 p-5 sm:inset-6 sm:p-6"
             : size === "compact"
               ? "inset-1 p-1.5 sm:inset-3 sm:p-3"
-              : "inset-2.5 p-2.5 sm:inset-3 sm:p-3",
+              : size === "thumb"
+                ? "inset-1 justify-center p-1"
+                : "inset-2.5 p-2.5 sm:inset-3 sm:p-3",
         )}
       >
         <span
           className={cn(
             "truncate font-semibold text-fg/60 uppercase",
+            size === "thumb" && "hidden",
             size === "compact"
               ? "text-[0.5rem] tracking-[0.06em] sm:text-[0.625rem] sm:tracking-[0.12em]"
               : "text-[0.625rem] tracking-[0.12em]",
@@ -119,7 +125,9 @@ export function FragranceArtwork({
               ? "text-[2rem] sm:text-[2.5rem]"
               : size === "compact"
                 ? "line-clamp-3 text-[min(0.75rem,3.1vw)] break-words sm:text-xl"
-                : "text-lg sm:text-xl",
+                : size === "thumb"
+                  ? "line-clamp-3 text-[0.625rem] break-words"
+                  : "text-lg sm:text-xl",
           )}
         >
           {name}
@@ -128,7 +136,7 @@ export function FragranceArtwork({
         <span
           className={cn(
             "items-end justify-between text-fg/50",
-            size === "compact" ? "hidden sm:flex" : "flex",
+            size === "compact" ? "hidden sm:flex" : size === "thumb" ? "hidden" : "flex",
           )}
         >
           <span className="text-[0.625rem] font-semibold tracking-[0.12em] uppercase">

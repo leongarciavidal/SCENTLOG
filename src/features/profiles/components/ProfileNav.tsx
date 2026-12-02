@@ -10,6 +10,7 @@ export const PROFILE_TABS = [
   { key: "activity", path: "/activity" },
   { key: "collection", path: "/collection" },
   { key: "diary", path: "/diary" },
+  { key: "ratings", path: "/ratings" },
   { key: "reviews", path: "/reviews" },
   { key: "wishlist", path: "/wishlist" },
   { key: "lists", path: "/lists" },

@@ -97,7 +97,9 @@ export async function deleteReview(reviewId: string): Promise<{ ok: boolean }> {
       .delete()
       .eq("user_id", userId)
       .eq("fragrance_id", deleted.fragrance_id)
-      .eq("status", "tested");
+      .eq("status", "tested")
+      // A hidden entry that also holds a rating stays: the rating is separate.
+      .is("rating", null);
   }
   revalidatePath("/", "layout");
   return { ok: true };

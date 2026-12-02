@@ -16,7 +16,6 @@ import {
   type DiaryStatus,
   type VisibleStatus,
 } from "../schemas";
-import { RatingInput } from "./RatingInput";
 
 type Entry = {
   status: DiaryStatus;
@@ -145,8 +144,6 @@ export function DiaryPanel({
           </label>
         </div>
       ) : null}
-
-      <RatingInput name="rating" defaultValue={entry?.rating ?? null} />
 
       <label className="flex flex-col gap-2">
         <span className="eyebrow">{t("tags")}</span>

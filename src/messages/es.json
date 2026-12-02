@@ -26,7 +26,8 @@
     "discover": "Descubrir",
     "myLists": "Mis listas",
     "journal": "Journal",
-    "journalAdmin": "Journal · Panel"
+    "journalAdmin": "Journal · Panel",
+    "rankings": "Rankings"
   },
   "Home": {
     "heroEyebrow": "Un diario de perfumes",
@@ -682,7 +683,7 @@
     "popular": "Populares esta temporada",
     "popularHint": "Los más registrados en diarios",
     "topRated": "Mejor valorados",
-    "topRatedHint": "Media de la comunidad, mínimo {count, plural, one {# valoración} other {# valoraciones}}",
+    "topRatedHint": "Puntuación bayesiana de la comunidad",
     "reviews": "Reseñas recientes",
     "lists": "Listas populares",
     "houses": "Casas",
@@ -727,7 +728,8 @@
     "lists": "Listas",
     "likes": "Me gusta",
     "tags": "Etiquetas",
-    "network": "Red"
+    "network": "Red",
+    "ratings": "Valoraciones"
   },
   "ProfileStats": {
     "collection": "Colección",
@@ -941,5 +943,69 @@
     "logNew": "Nuevas",
     "logDuplicates": "Duplicadas",
     "logError": "Error"
+  },
+  "Ratings": {
+    "communityRating": "Valoración de la comunidad",
+    "yourRating": "Tu valoración",
+    "rateThis": "Valora este perfume",
+    "remove": "Quitar",
+    "saveError": "No se ha podido guardar. Inténtalo de nuevo.",
+    "starValue": "{value, plural, one {# estrella} other {# estrellas}}",
+    "notRatedYet": "Sin valorar todavía",
+    "averageLabel": "Media de la comunidad: {rating} de 5",
+    "count": "{count, plural, one {# valoración} other {# valoraciones}}",
+    "distribution": "Distribución de las valoraciones",
+    "bucketLabel": "{value, number} estrellas: {count, plural, one {# valoración} other {# valoraciones}}",
+    "signInToRate": "Inicia sesión para valorar este perfume"
+  },
+  "ProfileRatings": {
+    "metaTitle": "Valoraciones de {name}",
+    "summary": "Resumen de valoraciones",
+    "rated": "Valorados",
+    "average": "Media",
+    "count": "{count, plural, one {# perfume valorado} other {# perfumes valorados}}",
+    "filtered": "{count, plural, one {# perfume} other {# perfumes}} con {rating} ★",
+    "clearFilter": "Ver todos",
+    "sortLabel": "Ordenar",
+    "sort": {
+      "recent": "Recientes",
+      "highest": "Mejor puntuados",
+      "lowest": "Peor puntuados"
+    },
+    "theirRating": "Puntuación: {rating} de 5",
+    "private": "Privado",
+    "empty": "Todavía no ha valorado ningún perfume.",
+    "emptyOwn": "Todavía no has valorado ningún perfume. Ábrelo y elige tus estrellas.",
+    "browse": "Explorar perfumes"
+  },
+  "Rankings": {
+    "eyebrow": "Rankings de la comunidad",
+    "title": "Rankings",
+    "description": "Los perfumes mejor valorados y más populares de SCENTLOG, calculados con las valoraciones de la comunidad.",
+    "kindsLabel": "Tipos de ranking",
+    "kinds": {
+      "best": "Mejor valorados",
+      "popular": "Más populares",
+      "month": "Mejores del mes",
+      "year": "Mejores del año",
+      "new": "Mejores novedades"
+    },
+    "method": {
+      "best": "Ordenados por puntuación bayesiana: la media de cada perfume se equilibra con la media global según cuántas valoraciones tiene, para que unas pocas notas altas no superen a una nota consolidada. Se muestra la media real de la comunidad.",
+      "popular": "Ordenados por número de valoraciones. Popularidad no es calidad: un perfume puede ser muy valorado en número y tener una media baja.",
+      "month": "Solo cuentan las valoraciones dadas este mes. Puntuación bayesiana con la media del mes como referencia. Se muestra la media de las valoraciones de este mes.",
+      "year": "Solo cuentan las valoraciones dadas este año. Puntuación bayesiana con la media del año como referencia. Se muestra la media de las valoraciones de este año.",
+      "new": "Perfumes lanzados este año o el anterior, ordenados por puntuación bayesiana."
+    },
+    "filters": "Filtros",
+    "brand": "Marca",
+    "family": "Familia olfativa",
+    "concentration": "Concentración",
+    "gender": "Género",
+    "any": "Todas",
+    "apply": "Aplicar",
+    "clear": "Quitar filtros",
+    "empty": "Todavía no hay valoraciones suficientes para este ranking.",
+    "emptyFiltered": "Ningún perfume valorado coincide con estos filtros."
   }
 }

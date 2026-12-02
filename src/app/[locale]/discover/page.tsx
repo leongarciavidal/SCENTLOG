@@ -8,13 +8,12 @@ import {
   getBrandsWithCounts,
   getFeaturedFragrances,
   getPopularFragrances,
-  getTopRatedFragrances,
-  TOP_RATED_MIN_RATINGS,
 } from "@/features/fragrances/queries";
 import { ListCard } from "@/features/lists/components/ListCard";
 import { getPopularLists } from "@/features/lists/queries";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { getLikedReviewIds, getRecentReviews } from "@/features/reviews/queries";
+import { getRanking } from "@/features/ratings/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/seo";
@@ -39,7 +38,14 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
     getTranslations("Discover"),
     getCurrentUser(),
     getPopularFragrances(8),
-    getTopRatedFragrances(8),
+    getRanking({
+      kind: "best",
+      brand: null,
+      family: null,
+      concentration: null,
+      gender: null,
+      page: 1,
+    }).then((r) => r.items.slice(0, 8).map((i) => i.fragrance)),
     getRecentReviews(4),
     getPopularLists(3),
     getBrandsWithCounts(),
@@ -74,8 +80,8 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
 
       <Section
         title={t("topRated")}
-        hint={t("topRatedHint", { count: TOP_RATED_MIN_RATINGS })}
-        href="/fragrances?sort=rating"
+        hint={t("topRatedHint")}
+        href="/rankings"
         viewAll={t("viewAll")}
       >
         {topRated.length === 0 ? <Empty>{t("noRated")}</Empty> : <FragranceGrid items={topRated} />}

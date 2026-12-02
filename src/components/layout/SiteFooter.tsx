@@ -15,6 +15,7 @@ export function SiteFooter() {
     ["/fragrances", tn("fragrances")],
     ["/brands", tn("brands")],
     ["/lists", tn("lists")],
+    ["/rankings", tn("rankings")],
     ["/journal", tn("journal")],
   ] as const;
 

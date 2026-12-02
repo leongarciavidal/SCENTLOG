@@ -31,6 +31,8 @@ const PUBLIC_PAGES = [
   "/en/perfumers/jacques-polge",
   "/en/lists",
   "/en/journal",
+  "/en/rankings",
+  "/es/rankings?kind=popular",
   "/es/journal?category=trends",
   "/en/journal/demo-featured-story",
   "/en/login",

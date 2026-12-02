@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-import { accountMenu, signOut, signUpAndConfirm } from "./helpers";
+import { accountMenu, rate, signOut, signUpAndConfirm } from "./helpers";
 
 const diaryForm = (page: Page) => page.getByRole("form", { name: "Your collection" });
 
@@ -33,13 +33,16 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await expect(form.getByText("Tested", { exact: true })).toHaveCount(0);
   await expect(form.getByText("Finished", { exact: true })).toHaveCount(0);
   await form.getByText("Owned", { exact: true }).click();
-  await form.getByLabel("4.5 stars").check({ force: true });
-  await expect(form.getByText("4.5", { exact: true })).toBeVisible();
   await form.getByLabel("Personal notes").fill("Grandfather's coat, in the best way.");
   await form.getByRole("button", { name: "Add to collection" }).click();
   await expect(form.getByRole("status")).toHaveText("Saved to your collection.");
   await expect(form.getByRole("button", { name: "Update" })).toBeVisible();
   await expect(page.getByText(/In \d+ diar(y|ies)/)).toBeVisible();
+  // The rating is separate from the collection form and saves on click.
+  await rate(page, "4.5 stars");
+  await expect(
+    page.getByRole("group", { name: "Your rating" }).first().getByText("4.5"),
+  ).toBeVisible();
 
   // --- Profile and collection --------------------------------------------
   // The account menu closes after choosing an item, even on the same page.

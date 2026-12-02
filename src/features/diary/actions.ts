@@ -10,14 +10,7 @@ import { createClient } from "@/lib/supabase/server";
 import { diaryEntrySchema } from "./schemas";
 
 type DiaryField =
-  | "status"
-  | "rating"
-  | "notes"
-  | "is_private"
-  | "added_on"
-  | "quantity"
-  | "bottle_sizes_ml"
-  | "tags";
+  "status" | "notes" | "is_private" | "added_on" | "quantity" | "bottle_sizes_ml" | "tags";
 
 async function currentUserId() {
   const supabase = await createClient();
@@ -37,7 +30,6 @@ export async function saveDiaryEntry(
 ): Promise<FormState<DiaryField>> {
   const values = {
     status: text(formData, "status"),
-    rating: text(formData, "rating"),
     notes: text(formData, "notes"),
     added_on: text(formData, "added_on"),
     quantity: text(formData, "quantity"),
@@ -83,16 +75,36 @@ export async function saveDiaryEntry(
   return { status: "success", success: "diarySaved", values };
 }
 
+/**
+ * Removes a fragrance from the collection. The rating and the review are
+ * separate actions: if the entry holds either, it is kept as a hidden
+ * "tested" entry instead of being deleted.
+ */
 export async function removeDiaryEntry(fragranceId: string): Promise<{ ok: boolean }> {
   if (!z.uuid().safeParse(fragranceId).success) return { ok: false };
   const { supabase, userId } = await currentUserId();
   if (!userId) return { ok: false };
 
-  const { error } = await supabase
-    .from("user_fragrances")
-    .delete()
-    .eq("user_id", userId)
-    .eq("fragrance_id", fragranceId);
+  const [{ data: entry }, { data: review }] = await Promise.all([
+    supabase
+      .from("user_fragrances")
+      .select("id, rating")
+      .eq("user_id", userId)
+      .eq("fragrance_id", fragranceId)
+      .maybeSingle(),
+    supabase
+      .from("reviews")
+      .select("id")
+      .eq("user_id", userId)
+      .eq("fragrance_id", fragranceId)
+      .maybeSingle(),
+  ]);
+  if (!entry) return { ok: true };
+
+  const { error } =
+    entry.rating !== null || review
+      ? await supabase.from("user_fragrances").update({ status: "tested" }).eq("id", entry.id)
+      : await supabase.from("user_fragrances").delete().eq("id", entry.id);
   if (error) return { ok: false };
 
   revalidatePath("/", "layout");

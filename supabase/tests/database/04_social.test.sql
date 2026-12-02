@@ -51,8 +51,8 @@ select id, 'b2222222-0000-0000-0000-000000000002', 'Agreed!' from public.reviews
 
 select results_eq(
   $$ select type::text from public.feed_events() where actor_id = 'a1111111-0000-0000-0000-000000000001' order by id $$,
-  $$ values ('diary_entry'), ('review') $$,
-  'Bea''s feed shows Ana''s public diary entry and review, not her private wishlist');
+  $$ values ('rating'), ('review') $$,
+  'Bea''s feed shows Ana''s public rating and review, not her private wishlist');
 select ok(
   exists (select 1 from public.feed_events() where actor_id = 'b2222222-0000-0000-0000-000000000002' and type = 'follow'),
   'Bea''s feed includes her own follow');

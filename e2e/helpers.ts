@@ -87,3 +87,12 @@ export async function makeAdmin(username: string) {
 
 /** The account menu button in the header (shown when signed in). */
 export const accountMenu = (page: Page) => page.locator("header summary");
+
+/** Clicks a star in the "Your rating" widget (e.g. "4.5 stars") and waits for it to save. */
+export async function rate(page: Page, label: string) {
+  // .first(): the wear-log form further down has its own rating field.
+  const widget = page.getByRole("group", { name: "Your rating" }).first();
+  await widget.getByRole("radio", { name: label, exact: true }).locator("xpath=..").click();
+  await expect(widget.getByRole("button", { name: "Remove" })).toBeVisible();
+  await expect(widget).not.toHaveAttribute("aria-busy", "true");
+}

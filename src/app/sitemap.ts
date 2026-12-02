@@ -32,6 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/brands", null, 0.7),
     entry("/lists", null, 0.7),
     entry("/journal", null, 0.8),
+    entry("/rankings", null, 0.8),
     entry("/privacy", null, 0.1),
     entry("/terms", null, 0.1),
     entry("/cookies", null, 0.1),

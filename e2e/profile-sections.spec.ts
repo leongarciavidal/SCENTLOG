@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { signUpAndConfirm } from "./helpers";
+import { rate, signUpAndConfirm } from "./helpers";
 
 test("diary logs, tags, likes, activity and the profile sections", async ({ page, browser }) => {
   const user = await signUpAndConfirm(page);
@@ -33,13 +33,11 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   // Re-rating a fragrance in the collection appears as its own activity.
   const collection = page.getByRole("form", { name: "Your collection" });
   await collection.getByText("Owned", { exact: true }).click();
-  await collection.getByLabel("3 stars", { exact: true }).check({ force: true });
   await collection.getByLabel("Tags").fill("Winter, Signature");
   await collection.getByRole("button", { name: "Add to collection" }).click();
   await expect(collection.getByRole("status")).toHaveText("Saved to your collection.");
-  await collection.getByLabel("5 stars", { exact: true }).check({ force: true });
-  await collection.getByRole("button", { name: "Update" }).click();
-  await expect(collection.getByRole("status")).toHaveText("Saved to your collection.");
+  await rate(page, "3 stars");
+  await rate(page, "5 stars");
 
   // --- Profile header and navigation -----------------------------------------
   await page.goto(`/en/${user.username}`);
@@ -50,6 +48,7 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
     "Activity",
     "Collection",
     "Diary",
+    "Ratings",
     "Reviews",
     "Wishlist",
     "Lists",
@@ -88,7 +87,7 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   await expect(page.getByText(/You logged a wear of/)).toBeVisible();
   await expect(page.getByText(/You liked/)).toBeVisible();
   await expect(page.getByText(/You rated/)).toBeVisible();
-  await page.getByRole("link", { name: "Ratings", exact: true }).click();
+  await page.getByRole("link", { name: "Ratings", exact: true }).last().click();
   await expect(page).toHaveURL(/type=ratings/);
   await expect(page.getByText(/You rated/)).toBeVisible();
   await expect(page.getByText(/You liked/)).toHaveCount(0);

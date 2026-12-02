@@ -14,13 +14,8 @@ export type VisibleStatus = (typeof VISIBLE_STATUSES)[number];
 export const isVisibleStatus = (status: string): status is VisibleStatus =>
   (VISIBLE_STATUSES as readonly string[]).includes(status);
 
-/** "" → null; otherwise 0–5 in steps of 0.5 (same rule as the database). */
-const rating = z
-  .string()
-  .transform((value) => (value === "" ? null : Number(value)))
-  .refine((value) => value === null || (value >= 0 && value <= 5 && Number.isInteger(value * 2)), {
-    error: "unknown",
-  });
+// The rating is not part of the collection form: it is saved on its own
+// (features/ratings), so editing a collection entry never changes it.
 
 /** A date that is not in the future (one day of margin for time zones). */
 const addedOn = z
@@ -61,7 +56,6 @@ const bottleSizes = z
 export const diaryEntrySchema = z
   .object({
     status: z.enum(VISIBLE_STATUSES, { error: "required" }),
-    rating,
     notes: z
       .string()
       .trim()

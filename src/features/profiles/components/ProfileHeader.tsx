@@ -24,7 +24,7 @@ export const PROFILE_STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path
   { key: "thisYear", path: "/collection?year=current" },
   { key: "diary", path: "/diary" },
   { key: "reviews", path: "/reviews" },
-  { key: "ratings", path: "/collection?sort=rating" },
+  { key: "ratings", path: "/ratings" },
   { key: "lists", path: "/lists" },
   { key: "following", path: "/following" },
   { key: "followers", path: "/followers" },

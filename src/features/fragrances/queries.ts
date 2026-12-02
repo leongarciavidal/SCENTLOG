@@ -175,7 +175,7 @@ export const getFragranceBySlug = cache(async (slug: string) => {
     .select(
       `
       id, slug, name, concentration, release_year, image_url, image_credit,
-      description_en, description_es, rating_avg, rating_count, review_count, diary_count,
+      description_en, description_es, rating_avg, rating_count, rating_dist, review_count, diary_count,
       parent_id, brand_id, gender, accords, sizes_ml, discontinued,
       data_source, source_url, verified_on, confidence,
       brand:brands!inner ( slug, name, country, segment ),
@@ -303,21 +303,6 @@ export async function getPopularFragrances(limit = 8) {
     .gt("diary_count", 0)
     .order("diary_count", { ascending: false })
     .order("rating_avg", { ascending: false, nullsFirst: false })
-    .limit(limit);
-  return data ?? [];
-}
-
-/**
- * Best community average among fragrances with at least `minRatings` ratings,
- * so a single 5-star rating cannot top the chart. Raise the threshold as the
- * community grows.
- */
-export const TOP_RATED_MIN_RATINGS = 1;
-export async function getTopRatedFragrances(limit = 8, minRatings = TOP_RATED_MIN_RATINGS) {
-  const { data } = await cards(await createClient())
-    .gte("rating_count", minRatings)
-    .order("rating_avg", { ascending: false, nullsFirst: false })
-    .order("rating_count", { ascending: false })
     .limit(limit);
   return data ?? [];
 }

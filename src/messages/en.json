@@ -26,7 +26,8 @@
     "discover": "Discover",
     "myLists": "My lists",
     "journal": "Journal",
-    "journalAdmin": "Journal · Dashboard"
+    "journalAdmin": "Journal · Dashboard",
+    "rankings": "Rankings"
   },
   "Home": {
     "heroEyebrow": "A diary of fragrance",
@@ -682,7 +683,7 @@
     "popular": "Popular this season",
     "popularHint": "Most logged in diaries",
     "topRated": "Highest rated",
-    "topRatedHint": "Community average, minimum {count, plural, one {# rating} other {# ratings}}",
+    "topRatedHint": "Community Bayesian score",
     "reviews": "Recent reviews",
     "lists": "Popular lists",
     "houses": "Houses",
@@ -727,7 +728,8 @@
     "lists": "Lists",
     "likes": "Likes",
     "tags": "Tags",
-    "network": "Network"
+    "network": "Network",
+    "ratings": "Ratings"
   },
   "ProfileStats": {
     "collection": "Collection",
@@ -941,5 +943,69 @@
     "logNew": "New",
     "logDuplicates": "Duplicates",
     "logError": "Error"
+  },
+  "Ratings": {
+    "communityRating": "Community rating",
+    "yourRating": "Your rating",
+    "rateThis": "Rate this fragrance",
+    "remove": "Remove",
+    "saveError": "Could not save. Please try again.",
+    "starValue": "{value, plural, one {# star} other {# stars}}",
+    "notRatedYet": "Not rated yet",
+    "averageLabel": "Community average: {rating} out of 5",
+    "count": "{count, plural, one {# rating} other {# ratings}}",
+    "distribution": "Rating distribution",
+    "bucketLabel": "{value, number} stars: {count, plural, one {# rating} other {# ratings}}",
+    "signInToRate": "Sign in to rate this fragrance"
+  },
+  "ProfileRatings": {
+    "metaTitle": "{name}'s ratings",
+    "summary": "Ratings summary",
+    "rated": "Rated",
+    "average": "Average",
+    "count": "{count, plural, one {# fragrance rated} other {# fragrances rated}}",
+    "filtered": "{count, plural, one {# fragrance} other {# fragrances}} rated {rating} ★",
+    "clearFilter": "Show all",
+    "sortLabel": "Sort",
+    "sort": {
+      "recent": "Recent",
+      "highest": "Highest rated",
+      "lowest": "Lowest rated"
+    },
+    "theirRating": "Rating: {rating} out of 5",
+    "private": "Private",
+    "empty": "No fragrances rated yet.",
+    "emptyOwn": "You haven't rated any fragrances yet. Open one and pick your stars.",
+    "browse": "Browse fragrances"
+  },
+  "Rankings": {
+    "eyebrow": "Community rankings",
+    "title": "Rankings",
+    "description": "The best rated and most popular fragrances on SCENTLOG, built from the community's ratings.",
+    "kindsLabel": "Ranking types",
+    "kinds": {
+      "best": "Best rated",
+      "popular": "Most popular",
+      "month": "Best this month",
+      "year": "Best this year",
+      "new": "Best new releases"
+    },
+    "method": {
+      "best": "Ranked by Bayesian score: each fragrance's average is balanced against the overall average according to how many ratings it has, so a handful of high ratings cannot beat a well-established score. The real community average is shown.",
+      "popular": "Ranked by number of ratings. Popularity is not quality: a fragrance can be rated by many people and still have a low average.",
+      "month": "Only ratings given this month count. Bayesian score using this month's average as reference. The average of this month's ratings is shown.",
+      "year": "Only ratings given this year count. Bayesian score using this year's average as reference. The average of this year's ratings is shown.",
+      "new": "Fragrances released this year or last year, ranked by Bayesian score."
+    },
+    "filters": "Filters",
+    "brand": "House",
+    "family": "Olfactive family",
+    "concentration": "Concentration",
+    "gender": "Gender",
+    "any": "Any",
+    "apply": "Apply",
+    "clear": "Clear filters",
+    "empty": "Not enough ratings for this ranking yet.",
+    "emptyFiltered": "No rated fragrance matches these filters."
   }
 }

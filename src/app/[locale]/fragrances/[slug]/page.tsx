@@ -5,7 +5,6 @@ import { getFormatter, getTranslations, setRequestLocale } from "next-intl/serve
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
 import { Container } from "@/components/ui/Container";
-import { RatingStars } from "@/components/ui/RatingStars";
 import { buttonClasses } from "@/components/ui/Button";
 import { getCurrentProfile } from "@/features/auth/session";
 import { DiaryPanel } from "@/features/diary/components/DiaryPanel";
@@ -16,6 +15,8 @@ import { getFragranceLikeCount, getMyLogsFor, isFragranceLiked } from "@/feature
 import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-params";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
+import { CommunityRating } from "@/features/ratings/components/CommunityRating";
+import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { ReviewEditor } from "@/features/reviews/components/ReviewEditor";
 import { getFragranceReviews, getLikedReviewIds, getMyReview } from "@/features/reviews/queries";
@@ -86,9 +87,8 @@ export default async function FragrancePage({ params }: Props) {
     profile ? getMyLogsFor(profile.id, fragrance.id) : [],
     getTranslations("Logs"),
   ]);
+  const tRatings = await getTranslations("Ratings");
   const today = new Date().toISOString().slice(0, 10);
-  const oneDecimal = (n: number) =>
-    format.number(n, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const description = localized(fragrance, "description", locale);
   const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);
   const perfumers = fragrance.perfumers.map((p) => p.perfumer).filter(Boolean);
@@ -142,26 +142,36 @@ export default async function FragrancePage({ params }: Props) {
               </p>
             </header>
 
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-y border-line py-5">
-              <span className="eyebrow">{t("communityRating")}</span>
-              {rating === null ? (
-                <span className="text-sm text-fg-faint">{tr("notRated")}</span>
-              ) : (
-                <span className="flex items-center gap-3">
-                  <span className="text-h2 font-semibold tabular-nums">{oneDecimal(rating)}</span>
-                  <RatingStars
-                    rating={rating}
-                    label={tr("ratingLabel", { rating: oneDecimal(rating) })}
+            <section
+              aria-labelledby="community-rating-title"
+              className="flex flex-col gap-6 border-y border-line py-6"
+            >
+              <CommunityRating
+                average={rating}
+                count={fragrance.rating_count}
+                distribution={fragrance.rating_dist}
+              />
+              <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-5">
+                {profile ? (
+                  <RatingWidget
+                    fragranceId={fragrance.id}
+                    initial={
+                      diaryEntry?.rating === null || !diaryEntry ? null : Number(diaryEntry.rating)
+                    }
                   />
-                  <span className="text-xs text-fg-faint">
-                    {tr("ratingCount", { count: fragrance.rating_count })}
-                  </span>
+                ) : (
+                  <Link
+                    href={`/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`}
+                    className="link-underline text-sm text-fg-muted"
+                  >
+                    {tRatings("signInToRate")}
+                  </Link>
+                )}
+                <span className="text-xs text-fg-faint">
+                  {t("inDiaries", { count: fragrance.diary_count })}
                 </span>
-              )}
-              <span className="text-xs text-fg-faint sm:ml-auto">
-                {t("inDiaries", { count: fragrance.diary_count })}
-              </span>
-            </div>
+              </div>
+            </section>
 
             <div className="flex flex-wrap items-start gap-3">
               {profile ? (
