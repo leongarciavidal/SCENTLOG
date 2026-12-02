@@ -3,11 +3,11 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
-import { FragranceCard } from "@/components/fragrance/FragranceCard";
+import { PosterCard } from "@/components/fragrance/PosterCard";
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+import { RatingStars } from "@/components/ui/RatingStars";
 import { getCurrentUser } from "@/features/auth/session";
-import { DiaryEntryMeta } from "@/features/diary/components/DiaryEntryMeta";
 import { getRecentEntries } from "@/features/diary/queries";
 import { ListCard } from "@/features/lists/components/ListCard";
 import { getUserLists } from "@/features/lists/queries";
@@ -47,8 +47,9 @@ export default async function ProfileOverviewPage({ params }: Props) {
   const profile = await loadProfile(username);
   if (!profile) notFound();
 
-  const [t, viewer, favorites, recent, reviews, lists, logs, tags] = await Promise.all([
+  const [t, td, viewer, favorites, recent, reviews, lists, logs, tags] = await Promise.all([
     getTranslations("Profile"),
+    getTranslations("Diary"),
     getCurrentUser(),
     getProfileFavorites(profile.id),
     getRecentEntries(profile.id, 4),
@@ -66,16 +67,16 @@ export default async function ProfileOverviewPage({ params }: Props) {
   const today = new Date().toISOString().slice(0, 10);
 
   return (
-    <Container className="grid gap-12 py-10 lg:grid-cols-12 lg:gap-14">
+    <Container className="grid gap-7 py-4 sm:gap-12 sm:py-10 lg:grid-cols-12 lg:gap-14">
       {/* ------------------------------------------------------------ Main */}
-      <div className="flex flex-col gap-12 lg:col-span-8">
+      <div className="flex flex-col gap-7 sm:gap-12 lg:col-span-8">
         <ProfileSection
           id="top-four"
           title={t("topFour")}
           href={isOwn ? "/settings/favorites" : undefined}
           linkLabel={isOwn ? t("editTopFour") : undefined}
         >
-          <ol className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+          <ol className="grid grid-cols-4 gap-2 sm:gap-4">
             {[1, 2, 3, 4].map((position) => {
               const fragrance = favorites.find((f) => f.position === position)?.fragrance;
               return (
@@ -93,21 +94,24 @@ export default async function ProfileOverviewPage({ params }: Props) {
                         year={fragrance.release_year}
                         imageUrl={fragrance.image_url}
                         familySlug={fragrance.family?.slug}
+                        size="compact"
                       />
                     </Link>
                   ) : isOwn ? (
                     <Link
                       href="/settings/favorites"
-                      className="flex aspect-[4/5] flex-col items-center justify-center gap-2 rounded-md border border-dashed border-line-strong bg-surface/40 text-fg-faint hover:border-accent hover:text-accent"
+                      className="flex aspect-[4/5] flex-col items-center justify-center gap-1 rounded-md border border-dashed border-line-strong bg-surface/40 text-fg-faint hover:border-accent hover:text-accent sm:gap-2"
                     >
-                      <span className="text-h2 leading-none">+</span>
-                      <span className="text-meta font-semibold tracking-[0.12em] uppercase">
+                      <span className="text-h3 leading-none sm:text-h2">+</span>
+                      <span className="text-[0.5rem] font-semibold tracking-[0.08em] uppercase sm:text-meta sm:tracking-[0.12em]">
                         {t("addFavorite")}
                       </span>
                     </Link>
                   ) : (
-                    <div className="flex aspect-[4/5] items-end rounded-md border border-dashed border-line-strong bg-surface/40 p-3">
-                      <span className="font-serif text-h3 text-fg-faint">{position}</span>
+                    <div className="flex aspect-[4/5] items-end rounded-md border border-dashed border-line-strong bg-surface/40 p-2 sm:p-3">
+                      <span className="font-serif text-base text-fg-faint sm:text-h3">
+                        {position}
+                      </span>
                     </div>
                   )}
                 </li>
@@ -135,17 +139,19 @@ export default async function ProfileOverviewPage({ params }: Props) {
               ) : null}
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-4">
+            <div className="grid grid-cols-4 gap-2 sm:gap-4">
               {recent.map((entry) => (
-                <FragranceCard
+                <PosterCard
                   key={entry.id}
                   fragrance={entry.fragrance}
                   meta={
-                    <DiaryEntryMeta
-                      rating={entry.rating === null ? null : Number(entry.rating)}
-                      status={entry.status}
-                      isPrivate={entry.is_private}
-                    />
+                    entry.rating !== null ? (
+                      <RatingStars
+                        rating={Number(entry.rating)}
+                        label={td("ratingStar", { value: Number(entry.rating) })}
+                        className="origin-left scale-75 sm:scale-100"
+                      />
+                    ) : undefined
                   }
                 />
               ))}

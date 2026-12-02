@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 const SIZES = {
   sm: "size-7 text-xs",
   md: "size-12 text-base",
-  lg: "size-24 text-h1 sm:size-28",
+  lg: "size-16 text-h2 sm:size-28 sm:text-h1",
 };
 
 /**

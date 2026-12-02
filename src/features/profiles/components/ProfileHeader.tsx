@@ -54,13 +54,13 @@ export async function ProfileHeader({
   const name = profile.display_name || profile.username;
 
   return (
-    <div className="py-8 sm:py-10">
+    <div className="py-4 sm:py-10">
       <div className="flex flex-col gap-7 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
-        <div className="flex min-w-0 flex-1 gap-5 sm:items-center sm:gap-7">
+        <div className="flex min-w-0 flex-1 flex-col items-center gap-2 text-center sm:flex-row sm:gap-7 sm:text-left">
           <Avatar url={profile.avatar_url} name={name} size="lg" />
-          <div className="flex min-w-0 flex-1 flex-col gap-2">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-              <h1 className="font-serif text-h1 break-words">{name}</h1>
+          <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2">
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-start">
+              <h1 className="font-serif text-h2 break-words sm:text-h1">{name}</h1>
               <div className="flex items-center gap-2">
                 {isOwn ? (
                   <Link
@@ -77,11 +77,11 @@ export async function ProfileHeader({
             </div>
             <p className="text-secondary text-fg-faint">@{profile.username}</p>
             {profile.bio ? (
-              <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted">
+              <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted max-sm:order-last">
                 {profile.bio}
               </p>
             ) : null}
-            <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-fg-faint">
+            <p className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-fg-faint sm:justify-start">
               {profile.location ? (
                 <span className="inline-flex items-center gap-1.5">
                   <svg
@@ -99,7 +99,7 @@ export async function ProfileHeader({
                   {profile.location}
                 </span>
               ) : null}
-              <span>
+              <span className="max-sm:hidden">
                 {t("memberSince", {
                   date: format.dateTime(new Date(profile.created_at), {
                     month: "long",

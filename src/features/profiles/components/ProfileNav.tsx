@@ -41,7 +41,7 @@ export function ProfileNav({ username }: { username: string }) {
                 href={`${base}${tab.path}`}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "inline-flex h-11 items-center border-b-2 text-secondary font-semibold tracking-[0.06em] uppercase",
+                  "inline-flex h-10 items-center border-b-2 text-secondary font-semibold tracking-[0.06em] uppercase sm:h-11",
                   active
                     ? "border-accent text-fg"
                     : "border-transparent text-fg-muted hover:border-line-strong hover:text-fg",

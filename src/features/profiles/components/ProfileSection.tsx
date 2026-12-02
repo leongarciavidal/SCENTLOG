@@ -18,8 +18,8 @@ export function ProfileSection({
   children: React.ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className={cn("flex flex-col gap-5", className)}>
-      <div className="flex items-end justify-between gap-4 border-b border-line pb-3">
+    <section aria-labelledby={id} className={cn("flex flex-col gap-3 sm:gap-5", className)}>
+      <div className="flex items-end justify-between gap-4 border-b border-line pb-2 sm:pb-3">
         <h2 id={id} className="section-title">
           {title}
         </h2>

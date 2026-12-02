@@ -32,7 +32,8 @@ type Props = {
   year: number | null;
   imageUrl: string | null;
   familySlug?: string | null;
-  size?: "default" | "large";
+  /** "compact": poster-sized on phones (4 in a row), normal from sm up. */
+  size?: "default" | "large" | "compact";
   priority?: boolean;
   className?: string;
 };
@@ -93,23 +94,43 @@ export function FragranceArtwork({
       <div
         className={cn(
           "absolute flex flex-col justify-between rounded-sm border border-fg/10",
-          size === "large" ? "inset-5 p-5 sm:inset-6 sm:p-6" : "inset-2.5 p-2.5 sm:inset-3 sm:p-3",
+          size === "large"
+            ? "inset-5 p-5 sm:inset-6 sm:p-6"
+            : size === "compact"
+              ? "inset-1 p-1.5 sm:inset-3 sm:p-3"
+              : "inset-2.5 p-2.5 sm:inset-3 sm:p-3",
         )}
       >
-        <span className="truncate text-[0.625rem] font-semibold tracking-[0.12em] text-fg/60 uppercase">
+        <span
+          className={cn(
+            "truncate font-semibold text-fg/60 uppercase",
+            size === "compact"
+              ? "text-[0.5rem] tracking-[0.06em] sm:text-[0.625rem] sm:tracking-[0.12em]"
+              : "text-[0.625rem] tracking-[0.12em]",
+          )}
+        >
           {brand}
         </span>
 
         <span
           className={cn(
             "font-serif leading-[1.05] text-balance text-fg/90",
-            size === "large" ? "text-[2rem] sm:text-[2.5rem]" : "text-lg sm:text-xl",
+            size === "large"
+              ? "text-[2rem] sm:text-[2.5rem]"
+              : size === "compact"
+                ? "line-clamp-3 text-[min(0.75rem,3.1vw)] break-words sm:text-xl"
+                : "text-lg sm:text-xl",
           )}
         >
           {name}
         </span>
 
-        <span className="flex items-end justify-between text-fg/50">
+        <span
+          className={cn(
+            "items-end justify-between text-fg/50",
+            size === "compact" ? "hidden sm:flex" : "flex",
+          )}
+        >
           <span className="text-[0.625rem] font-semibold tracking-[0.12em] uppercase">
             {concentrationShort}
           </span>
