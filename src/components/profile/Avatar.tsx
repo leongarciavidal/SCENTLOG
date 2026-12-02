@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import { cn } from "@/lib/utils";
 
 /** Intrinsic size hints (largest rendered size) so the browser reserves space. */
@@ -11,8 +13,9 @@ const SIZES = {
 
 /**
  * Round profile picture. Falls back to the first letter of the name.
- * A plain <img> is used on purpose: avatars are already resized to 512px
- * WebP before upload, so Next's image optimiser adds nothing here.
+ * Avatars are resized to 512px WebP before upload, so small avatars use a
+ * plain lazy <img>; only the profile header photo (priority) goes through
+ * Next's optimiser.
  */
 export function Avatar({
   url,
@@ -34,6 +37,26 @@ export function Avatar({
     className,
   );
 
+  if (url && priority) {
+    // The profile header photo is the page's main image: served through Next's
+    // optimiser so it comes from our own origin (no extra connection to
+    // Storage), cached at the edge and resized to the displayed size.
+    return (
+      <Image
+        src={url}
+        alt=""
+        width={PIXELS[size]}
+        height={PIXELS[size]}
+        sizes={size === "lg" ? "(min-width: 640px) 112px, 64px" : `${PIXELS[size]}px`}
+        preload
+        fetchPriority="high"
+        // Local Supabase (127.0.0.1) is blocked by the optimiser; dev only.
+        unoptimized={/^https?:\/\/(127\.0\.0\.1|localhost)(:|\/)/.test(url)}
+        className={cn(base, "object-cover")}
+      />
+    );
+  }
+
   if (url) {
     // eslint-disable-next-line @next/next/no-img-element
     return (
@@ -43,8 +66,7 @@ export function Avatar({
         width={PIXELS[size]}
         height={PIXELS[size]}
         decoding="async"
-        loading={priority ? "eager" : "lazy"}
-        fetchPriority={priority ? "high" : "auto"}
+        loading="lazy"
         className={cn(base, "object-cover")}
       />
     );
