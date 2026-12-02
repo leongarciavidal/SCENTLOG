@@ -56,7 +56,7 @@ export default async function TagPage({ params }: Props) {
           <Link href={`/${profile.username}/tags`} className="eyebrow self-start hover:text-fg">
             ← {t("allTags")}
           </Link>
-          <h2 className="font-serif text-h2">#{tag}</h2>
+          <h2 className="text-h2 font-semibold tracking-[0.04em] uppercase">#{tag}</h2>
           <p className="text-xs text-fg-faint">
             {t("summary", { logs: logs.total, entries: entries.length })}
           </p>

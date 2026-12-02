@@ -32,7 +32,6 @@ export default async function TagsPage({ params }: Props) {
     getUserTags(profile.id),
   ]);
   const isOwn = viewer?.id === profile.id;
-  const max = Math.max(1, ...tags.map((tag) => tag.count));
 
   return (
     <Container className="flex flex-col gap-8 py-10">
@@ -43,16 +42,15 @@ export default async function TagsPage({ params }: Props) {
       {tags.length === 0 ? (
         <ProfileEmpty>{isOwn ? t("emptyOwn") : t("empty")}</ProfileEmpty>
       ) : (
-        <ul className="flex flex-wrap items-baseline gap-x-5 gap-y-3">
+        <ul className="flex flex-wrap gap-2">
           {tags.map(({ tag, count }) => (
             <li key={tag}>
               <Link
                 href={`/${profile.username}/tags/${encodeURIComponent(tag)}`}
-                className="group inline-flex items-baseline gap-1.5 text-fg-muted hover:text-accent"
-                style={{ fontSize: `${0.875 + (count / max) * 0.75}rem` }}
+                className="inline-flex h-8 items-center gap-2 rounded-sm bg-elevated px-3 text-xs font-semibold tracking-[0.08em] text-fg-muted uppercase hover:text-accent"
               >
                 #{tag}
-                <span className="text-xs text-fg-faint tabular-nums">{count}</span>
+                <span className="font-normal text-fg-faint tabular-nums">{count}</span>
               </Link>
             </li>
           ))}
