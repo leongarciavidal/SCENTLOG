@@ -63,3 +63,41 @@ brand by brand.
    French Avenue, Paris Corner, Fragrance World, Ahmed Al Maghribi.
 3. Enrichment of the new references (notes, perfumers, years) from each
    product page, then families/accords.
+
+---
+
+# Batch 2
+
+|            | After batch 1 | After batch 2    |
+| ---------- | ------------- | ---------------- |
+| Fragrances | 802           | **1,240** (+438) |
+| Brands     | 86            | **96** (+10)     |
+
+| Brand                      | Added | Official source                                                |
+| -------------------------- | ----- | -------------------------------------------------------------- |
+| Amouage                    | 54    | amouage.com                                                    |
+| Zoologist (new)            | 43    | zoologistperfumes.com                                          |
+| Memo Paris (new)           | 40    | memoparis.com                                                  |
+| Kayali (new)               | 36    | kayali.com                                                     |
+| Vilhelm Parfumerie (new)   | 31    | vilhelmparfumerie.com                                          |
+| Floraïku (new)             | 30    | floraiku.com                                                   |
+| Juliette Has a Gun (new)   | 30    | juliettehasagun.com                                            |
+| D.S. & Durga (new)         | 29    | dsanddurga.com                                                 |
+| Histoires de Parfums (new) | 29    | histoiresdeparfums.com                                         |
+| Ormonde Jayne (new)        | 29    | ormondejayne.com                                               |
+| Imaginary Authors (new)    | 27    | imaginaryauthors.com                                           |
+| BDK Parfums                | 23    | bdkparfums.com                                                 |
+| Maison Crivelli            | 19    | maisoncrivelli.com                                             |
+| Swiss Arabian              | 18    | swissarabian.com (only products whose page confirms EDP/spray) |
+
+Corrections (approved): Xerjoff Alexandria II → Parfum, Initio Musk Therapy →
+Extrait (migration `20261211100000`, rows updated in place).
+
+Importer improvements: `--types` filter, sizes merged across per-size listings,
+gender from the store's Men/Women/Unisex labels, existing records skipped
+automatically, oils/incense/bakhoor/candles excluded.
+
+Not imported: Lattafa (lattafa-usa.com does not state it is official), stores
+that rate-limited this session (Afnan, Maison Alhambra, Essential Parfums,
+Goldfield & Banks, Orto Parisi — retry later), Swiss Arabian products without
+an EDP/spray statement (likely oils).

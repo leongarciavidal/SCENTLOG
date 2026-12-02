@@ -1,0 +1,458 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# Batch 2026-12 (2) — official brand stores (public Shopify catalogues), generated with
+# scripts/catalog/import-shopify.mjs (--types per store) and reviewed by hand. Same
+# rules as batch 1: fragrances only, existing records never duplicated, conc
+# "other" when the official page does not state it, gender only from the store's
+# own Men/Women/Unisex labels or the official name ("… Man" / "… Woman").
+# --- Amouage (missing references) (54) ---
+amouage|Overture 41|extrait||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Decision 42|extrait||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Boundless|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Epic Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Interlude 53 Man|extrait|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Reflection 45 Man|extrait|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Sunshine Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Love Hibiscus|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Material|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Honour Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus VII Reckless Leather|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus XVI Timber|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Decision|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Existence|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Purpose 50|extrait||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Dia Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Gold Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Gold Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Guidance 46|extrait||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Love Delight|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Love Tuberose|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Blossom Love|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Lilac Love|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Ashore|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Lyric Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Jubilation 40 Man|extrait|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Dia 40 Woman|extrait|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus XII Rose Incense|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus XV King Blue|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Purpose|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Lineage|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Lyric Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Crimson Rocks|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Meander|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Imitation Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Enclave|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Journey Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Portrayal Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Journey Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Jubilation XXV Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Memoir Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Jubilation 25 Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Dia Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Overture Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus XIV Royal Tobacco|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus V Woods Symphony|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Opus XIII Silver Oud|edp||||||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Epic 56 Woman|extrait|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Honour 43 Woman|extrait|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Overture Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Interlude Black Iris Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Beach Hut Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Honour Man|edp|||m|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+amouage|Reflection Woman|edp|||f|||||||src=https://amouage.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+# --- BDK Parfums (missing references) (23) ---
+bdk-parfums|Silver Ceremony|parfum||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|Oud Paradisio|parfum||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|Stellar Silk|parfum||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|Velvet Tonka|extrait||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Villa Néroli|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Sel d'Argent|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Citrus Riviera|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Vanille Caviar|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Impadia|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|Rouge Smoking|extrait||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|312 Saint-Honoré|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|French Bouquet|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Vanille Leather|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Tabac Rose|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Ambre Safrano|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Velvet Tonka|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Crème de Cuir|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Oud Abramad|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Nuit de Sable|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Pas ce Soir|extrait||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|Bouquet de Hongrie|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+bdk-parfums|Tubéreuse Impériale|edp||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+bdk-parfums|Gris Charnel|extrait||||||||||src=https://bdkparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+# --- D.S. & Durga (29) ---
+ds-durga|Grey Blazer|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Once Upon A Time In The Red Southwest|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Rockaway Beach|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Wipeout!|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Rose Pacific|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Resurrected Corpse Flower|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Ain't That Sweet|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Debaser In Bloom|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Amber Kiso|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Crush Balls|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Cognac Reign|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Pistachio|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Rum Bay Rum|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Golfjazz|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Cowgirl Grass|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|I Don't Know What|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Debaser|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Big Sur Eucalyptus|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Black Magenta|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Burning Barbershop|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|The Carlyle|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+ds-durga|Steamed Rainbow|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Radio Bombay|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Jazmin Yucatan|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Bowmakers|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Coriander|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Rose Atlantic|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Cowboy Grass|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+ds-durga|Notorious Oud|edp||||||||||src=https://dsanddurga.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+# --- Floraïku (30) ---
+floraiku|Gong|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium;sizes=30
+floraiku|Sand And Skin|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+floraiku|Birdwatcher|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium;sizes=30
+floraiku|Between Two Trees|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium;sizes=30
+floraiku|Sound Of A Ricochet|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Spring River|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|One Umbrella For Two|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+floraiku|And Your Lips|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+floraiku|Just A Rose|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Opening Night|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Flying South|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|I Dream Of Paris|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Rise And Fall|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|I See The Clouds Go By|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Lightspeed|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Boyish|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Golden Eyes|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Levitating|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Here Comes The Light|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Volcanic Flowers|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Flowers Turn Purple|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|My Shadow On The Wall|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Sleeping On The Roof|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Cricket Song|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|I Am Not A Flower|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|My Love Has The Colour Of The Night|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|In The Rain|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|Ao|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|In The Dark|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+floraiku|The Mountain Standing Still|edp||||||||||src=https://floraiku.com/collections/all;verified=2026-12-02;conf=medium
+# --- Histoires de Parfums (29) ---
+histoires-de-parfums|This is not a blue bottle 1/.8|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|Tubéreuse Nuit Blanche|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|This is not a blue bottle 1/.7|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|Encens Roi|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1472|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|This is not a blue bottle 1/.3|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|This is not a blue bottle 1/.1|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|This is not a blue bottle 1/.2|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|Noir Patchouli|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1969|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|Ambre 114|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|Fidelis|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60
+histoires-de-parfums|Veni|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60
+histoires-de-parfums|Irrévérent|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60
+histoires-de-parfums|Prolixe|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60
+histoires-de-parfums|Outrecuidant|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60
+histoires-de-parfums|Rosam|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60
+histoires-de-parfums|This is not a blue bottle 1/.4|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|This is not a blue bottle 1/.5|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|7753|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|This is not a blue bottle 1/.6|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/115
+histoires-de-parfums|1725|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1828|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1889 Moulin Rouge|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1740|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1876|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1826|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1804|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+histoires-de-parfums|1899|parfum||||||||||src=https://histoiresdeparfums.com/collections/all;verified=2026-12-02;conf=medium;sizes=15/60/120
+# --- Imaginary Authors (27) ---
+imaginary-authors|Longing For Light|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium
+imaginary-authors|Impassable Wilderness|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Yesterday Haze|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|O, Unknown!|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Telegrama|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|A Little Secret|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Dipped in Chocolate|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Whispered Myths|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|How To Say Bicycle In French|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Blend No. 83|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Mosaic|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Every Storm A Serenade|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Untamable|other|||u|||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|The Language Of Glaciers|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Bull's Blood|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|A WHIFF OF WAFFLE CONE 1st EDITION|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|In Love With Everything|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Fox In The Flowerbed|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|A Whiff Of Waffle Cone|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|The Soft Lawn|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Sundrunk|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Slow Explosions|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Saint Julep|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Memoirs Of A Trespasser|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Falling Into The Sea|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|Cape Heartache|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+imaginary-authors|A City On Fire|other||||||||||src=https://imaginaryauthors.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+# --- Juliette Has a Gun (30) ---
+juliette-has-a-gun|Purple Trouble|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|White Spirit|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+juliette-has-a-gun|Madeleine Impériale|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+juliette-has-a-gun|Liquid Illusion|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+juliette-has-a-gun|Banana Rush|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Powder Love|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Miami Shake|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Ex Vetiver|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Juliette|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Ode to Dullness|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Lust For Sun|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Midnight Oud|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+juliette-has-a-gun|Ego Stratis|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Lady Vengeance|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Magnolia Bliss|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Another oud|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+juliette-has-a-gun|Musc Invisible|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Pear Inc.|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Lili Fantasy|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Lipstick Fever|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Superdose|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+juliette-has-a-gun|Vanilla Vibes|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Moscow Mule|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Sunny Side Up|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Into the void|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+juliette-has-a-gun|Anyway|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Miss Charming|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Mmmm...|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+juliette-has-a-gun|Not a Perfume|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100/200
+juliette-has-a-gun|Gentlewoman|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+# --- Kayali (36) ---
+kayali|Yum Vanilla Cupcake 108|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Vanilla Royale Sugared Patchouli 64|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Boujee Kitty Caramel Milk 22|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Matcha 45|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Latte 41|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Bouquet 27|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Sweet Peach 35|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Plush Pear 23|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Santal 34|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Musk 12|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Oudgasm Chocolate Oud 11|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Dapper Daddy Saffron Oud|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+kayali|Vacay in a Bottle Maldives in a Bottle Ylang Coco 20|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Yum Pistachio Gelato 33|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Yum Boujee Marshmallow 81|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Utopia Vanilla Coco 21|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Vanilla Candy Rock Sugar 42|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Vanilla 28|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Vacay in a Bottle Maui in a Bottle Sweet Banana 37|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Vacay in a Bottle Marrakesh in a Bottle Orange Blossom 24|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Vacay in a Bottle Capri in a Bottle Lemon Sugar 14|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|The Wedding Velvet Santal 35|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|The Wedding Silk Santal 36|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Sweet Diamond Pink Pepper 25|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Oudgasm Vanilla Oud 36|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Tobacco Oud 04|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Smoky Oud 07|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Rose Oud 16|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Milky Musk Oud 30|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Café Oud 19|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Lovefest Burning Cherry 48|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Invite Only Amber 23|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Fleur Majesty Rose Royale 31|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Sparkling Lychee 39|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Juicy Apple 01|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Déjà Vu White Flower 57|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+# --- Maison Crivelli (missing references) (19) ---
+maison-crivelli|Tobacco Carnaval|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Musc Nurāsana|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Safran Secret|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Tubéreuse Astrale|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Papyrus Moléculaire|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Oud Stallion|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Oud Cadenza|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Lys Sølaberg|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Cuir Infrarouge|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Rose Saltifolia|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Santal Volcanique|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Iris Malikhân|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Patchouli Magnetik|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+maison-crivelli|Ambre Chromatique|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+maison-crivelli|Bois Datchai|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Neroli Nasimba|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Absinthe Boréale|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium
+maison-crivelli|Citrus Batikanga|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30
+maison-crivelli|Absinthe Boréale|edp||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+# --- Memo Paris (40) ---
+memo-paris|Siwa|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Odéon Sunset|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Cosmos|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|West 34|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Adare|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|African Rose|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Sky Paris Sky|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Darling Point|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Essences Filages|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium
+memo-paris|Irish Oud|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Cap Camarat|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Omnia Omnibus Ubique|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Menorca|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Odéon Rosebud|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Ocean Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Red Island|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Honey Dragon|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Marfa|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75/200
+memo-paris|Zante|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Portobello Road|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Odéon|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75/200
+memo-paris|Palais Bourbon|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|African Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75/200
+memo-paris|Irish Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Ithaque|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Abu Dhabi|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Inlé|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75
+memo-paris|Madurai|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/75/200
+memo-paris|Indian Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Flåm|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Corfu|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Sicilian Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Eau de Memo|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+memo-paris|Winter Palace|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Tamarindo|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Ilha Do Mel|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Kedu|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|Italian Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+memo-paris|French Leather|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75/200
+memo-paris|Sintra|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
+# --- Ormonde Jayne (29) ---
+ormonde-jayne|Vanilla Aube|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Bijou Zafran|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Patchouli d'Atlas|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Vetiveria|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Arabesque|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Sakura|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Verano|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Kashmir|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Bukhara|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Babylonia|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Muscat|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Byzance|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Xi'an|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Levant|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Damask|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Evernia|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Ambre Royal|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Isfarkand|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Ormonde Man|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Ormonde Woman|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Tolu|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Ta'if|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Champaca|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Frangipani|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Osmanthus|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Montabaco Aruba|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Montabaco Cuba|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Montabaco Rio|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+ormonde-jayne|Qi Intensivo|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
+# --- Swiss Arabian (missing references; EDP/spray confirmed on the product page) (18) ---
+swiss-arabian|Passion Of Venice|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Intense Pride|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Edge Intense|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Edge|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Mint And Wood|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|The Collector’s Edition|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Shaghaf Women Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Shaghaf Men Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Heritage Men Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Heritage Women Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Cities Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Collector's Edition 1|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Collection's Edition 2|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Collector's Edition 2|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Swiss Arabian Exclusive Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Harmony Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|The Collector’s Edition Ii|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|The Collector's Edition Iii|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+# --- Vilhelm Parfumerie (31) ---
+vilhelm-parfumerie|Peony Couture|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+vilhelm-parfumerie|Flashpoint|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Machiavelli|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+vilhelm-parfumerie|Morning Chess|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=20/50/100
+vilhelm-parfumerie|Modest Mimosa|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Poets Of Berlin|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=20/50/100
+vilhelm-parfumerie|Faces Of Francis|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=20/50/100
+vilhelm-parfumerie|Oligarch|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+vilhelm-parfumerie|Dear Lord|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Purple Fig|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Great Lord|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+vilhelm-parfumerie|Sun Cities|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+vilhelm-parfumerie|Chimilka|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
+vilhelm-parfumerie|Sparkling Jo|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Back To The Roots|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Stockholm 1978|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Black Citrus|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Chicago High|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|London Funk|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|To My Father|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Basilico & Fellini|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Mango Skin|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|The Oud Affair|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Smoke Show|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Dirty Velvet|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Darling Nikki|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Moon Carnival|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Fleur Burlesque|other|||||gardenia,jasmine|sandalwood|amber|||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Dear Polly|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Opus Kore|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|125th & Bloom|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+# --- Zoologist (43) ---
+zoologist|Raccoon Urban Edition|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Toucan|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Elephant Sanctuary Edition|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Chameleon Tropical Blooms Edition|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Lovebird|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Koala Joey Edition|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Portuguese Man O' War|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Orchid Mantis|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Olm|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Beaver Maple Edition|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|King Cobra|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Rabbit|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Harvest Mouse|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Penguin|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Dodo Jackfruit Edition|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Tiger|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Northern Cardinal|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Macaque Fuji Apple Edition|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Cockatiel|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Sacred Scarab|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Cow|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Seahorse|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Chipmunk|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Macaque Yuzu Edition|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Dragonfly (2021)|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Snowy Owl|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Musk Deer|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Rhinoceros (2020)|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Koala|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Sloth|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Bat (2020)|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Bee|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Squid|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Chameleon|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Tyrannosaurus Rex|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Hyrax|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Moth|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Camel|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Elephant|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Civet|other|||u|||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Nightingale|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Hummingbird|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium
+zoologist|Panda|other||||||||||src=https://zoologistperfumes.com/collections/all;verified=2026-12-02;conf=medium

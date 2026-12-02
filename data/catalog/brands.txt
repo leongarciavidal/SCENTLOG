@@ -91,3 +91,13 @@ str8|STR8|GR|mass||
 carner-barcelona|Carner Barcelona|ES|niche||carner
 etat-libre-d-orange|Etat Libre d'Orange|FR|niche||elo
 rayhaan|Rayhaan||middle_eastern||rayhaan
+ds-durga|D.S. & Durga|US|niche||dsd
+floraiku|Floraïku|FR|niche||
+histoires-de-parfums|Histoires de Parfums|FR|niche||hdp
+imaginary-authors|Imaginary Authors|US|niche||ia
+juliette-has-a-gun|Juliette Has a Gun|FR|niche||jhag
+kayali|Kayali|US|niche||
+memo-paris|Memo Paris|FR|niche||memo
+ormonde-jayne|Ormonde Jayne|GB|niche||oj
+vilhelm-parfumerie|Vilhelm Parfumerie||niche||vilhelm
+zoologist|Zoologist|CA|niche||

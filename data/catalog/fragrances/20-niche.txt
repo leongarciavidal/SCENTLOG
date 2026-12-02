@@ -15,7 +15,7 @@ creed|Love in White|edp|2005|floral|f|||||floral,powdery,fresh||
 xerjoff|Naxos|edp|2015|aromatic-fougere|u|||||honey,tobacco,lavender,sweet||
 xerjoff|Erba Pura|edp|2019|floral-fruity|u|||||fruity,sweet,musky,citrus||
 xerjoff|1888|edp||amber|u|||||amber,citrus,warm-spicy||
-xerjoff|Alexandria II|edp||woody|u|||||oud,woody,rose,amber||
+xerjoff|Alexandria II|parfum||woody|u|||||oud,woody,rose,amber||
 # --- Parfums de Marly ------------------------------------------------------------------------------------
 parfums-de-marly|Layton|edp|2016|amber|m|Hamid Merati-Kashani|apple,lavender,bergamot,mandarin|geranium,violet,jasmine|vanilla,cardamom,sandalwood,pepper|sweet,lavender,warm-spicy,vanilla,fruity||
 parfums-de-marly|Herod|edp|2012|amber|m|||||tobacco,warm-spicy,vanilla,sweet||
@@ -50,7 +50,7 @@ amouage|Guidance|edp|2022|amber|u|||||sweet,fruity,amber||
 initio|Oud for Greatness|edp|2018|woody|u|||||oud,warm-spicy,woody,smoky||
 initio|Side Effect|edp|2016|amber|u|||||tobacco,vanilla,warm-spicy,sweet||
 initio|Rehab|edp|2018|aromatic|u|||||lavender,musky,woody||
-initio|Musk Therapy|edp|2018|floral|u|||||musky,fresh,powdery||
+initio|Musk Therapy|extrait|2018|floral|u|||||musky,fresh,powdery||
 initio|Atomic Rose|edp||floral|u|||||rose,fruity,musky||
 # --- Nishane --------------------------------------------------------------------------------------------
 nishane|Hacivat|extrait|2017|chypre-fruity|u|Jorge Lee||||fruity,woody,citrus||

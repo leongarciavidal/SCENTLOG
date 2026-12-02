@@ -25,7 +25,7 @@
  *  - Year, perfumer, family and accords stay empty: Shopify listings rarely
  *    state them reliably. Fill them from verified sources afterwards.
  */
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -38,6 +38,11 @@ const file = process.argv[2];
 const brand = arg("brand");
 const source = arg("source");
 const conc = arg("conc") ?? "other";
+// Only these product_type values (comma-separated, case-insensitive), e.g. "Eau de Parfum,Extrait".
+const onlyTypes =
+  arg("types")
+    ?.split(",")
+    .map((t) => t.trim().toLowerCase()) ?? null;
 const today = new Date().toISOString().slice(0, 10);
 if (!file || !brand || !source) {
   console.error(
@@ -107,24 +112,68 @@ function mapNote(raw) {
   return null;
 }
 
+// --- existing records of this brand (never duplicated) --------------------------
+const existing = new Map(); // normalised name → Set of concentrations
+for (const f of ["10-designer", "20-niche", "30-middle-eastern", "40-mass", "50-additions"].concat(
+  (() => {
+    try {
+      return readdirSync(path.join(ROOT, "data/catalog/fragrances"))
+        .filter((x) => x.endsWith(".txt"))
+        .map((x) => x.replace(/\.txt$/, ""));
+    } catch {
+      return [];
+    }
+  })(),
+)) {
+  let text = "";
+  try {
+    text = readFileSync(path.join(ROOT, `data/catalog/fragrances/${f}.txt`), "utf8");
+  } catch {
+    continue;
+  }
+  for (const line of text.split("\n")) {
+    const c = line.split("|").map((x) => x.trim());
+    if (c[0] !== brand || !c[1]) continue;
+    const key = normalise(c[1]);
+    existing.set(key, new Set([...(existing.get(key) ?? []), c[2]]));
+  }
+}
+
 // --- products ----------------------------------------------------------------
 const SKIP =
   /\b(set|duo|trio|coffret|discovery|initiation|calendar|sample|miniature|mini|travel|refill|candle|soap|lotion|cream|shower|body|hair|deodorant|home|room|diffuser|gift|bundle box|layer)\b/i;
 const products = JSON.parse(readFileSync(file, "utf8")).products ?? [];
 const unknown = new Map();
 const out = [];
-const seen = new Set();
+const seen = new Map();
+const GENDERS_BY_LABEL = {
+  men: "m",
+  man: "m",
+  him: "m",
+  homme: "m",
+  women: "f",
+  woman: "f",
+  her: "f",
+  femme: "f",
+  unisex: "u",
+};
 
 for (const p of products) {
+  if (onlyTypes && !onlyTypes.includes((p.product_type ?? "").trim().toLowerCase())) continue;
   const variants = (p.variants ?? []).map((v) => v.title ?? "");
   // Tags are noisy (multilingual keywords): only exact set-like tags count.
   const setTag = (p.tags ?? []).some((t) =>
     /^(set|duo|discovery set|layer lab|gift set)$/i.test(t),
   );
-  const text = `${p.title} ${variants.join(" ")}`;
+  // Excluded when the title says so, or when EVERY variant is a sample/set
+  // (a 10 ml miniature next to full sizes does not exclude the fragrance).
+  const allVariantsSkip = variants.length > 0 && variants.every((v) => SKIP.test(v));
   if (
     setTag ||
-    SKIP.test(text) ||
+    SKIP.test(p.title) ||
+    allVariantsSkip ||
+    // Oils, incense and solid products sold by weight are not sprays.
+    /\b(grm|gm|grams?|bakhoor|bukhoor|dukhoon|dehn|oil|attar|mukhalat|duet)\b/i.test(p.title) ||
     /\+|\bx\b/i.test(p.title) ||
     /\d+\s*x\s*\d/i.test(variants.join(" "))
   ) {
@@ -133,18 +182,38 @@ for (const p of products) {
   }
   const name = titleCase(
     p.title
-      .replace(/\b(eau de parfum|eau de toilette|extrait de parfum|parfum|edp|edt)\b/gi, "")
+      .replace(/\s*\|\s*/g, " ")
+      .replace(/\b(eau de parfum|eau de toilette|extrait de parfum|extrait|parfum|edp|edt)\b/gi, "")
+      .replace(/\b\d+([.,]\d+)?\s*ml\b/gi, "")
+      .replace(/\s*[-–—|,]\s*$/, "")
+      .replace(/^\s*[-–—|,]\s*/, "")
       .replace(/\s+/g, " ")
       .trim(),
   );
-  if (seen.has(name.toLowerCase())) continue;
-  seen.add(name.toLowerCase());
+  const theConc =
+    conc === "auto" ? detectConc(`${p.handle} ${p.title} ${p.product_type ?? ""}`) : conc;
+  const key = `${name.toLowerCase()}|${theConc}`;
+  const known = existing.get(normalise(name));
+  if (known && (known.has(theConc) || theConc === "other")) {
+    console.error(`skip (already in the catalogue): ${name} ${theConc}`);
+    continue;
+  }
 
   const sizes = [
     ...new Set(
-      variants.flatMap((v) => [...v.matchAll(/(\d{2,4})\s*ml/gi)].map((m) => Number(m[1]))),
+      [...variants, p.title, p.product_type ?? ""].flatMap((v) =>
+        [...v.matchAll(/(\d{2,4})\s*ml/gi)].map((m) => Number(m[1])),
+      ),
     ),
-  ].sort((a, b) => a - b);
+  ]
+    .filter((ml) => ml >= 15)
+    .sort((a, b) => a - b);
+  // Same fragrance listed once per size: merge the sizes into the first entry.
+  if (seen.has(key)) {
+    const row = seen.get(key);
+    row.sizes = [...new Set([...row.sizes, ...sizes])].sort((a, b) => a - b);
+    continue;
+  }
 
   const body = (p.body_html ?? "")
     .replace(/<[^>]+>/g, " ")
@@ -175,33 +244,21 @@ for (const p of products) {
     mapped = [[], [], []];
   }
 
-  const flags = [`src=${source}`, `verified=${today}`, "conf=medium"];
-  if (sizes.length) flags.push(`sizes=${sizes.join("/")}`);
+  const gender =
+    GENDERS_BY_LABEL[(p.product_type ?? "").trim().toLowerCase()] ??
+    (p.tags ?? []).map((t) => GENDERS_BY_LABEL[t.trim().toLowerCase()]).find(Boolean) ??
+    "";
   const [top, heart, base] = mapped.map((l) => [...new Set(l)].join(","));
-  out.push(
-    [
-      brand,
-      name,
-      conc === "auto" ? detectConc(`${p.handle} ${p.title}`) : conc,
-      "",
-      "",
-      "",
-      "",
-      top,
-      heart,
-      base,
-      "",
-      "",
-      flags.join(";"),
-    ].join("|"),
-  );
+  const row = { name, conc: theConc, gender, top, heart, base, sizes };
+  seen.set(key, row);
+  out.push(row);
 }
 
 function detectConc(text) {
   const t = text.toLowerCase();
   if (/extrait/.test(t)) return "extrait";
-  if (/eau[- ]de[- ]parfum/.test(t)) return "edp";
-  if (/eau[- ]de[- ]toilette/.test(t)) return "edt";
+  if (/eau[- ]de[- ]parfum|\bedp\b/.test(t)) return "edp";
+  if (/eau[- ]de[- ]toilette|\bedt\b/.test(t)) return "edt";
   if (/eau[- ]de[- ]cologne|\bcologne\b/.test(t)) return "edc";
   if (/\bparfum\b/.test(t)) return "parfum";
   return "other";
@@ -212,7 +269,29 @@ function titleCase(s) {
   return s.toLowerCase().replace(/(^|[\s\-(])([a-zà-ÿ])/g, (_, a, b) => a + b.toUpperCase());
 }
 
-console.log(out.join("\n"));
+console.log(
+  out
+    .map((r) => {
+      const flags = [`src=${source}`, `verified=${today}`, "conf=medium"];
+      if (r.sizes.length) flags.push(`sizes=${r.sizes.join("/")}`);
+      return [
+        brand,
+        r.name,
+        r.conc,
+        "",
+        "",
+        r.gender,
+        "",
+        r.top,
+        r.heart,
+        r.base,
+        "",
+        "",
+        flags.join(";"),
+      ].join("|");
+    })
+    .join("\n"),
+);
 if (unknown.size) {
   console.error(
     `\nNotes not in the vocabulary (pyramids left empty for those products):\n  ${[...unknown]
