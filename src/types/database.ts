@@ -347,6 +347,124 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"news_article_brands": {
+                  Row: {
+                    "article_id": string,"brand_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "article_id": string,"brand_id": string
+                  }
+                  Update: {
+                    "article_id"?: string,"brand_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "news_article_brands_article_id_fkey"
+      columns: ["article_id"]
+isOneToOne: false
+      referencedRelation: "news_articles"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "news_article_brands_brand_id_fkey"
+      columns: ["brand_id"]
+isOneToOne: false
+      referencedRelation: "brand_stats"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "news_article_brands_brand_id_fkey"
+      columns: ["brand_id"]
+isOneToOne: false
+      referencedRelation: "brands"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"news_article_fragrances": {
+                  Row: {
+                    "article_id": string,"fragrance_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "article_id": string,"fragrance_id": string
+                  }
+                  Update: {
+                    "article_id"?: string,"fragrance_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "news_article_fragrances_article_id_fkey"
+      columns: ["article_id"]
+isOneToOne: false
+      referencedRelation: "news_articles"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "news_article_fragrances_fragrance_id_fkey"
+      columns: ["fragrance_id"]
+isOneToOne: false
+      referencedRelation: "fragrances"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"news_articles": {
+                  Row: {
+                    "ai_assisted": boolean,"body_en": string | null,"body_es": string | null,"category": Database["public"]['Enums']["news_category"],"created_at": string,"excerpt_en": string | null,"excerpt_es": string | null,"id": string,"is_demo": boolean,"is_featured": boolean,"published_at": string | null,"reviewed_at": string | null,"reviewed_by": string | null,"slug": string,"source_id": string | null,"source_name": string | null,"source_published_at": string | null,"source_url": string | null,"status": Database["public"]['Enums']["news_status"],"title_en": string | null,"title_es": string | null,"updated_at": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "ai_assisted"?: boolean,"body_en"?: string | null,"body_es"?: string | null,"category": Database["public"]['Enums']["news_category"],"created_at"?: string,"excerpt_en"?: string | null,"excerpt_es"?: string | null,"id"?: string,"is_demo"?: boolean,"is_featured"?: boolean,"published_at"?: string | null,"reviewed_at"?: string | null,"reviewed_by"?: string | null,"slug": string,"source_id"?: string | null,"source_name"?: string | null,"source_published_at"?: string | null,"source_url"?: string | null,"status"?: Database["public"]['Enums']["news_status"],"title_en"?: string | null,"title_es"?: string | null,"updated_at"?: string
+                  }
+                  Update: {
+                    "ai_assisted"?: boolean,"body_en"?: string | null,"body_es"?: string | null,"category"?: Database["public"]['Enums']["news_category"],"created_at"?: string,"excerpt_en"?: string | null,"excerpt_es"?: string | null,"id"?: string,"is_demo"?: boolean,"is_featured"?: boolean,"published_at"?: string | null,"reviewed_at"?: string | null,"reviewed_by"?: string | null,"slug"?: string,"source_id"?: string | null,"source_name"?: string | null,"source_published_at"?: string | null,"source_url"?: string | null,"status"?: Database["public"]['Enums']["news_status"],"title_en"?: string | null,"title_es"?: string | null,"updated_at"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "news_articles_reviewed_by_fkey"
+      columns: ["reviewed_by"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "news_articles_source_id_fkey"
+      columns: ["source_id"]
+isOneToOne: false
+      referencedRelation: "news_sources"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"news_fetch_logs": {
+                  Row: {
+                    "ai_input_tokens": number,"ai_output_tokens": number,"error": string | null,"finished_at": string | null,"id": string,"items_duplicate": number,"items_found": number,"items_new": number,"source_id": string | null,"started_at": string,"status": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "ai_input_tokens"?: number,"ai_output_tokens"?: number,"error"?: string | null,"finished_at"?: string | null,"id"?: string,"items_duplicate"?: number,"items_found"?: number,"items_new"?: number,"source_id"?: string | null,"started_at"?: string,"status"?: string
+                  }
+                  Update: {
+                    "ai_input_tokens"?: number,"ai_output_tokens"?: number,"error"?: string | null,"finished_at"?: string | null,"id"?: string,"items_duplicate"?: number,"items_found"?: number,"items_new"?: number,"source_id"?: string | null,"started_at"?: string,"status"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "news_fetch_logs_source_id_fkey"
+      columns: ["source_id"]
+isOneToOne: false
+      referencedRelation: "news_sources"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"news_sources": {
+                  Row: {
+                    "created_at": string,"feed_url": string | null,"homepage_url": string,"id": string,"is_active": boolean,"language": string,"last_fetched_at": string | null,"name": string,"terms_checked_on": string | null,"terms_notes": string | null,"terms_url": string | null,"updated_at": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"feed_url"?: string | null,"homepage_url": string,"id"?: string,"is_active"?: boolean,"language"?: string,"last_fetched_at"?: string | null,"name": string,"terms_checked_on"?: string | null,"terms_notes"?: string | null,"terms_url"?: string | null,"updated_at"?: string
+                  }
+                  Update: {
+                    "created_at"?: string,"feed_url"?: string | null,"homepage_url"?: string,"id"?: string,"is_active"?: boolean,"language"?: string,"last_fetched_at"?: string | null,"name"?: string,"terms_checked_on"?: string | null,"terms_notes"?: string | null,"terms_url"?: string | null,"updated_at"?: string
+                  }
+                  Relationships: [
+                    
+                  ]
                 },"notes": {
                   Row: {
                     "id": string,"name_en": string,"name_es": string,"slug": string
@@ -587,7 +705,7 @@ isOneToOne: false
                            }
           }
           Enums: {
-            "activity_type": "diary_entry"|"review"|"list"|"follow"|"diary_log"|"fragrance_like"|"review_like"|"list_like"|"favorite"|"rating","diary_status": "owned"|"tested"|"wishlist"|"finished","fragrance_concentration": "edc"|"edt"|"edp"|"parfum"|"extrait"|"other","note_layer": "top"|"heart"|"base"
+            "activity_type": "diary_entry"|"review"|"list"|"follow"|"diary_log"|"fragrance_like"|"review_like"|"list_like"|"favorite"|"rating","diary_status": "owned"|"tested"|"wishlist"|"finished","fragrance_concentration": "edc"|"edt"|"edp"|"parfum"|"extrait"|"other","news_category": "new_releases"|"industry"|"trends"|"niche"|"ingredients"|"events","news_status": "pending"|"approved"|"published"|"rejected"|"archived","note_layer": "top"|"heart"|"base"
           }
           CompositeTypes: {
             [_ in never]: never
@@ -707,7 +825,7 @@ export const Constants = {
           }
         },"public": {
           Enums: {
-            "activity_type": ["diary_entry", "review", "list", "follow", "diary_log", "fragrance_like", "review_like", "list_like", "favorite", "rating"],"diary_status": ["owned", "tested", "wishlist", "finished"],"fragrance_concentration": ["edc", "edt", "edp", "parfum", "extrait", "other"],"note_layer": ["top", "heart", "base"]
+            "activity_type": ["diary_entry", "review", "list", "follow", "diary_log", "fragrance_like", "review_like", "list_like", "favorite", "rating"],"diary_status": ["owned", "tested", "wishlist", "finished"],"fragrance_concentration": ["edc", "edt", "edp", "parfum", "extrait", "other"],"news_category": ["new_releases", "industry", "trends", "niche", "ingredients", "events"],"news_status": ["pending", "approved", "published", "rejected", "archived"],"note_layer": ["top", "heart", "base"]
           }
         }
 } as const

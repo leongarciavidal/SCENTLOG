@@ -494,3 +494,57 @@ from (values
 join public.fragrances fr on fr.slug = x.fragrance
 join public.notes n on n.slug = x.note
 on conflict do nothing;
+
+-- =============================================================================
+-- SCENTLOG JOURNAL — demo articles (LOCAL DEVELOPMENT ONLY)
+-- -----------------------------------------------------------------------------
+-- This seed file is never pushed to the hosted database. The articles are
+-- marked is_demo, carry a visible DEMO label and contain no real news: they
+-- only exist to preview the Journal layout.
+-- =============================================================================
+insert into public.news_articles
+  (slug, status, category, is_featured, is_demo, title_en, title_es, excerpt_en, excerpt_es,
+   body_en, body_es, published_at)
+select
+  'demo-' || x.slug, 'published', x.category::public.news_category, x.featured, true,
+  'Demo: ' || x.title_en, 'Demo: ' || x.title_es,
+  'Sample text to preview the Journal layout. This is not real news.',
+  'Texto de ejemplo para previsualizar el Journal. No es una noticia real.',
+  'This article is sample content used during development to preview how a Journal story looks.' || E'\n\n' ||
+  'Real articles are written from a source''s headline and summary, reviewed by an editor and always credited with a link to the original.' || E'\n\n' ||
+  'Nothing in this text describes a real event.',
+  'Este artículo es contenido de ejemplo para ver cómo queda una noticia del Journal durante el desarrollo.' || E'\n\n' ||
+  'Las noticias reales se redactan a partir del titular y el resumen de una fuente, las revisa un editor y siempre enlazan al original.' || E'\n\n' ||
+  'Nada de este texto describe un hecho real.',
+  now() - (x.age || ' hours')::interval
+from (values
+  ('featured-story', 'new_releases', true,  'Featured story layout',      'Diseño de la noticia destacada', 2),
+  ('industry-story', 'industry',     false, 'Industry story layout',      'Diseño de noticia de industria', 5),
+  ('trends-story',   'trends',       false, 'Trends story layout',        'Diseño de noticia de tendencias', 9),
+  ('niche-story',    'niche',        false, 'Niche perfumery story',      'Noticia de perfumería nicho', 20),
+  ('ingredients',    'ingredients',  false, 'Ingredients and creation',   'Ingredientes y creación', 30),
+  ('events-story',   'events',       false, 'Events story layout',        'Diseño de noticia de eventos', 48)
+) as x (slug, category, featured, title_en, title_es, age)
+on conflict (slug) do nothing;
+
+insert into public.news_articles
+  (slug, status, category, is_demo, title_en, title_es, excerpt_en, excerpt_es)
+values
+  ('demo-pending-story', 'pending', 'trends', true,
+   'Demo: a story waiting for review', 'Demo: una noticia pendiente de revisión',
+   'Sample text. Not real news.', 'Texto de ejemplo. No es una noticia real.')
+on conflict (slug) do nothing;
+
+insert into public.news_article_fragrances (article_id, fragrance_id)
+select a.id, f.id
+from public.news_articles a
+join public.fragrances f on f.slug in ('le-labo-another-13-edp', 'byredo-mojave-ghost-edp')
+where a.slug = 'demo-featured-story'
+on conflict do nothing;
+
+insert into public.news_article_brands (article_id, brand_id)
+select a.id, b.id
+from public.news_articles a
+join public.brands b on b.slug in ('le-labo', 'byredo')
+where a.slug = 'demo-featured-story'
+on conflict do nothing;

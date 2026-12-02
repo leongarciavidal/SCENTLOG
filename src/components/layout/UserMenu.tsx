@@ -14,10 +14,12 @@ export async function UserMenu({
   username,
   displayName,
   avatarUrl,
+  isAdmin = false,
 }: {
   username: string;
   displayName: string | null;
   avatarUrl: string | null;
+  isAdmin?: boolean;
 }) {
   const t = await getTranslations("Nav");
   const locale = await getLocale();
@@ -56,6 +58,11 @@ export async function UserMenu({
         <Link href="/settings/profile" className={itemClass}>
           {t("settings")}
         </Link>
+        {isAdmin ? (
+          <Link href="/admin/journal" className={itemClass}>
+            {t("journalAdmin")}
+          </Link>
+        ) : null}
         <div className="my-1.5 h-px bg-line" />
         <form action={signOut.bind(null, locale)}>
           <button type="submit" className={`${itemClass} w-full text-left`}>

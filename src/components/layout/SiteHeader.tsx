@@ -18,7 +18,7 @@ import { Wordmark } from "./Wordmark";
 /** Main sections. On small screens only the `mobile` ones show; all are in the footer. */
 const NAV: {
   href: string;
-  label: "discover" | "fragrances" | "brands" | "lists" | "feed";
+  label: "discover" | "fragrances" | "brands" | "lists" | "journal" | "feed";
   mobile: boolean;
   auth?: boolean;
 }[] = [
@@ -26,6 +26,7 @@ const NAV: {
   { href: "/fragrances", label: "fragrances", mobile: true },
   { href: "/brands", label: "brands", mobile: false },
   { href: "/lists", label: "lists", mobile: false },
+  { href: "/journal", label: "journal", mobile: false },
   { href: "/feed", label: "feed", mobile: false, auth: true },
 ];
 
@@ -58,6 +59,7 @@ export async function SiteHeader() {
               username={profile.username}
               displayName={profile.display_name}
               avatarUrl={profile.avatar_url}
+              isAdmin={profile.is_admin}
             />
           ) : (
             <div className="flex items-center gap-4 border-l border-line pl-3 sm:border-0 sm:pl-0">

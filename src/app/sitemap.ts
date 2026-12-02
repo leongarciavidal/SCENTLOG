@@ -23,7 +23,7 @@ function entry(
   };
 }
 
-/** Public pages only: catalogue, houses, perfumers, public lists and profiles. */
+/** Public pages only: catalogue, houses, perfumers, public lists, profiles and the Journal. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages = [
     entry("", null, 1),
@@ -31,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/fragrances", null, 0.9),
     entry("/brands", null, 0.7),
     entry("/lists", null, 0.7),
+    entry("/journal", null, 0.8),
     entry("/privacy", null, 0.1),
     entry("/terms", null, 0.1),
     entry("/cookies", null, 0.1),
@@ -43,7 +44,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const supabase = createClient<Database>(config.url, config.publishableKey, {
     auth: { persistSession: false },
   });
-  const [fragrances, brands, perfumers, lists, profiles] = await Promise.all([
+  const [fragrances, brands, perfumers, lists, profiles, articles] = await Promise.all([
     supabase.from("fragrances").select("slug, updated_at").limit(50000),
     supabase.from("brands").select("slug, updated_at").limit(10000),
     supabase.from("perfumers").select("slug").limit(10000),
@@ -54,6 +55,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .gt("item_count", 0)
       .limit(50000),
     supabase.from("profiles").select("username, updated_at").limit(50000),
+    supabase
+      .from("news_articles")
+      .select("slug, updated_at")
+      .eq("status", "published")
+      .eq("is_demo", false)
+      .limit(50000),
   ]);
 
   return [
@@ -63,5 +70,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(perfumers.data ?? []).map((p) => entry(`/perfumers/${p.slug}`, null, 0.4)),
     ...(lists.data ?? []).map((l) => entry(`/lists/${l.id}`, l.updated_at, 0.5)),
     ...(profiles.data ?? []).map((p) => entry(`/${p.username}`, p.updated_at, 0.3)),
+    ...(articles.data ?? []).map((a) => entry(`/journal/${a.slug}`, a.updated_at, 0.7)),
   ];
 }

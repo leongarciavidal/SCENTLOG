@@ -19,6 +19,7 @@ export default function robots(): MetadataRoute.Robots {
         "/*/reset-password",
         "/*/lists/new",
         "/*/lists/*/edit",
+        "/*/admin",
       ],
     },
     sitemap: `${siteUrl}/sitemap.xml`,

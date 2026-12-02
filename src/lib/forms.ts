@@ -36,6 +36,13 @@ export type ErrorCode =
   | "titleTooLong"
   | "descriptionTooLong"
   | "confirmMismatch"
+  | "tooLong"
+  | "urlInvalid"
+  | "slugInvalid"
+  | "alreadyUsed"
+  | "unknownSlugs"
+  | "incompleteForPublish"
+  | "termsRequired"
   | "unknown";
 
 /** Codes for success messages → Forms.success */
@@ -49,7 +56,9 @@ export type SuccessCode =
   | "reviewSaved"
   | "commentAdded"
   | "listSaved"
-  | "logSaved";
+  | "logSaved"
+  | "articleSaved"
+  | "sourceSaved";
 
 /** State returned by every form Server Action (used with React's useActionState). */
 export type FormState<Field extends string = string> = {

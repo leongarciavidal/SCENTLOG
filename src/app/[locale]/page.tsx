@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { getFeaturedFragrances } from "@/features/fragrances/queries";
 import type { Metadata } from "next";
 
+import { JournalHomeSection } from "@/features/journal/components/JournalHomeSection";
 import { getRecentReviews } from "@/features/reviews/queries";
 import { Link } from "@/i18n/navigation";
 import { alternatesFor } from "@/lib/seo";
@@ -139,6 +140,9 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           ) : null}
         </Container>
       </section>
+
+      {/* -------------------------------------------------------------- Journal */}
+      <JournalHomeSection locale={locale} />
 
       {/* -------------------------------------------------------------- Reviews */}
       <section
