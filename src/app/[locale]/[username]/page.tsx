@@ -235,10 +235,10 @@ export default async function ProfileOverviewPage({ params }: Props) {
                 <li key={tag}>
                   <Link
                     href={`${base}/tags/${encodeURIComponent(tag)}`}
-                    className="inline-flex h-7 items-center gap-1.5 rounded-sm bg-elevated px-2.5 text-xs text-fg-muted hover:text-fg"
+                    className="inline-flex h-8 items-center gap-2 rounded-sm bg-elevated px-3 text-xs font-semibold tracking-[0.08em] text-fg-muted uppercase hover:text-accent"
                   >
                     #{tag}
-                    <span className="text-fg-faint tabular-nums">{count}</span>
+                    <span className="font-normal text-fg-faint tabular-nums">{count}</span>
                   </Link>
                 </li>
               ))}
