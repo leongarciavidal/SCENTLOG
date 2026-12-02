@@ -276,7 +276,8 @@
     "logsEmptyOwn": "Log a wear from any fragrance page to start your diary.",
     "logsEmpty": "No diary entries yet.",
     "tagsTitle": "Tags",
-    "viewAllTags": "All tags"
+    "viewAllTags": "All tags",
+    "statsTitle": "Stats"
   },
   "Settings": {
     "metaTitle": "Edit profile",

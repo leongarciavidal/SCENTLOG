@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { getCurrentUser } from "@/features/auth/session";
 import { ProfileHeader } from "@/features/profiles/components/ProfileHeader";
 import { ProfileNav } from "@/features/profiles/components/ProfileNav";
+import { ProfileStatsInline } from "@/features/profiles/components/ProfileStatsInline";
 import { loadProfile } from "@/features/profiles/load";
 import { getProfileStats } from "@/features/profiles/queries";
 import { isFollowing } from "@/features/social/queries";
@@ -40,6 +41,9 @@ export default async function ProfileLayout({
         </Container>
       </div>
       {children}
+      <Container>
+        <ProfileStatsInline username={profile.username} stats={stats} />
+      </Container>
     </>
   );
 }

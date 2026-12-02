@@ -276,7 +276,8 @@
     "logsEmptyOwn": "Registra un uso desde la ficha de cualquier perfume para empezar tu diario.",
     "logsEmpty": "Todavía no hay registros en el diario.",
     "tagsTitle": "Etiquetas",
-    "viewAllTags": "Todas"
+    "viewAllTags": "Todas",
+    "statsTitle": "Estadísticas"
   },
   "Settings": {
     "metaTitle": "Editar perfil",

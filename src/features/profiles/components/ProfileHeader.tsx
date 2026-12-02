@@ -18,7 +18,7 @@ type Profile = {
   created_at: string;
 };
 
-const STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path: string }[] = [
+export const PROFILE_STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path: string }[] = [
   { key: "collection", path: "/collection" },
   { key: "thisYear", path: "/collection?year=current" },
   { key: "diary", path: "/diary" },
@@ -30,8 +30,9 @@ const STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path: string }[] = 
 ];
 
 /**
- * Letterboxd-style header: identity on the left, counters at the top right
- * (below the name on small screens). Section tabs come right after it.
+ * Letterboxd-style header: identity on the left, counters at the top right.
+ * On small screens the counters move to a quiet line at the end of the page
+ * (ProfileStatsInline) so the header stays clean.
  */
 export async function ProfileHeader({
   profile,
@@ -109,8 +110,8 @@ export async function ProfileHeader({
             </p>
           </div>
         </div>
-        <dl className="grid grid-cols-4 gap-y-5 border-t border-line pt-6 lg:w-[30rem] lg:shrink-0 lg:border-t-0 lg:pt-1">
-          {STATS.map(({ key, path }) => (
+        <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-y-5 lg:pt-1">
+          {PROFILE_STATS.map(({ key, path }) => (
             <div
               key={key}
               className="flex flex-col items-center text-center lg:border-l lg:border-line lg:[&:nth-child(4n+1)]:border-l-0"
