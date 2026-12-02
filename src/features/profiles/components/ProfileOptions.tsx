@@ -5,12 +5,22 @@ import { useState } from "react";
 
 import { DropdownDetails } from "@/components/layout/DropdownDetails";
 import { Link } from "@/i18n/navigation";
+import { cn } from "@/lib/utils";
 
 const ITEM =
   "block w-full rounded-sm px-3 py-2 text-left text-sm text-fg-muted hover:bg-elevated hover:text-fg";
 
 /** "⋯" menu in the profile header: share link, and owner shortcuts. */
-export function ProfileOptions({ username, isOwn }: { username: string; isOwn: boolean }) {
+export function ProfileOptions({
+  username,
+  isOwn,
+  plain = false,
+}: {
+  username: string;
+  isOwn: boolean;
+  /** Icon only, no box (mobile header corner). */
+  plain?: boolean;
+}) {
   const t = useTranslations("Profile");
   const [copied, setCopied] = useState(false);
 
@@ -28,9 +38,17 @@ export function ProfileOptions({ username, isOwn }: { username: string; isOwn: b
     <DropdownDetails className="relative">
       <summary
         aria-label={t("options")}
-        className="flex h-8 w-9 cursor-pointer list-none items-center justify-center rounded-sm border border-line-strong bg-elevated text-fg-muted hover:text-fg [&::-webkit-details-marker]:hidden"
+        className={cn(
+          "flex cursor-pointer list-none items-center justify-center rounded-sm text-fg-muted hover:text-fg [&::-webkit-details-marker]:hidden",
+          plain ? "size-9 hover:bg-elevated" : "h-8 w-9 border border-line-strong bg-elevated",
+        )}
       >
-        <svg viewBox="0 0 16 16" className="size-4" aria-hidden="true" fill="currentColor">
+        <svg
+          viewBox="0 0 16 16"
+          className={plain ? "size-5" : "size-4"}
+          aria-hidden="true"
+          fill="currentColor"
+        >
           <circle cx="3" cy="8" r="1.4" />
           <circle cx="8" cy="8" r="1.4" />
           <circle cx="13" cy="8" r="1.4" />
