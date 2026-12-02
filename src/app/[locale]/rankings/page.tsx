@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Form from "next/form";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
@@ -120,7 +121,11 @@ export default async function RankingsPage({ params, searchParams }: Props) {
           {t(`method.${filters.kind}`)}
         </p>
 
-        <form method="get" className="flex flex-wrap items-end gap-3" aria-label={t("filters")}>
+        <Form
+          action={`/${locale}/rankings`}
+          className="flex flex-wrap items-end gap-3"
+          aria-label={t("filters")}
+        >
           {filters.kind !== "best" ? (
             <input type="hidden" name="kind" value={filters.kind} />
           ) : null}
@@ -186,7 +191,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
               {t("clear")}
             </Link>
           ) : null}
-        </form>
+        </Form>
 
         {ranking.items.length === 0 ? (
           <p className="max-w-lg font-serif text-h3 text-fg-muted italic">

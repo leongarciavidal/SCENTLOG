@@ -93,7 +93,7 @@ export async function ProfileHeader({
             <span className="relative inline-flex shrink-0" title={t("founderTitle")}>
               <span className="rounded-full bg-gradient-to-br from-accent-hover via-accent to-accent/60 p-[3px]">
                 <span className="block rounded-full bg-surface p-[2px]">
-                  <Avatar url={profile.avatar_url} name={name} size="lg" />
+                  <Avatar url={profile.avatar_url} name={name} size="lg" priority />
                 </span>
               </span>
               <span
@@ -106,7 +106,7 @@ export async function ProfileHeader({
               </span>
             </span>
           ) : (
-            <Avatar url={profile.avatar_url} name={name} size="lg" />
+            <Avatar url={profile.avatar_url} name={name} size="lg" priority />
           )}
           <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2">
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-start">

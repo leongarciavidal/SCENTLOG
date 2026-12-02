@@ -43,10 +43,11 @@ export async function getListItems(listId: string) {
   return data ?? [];
 }
 
-export async function getUserLists(userId: string) {
+export async function getUserLists(userId: string, limit = 500) {
   const { data } = await listCards(await createClient())
     .eq("user_id", userId)
-    .order("updated_at", { ascending: false });
+    .order("updated_at", { ascending: false })
+    .limit(limit);
   return data ?? [];
 }
 

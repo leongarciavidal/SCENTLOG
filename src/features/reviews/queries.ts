@@ -59,11 +59,11 @@ export const getReviewById = cache(async (id: string) => {
   return data ?? null;
 });
 
-export async function getUserReviews(userId: string) {
+export async function getUserReviews(userId: string, limit = 100) {
   const { data } = await reviews(await createClient())
     .eq("user_id", userId)
     .order("created_at", { ascending: false })
-    .limit(100);
+    .limit(limit);
   return data ?? [];
 }
 
@@ -76,6 +76,21 @@ export async function getLikedReviewIds(userId: string | null | undefined, revie
     .select("review_id")
     .eq("user_id", userId)
     .in("review_id", reviewIds);
+  return new Set((data ?? []).map((row) => row.review_id));
+}
+
+/** Reviews of one fragrance the user has liked (one query, no review ids needed). */
+export async function getLikedReviewIdsForFragrance(
+  userId: string | null | undefined,
+  fragranceId: string,
+) {
+  if (!userId) return new Set<string>();
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("review_likes")
+    .select("review_id, review:reviews!inner ( fragrance_id )")
+    .eq("user_id", userId)
+    .eq("review.fragrance_id", fragranceId);
   return new Set((data ?? []).map((row) => row.review_id));
 }
 

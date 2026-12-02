@@ -6,7 +6,7 @@ import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
 import { Container } from "@/components/ui/Container";
 import { buttonClasses } from "@/components/ui/Button";
-import { getCurrentProfile } from "@/features/auth/session";
+import { getCurrentProfile, getCurrentUser } from "@/features/auth/session";
 import { DiaryPanel } from "@/features/diary/components/DiaryPanel";
 import { getMyDiaryEntry } from "@/features/diary/queries";
 import { FragranceLikeButton } from "@/features/logs/components/FragranceLikeButton";
@@ -19,7 +19,11 @@ import { CommunityRating } from "@/features/ratings/components/CommunityRating";
 import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { ReviewEditor } from "@/features/reviews/components/ReviewEditor";
-import { getFragranceReviews, getLikedReviewIds, getMyReview } from "@/features/reviews/queries";
+import {
+  getFragranceReviews,
+  getLikedReviewIdsForFragrance,
+  getMyReview,
+} from "@/features/reviews/queries";
 import { FragranceImageAdmin } from "@/features/fragrances/components/FragranceImageAdmin";
 import { NotesPyramid } from "@/features/fragrances/components/NotesPyramid";
 import {
@@ -56,38 +60,56 @@ export default async function FragrancePage({ params }: Props) {
   const { locale, slug } = await params;
   setRequestLocale(locale as Locale);
 
-  const fragrance = await getFragranceBySlug(slug);
+  // Everything is loaded in two parallel waves (the database is a network
+  // round trip away): the fragrance + the signed-in user, then the rest.
+  const [fragrance, user] = await Promise.all([getFragranceBySlug(slug), getCurrentUser()]);
   if (!fragrance) notFound();
+  const uid = user?.id ?? null;
 
-  const [t, tc, tr, editions, profile, reviews] = await Promise.all([
+  const [
+    t,
+    tc,
+    tr,
+    td,
+    tReviews,
+    tl,
+    tRatings,
+    format,
+    editions,
+    profile,
+    reviews,
+    brandFragrances,
+    diaryEntry,
+    myReview,
+    likedIds,
+    myLists,
+    liked,
+    likeCount,
+    myLogs,
+  ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
     getTranslations("Fragrance"),
-    getRelatedEditions(fragrance),
-    getCurrentProfile(),
-    getFragranceReviews(fragrance.id),
-  ]);
-  const [moreFromBrand, diaryEntry, td, tReviews, myReview, likedIds, myLists] = await Promise.all([
-    getMoreFromBrand(fragrance.brand_id, [fragrance.id, ...editions.map((e) => e.id)]),
-    profile ? getMyDiaryEntry(profile.id, fragrance.id) : null,
     getTranslations("Diary"),
     getTranslations("Reviews"),
-    profile ? getMyReview(profile.id, fragrance.id) : null,
-    getLikedReviewIds(
-      profile?.id,
-      reviews.map((r) => r.id),
-    ),
-    profile ? getMyListsFor(profile.id, fragrance.id) : [],
-  ]);
-
-  const [format, liked, likeCount, myLogs, tl] = await Promise.all([
-    getFormatter(),
-    isFragranceLiked(profile?.id, fragrance.id),
-    getFragranceLikeCount(fragrance.id),
-    profile ? getMyLogsFor(profile.id, fragrance.id) : [],
     getTranslations("Logs"),
+    getTranslations("Ratings"),
+    getFormatter(),
+    getRelatedEditions(fragrance),
+    uid ? getCurrentProfile() : null,
+    getFragranceReviews(fragrance.id),
+    // A few extra so editions can be left out below without a second query.
+    getMoreFromBrand(fragrance.brand_id, [fragrance.id], 12),
+    uid ? getMyDiaryEntry(uid, fragrance.id) : null,
+    uid ? getMyReview(uid, fragrance.id) : null,
+    getLikedReviewIdsForFragrance(uid, fragrance.id),
+    uid ? getMyListsFor(uid, fragrance.id) : [],
+    isFragranceLiked(uid, fragrance.id),
+    getFragranceLikeCount(fragrance.id),
+    uid ? getMyLogsFor(uid, fragrance.id) : [],
   ]);
-  const tRatings = await getTranslations("Ratings");
+  const editionIds = new Set(editions.map((e) => e.id));
+  const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
   const today = new Date().toISOString().slice(0, 10);
   const description = localized(fragrance, "description", locale);
   const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);

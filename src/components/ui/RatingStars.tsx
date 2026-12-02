@@ -1,23 +1,9 @@
 import { cn } from "@/lib/utils";
 
-const STAR_PATH =
-  "M12 2.5l2.94 6.26 6.81.83-5.02 4.7 1.3 6.76L12 17.77l-6.03 3.28 1.3-6.76-5.02-4.7 6.81-.83L12 2.5z";
-
-function StarRow({ className }: { className?: string }) {
-  return (
-    <span className={cn("flex gap-[3px]", className)} aria-hidden="true">
-      {Array.from({ length: 5 }, (_, i) => (
-        <svg key={i} viewBox="0 0 24 24" className="size-3.5 shrink-0" fill="currentColor">
-          <path d={STAR_PATH} />
-        </svg>
-      ))}
-    </span>
-  );
-}
-
 /**
  * Read-only star rating (0–5, half-star precision).
- * A filled row is clipped over an empty row so half stars render exactly.
+ * A filled row (CSS-masked, see .star-row in globals.css) is clipped over an
+ * empty row so half stars render exactly; two elements instead of ten SVGs.
  */
 export function RatingStars({
   rating,
@@ -34,10 +20,12 @@ export function RatingStars({
 
   return (
     <span role="img" aria-label={label} className={cn("relative inline-flex", className)}>
-      <StarRow className="text-line-strong" />
-      <span className="absolute inset-y-0 left-0 overflow-hidden" style={{ width }}>
-        <StarRow className="text-accent" />
-      </span>
+      <span aria-hidden="true" className="star-row text-line-strong" />
+      <span
+        aria-hidden="true"
+        className="star-row absolute inset-y-0 left-0 text-accent"
+        style={{ width }}
+      />
     </span>
   );
 }

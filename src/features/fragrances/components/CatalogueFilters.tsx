@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import Form from "next/form";
 import { useRef } from "react";
 
 import { buttonClasses } from "@/components/ui/Button";
@@ -54,7 +55,13 @@ export function CatalogueFilters({
   );
 
   return (
-    <form ref={formRef} method="get" role="search" className="flex flex-col gap-4">
+    // next/form: a GET form that navigates on the client (no full page reload).
+    <Form
+      ref={formRef}
+      action={`/${locale}/fragrances`}
+      role="search"
+      className="flex flex-col gap-4"
+    >
       {params.note ? <input type="hidden" name="note" value={params.note} /> : null}
 
       <div className="flex gap-3">
@@ -147,7 +154,7 @@ export function CatalogueFilters({
           {t("clear")}
         </Link>
       ) : null}
-    </form>
+    </Form>
   );
 }
 

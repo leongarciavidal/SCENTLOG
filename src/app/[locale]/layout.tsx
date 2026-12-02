@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { DM_Serif_Display, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -25,6 +25,40 @@ const sans = Inter({
   variable: "--font-inter",
   display: "swap",
 });
+
+/**
+ * Translation namespaces used by Client Components ("use client"). Only these
+ * are sent to the browser; Server Components read every namespace on the
+ * server. When a client component starts using a new namespace, add it here.
+ */
+const CLIENT_NAMESPACES = [
+  "Account",
+  "Admin",
+  "Auth",
+  "Catalogue",
+  "Diary",
+  "Errors",
+  "Favorites",
+  "Forms",
+  "Fragrance",
+  "Journal",
+  "JournalAdmin",
+  "Languages",
+  "Lists",
+  "Logs",
+  "Nav",
+  "Profile",
+  "ProfileNav",
+  "Ratings",
+  "Reviews",
+  "Settings",
+  "Social",
+  "Wishlist",
+] as const;
+
+function pickMessages(messages: Record<string, unknown>, keys: readonly string[]) {
+  return Object.fromEntries(keys.filter((k) => k in messages).map((k) => [k, messages[k]]));
+}
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -49,12 +83,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
 
   // Enables static rendering for this locale.
   setRequestLocale(locale);
-  const t = await getTranslations("Common");
+  const [t, messages] = await Promise.all([getTranslations("Common"), getMessages()]);
 
   return (
     <html lang={locale} className={`${serif.variable} ${sans.variable}`}>
       <body className="flex min-h-dvh flex-col">
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={pickMessages(messages, CLIENT_NAMESPACES)}>
           <a
             href="#main"
             className="sr-only z-50 rounded-sm bg-accent px-4 py-2 font-semibold text-canvas focus:not-sr-only focus:fixed focus:top-3 focus:left-3"

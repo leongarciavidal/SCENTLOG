@@ -7,6 +7,7 @@ import { getFeaturedFragrances } from "@/features/fragrances/queries";
 import type { Metadata } from "next";
 
 import { JournalHomeSection } from "@/features/journal/components/JournalHomeSection";
+import { getJournalHighlights } from "@/features/journal/queries";
 import { getRecentReviews } from "@/features/reviews/queries";
 import { Link } from "@/i18n/navigation";
 import { alternatesFor } from "@/lib/seo";
@@ -23,11 +24,12 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
   const { locale } = await params;
   setRequestLocale(locale as "en" | "es");
 
-  const [t, format, fragrances, reviews] = await Promise.all([
+  const [t, format, fragrances, reviews, journal] = await Promise.all([
     getTranslations("Home"),
     getFormatter(),
     getFeaturedFragrances(11),
     getRecentReviews(3),
+    getJournalHighlights(4),
   ]);
 
   const items = fragrances.status === "ok" ? fragrances.data.items : [];
@@ -142,7 +144,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
       </section>
 
       {/* -------------------------------------------------------------- Journal */}
-      <JournalHomeSection locale={locale} />
+      <JournalHomeSection locale={locale} highlights={journal} />
 
       {/* -------------------------------------------------------------- Reviews */}
       <section

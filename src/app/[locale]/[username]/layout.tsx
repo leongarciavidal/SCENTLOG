@@ -21,11 +21,15 @@ export default async function ProfileLayout({
 }: LayoutProps<"/[locale]/[username]">) {
   const { locale, username } = await params;
   setRequestLocale(locale as Locale);
-  const profile = await loadProfile(username);
+  // The profile and the signed-in user load together, then the counters and
+  // the follow state together (each step is a database round trip).
+  const [profile, viewer] = await Promise.all([loadProfile(username), getCurrentUser()]);
   if (!profile) notFound();
 
-  const [viewer, stats] = await Promise.all([getCurrentUser(), getProfileStats(profile.id)]);
-  const following = await isFollowing(viewer?.id, profile.id);
+  const [stats, following] = await Promise.all([
+    getProfileStats(profile.id),
+    isFollowing(viewer?.id, profile.id),
+  ]);
 
   return (
     <>

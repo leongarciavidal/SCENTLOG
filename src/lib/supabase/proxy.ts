@@ -14,6 +14,8 @@ import type { Database } from "@/types/database";
 export async function updateSession(request: NextRequest, response: NextResponse) {
   const config = getSupabaseConfig();
   if (!config) return response;
+  // Visitors without a session have nothing to refresh: skip the client.
+  if (!request.cookies.getAll().some(({ name }) => name.startsWith("sb-"))) return response;
 
   const supabase = createServerClient<Database>(config.url, config.publishableKey, {
     cookies: {

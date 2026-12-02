@@ -3,15 +3,20 @@ import { getTranslations } from "next-intl/server";
 import { Container } from "@/components/ui/Container";
 import { Link } from "@/i18n/navigation";
 
-import { getJournalHighlights } from "../queries";
+import type { getJournalHighlights } from "../queries";
 import { ArticleCard } from "./ArticleCard";
 
 /** "SCENTLOG JOURNAL" on the homepage. Hidden until something is published. */
-export async function JournalHomeSection({ locale }: { locale: string }) {
-  const [t, { featured, others }] = await Promise.all([
-    getTranslations("Journal"),
-    getJournalHighlights(4),
-  ]);
+export async function JournalHomeSection({
+  locale,
+  highlights,
+}: {
+  locale: string;
+  /** Loaded by the page in parallel with its other data. */
+  highlights: Awaited<ReturnType<typeof getJournalHighlights>>;
+}) {
+  const t = await getTranslations("Journal");
+  const { featured, others } = highlights;
   if (!featured) return null;
 
   return (

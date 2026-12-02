@@ -53,8 +53,9 @@ export default async function ProfileOverviewPage({ params }: Props) {
     getCurrentUser(),
     getProfileFavorites(profile.id),
     getRecentEntries(profile.id, 4),
-    getUserReviews(profile.id),
-    getUserLists(profile.id),
+    // The overview shows two of each.
+    getUserReviews(profile.id, 2),
+    getUserLists(profile.id, 2),
     getUserLogs(profile.id, { page: 1 }),
     getUserTags(profile.id),
   ]);
