@@ -3,7 +3,7 @@ import { getFormatter, getTranslations, setRequestLocale } from "next-intl/serve
 import { FragranceCard } from "@/components/fragrance/FragranceCard";
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { getFeaturedFragrances } from "@/features/fragrances/queries";
+import { getFeaturedFragrances, getRandomFragrance } from "@/features/fragrances/queries";
 import type { Metadata } from "next";
 
 import { JournalHomeSection } from "@/features/journal/components/JournalHomeSection";
@@ -24,18 +24,22 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
   const { locale } = await params;
   setRequestLocale(locale as "en" | "es");
 
-  const [t, format, fragrances, reviews, journal] = await Promise.all([
+  const [t, format, fragrances, reviews, journal, randomLead] = await Promise.all([
     getTranslations("Home"),
     getFormatter(),
     getFeaturedFragrances(11),
     getRecentReviews(3),
     getJournalHighlights(4),
+    // Hero: a different fragrance from the whole catalogue on every visit.
+    getRandomFragrance(),
   ]);
 
   const items = fragrances.status === "ok" ? fragrances.data.items : [];
   const accountDeleted = (await searchParams).accountDeleted === "1";
   const ta = accountDeleted ? await getTranslations("Account") : null;
-  const [lead, ...rest] = items;
+  const lead = randomLead ?? items[0] ?? null;
+  // The grid keeps the most logged fragrances (without the hero, if it is one).
+  const rest = items.filter((f) => f.id !== lead?.id).slice(0, 10);
 
   return (
     <>

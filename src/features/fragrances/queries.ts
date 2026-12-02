@@ -1,5 +1,6 @@
 import "server-only";
 
+import { connection } from "next/server";
 import { cache } from "react";
 
 import { getSupabaseConfig } from "@/lib/env";
@@ -46,6 +47,29 @@ export async function getFeaturedFragrances(
 
   if (error) return { status: "error", message: error.message };
   return { status: "ok", data: { items: data, total: count ?? data.length } };
+}
+
+/**
+ * One fragrance picked at random from the whole catalogue (homepage hero).
+ * Two light queries: a row count (no rows transferred) and a single row at a
+ * random position. Ordered by id so every position maps to exactly one row.
+ * Runs on every request: the homepage is rendered dynamically, never cached.
+ */
+export async function getRandomFragrance(): Promise<FragranceCardData | null> {
+  // Different output per request: never prerender or reuse a static render.
+  await connection();
+  if (!getSupabaseConfig()) return null;
+  const supabase = await createClient();
+  const { count } = await supabase.from("fragrances").select("id", { count: "exact", head: true });
+  if (!count) return null;
+  const offset = Math.floor(Math.random() * count);
+  const { data } = await supabase
+    .from("fragrances")
+    .select(FRAGRANCE_CARD_COLUMNS)
+    .order("id")
+    .range(offset, offset)
+    .maybeSingle();
+  return data;
 }
 
 // ---------------------------------------------------------------------------
