@@ -10,6 +10,7 @@ import { deleteList } from "@/features/lists/actions";
 import { ListCoverUploader } from "@/features/lists/components/ListCoverUploader";
 import { ListForm } from "@/features/lists/components/ListForm";
 import { ListItemsEditor } from "@/features/lists/components/ListItemsEditor";
+import { ShareList } from "@/features/lists/components/ShareList";
 import { getListById, getListItems } from "@/features/lists/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
@@ -45,9 +46,26 @@ export default async function EditListPage({ params }: Props) {
             <h1 className="font-serif text-h1">{list.title}</h1>
           </div>
           <Link href={`/lists/${list.id}`} className="link-underline text-sm text-fg-muted">
-            {t("viewList")}
+            {list.is_public ? t("openPublic") : t("viewList")} →
           </Link>
         </header>
+
+        <section
+          aria-labelledby="share-title"
+          className="mb-12 flex flex-col gap-4 border border-line bg-surface p-5 sm:p-6"
+        >
+          <h2 id="share-title" className="section-title">
+            {t("shareTitle")}
+          </h2>
+          {list.is_public ? (
+            <>
+              <p className="text-sm text-fg-muted">{t("shareHint")}</p>
+              <ShareList listId={list.id} title={list.title} showUrl />
+            </>
+          ) : (
+            <p className="text-sm text-fg-muted">{t("privateShareHint")}</p>
+          )}
+        </section>
 
         <div className="flex flex-col gap-10">
           <ListItemsEditor
@@ -57,9 +75,16 @@ export default async function EditListPage({ params }: Props) {
               name: item.fragrance.name,
               brand: item.fragrance.brand.name,
               concentration: item.fragrance.concentration,
+              note: item.note,
             }))}
           />
-          <div className="flex flex-col gap-10 border-t border-line pt-10">
+          <section
+            aria-labelledby="details-title"
+            className="flex flex-col gap-8 border-t border-line pt-10"
+          >
+            <h2 id="details-title" className="section-title">
+              {t("detailsTitle")}
+            </h2>
             <ListForm
               listId={list.id}
               initial={{
@@ -67,8 +92,13 @@ export default async function EditListPage({ params }: Props) {
                 description: list.description ?? "",
                 is_public: list.is_public,
                 is_ranked: list.is_ranked,
+                video_url: list.video_url ?? "",
+                video_title: list.video_title ?? "",
+                video_platform: list.video_platform ?? "",
               }}
             />
+          </section>
+          <div className="border-t border-line pt-10">
             <ListCoverUploader listId={list.id} hasCover={Boolean(list.cover_image_url)} />
           </div>
           <div className="border-t border-line pt-8">

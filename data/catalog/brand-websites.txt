@@ -1,0 +1,25 @@
+# slug | official website
+# Only sites verified as the brand's own store or site (the catalogue was
+# imported from them; see docs/catalogo-expansion-2026-12.md). Never resellers.
+amouage|https://amouage.com
+bdk-parfums|https://bdkparfums.com
+carner-barcelona|https://www.carnerbarcelona.com
+ds-durga|https://dsanddurga.com
+etat-libre-d-orange|https://www.etatlibredorange.com
+floraiku|https://floraiku.com
+histoires-de-parfums|https://histoiresdeparfums.com
+imaginary-authors|https://imaginaryauthors.com
+initio|https://www.initioparfums.com
+issey-miyake|https://www.isseymiyakeparfums.com
+juliette-has-a-gun|https://juliettehasagun.com
+kayali|https://kayali.com
+maison-crivelli|https://maisoncrivelli.com
+memo-paris|https://memoparis.com
+ormonde-jayne|https://ormondejayne.com
+ralph-lauren|https://www.ralphlaurenfragrances.com
+rayhaan|https://rayhaanperfumes.me
+swiss-arabian|https://swissarabian.com
+vilhelm-parfumerie|https://vilhelmparfumerie.com
+xerjoff|https://www.xerjoff.com
+zara|https://www.zara.com
+zoologist|https://zoologistperfumes.com

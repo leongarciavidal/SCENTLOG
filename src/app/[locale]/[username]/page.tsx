@@ -47,15 +47,16 @@ export default async function ProfileOverviewPage({ params }: Props) {
   const profile = await loadProfile(username);
   if (!profile) notFound();
 
-  const [t, td, viewer, favorites, recent, reviews, lists, logs, tags] = await Promise.all([
+  const [t, td, tl, viewer, favorites, recent, reviews, lists, logs, tags] = await Promise.all([
     getTranslations("Profile"),
     getTranslations("Diary"),
+    getTranslations("Lists"),
     getCurrentUser(),
     getProfileFavorites(profile.id),
     getRecentEntries(profile.id, 4),
     // The overview shows two of each.
     getUserReviews(profile.id, 2),
-    getUserLists(profile.id, 2),
+    getUserLists(profile.id, 3),
     getUserLogs(profile.id, { page: 1 }),
     getUserTags(profile.id),
   ]);
@@ -160,6 +161,37 @@ export default async function ProfileOverviewPage({ params }: Props) {
           )}
         </ProfileSection>
 
+        {lists.length > 0 || isOwn ? (
+          <ProfileSection
+            id="profile-lists"
+            title={t("listsTitle")}
+            href={lists.length > 0 ? `${base}/lists` : undefined}
+            linkLabel={t("viewAllLists")}
+          >
+            {lists.length === 0 ? (
+              <div className="flex flex-col items-start gap-5">
+                <p className="max-w-lg text-sm leading-relaxed text-fg-muted">
+                  {tl("profileListsEmptyOwn")}
+                </p>
+                <Link href="/lists/new" className={buttonClasses("secondary", undefined, "sm")}>
+                  + {tl("newShort")}
+                </Link>
+              </div>
+            ) : (
+              <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3">
+                {lists.slice(0, 3).map((list, index) => (
+                  <ListCard
+                    key={list.id}
+                    list={list}
+                    showAuthor={false}
+                    className={index === 2 ? "max-sm:hidden" : undefined}
+                  />
+                ))}
+              </div>
+            )}
+          </ProfileSection>
+        ) : null}
+
         {reviews.length > 0 ? (
           <ProfileSection
             id="recent-reviews"
@@ -207,21 +239,6 @@ export default async function ProfileOverviewPage({ params }: Props) {
             </ul>
           )}
         </ProfileSection>
-
-        {lists.length > 0 ? (
-          <ProfileSection
-            id="profile-lists"
-            title={t("listsTitle")}
-            href={`${base}/lists`}
-            linkLabel={t("viewAllLists")}
-          >
-            <div className="flex flex-col gap-8">
-              {lists.slice(0, 2).map((list) => (
-                <ListCard key={list.id} list={list} showAuthor={false} />
-              ))}
-            </div>
-          </ProfileSection>
-        ) : null}
 
         {tags.length > 0 ? (
           <ProfileSection

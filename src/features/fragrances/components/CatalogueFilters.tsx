@@ -22,6 +22,18 @@ type Options = {
   brands: { slug: string; name: string }[];
 };
 
+/**
+ * Inside one house (its brand page): the brand and segment filters are fixed,
+ * and the other filters only offer values the house actually has.
+ */
+export type BrandScope = {
+  families: string[];
+  concentrations: string[];
+  genders: string[];
+  accords: string[];
+  lines: { slug: string; name: string; count: number }[];
+};
+
 const CONTROL =
   "h-10 w-full rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
 
@@ -33,9 +45,14 @@ const CONTROL =
 export function CatalogueFilters({
   params,
   options,
+  path = "/fragrances",
+  scope,
 }: {
   params: CatalogueParams;
   options: Options;
+  /** Page the form submits to (without the locale). */
+  path?: string;
+  scope?: BrandScope;
 }) {
   const t = useTranslations("Catalogue");
   const tc = useTranslations("Fragrance.concentration");
@@ -51,17 +68,20 @@ export function CatalogueFilters({
     params.note ||
     params.segment ||
     params.accord ||
-    params.gender,
+    params.gender ||
+    params.line,
   );
+  const families = scope
+    ? options.families.filter((f) => scope.families.includes(f.slug))
+    : options.families;
+  const concentrations = scope
+    ? CONCENTRATIONS.filter((c) => scope.concentrations.includes(c))
+    : CONCENTRATIONS;
+  const genders = scope ? GENDERS.filter((g) => scope.genders.includes(g)) : GENDERS;
 
   return (
     // next/form: a GET form that navigates on the client (no full page reload).
-    <Form
-      ref={formRef}
-      action={`/${locale}/fragrances`}
-      role="search"
-      className="flex flex-col gap-4"
-    >
+    <Form ref={formRef} action={`/${locale}${path}`} role="search" className="flex flex-col gap-4">
       {params.note ? <input type="hidden" name="note" value={params.note} /> : null}
 
       <div className="flex gap-3">
@@ -84,46 +104,64 @@ export function CatalogueFilters({
       </div>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-        <Select label={t("family")} name="family" value={params.family} onChange={submit}>
-          <option value="">{t("allFamilies")}</option>
-          {options.families.map((family) => (
-            <option key={family.slug} value={family.slug}>
-              {localized(family, "name", locale)}
-            </option>
-          ))}
-        </Select>
-        <Select
-          label={t("concentration")}
-          name="concentration"
-          value={params.concentration}
-          onChange={submit}
-        >
-          <option value="">{t("allConcentrations")}</option>
-          {CONCENTRATIONS.map((code) => (
-            <option key={code} value={code}>
-              {tc(code)}
-            </option>
-          ))}
-        </Select>
-        <Select label={t("brand")} name="brand" value={params.brand} onChange={submit}>
-          <option value="">{t("allBrands")}</option>
-          {options.brands.map((brand) => (
-            <option key={brand.slug} value={brand.slug}>
-              {brand.name}
-            </option>
-          ))}
-        </Select>
-        <Select label={t("segment")} name="segment" value={params.segment} onChange={submit}>
-          <option value="">{t("allSegments")}</option>
-          {SEGMENTS.map((code) => (
-            <option key={code} value={code}>
-              {tf(`segments.${code}`)}
-            </option>
-          ))}
-        </Select>
+        {scope && scope.lines.length > 0 ? (
+          <Select label={t("line")} name="line" value={params.line} onChange={submit}>
+            <option value="">{t("allLines")}</option>
+            {scope.lines.map((line) => (
+              <option key={line.slug} value={line.slug}>
+                {line.name} ({line.count})
+              </option>
+            ))}
+          </Select>
+        ) : null}
+        {families.length > 1 || params.family ? (
+          <Select label={t("family")} name="family" value={params.family} onChange={submit}>
+            <option value="">{t("allFamilies")}</option>
+            {families.map((family) => (
+              <option key={family.slug} value={family.slug}>
+                {localized(family, "name", locale)}
+              </option>
+            ))}
+          </Select>
+        ) : null}
+        {concentrations.length > 1 || params.concentration ? (
+          <Select
+            label={t("concentration")}
+            name="concentration"
+            value={params.concentration}
+            onChange={submit}
+          >
+            <option value="">{t("allConcentrations")}</option>
+            {concentrations.map((code) => (
+              <option key={code} value={code}>
+                {tc(code)}
+              </option>
+            ))}
+          </Select>
+        ) : null}
+        {scope ? null : (
+          <>
+            <Select label={t("brand")} name="brand" value={params.brand} onChange={submit}>
+              <option value="">{t("allBrands")}</option>
+              {options.brands.map((brand) => (
+                <option key={brand.slug} value={brand.slug}>
+                  {brand.name}
+                </option>
+              ))}
+            </Select>
+            <Select label={t("segment")} name="segment" value={params.segment} onChange={submit}>
+              <option value="">{t("allSegments")}</option>
+              {SEGMENTS.map((code) => (
+                <option key={code} value={code}>
+                  {tf(`segments.${code}`)}
+                </option>
+              ))}
+            </Select>
+          </>
+        )}
         <Select label={t("accord")} name="accord" value={params.accord} onChange={submit}>
           <option value="">{t("allAccords")}</option>
-          {[...ACCORDS]
+          {ACCORDS.filter((code) => !scope || scope.accords.includes(code))
             .map((code) => ({ code, label: tf(`accords.${code}`) }))
             .sort((a, b) => a.label.localeCompare(b.label, locale))
             .map(({ code, label }) => (
@@ -132,14 +170,16 @@ export function CatalogueFilters({
               </option>
             ))}
         </Select>
-        <Select label={t("gender")} name="gender" value={params.gender} onChange={submit}>
-          <option value="">{t("allGenders")}</option>
-          {GENDERS.map((code) => (
-            <option key={code} value={code}>
-              {tf(`genders.${code}`)}
-            </option>
-          ))}
-        </Select>
+        {genders.length > 1 || params.gender ? (
+          <Select label={t("gender")} name="gender" value={params.gender} onChange={submit}>
+            <option value="">{t("allGenders")}</option>
+            {genders.map((code) => (
+              <option key={code} value={code}>
+                {tf(`genders.${code}`)}
+              </option>
+            ))}
+          </Select>
+        ) : null}
         <Select label={t("sort")} name="sort" value={params.sort} onChange={submit}>
           {SORT_OPTIONS.map((sort) => (
             <option key={sort} value={sort}>
@@ -150,7 +190,7 @@ export function CatalogueFilters({
       </div>
 
       {hasFilters ? (
-        <Link href="/fragrances" className="link-underline self-start text-xs text-fg-muted">
+        <Link href={path} className="link-underline self-start text-xs text-fg-muted">
           {t("clear")}
         </Link>
       ) : null}

@@ -11,7 +11,7 @@ import { normalizeSearch, type CatalogueParams } from "./search-params";
 
 /** Columns needed to render a FragranceCard. */
 export const FRAGRANCE_CARD_COLUMNS = `
-  id, slug, name, concentration, release_year, image_url, rating_avg, rating_count,
+  id, slug, name, concentration, release_year, image_url, rating_avg, rating_count, review_count,
   brand:brands!inner ( name, slug ),
   family:fragrance_families ( slug, name_en, name_es )
 ` as const;
@@ -89,7 +89,7 @@ export async function searchCatalogue(
   const supabase = await createClient();
 
   // Filters by slug are resolved to ids first (small lookups, all indexed).
-  const [family, brand, noteIds, segmentBrands] = await Promise.all([
+  const [family, brand, noteIds, segmentBrands, line] = await Promise.all([
     params.family
       ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
       : null,
@@ -98,10 +98,18 @@ export async function searchCatalogue(
       : null,
     params.note ? fragranceIdsWithNote(params.note) : null,
     params.segment ? supabase.from("brands").select("id").eq("segment", params.segment) : null,
+    params.line
+      ? supabase.from("fragrances").select("id").eq("slug", params.line).maybeSingle()
+      : null,
   ]);
 
   const empty = { status: "ok" as const, data: { items: [], total: 0, pageCount: 0 } };
-  if ((params.family && !family?.data) || (params.brand && !brand?.data)) return empty;
+  if (
+    (params.family && !family?.data) ||
+    (params.brand && !brand?.data) ||
+    (params.line && !line?.data)
+  )
+    return empty;
   if (noteIds && noteIds.length === 0) return empty;
   const segmentBrandIds = segmentBrands ? (segmentBrands.data ?? []).map((b) => b.id) : null;
   if (segmentBrandIds && segmentBrandIds.length === 0) return empty;
@@ -119,6 +127,7 @@ export async function searchCatalogue(
   }
   if (family?.data) query = query.eq("family_id", family.data.id);
   if (brand?.data) query = query.eq("brand_id", brand.data.id);
+  if (line?.data) query = query.or(`id.eq.${line.data.id},parent_id.eq.${line.data.id}`);
   if (params.concentration) query = query.eq("concentration", params.concentration);
   if (noteIds) query = query.in("id", noteIds);
   if (segmentBrandIds) query = query.in("brand_id", segmentBrandIds);
@@ -129,6 +138,11 @@ export async function searchCatalogue(
     case "rating":
       query = query
         .order("rating_avg", { ascending: false, nullsFirst: false })
+        .order("rating_count", { ascending: false });
+      break;
+    case "reviews":
+      query = query
+        .order("review_count", { ascending: false })
         .order("rating_count", { ascending: false });
       break;
     case "newest":
@@ -277,19 +291,78 @@ export const getBrandBySlug = cache(async (slug: string) => {
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("brands")
-    .select("id, slug, name, country, founded_year, website_url, description_en, description_es")
+    .select(
+      "id, slug, name, country, founded_year, website_url, logo_url, segment, description_en, description_es",
+    )
     .eq("slug", slug)
     .maybeSingle();
   if (error) throw new Error(error.message);
   return data;
 });
 
-export async function getBrandFragrances(brandId: string) {
+type Facet = { code: string; count: number };
+
+/** Figures for a brand page, computed in one database call (brand_profile). */
+export type BrandProfile = {
+  fragrance_count: number;
+  collection_entries: number;
+  collectors: number;
+  review_count: number;
+  rating_count: number;
+  rating_avg: number | null;
+  most_popular: string | null;
+  first_year: number | null;
+  last_year: number | null;
+  families: { slug: string; count: number }[];
+  concentrations: Facet[];
+  genders: Facet[];
+  accords: Facet[];
+  lines: { slug: string; name: string; count: number }[];
+};
+
+export const getBrandProfile = cache(async (slug: string): Promise<BrandProfile | null> => {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("brand_profile", { p_slug: slug });
+  if (error) throw new Error(error.message);
+  if (!data) return null;
+  const profile = data as unknown as BrandProfile;
+  return {
+    ...profile,
+    rating_avg: profile.rating_avg === null ? null : Number(profile.rating_avg),
+  };
+});
+
+/**
+ * Shelves for a brand page: most popular, newest releases and a few picks by
+ * slug (e.g. the most popular one for the stats). Each shelf only contains
+ * fragrances that have the data it is about.
+ */
+export async function getBrandShelves(brandId: string, limit = 5) {
+  const supabase = await createClient();
+  const [popular, recent] = await Promise.all([
+    cards(supabase)
+      .eq("brand_id", brandId)
+      .gt("diary_count", 0)
+      .order("diary_count", { ascending: false })
+      .order("rating_count", { ascending: false })
+      .order("id")
+      .limit(limit),
+    cards(supabase)
+      .eq("brand_id", brandId)
+      .not("release_year", "is", null)
+      .order("release_year", { ascending: false })
+      .order("diary_count", { ascending: false })
+      .order("id")
+      .limit(limit),
+  ]);
+  return { popular: popular.data ?? [], recent: recent.data ?? [] };
+}
+
+export async function getFragranceCardBySlug(slug: string) {
   const { data } = await cards(await createClient())
-    .eq("brand_id", brandId)
-    .order("release_year", { ascending: false, nullsFirst: false })
-    .order("name");
-  return data ?? [];
+    .eq("slug", slug)
+    .maybeSingle();
+  return data;
 }
 
 export const getPerfumerBySlug = cache(async (slug: string) => {

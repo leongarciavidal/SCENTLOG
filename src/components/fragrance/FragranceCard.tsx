@@ -14,6 +14,7 @@ export function FragranceCard({
   priority,
   className,
   meta,
+  showReviews = false,
 }: {
   fragrance: FragranceCardData;
   size?: "default" | "large";
@@ -21,6 +22,8 @@ export function FragranceCard({
   className?: string;
   /** Replaces the community rating line (e.g. a user's own rating and status). */
   meta?: React.ReactNode;
+  /** Adds the number of reviews to the rating line. */
+  showReviews?: boolean;
 }) {
   const t = useTranslations("Fragrance");
   const format = useFormatter();
@@ -58,7 +61,7 @@ export function FragranceCard({
           {t(`concentration.${fragrance.concentration}`)}
           {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
         </p>
-        <div className="mt-1 flex items-center gap-2 text-xs text-fg-faint">
+        <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-fg-faint">
           {meta ? (
             meta
           ) : rating === null ? (
@@ -79,6 +82,11 @@ export function FragranceCard({
               </span>
             </>
           )}
+          {showReviews && fragrance.review_count > 0 ? (
+            <span className="tabular-nums">
+              {t("reviewCount", { count: fragrance.review_count })}
+            </span>
+          ) : null}
         </div>
       </div>
     </article>

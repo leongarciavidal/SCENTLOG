@@ -5,9 +5,15 @@ import { useEffect, useState, useTransition } from "react";
 
 import { Button } from "@/components/ui/Button";
 
-import { addToList, removeFromList, reorderList, searchFragrancesForList } from "../actions";
+import {
+  addToList,
+  removeFromList,
+  reorderList,
+  searchFragrancesForList,
+  setListItemNote,
+} from "../actions";
 
-type Item = { id: string; name: string; brand: string; concentration: string };
+type Item = { id: string; name: string; brand: string; concentration: string; note: string | null };
 type Result = Awaited<ReturnType<typeof searchFragrancesForList>>[number];
 
 /** Search-and-add box plus the ordered list of items with move/remove controls. */
@@ -103,48 +109,128 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
         ) : (
           <ol className="flex flex-col divide-y divide-line border-y border-line">
             {items.map((item, index) => (
-              <li key={item.id} className="flex items-center gap-4 py-3">
-                <span className="w-6 text-sm font-semibold text-fg-faint tabular-nums">
-                  {index + 1}
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="eyebrow mr-2">{item.brand}</span>
-                  <span className="font-serif text-lg">{item.name}</span>
-                  <span className="ml-2 text-xs text-fg-faint">
-                    {item.concentration.toUpperCase()}
+              <li key={item.id} className="flex flex-col gap-2 py-3">
+                <div className="flex items-center gap-3 sm:gap-4">
+                  <span className="w-6 shrink-0 text-sm font-semibold text-fg-faint tabular-nums">
+                    {index + 1}
                   </span>
-                </span>
-                <span className="flex items-center gap-1">
-                  <IconButton
-                    label={`${t("moveUp")}: ${item.name}`}
-                    disabled={pending || index === 0}
-                    onClick={() => move(index, -1)}
-                  >
-                    ↑
-                  </IconButton>
-                  <IconButton
-                    label={`${t("moveDown")}: ${item.name}`}
-                    disabled={pending || index === items.length - 1}
-                    onClick={() => move(index, 1)}
-                  >
-                    ↓
-                  </IconButton>
-                  <IconButton
-                    label={`${t("remove")}: ${item.name}`}
-                    disabled={pending}
-                    onClick={() =>
-                      startTransition(async () => void (await removeFromList(listId, item.id)))
-                    }
-                  >
-                    ×
-                  </IconButton>
-                </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="eyebrow mr-2 block sm:inline">{item.brand}</span>
+                    <span className="font-serif text-lg">{item.name}</span>
+                    <span className="ml-2 text-xs text-fg-faint">
+                      {item.concentration.toUpperCase()}
+                    </span>
+                  </span>
+                  <span className="flex shrink-0 items-center gap-1">
+                    <IconButton
+                      label={`${t("moveUp")}: ${item.name}`}
+                      disabled={pending || index === 0}
+                      onClick={() => move(index, -1)}
+                    >
+                      ↑
+                    </IconButton>
+                    <IconButton
+                      label={`${t("moveDown")}: ${item.name}`}
+                      disabled={pending || index === items.length - 1}
+                      onClick={() => move(index, 1)}
+                    >
+                      ↓
+                    </IconButton>
+                    <IconButton
+                      label={`${t("remove")}: ${item.name}`}
+                      disabled={pending}
+                      onClick={() =>
+                        startTransition(async () => void (await removeFromList(listId, item.id)))
+                      }
+                    >
+                      ×
+                    </IconButton>
+                  </span>
+                </div>
+                <ItemNote listId={listId} item={item} />
               </li>
             ))}
           </ol>
         )}
       </section>
     </div>
+  );
+}
+
+/** The creator's note on one item: shown as text, edited in place. */
+function ItemNote({ listId, item }: { listId: string; item: Item }) {
+  const t = useTranslations("Lists");
+  const [editing, setEditing] = useState(false);
+  const [value, setValue] = useState(item.note ?? "");
+  const [failed, setFailed] = useState(false);
+  const [pending, startTransition] = useTransition();
+  const id = `note-${item.id}`;
+
+  if (!editing) {
+    return (
+      <div className="flex flex-col gap-1 pl-9 sm:pl-10">
+        {item.note ? (
+          <p className="border-l border-accent pl-3 text-sm whitespace-pre-line text-fg-muted">
+            {item.note}
+          </p>
+        ) : null}
+        <button
+          type="button"
+          onClick={() => {
+            setValue(item.note ?? "");
+            setEditing(true);
+          }}
+          className="self-start text-xs text-fg-faint underline-offset-4 hover:text-accent hover:underline"
+          aria-label={`${item.note ? t("noteEdit") : t("noteAdd")}: ${item.name}`}
+        >
+          {item.note ? t("noteEdit") : `+ ${t("noteAdd")}`}
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <form
+      className="flex flex-col gap-2 pl-9 sm:pl-10"
+      onSubmit={(e) => {
+        e.preventDefault();
+        startTransition(async () => {
+          const { ok } = await setListItemNote(listId, item.id, value);
+          setFailed(!ok);
+          if (ok) setEditing(false);
+        });
+      }}
+    >
+      <label htmlFor={id} className="sr-only">
+        {t("noteLabel", { name: item.name })}
+      </label>
+      <textarea
+        id={id}
+        value={value}
+        maxLength={500}
+        rows={2}
+        autoFocus
+        onChange={(e) => setValue(e.target.value)}
+        aria-describedby={`${id}-hint`}
+        className="min-h-16 w-full resize-y rounded-sm border border-line-strong bg-elevated px-3 py-2 text-sm leading-relaxed text-fg focus:border-accent focus:outline-none"
+      />
+      <p id={`${id}-hint`} className="text-xs text-fg-faint">
+        {failed ? <span className="text-danger">{t("noteError")} </span> : null}
+        {t("noteHint")} <span className="tabular-nums">{value.length}/500</span>
+      </p>
+      <div className="flex items-center gap-3">
+        <Button type="submit" variant="secondary" className="h-9 px-4 text-xs" disabled={pending}>
+          {t("noteSave")}
+        </Button>
+        <button
+          type="button"
+          onClick={() => setEditing(false)}
+          className="text-xs text-fg-faint hover:text-fg"
+        >
+          {t("noteCancel")}
+        </button>
+      </div>
+    </form>
   );
 }
 

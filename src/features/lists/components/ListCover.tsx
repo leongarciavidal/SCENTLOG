@@ -1,22 +1,7 @@
 import { cn } from "@/lib/utils";
 
 import type { ListCardData } from "../queries";
-
-const TONES: Record<string, string> = {
-  amber: "#2a2520",
-  gourmand: "#2b241e",
-  leather: "#28231f",
-  floral: "#28222a",
-  chypre: "#232823",
-  citrus: "#29281f",
-  green: "#1f2a25",
-  aromatic: "#1f2829",
-  woody: "#25252a",
-};
-function tone(slug?: string | null) {
-  const key = Object.keys(TONES).find((prefix) => slug?.startsWith(prefix));
-  return key ? TONES[key] : "#2c3440";
-}
+import { listTone as tone } from "../tones";
 
 /**
  * List cover: the uploaded image, or an editorial composition built from the
@@ -64,12 +49,18 @@ export function ListCover({
       <span
         className={cn(
           "relative max-w-[60%] font-serif leading-[0.95] text-fg/90",
-          large ? "text-[2rem] sm:text-[2.5rem]" : "text-xl",
+          large ? "line-clamp-4 text-[1.625rem] sm:text-[2.5rem]" : "line-clamp-2 text-xl",
         )}
       >
         {list.title}
       </span>
-      <ol className="relative flex max-w-[60%] flex-col gap-0.5">
+      <ol
+        className={cn(
+          "relative flex max-w-[60%] flex-col gap-0.5",
+          // On narrow screens a long title needs the room.
+          large ? "max-sm:hidden" : "[&>li:nth-child(n+3)]:hidden",
+        )}
+      >
         {preview.map((item, index) =>
           item.fragrance ? (
             <li

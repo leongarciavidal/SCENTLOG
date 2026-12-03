@@ -9,9 +9,9 @@ import { text, toFieldErrors, type FormState } from "@/lib/forms";
 import { isRateLimited } from "@/lib/supabase/errors";
 import { createClient } from "@/lib/supabase/server";
 
-import { listSchema } from "./schemas";
+import { listNoteSchema, listSchema } from "./schemas";
 
-type ListField = "title" | "description";
+type ListField = "title" | "description" | "video_url" | "video_title";
 const uuid = z.uuid();
 
 async function session() {
@@ -27,9 +27,15 @@ function asLocale(value: string): Locale {
 }
 
 function parseList(formData: FormData) {
-  const values = { title: text(formData, "title"), description: text(formData, "description") };
+  const values = {
+    title: text(formData, "title"),
+    description: text(formData, "description"),
+    video_url: text(formData, "video_url"),
+    video_title: text(formData, "video_title"),
+  };
   const parsed = listSchema.safeParse({
     ...values,
+    video_platform: text(formData, "video_platform"),
     is_public: formData.get("is_public") === "on",
     is_ranked: formData.get("is_ranked") === "on",
   });
@@ -139,6 +145,29 @@ export async function removeFromList(
     .eq("list_id", listId)
     .eq("fragrance_id", fragranceId);
   if (error) return { ok: false };
+  revalidatePath("/", "layout");
+  return { ok: true };
+}
+
+/** The creator's short note on why a fragrance is in the list (max 500 characters). */
+export async function setListItemNote(
+  listId: string,
+  fragranceId: string,
+  note: string,
+): Promise<{ ok: boolean }> {
+  const parsed = listNoteSchema.safeParse(note);
+  if (!uuid.safeParse(listId).success || !uuid.safeParse(fragranceId).success || !parsed.success)
+    return { ok: false };
+  const { supabase, userId } = await session();
+  if (!userId) return { ok: false };
+  // RLS only lets the list's owner update its items; `select` reveals a silent no-op.
+  const { data, error } = await supabase
+    .from("list_fragrances")
+    .update({ note: parsed.data })
+    .eq("list_id", listId)
+    .eq("fragrance_id", fragranceId)
+    .select("list_id");
+  if (error || !data?.length) return { ok: false };
   revalidatePath("/", "layout");
   return { ok: true };
 }
