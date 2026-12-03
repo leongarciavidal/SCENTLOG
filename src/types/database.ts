@@ -343,14 +343,14 @@ isOneToOne: false
                   ]
                 },"lists": {
                   Row: {
-                    "cover_image_url": string | null,"created_at": string,"description": string | null,"id": string,"is_public": boolean,"is_ranked": boolean,"item_count": number,"like_count": number,"title": string,"updated_at": string,"user_id": string
+                    "cover_image_url": string | null,"created_at": string,"description": string | null,"id": string,"is_public": boolean,"is_ranked": boolean,"item_count": number,"like_count": number,"title": string,"updated_at": string,"user_id": string,"video_platform": string | null,"video_title": string | null,"video_url": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "cover_image_url"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"is_public"?: boolean,"is_ranked"?: boolean,"item_count"?: number,"like_count"?: number,"title": string,"updated_at"?: string,"user_id": string
+                    "cover_image_url"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"is_public"?: boolean,"is_ranked"?: boolean,"item_count"?: number,"like_count"?: number,"title": string,"updated_at"?: string,"user_id": string,"video_platform"?: string | null,"video_title"?: string | null,"video_url"?: string | null
                   }
                   Update: {
-                    "cover_image_url"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"is_public"?: boolean,"is_ranked"?: boolean,"item_count"?: number,"like_count"?: number,"title"?: string,"updated_at"?: string,"user_id"?: string
+                    "cover_image_url"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"is_public"?: boolean,"is_ranked"?: boolean,"item_count"?: number,"like_count"?: number,"title"?: string,"updated_at"?: string,"user_id"?: string,"video_platform"?: string | null,"video_title"?: string | null,"video_url"?: string | null
                   }
                   Relationships: [
                     {

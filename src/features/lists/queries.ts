@@ -8,6 +8,7 @@ import { createClient } from "@/lib/supabase/server";
 /** Columns for a list card, including the first few fragrance names for the cover. */
 const LIST_CARD_COLUMNS = `
   id, title, description, cover_image_url, is_public, is_ranked, item_count, like_count, created_at, updated_at, user_id,
+  video_url, video_title, video_platform,
   author:profiles!lists_user_id_fkey ( username, display_name, avatar_url ),
   preview:list_fragrances ( position, fragrance:fragrances ( name, brand:brands ( name ), family:fragrance_families ( slug ) ) )
 ` as const;
@@ -41,6 +42,31 @@ export async function getListItems(listId: string) {
     .order("position");
   if (error) throw new Error(error.message);
   return data ?? [];
+}
+
+/**
+ * The list creator's own star ratings for the given fragrances. Entries the
+ * creator keeps private stay hidden (RLS on user_fragrances).
+ */
+export async function getCreatorRatings(userId: string, fragranceIds: string[]) {
+  if (fragranceIds.length === 0) return new Map<string, number>();
+  const supabase = await createClient();
+  // Chunks keep the request URL short for very long lists.
+  const chunks: string[][] = [];
+  for (let i = 0; i < fragranceIds.length; i += 150) chunks.push(fragranceIds.slice(i, i + 150));
+  const results = await Promise.all(
+    chunks.map((ids) =>
+      supabase
+        .from("user_fragrances")
+        .select("fragrance_id, rating")
+        .eq("user_id", userId)
+        .in("fragrance_id", ids)
+        .not("rating", "is", null),
+    ),
+  );
+  return new Map(
+    results.flatMap(({ data }) => data ?? []).map((row) => [row.fragrance_id, Number(row.rating)]),
+  );
 }
 
 export async function getUserLists(userId: string, limit = 500) {
