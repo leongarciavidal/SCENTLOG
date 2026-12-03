@@ -134,7 +134,7 @@ for (const f of ["10-designer", "20-niche", "30-middle-eastern", "40-mass", "50-
   for (const line of text.split("\n")) {
     const c = line.split("|").map((x) => x.trim());
     if (c[0] !== brand || !c[1]) continue;
-    const key = normalise(c[1]);
+    const key = normalise(c[1]).replace(/ /g, "");
     existing.set(key, new Set([...(existing.get(key) ?? []), c[2]]));
   }
 }
@@ -159,7 +159,11 @@ const GENDERS_BY_LABEL = {
 };
 
 for (const p of products) {
-  if (onlyTypes && !onlyTypes.includes((p.product_type ?? "").trim().toLowerCase())) continue;
+  if (
+    onlyTypes &&
+    !onlyTypes.some((t) => (p.product_type ?? "").trim().toLowerCase().startsWith(t))
+  )
+    continue;
   const variants = (p.variants ?? []).map((v) => v.title ?? "");
   // Tags are noisy (multilingual keywords): only exact set-like tags count.
   const setTag = (p.tags ?? []).some((t) =>
@@ -190,11 +194,28 @@ for (const p of products) {
       .replace(/\s+/g, " ")
       .trim(),
   );
-  const theConc =
+  // Concentration: name / handle / type first; otherwise an explicit statement
+  // in the official description ("Eau de Parfum", "Extrait de Parfum").
+  // The ingredient list ("PARFUM (FRAGRANCE)") never counts.
+  const description = (p.body_html ?? "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .split(/ingredients|ingrédients|composition\s*:/i)[0];
+  let theConc =
     conc === "auto" ? detectConc(`${p.handle} ${p.title} ${p.product_type ?? ""}`) : conc;
+  if (theConc === "other" && (conc === "auto" || conc === "other")) {
+    const stated = detectConc(description.replace(/\bparfum\s*\(fragrance\)/gi, ""), true);
+    if (stated !== "other") theConc = stated;
+  }
   const key = `${name.toLowerCase()}|${theConc}`;
-  const known = existing.get(normalise(name));
-  if (known && (known.has(theConc) || theConc === "other")) {
+  const known = existing.get(normalise(name).replace(/ /g, ""));
+  // "other" = concentration unknown: it matches any concentration of that name.
+  // IMPORT_ALL=1 lists existing ones too (used to enrich existing records).
+  if (
+    !process.env.IMPORT_ALL &&
+    known &&
+    (known.has(theConc) || theConc === "other" || known.has("other"))
+  ) {
     console.error(`skip (already in the catalogue): ${name} ${theConc}`);
     continue;
   }
@@ -223,7 +244,7 @@ for (const p of products) {
   const layer = (label) => {
     const m = body.match(
       new RegExp(
-        `${label}\\s*notes?\\s*:?\\s*(.*?)(?=(top|head|heart|mid(?:dle)?|base)\\s*notes?|ingredients|discover|full description|$)`,
+        `${label}\\s*:?\\s*(.*?)(?=(top|head|heart|mid(?:dle)?|base)\\s*notes?|notes?\\s*de\\s*(t[êe]te|c[oœ]ur|fond)|ingredients|ingrédients|discover|full description|$)`,
         "i",
       ),
     );
@@ -234,7 +255,11 @@ for (const p of products) {
           .filter(Boolean)
       : [];
   };
-  const pyramid = [layer("(?:top|head)"), layer("(?:heart|mid(?:dle)?)"), layer("base")];
+  const pyramid = [
+    layer("(?:(?:top|head)\\s*notes?|notes?\\s*de\\s*t[êe]te)"),
+    layer("(?:(?:heart|mid(?:dle)?)\\s*notes?|notes?\\s*de\\s*c[oœ]ur)"),
+    layer("(?:base\\s*notes?|notes?\\s*de\\s*fond)"),
+  ];
   let mapped = pyramid.map((raw) => raw.map(mapNote));
   const complete = pyramid.some((l) => l.length) && mapped.every((l) => l.every(Boolean));
   if (!complete) {
@@ -254,12 +279,20 @@ for (const p of products) {
   out.push(row);
 }
 
-function detectConc(text) {
+/** strict: only full, unambiguous phrases (used on free text). */
+function detectConc(text, strict = false) {
   const t = text.toLowerCase();
+  if (strict) {
+    if (/extrait de parfum/.test(t)) return "extrait";
+    if (/eau de parfum/.test(t)) return "edp";
+    if (/eau de toilette/.test(t)) return "edt";
+    if (/eau de cologne/.test(t)) return "edc";
+    return "other";
+  }
   if (/extrait/.test(t)) return "extrait";
   if (/eau[- ]de[- ]parfum|\bedp\b/.test(t)) return "edp";
   if (/eau[- ]de[- ]toilette|\bedt\b/.test(t)) return "edt";
-  if (/eau[- ]de[- ]cologne|\bcologne\b/.test(t)) return "edc";
+  if (/eau[- ]de[- ]cologne|\bedc\b/.test(t)) return "edc";
   if (/\bparfum\b/.test(t)) return "parfum";
   return "other";
 }

@@ -234,62 +234,61 @@ juliette-has-a-gun|Mmmm...|edp||||||||||src=https://juliettehasagun.com/collecti
 juliette-has-a-gun|Not a Perfume|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100/200
 juliette-has-a-gun|Gentlewoman|edp||||||||||src=https://juliettehasagun.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 # --- Kayali (36) ---
-kayali|Yum Vanilla Cupcake 108|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Yum Vanilla Cupcake 108|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Vanilla Royale Sugared Patchouli 64|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Boujee Kitty Caramel Milk 22|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Freedom Musk Matcha 45|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Freedom Musk Latte 41|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Freedom Musk Bouquet 27|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Eden Sweet Peach 35|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Eden Plush Pear 23|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Boujee Kitty Caramel Milk 22|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Matcha 45|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Latte 41|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Freedom Musk Bouquet 27|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Sweet Peach 35|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Plush Pear 23|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Freedom Musk Santal 34|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Musk 12|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Musk 12|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Oudgasm Chocolate Oud 11|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 kayali|Dapper Daddy Saffron Oud|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
-kayali|Vacay in a Bottle Maldives in a Bottle Ylang Coco 20|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-kayali|Yum Pistachio Gelato 33|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Yum Boujee Marshmallow 81|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Vacay in a Bottle Maldives in a Bottle Ylang Coco 20|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Yum Pistachio Gelato 33|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Yum Boujee Marshmallow 81|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Utopia Vanilla Coco 21|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Vanilla Candy Rock Sugar 42|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Vanilla Candy Rock Sugar 42|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Vanilla 28|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Vacay in a Bottle Maui in a Bottle Sweet Banana 37|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Vacay in a Bottle Maui in a Bottle Sweet Banana 37|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 kayali|Vacay in a Bottle Marrakesh in a Bottle Orange Blossom 24|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 kayali|Vacay in a Bottle Capri in a Bottle Lemon Sugar 14|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 kayali|The Wedding Velvet Santal 35|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 kayali|The Wedding Silk Santal 36|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Sweet Diamond Pink Pepper 25|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Oudgasm Vanilla Oud 36|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-kayali|Oudgasm Tobacco Oud 04|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-kayali|Oudgasm Smoky Oud 07|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-kayali|Oudgasm Rose Oud 16|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-kayali|Oudgasm Milky Musk Oud 30|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-kayali|Oudgasm Café Oud 19|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Vanilla Oud 36|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Tobacco Oud 04|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Smoky Oud 07|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Rose Oud 16|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Milky Musk Oud 30|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+kayali|Oudgasm Café Oud 19|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 kayali|Lovefest Burning Cherry 48|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Invite Only Amber 23|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Fleur Majesty Rose Royale 31|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-kayali|Eden Sparkling Lychee 39|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+kayali|Eden Sparkling Lychee 39|edp||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Eden Juicy Apple 01|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 kayali|Déjà Vu White Flower 57|other||||||||||src=https://kayali.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 # --- Maison Crivelli (missing references) (19) ---
-maison-crivelli|Tobacco Carnaval|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Tobacco Carnaval|extrait||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 maison-crivelli|Musc Nurāsana|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 maison-crivelli|Safran Secret|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-maison-crivelli|Tubéreuse Astrale|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Tubéreuse Astrale|extrait||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 maison-crivelli|Papyrus Moléculaire|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
-maison-crivelli|Oud Stallion|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-maison-crivelli|Oud Cadenza|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Oud Stallion|extrait||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Oud Cadenza|extrait||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 maison-crivelli|Lys Sølaberg|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
-maison-crivelli|Cuir Infrarouge|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+maison-crivelli|Cuir Infrarouge|extrait||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 maison-crivelli|Rose Saltifolia|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
 maison-crivelli|Santal Volcanique|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
 maison-crivelli|Iris Malikhân|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
 maison-crivelli|Patchouli Magnetik|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
-maison-crivelli|Ambre Chromatique|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
+maison-crivelli|Ambre Chromatique|extrait||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=50
 maison-crivelli|Bois Datchai|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
 maison-crivelli|Neroli Nasimba|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
-maison-crivelli|Absinthe Boréale|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium
-maison-crivelli|Citrus Batikanga|other||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30
 maison-crivelli|Absinthe Boréale|edp||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30/100
+maison-crivelli|Citrus Batikanga|edp||||||||||src=https://maisoncrivelli.com/collections/all;verified=2026-12-02;conf=medium;sizes=30
 # --- Memo Paris (40) ---
 memo-paris|Siwa|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
 memo-paris|Odéon Sunset|edp||||||||||src=https://memoparis.com/collections/all;verified=2026-12-02;conf=medium;sizes=75
@@ -342,7 +341,7 @@ ormonde-jayne|Verano|other||||||||||src=https://ormondejayne.com/collections/all
 ormonde-jayne|Kashmir|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
 ormonde-jayne|Bukhara|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
 ormonde-jayne|Babylonia|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
-ormonde-jayne|Muscat|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
+ormonde-jayne|Muscat|edp||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
 ormonde-jayne|Byzance|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
 ormonde-jayne|Xi'an|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
 ormonde-jayne|Levant|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium
@@ -362,12 +361,12 @@ ormonde-jayne|Montabaco Cuba|other||||||||||src=https://ormondejayne.com/collect
 ormonde-jayne|Montabaco Rio|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
 ormonde-jayne|Qi Intensivo|other||||||||||src=https://ormondejayne.com/collections/all;verified=2026-12-02;conf=medium;sizes=88
 # --- Swiss Arabian (missing references; EDP/spray confirmed on the product page) (18) ---
-swiss-arabian|Passion Of Venice|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|Passion Of Venice|extrait||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Intense Pride|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Edge Intense|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Edge|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Mint And Wood|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
-swiss-arabian|The Collector’s Edition|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|The Collector’s Edition|extrait||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Shaghaf Women Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Shaghaf Men Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Heritage Men Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
@@ -379,7 +378,7 @@ swiss-arabian|Collector's Edition 2|other||||||||||src=https://swissarabian.com/
 swiss-arabian|Swiss Arabian Exclusive Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|Harmony Collection|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 swiss-arabian|The Collector’s Edition Ii|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
-swiss-arabian|The Collector's Edition Iii|other||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
+swiss-arabian|The Collector's Edition Iii|extrait||||||||||src=https://swissarabian.com/collections/all;verified=2026-12-02;conf=medium
 # --- Vilhelm Parfumerie (31) ---
 vilhelm-parfumerie|Peony Couture|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=100
 vilhelm-parfumerie|Flashpoint|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100

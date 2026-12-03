@@ -101,3 +101,15 @@ memo-paris|Memo Paris|FR|niche||memo
 ormonde-jayne|Ormonde Jayne|GB|niche||oj
 vilhelm-parfumerie|Vilhelm Parfumerie||niche||vilhelm
 zoologist|Zoologist|CA|niche||
+atelier-des-ors|Atelier des Ors|FR|niche||ado
+clean-beauty-collective|Clean Beauty Collective|US|mass||clean
+ellis-brooklyn|Ellis Brooklyn|US|niche||
+essential-parfums|Essential Parfums|FR|niche||
+goldfield-banks|Goldfield & Banks|AU|niche||gb
+henry-rose|Henry Rose|US|niche||
+maison-louis-marie|Maison Louis Marie|US|niche||mlm
+maison-matine|Maison Matine|FR|niche||
+marc-antoine-barrois|Marc-Antoine Barrois|FR|niche||mab
+mizensir|Mizensir|CH|niche||
+snif|Snif|US|mass||
+the-different-company|The Different Company|FR|niche||tdc

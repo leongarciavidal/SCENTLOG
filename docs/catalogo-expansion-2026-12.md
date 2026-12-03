@@ -101,3 +101,38 @@ Not imported: Lattafa (lattafa-usa.com does not state it is official), stores
 that rate-limited this session (Afnan, Maison Alhambra, Essential Parfums,
 Goldfield & Banks, Orto Parisi — retry later), Swiss Arabian products without
 an EDP/spray statement (likely oils).
+
+---
+
+# Batch 3 + enrichment
+
+|            | After batch 2 | After batch 3    |
+| ---------- | ------------- | ---------------- |
+| Fragrances | 1,240         | **1,647** (+407) |
+| Brands     | 96            | **108** (+12)    |
+
+New official stores: Afnan (+69), Paris Corner (+94), Mizensir (42), Clean
+Beauty Collective (36), Atelier des Ors (28), The Different Company (23),
+Goldfield & Banks (20), Snif (19), Maison Matine (17), Ellis Brooklyn (13),
+Essential Parfums (11), Henry Rose (11), Orto Parisi (+9), Maison Louis Marie
+(8), Marc-Antoine Barrois (5).
+
+Enrichment: 32 existing records got the concentration stated on their official
+product description (Kayali 20, Maison Crivelli 8, Swiss Arabian 3, Ormonde
+Jayne 1) — migration `20261212100000`, rows updated in place.
+
+Importer: concentration also read from the official description (never from
+the ingredient list, never from a bare word like "Cologne" in a name);
+French pyramid labels; "other" matches any concentration when checking for
+existing records; existing names compared without spaces ("9PM" = "9 PM");
+`--types` matches by prefix. The duplicate detector now compares within a house
+only.
+
+Open points:
+
+- Maison Crivelli "Absinthe Boréale" exists twice in the database (one row
+  without concentration, one EDP) since batch 2. The data files now keep one;
+  removing the extra row needs approval.
+- Snif "The Ideal Lover" is not in Snif's current official catalogue.
+- Pyramids: most stores give notes only in prose (e.g. Xerjoff), which is not
+  converted automatically to avoid misreading.

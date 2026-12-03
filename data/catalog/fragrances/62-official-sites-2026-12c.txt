@@ -1,0 +1,427 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# Batch 2026-12 (3) — official brand stores (public Shopify catalogues), generated with
+# scripts/catalog/import-shopify.mjs and reviewed by hand. Concentration from the
+# name, product type or an explicit statement in the official description; "other"
+# when none is stated. Refills, vials, rollerballs, sets and limited bottles excluded.
+# --- Afnan (missing references) (73) ---
+afnan|Stardust|extrait|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Malak|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=20
+afnan|Kiaana Vibes|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|9 PM Night Out|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Lynked Freedom|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Lynked Forever|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|9 PM Elixir|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Historic Sahara|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Turathi Electric|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
+afnan|Rare Reef|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Delicious Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Inara White|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Kiaana Crush|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Kiaana Angel|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy Collector's Edition|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Silver Musk|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Tasneem|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Zabarjad|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Ward Al Usshaq|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Lilia|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Adwaa Al Sharq|other|||f||saffron,jasmine,caramel|amberwood,ambergris,musk|fir-resin,cedar,musk|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Fakhar Al Jamaal|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Abiyad Musk|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Abiyad Sandal|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Souvenir Blooming Bliss|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Cherry Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Supremacy Not Only Intense - Luxury Collection|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100/150
+afnan|Supremacy In Oud - Luxury Collection|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100/150
+afnan|Supremacy Tapis Rouge - Luxury Collection|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
+afnan|Supremacy Gala - Luxury Collection|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
+afnan|Portrait Revival|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Portrait Abstract|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Oud Rising|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Mystique Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Rare Passion|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|9 AM - Pour Femme|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|9 PM - Pour Femme|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Edict Ouddiction|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Edict Musctique|other|||f||musk,cardamom,saffron|lily-of-the-valley,vanilla|mint,musk,oud|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Edict Amberythme|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Historic Olmeda|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Historic Doria|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Tobacco Rush|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Patchouli On Fire|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Rare Carbon|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Turathi Red|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Turathi Brown Homme|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Turathi Purple|other|||f||cardamom,pepper|pineapple,jasmine|vanilla,moss,patchouli|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|La Fleur Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Tribute Pink|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Ornament Purple|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Modest Une|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Modest Deux|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Pure Musk|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Paris Oud|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
+afnan|Violet Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
+afnan|Tribute Blue|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy Purple|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy Pink|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy Noir|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy Incense|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy In Heaven|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Supremacy Gold|other|||f||ylang-ylang,neroli|vetiver,musk,vanilla|jasmine,musk,sandalwood|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Souvenir Floral Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Souvenir Desert Rose|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Ornament Pour Homme|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Ornament Pour Femme|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|Mirsaal With Love|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
+afnan|Mirsaal Of Trust|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
+afnan|9 Am|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+# --- Atelier des Ors (28) ---
+atelier-des-ors|Pink Me Up|extrait||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Novae Vanilla|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Cocoa Kimiya|extrait||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Kawa Karda|extrait||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Blue Madeleine|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Villa Primerose|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Pink Me Up|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Nuda Veritas|extrait||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Lune Feline|extrait||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Rose Omeyyade|extrait||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Riviera Sunrise|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Riviera Lazuli|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Pomelo Riviera|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Riviera Drive|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Blanc Polychrome|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Choeur Des Anges|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Crépuscule des Âmes|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Nuda Veritas|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Rouge Sarây|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Bois Sikar|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Musc Immortel|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Iris Fauve|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Aube Rubis|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Cuir Sacré|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Lune Féline|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Larmes Du Désert|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Rose Omeyyade|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+atelier-des-ors|Noir By Night|edp||||||||||src=https://atelierdesors.com/collections/all;verified=2026-12-03;conf=medium
+# --- Clean Beauty Collective (36) ---
+clean-beauty-collective|Skin|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/60/100
+clean-beauty-collective|Matcha Mood|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30
+clean-beauty-collective|Midnight Vanilla Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Santal Seduction Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Pistachio Addiction Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Forbidden Pear Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Smoked Leather Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Black Tea Elixir Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Hypnotic Musk Indulgence by Reserve|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Dark Cherry INTENSE|parfum||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Sun-Kissed Papaya|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/100
+clean-beauty-collective|Sugar-Coated|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Citron Fig|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/100
+clean-beauty-collective|Caramel Swirl|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Water Lotus|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/100
+clean-beauty-collective|Warm Cotton|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/60/100
+clean-beauty-collective|Rain|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/60/100
+clean-beauty-collective|Sparkling Sugar|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/100
+clean-beauty-collective|Whipped Cherry|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/50/100
+clean-beauty-collective|Radiant Nectar|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30
+clean-beauty-collective|Skin INTENSE|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Strawberry Fields|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Vanilla Cloud|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30
+clean-beauty-collective|Waterfall|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Nectarine Petal|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Golden Citrus|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Emerald Oasis|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+clean-beauty-collective|Brilliant Peony|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Apple Blossom|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Soft Laundry|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Fresh Laundry|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Cool Cotton|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Flower Fresh|other||||||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/60
+clean-beauty-collective|Fresh Linens|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=30
+clean-beauty-collective|Sel Santal|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+clean-beauty-collective|Acqua Neroli|other|||u|||||||src=https://cleanbeauty.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+# --- Ellis Brooklyn (13) ---
+ellis-brooklyn|Worth Avenue|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Vanilla Man|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Vanilla Salt|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Queens Caramel|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Guava Granita|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Dear Sky|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Miami Nectar|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Apple Love|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Florist|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Après|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Vanilla Milk|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Sweet|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+ellis-brooklyn|Salt|edp||||||||||src=https://ellisbrooklyn.com/collections/all;verified=2026-12-03;conf=medium
+# --- Essential Parfums (11) ---
+essential-parfums|Ambre Latte|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Osmanthus Absolu|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Velvet Iris|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|The Musc|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Rose Magnetic|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Patchouli Mania|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Nice Bergamote|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Néroli Botanica|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Mon Vétiver|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Divine Vanille|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+essential-parfums|Bois Impérial|edp||||||||||src=https://essentialparfums.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+# --- Goldfield & Banks (20) ---
+goldfield-banks|Pacific Rock Swell|extrait||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Sunset Hour Dark Peach|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Wood Infusion|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Desert Rosewood|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Rose Magnitude|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Tales of Amber|extrait||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Pacific Rock Flower|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Silky Woods Elixir|extrait||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Mystic Bliss|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Ingenious Ginger|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Island Lush|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Purple Suede|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Sunset Hour|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Silky Woods|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Bohemian Lime|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+goldfield-banks|Velvet Splendour|edp||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Blue Cypress|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|White Sandalwood|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Southern Bloom|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+goldfield-banks|Pacific Rock Moss|other||||||||||src=https://goldfieldandbanks.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+# --- Henry Rose (11) ---
+henry-rose|Rhu Berry|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Ripe|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|London 1983|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|French Exit|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Dave|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Flora Carnivora|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Jake's House|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Windows Down|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Queens & Monsters|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Dark is Night|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+henry-rose|Torn|edp||||||||||src=https://henryrose.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+# --- Maison Louis Marie (8) ---
+maison-louis-marie|No.15 Vanille Infinie|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|No.14 Icila|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|No.13 Nouvelle Vague|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|No.12 Bousval|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|No.09 Vallée de Farney|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|Antidris Cassis|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|No.04 Bois de Balincourt|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+maison-louis-marie|No.02 Le Long Fond|edp||||||||||src=https://maisonlouismarie.com/collections/all;verified=2026-12-03;conf=medium;sizes=50
+# --- Maison Matine (17) ---
+maison-matine|Un Jour Sans Fin|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/100
+maison-matine|Disco Inferno|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/100
+maison-matine|Bain De Minuit|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/100
+maison-matine|Faire Le Mur|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/100
+maison-matine|Shifumi|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/100
+maison-matine|Ukhu Pacha|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Bain de Midi|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Tu Te Calmes|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Arashi No Umi|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Poom Poom|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Nature Insolente|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Into The Wild|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Hasard Bazar|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Esprit de Contradiction|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Avant l’Orage|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Warni Warni|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+maison-matine|Lost in Translation|edp||||||||||src=https://maisonmatine.com/collections/all;verified=2026-12-03;conf=medium;sizes=15/50
+# --- Marc-Antoine Barrois (5) ---
+marc-antoine-barrois|Aldebaran|edp||||||||||src=https://marcantoinebarrois.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/100
+marc-antoine-barrois|Tilia|edp||||||||||src=https://marcantoinebarrois.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/100
+marc-antoine-barrois|B683|edp||||||||||src=https://marcantoinebarrois.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/100
+marc-antoine-barrois|Ganymede|edp||||||||||src=https://marcantoinebarrois.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/100
+marc-antoine-barrois|Encelade|edp||||||||||src=https://marcantoinebarrois.com/collections/all;verified=2026-12-03;conf=medium;sizes=30/100
+# --- Mizensir (42) ---
+mizensir|Bright Wood|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Memory Of The Sun|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Ylang Spirit|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Legend Leather|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Palissandre Night|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Anticonformiste|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Tonic Water|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Ambre Magique|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Vert Empire|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Blue Gin|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Golden Oud|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|For Your Love|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Incensum|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Solar Blossom|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Very Musc|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|White Neroli|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Très Chère|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Tender Oud|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Sweet Praline|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Rose Exaltante|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Poudre D'or|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Perfect Oud|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Original Oud|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Mythique Vetyver|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Musc Eternel|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Luxury|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Lovely Alba|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Little Bianca|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|L'ombre Du Lys|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|L'envers Du Paradis|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Ideal Oud|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Epine De Rose|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Elixir De Musc|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Edition De Veronique|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Eau De Gingembre|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Cologne Du Maté|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Cologne De Figuier|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Coeur De Cologne|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Celebes Wood|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Bois Iridescent|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Bois De Mysore|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+mizensir|Alma De Rosario|edp||||||||||src=https://mizensir.com/collections/all;verified=2026-12-03;conf=medium
+# --- Orto Parisi (missing references) (9) ---
+orto-parisi|Risvelium|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Luxury Rag|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Cuoium|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Seminalis|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Viride|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Stercus|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Tool Bag|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Bergamask|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+orto-parisi|Brutus|other||||||||||src=https://ortoparisi.com/collections/all;verified=2026-12-03;conf=medium
+# --- Paris Corner (missing references) (95) ---
+paris-corner|Indomitable|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Marshmallow Blush|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Taskeen Lactéa Divina|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Khayal|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Banana Bliss|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Tiramisu Speculoos|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Confidential|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Minya Coco Lush|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Minya|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Intense Wayfarer|edp|||m||apple,mandarin,cardamom|lavender,juniper|patchouli,vanilla,caramel|||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Camaro Homme Intense|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Atomise Intensive Men|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Valar Series A Chaos In The Ocean|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Valar Series A Walk On Dirt|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Valar Series Smoky Leather|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Mango Punch|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Pear Potion|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Cherry Cola|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Cosmopolitan Newyork|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Cosmopolitan Dubai|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Cosmopolitan London|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Arcana|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Quatre Iv Expressions North Stag|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Trois Iii Expressions North Stag|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Charuto Regal Reserve|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Noir D'arabie|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Veteran Oud|edp|||m||saffron,oud,lavender|cedar,chestnut,leather|vanilla,oakmoss,amber|||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Voux Patisserie|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Juicy Melange|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Ibisco Nirvana|extrait||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|MAWJ moscow mule|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|MAWJ appletini|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Mawj Cognac Blaze|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Rua Radiant Roses|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Virilis|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Ophidian sweet surrender|extrait||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Ophidian mango bliss|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Ophidian black cherry|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Deux Ii Expressions North Stag|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Un I Expressions North Stag|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Arwa|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Kaheela Platinum|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Manaal|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Oud Faek|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Qawafi|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Oud Wahaaj|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Soothing Zephyr|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Nouf|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Misty Dawn Musk Collection|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Tranquil Night Musk Collection|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Twilight Shadow Musk Collection|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Bayn Al Asrar|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|December Vanilla|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|December Rose|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Rua|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Khair Fusion|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Khair|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Rifaaqat|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Rifaaqat Adorn|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Qissa|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Taskeen Marina|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Taskeen|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Eternal Musk|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Eternal Meadows|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Vibrant Sensual Saffron Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Vibrant Spicy Tobacco Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Empire De La Rouge|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Opulentia Inverno Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Opulentia Primus Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Opulentia Flame Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Opulentia Empyreal Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Tawaaq|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Lueur D'espoir Ambre|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Lueur D'espoir Arena|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+paris-corner|Atoof|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Dar Al Oud|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Le Charme|edp|||f|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|La Serpiente Emir|edp|||f|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|When Soul Gets High Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Fire Your Desire Emir|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|You're Drugged Emir|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Identity Unique Portrait|extrait|||f|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Identity Oud Crescent|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Identity Rose & Leather|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Frenetic Delicieuse|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Frenetic Homme Intense|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Frenetic Red Tempt|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Camp Fire Emir Factory Edition|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Just Bergamot Emir Factory Edition|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Rich Santal Emir Factory Edition|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|La Nuit Pendora|edp|||f|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Magic Oud Kalimath|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|English Leather|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Intense Oud|edp|||f|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Charuto Mysterious Tobacco|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+# --- Snif (19) ---
+snif|Double Take|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|2%|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Crumb Couture Almond|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Gentle Reminder|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Heal The Way|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Only Sunshine|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Dead Dinosaur|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Clean Getaway|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Sunny Is A Feeling|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Hot Cakes|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Me|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Sweet Ash Super|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Coco Shimmy|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Vanilla Vice|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Rose Era By Monet|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Rose Era|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Natural Talent|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Sweet Ash|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+snif|Way with Woods|other||||||||||src=https://snif.co/collections/all;verified=2026-12-03;conf=medium;sizes=30
+# --- The Different Company (23) ---
+the-different-company|Love is Coming, Chapter II|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Majaïna Sin|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Azhi Ardara|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Sel de Vétiver|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Red Burning Night|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Al Sahra|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Adjatay, Cuir narcotique|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Oriental Lounge|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Dance of the Dawn|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|White Zagora|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Tokyo Bloom|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|South Bay|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Limon de Cordoza|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Kâshân Rose|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|After Midnight|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Une Nuit Magnétique - All night long|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Santo Incienso|extrait||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Pure eVe, Just Pure|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+the-different-company|Oud Shamash|extrait||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Osmanthus|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+the-different-company|Oud For Love|extrait||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+the-different-company|Bergamote|edt||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=50/100
+the-different-company|Rose Poivrée|edp||||||||||src=https://thedifferentcompany.com/collections/all;verified=2026-12-03;conf=medium;sizes=100

@@ -287,7 +287,7 @@ function distance(a, b) {
 const reviewList = [];
 const byHouse = new Map();
 for (const f of fragrances) {
-  const key = `${f.brandSlug}|${f.conc}`;
+  const key = `${f.brand}|${f.conc}`;
   const name = slugify(f.name).replace(/-/g, "");
   for (const other of byHouse.get(key) ?? []) {
     // Numbered siblings (Torino21 / Torino22, Cruz del Sur I / II) are different products.
