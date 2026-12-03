@@ -88,7 +88,7 @@ En **Authentication → Providers → Email**: deja activado **Confirm email** y
 > La clave **secreta** de Supabase (`sb_secret_…`) **no** se añade. La web no la necesita.
 
 4. Pulsa **Deploy** y espera 1–2 minutos.
-5. En **Settings → Domains**, añade `tudominio.es` y sigue las instrucciones de DNS en tu registrador.
+5. Para usar un dominio propio, sigue [dominio.md](dominio.md).
 
 ---
 

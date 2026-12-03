@@ -4,6 +4,7 @@ import { getFormatter, getTranslations, setRequestLocale } from "next-intl/serve
 
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Container";
 import { buttonClasses } from "@/components/ui/Button";
 import { getCurrentProfile, getCurrentUser } from "@/features/auth/session";
@@ -33,6 +34,7 @@ import {
 } from "@/features/fragrances/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
+import { siteUrl } from "@/lib/env";
 import { alternatesFor, openGraphFor } from "@/lib/seo";
 import { localized } from "@/lib/localized";
 
@@ -74,6 +76,7 @@ export default async function FragrancePage({ params }: Props) {
     tReviews,
     tl,
     tRatings,
+    tBrands,
     format,
     editions,
     profile,
@@ -94,6 +97,7 @@ export default async function FragrancePage({ params }: Props) {
     getTranslations("Reviews"),
     getTranslations("Logs"),
     getTranslations("Ratings"),
+    getTranslations("Brands"),
     getFormatter(),
     getRelatedEditions(fragrance),
     uid ? getCurrentProfile() : null,
@@ -115,8 +119,52 @@ export default async function FragrancePage({ params }: Props) {
   const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);
   const perfumers = fragrance.perfumers.map((p) => p.perfumer).filter(Boolean);
 
+  const pageUrl = `${siteUrl}/${locale}/fragrances/${fragrance.slug}`;
+  const brandUrl = `${siteUrl}/${locale}/brands/${fragrance.brand.slug}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        name: `${fragrance.name} ${tc(fragrance.concentration)}`,
+        url: pageUrl,
+        category: "Fragrance",
+        brand: { "@type": "Brand", name: fragrance.brand.name, url: brandUrl },
+        ...(description ? { description } : {}),
+        ...(fragrance.image_url ? { image: [fragrance.image_url] } : {}),
+        ...(fragrance.release_year ? { releaseDate: String(fragrance.release_year) } : {}),
+        // Only real community ratings, never an invented score.
+        ...(rating !== null && fragrance.rating_count > 0
+          ? {
+              aggregateRating: {
+                "@type": "AggregateRating",
+                ratingValue: rating,
+                ratingCount: fragrance.rating_count,
+                bestRating: 5,
+                worstRating: 0.5,
+              },
+            }
+          : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: tBrands("title"),
+            item: `${siteUrl}/${locale}/brands`,
+          },
+          { "@type": "ListItem", position: 2, name: fragrance.brand.name, item: brandUrl },
+          { "@type": "ListItem", position: 3, name: fragrance.name, item: pageUrl },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
+      <JsonLd data={jsonLd} />
       <section className="border-b border-line">
         <Container className="grid gap-12 py-8 sm:py-10 lg:grid-cols-12 lg:gap-16">
           {/* ---------------------------------------------------------- Visual */}

@@ -25,6 +25,7 @@ import {
 import { getRanking } from "@/features/ratings/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { siteUrl } from "@/lib/env";
 import { countryName, localized } from "@/lib/localized";
 import { alternatesFor, openGraphFor } from "@/lib/seo";
@@ -174,11 +175,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        // JSON.stringify output with "<" escaped cannot break out of the tag.
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={jsonLd} />
 
       {/* ---------------------------------------------------------------- Header */}
       <section className="border-b border-line">

@@ -20,9 +20,23 @@ test("canonical and hreflang point to the page itself", async ({ page }) => {
   );
 });
 
+test("fragrance pages describe the product for search engines", async ({ page }) => {
+  await page.goto("/es/fragrances/dior-sauvage-edt");
+  const raw = await page.locator('script[type="application/ld+json"]').first().textContent();
+  const graph = JSON.parse(raw ?? "{}")["@graph"] as {
+    "@type": string;
+    brand?: { name: string };
+  }[];
+  const product = graph.find((node) => node["@type"] === "Product");
+  expect(product?.brand?.name).toBe("Dior");
+  expect(graph.some((node) => node["@type"] === "BreadcrumbList")).toBe(true);
+});
+
 test("sitemap and robots", async ({ request }) => {
   const sitemap = await (await request.get("/sitemap.xml")).text();
   expect(sitemap).toContain("/en/fragrances/dior-sauvage-edt");
+  // Every fragrance is listed, beyond the Data API's 1,000-row page size.
+  expect(sitemap.match(/\/en\/fragrances\//g)?.length ?? 0).toBeGreaterThan(1000);
   expect(sitemap).toContain('hreflang="es"');
   expect(sitemap).not.toContain("/settings");
 

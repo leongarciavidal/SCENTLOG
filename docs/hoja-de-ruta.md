@@ -31,9 +31,9 @@ Cómo leerla:
 
 Objetivo: que la web esté lista para que entre gente que no conoces.
 
-- [ ] **(Tú)** Elegir y comprar un dominio (p. ej. `scentlog.app`, `scentlog.es`)
-- [ ] **(Tú + Claude)** Conectar el dominio en Vercel → Settings → Domains, y
-      cambiar `NEXT_PUBLIC_SITE_URL`
+- [ ] **(Tú)** Comprar el dominio (recomendado `scentlog.app`, libre el 3/12/2026)
+- [ ] **(Tú + Claude)** Conectar el dominio siguiendo [dominio.md](dominio.md)
+      (el código ya está preparado: redirección, sitemap, canónicas)
 - [ ] **(Tú)** Crear cuenta en Resend (emails), verificar el dominio y pegar la
       clave en Supabase → Authentication → SMTP (nunca en el chat)
 - [ ] **(Claude)** Revisar las plantillas de email (confirmación, contraseña)
