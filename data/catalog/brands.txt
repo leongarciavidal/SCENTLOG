@@ -113,3 +113,4 @@ marc-antoine-barrois|Marc-Antoine Barrois|FR|niche||mab
 mizensir|Mizensir|CH|niche||
 snif|Snif|US|mass||
 the-different-company|The Different Company|FR|niche||tdc
+sniff-london|Sniff London|GB|niche||sniff

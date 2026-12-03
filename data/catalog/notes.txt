@@ -146,3 +146,11 @@ milk|Milk|Leche
 peach|Peach|Melocotón
 petitgrain|Petitgrain|Petitgrain
 tangerine|Tangerine|Tangerina
+balsamic|Balsamic notes|Notas balsámicas
+chocolate|Chocolate|Chocolate
+coumarin|Coumarin|Cumarina
+green-notes|Green notes|Notas verdes
+honeysuckle|Honeysuckle|Madreselva
+orchid|Orchid|Orquídea
+powdery-notes|Powdery notes|Notas atalcadas
+sugar-cane|Sugar cane|Caña de azúcar

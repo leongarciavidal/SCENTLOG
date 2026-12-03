@@ -136,3 +136,25 @@ Open points:
 - Snif "The Ideal Lover" is not in Snif's current official catalogue.
 - Pyramids: most stores give notes only in prose (e.g. Xerjoff), which is not
   converted automatically to avoid misreading.
+
+---
+
+# Sniff London
+
+Official store: **sniff-london.com** (the domain `sniff.london` does not exist).
+11 references, all Eau de Parfum, 30 ml / 50 ml: Honeypot Original, Intense,
+Matcha, Vanilla (flankers linked to Original), The Charismatic, The Charmer,
+The Dandy, The Ideal Lover, The Natural, The Rake, The Star.
+
+- Pyramids exactly as listed on the official pages for 6 references; The Dandy
+  has none (its list mixes notes with descriptors such as "Spicy Florals",
+  "Animalic Accords", "Salty Musk").
+- Honeypot pages list "scent facets", used as accords.
+- 8 notes added to the vocabulary: balsamic, chocolate, coumarin, green notes,
+  honeysuckle, orchid, powdery notes, sugar cane.
+- Prices are not stored (Scentlog has no price data; they change).
+- **Images not added**: the bottle photos belong to the brand and there is no
+  licence to reuse them. They can be added with the admin image upload once
+  Sniff London gives permission (or with own photos).
+- `data/my-collection.json`: "The Ideal Lover" moved from pending to items
+  (`sniff-the-ideal-lover-edp`).

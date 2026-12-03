@@ -121,14 +121,14 @@
       "slug": "mercadona-eau-de-illojuan-other",
       "status": "owned",
       "quantity": 1
+    },
+    {
+      "slug": "sniff-the-ideal-lover-edp",
+      "status": "owned",
+      "quantity": 1
     }
   ],
   "pending": [
-    {
-      "listed_as": "Snif The Ideal Lover",
-      "reason": "Snif is a real brand, but no fragrance called 'The Ideal Lover' was found. Exact name on the bottle needed.",
-      "candidates": []
-    },
     {
       "listed_as": "Perfumarte Perfume",
       "reason": "Perfumarte (Spain) sells many fragrances; the specific one is not identified.",

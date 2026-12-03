@@ -1,0 +1,18 @@
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# Sniff London — official store (sniff-london.com). All 11 references are sold as
+# Eau de Parfum, 30 ml and 50 ml. Pyramids exactly as listed on each product page
+# (The Dandy left without a pyramid: it lists descriptors such as "Spicy Florals",
+# "Animalic Accords" and "Salty Musk" that are not individual notes). Honeypot
+# references list "scent facets" instead of notes: used as accords. Year, perfumer,
+# family and gender are not stated on the official pages.
+sniff-london|Honeypot Original|edp||||||||citrus,white-floral,amber,vanilla,woody,powdery,sweet||src=https://sniff-london.com/products/honeypot-original;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|Honeypot Intense|edp||||||||citrus,white-floral,amber,vanilla,earthy,woody,sweet|sniff-honeypot-original-edp|src=https://sniff-london.com/products/honey-pot;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|Honeypot Matcha|edp||||||||green,citrus,woody,amber,sweet|sniff-honeypot-original-edp|src=https://sniff-london.com/products/velvet-mood-oil;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|Honeypot Vanilla|edp||||||||vanilla,white-floral,sweet,amber,musky|sniff-honeypot-original-edp|src=https://sniff-london.com/products/nectar-nymph;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Charismatic|edp|||||peach,green-notes,blackcurrant|rose,iris,violet-leaf|cedar,musk,vanilla,honey,caramel,balsamic,woody-notes,coumarin|||src=https://sniff-london.com/products/the-charismatic;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Charmer|edp|||||chocolate,honey|caramel,balsamic|woody-notes,vanilla,powdery-notes,musk|||src=https://sniff-london.com/products/nectar-nymph-oil;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Dandy|edp||||||||||src=https://sniff-london.com/products/the-dandy-2;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Ideal Lover|edp|||||plum,freesia|amber,oud,cashmeran,tuberose|vanilla,labdanum|||src=https://sniff-london.com/products/iconic-oil;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Natural|edp|||||pear,apple|jasmine|musk,vanilla|||src=https://sniff-london.com/products/caramel-climax;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Rake|edp|||||citrus|caramel,spices|vanilla,amber,woody-notes|||src=https://sniff-london.com/products/the-rake;verified=2026-12-03;conf=high;sizes=30/50
+sniff-london|The Star|edp|||||grapefruit|orchid,rose,sugar-cane,honeysuckle|amber,vanilla,musk|||src=https://sniff-london.com/products/the-star;verified=2026-12-03;conf=high;sizes=30/50
