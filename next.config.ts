@@ -28,8 +28,41 @@ const securityHeaders = [
     : []),
 ];
 
+/**
+ * Canonical host of the site, from NEXT_PUBLIC_SITE_URL (e.g. "scentlog.app").
+ * Once it is a custom domain, production requests that arrive on a
+ * *.vercel.app address are permanently redirected to it, so search engines
+ * only index one version of each page. Preview deployments (VERCEL_ENV
+ * "preview") and local development are never redirected, and nothing happens
+ * while the site URL is itself a vercel.app address (no redirect loop).
+ */
+function canonicalHost(): string | null {
+  try {
+    return new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "").host || null;
+  } catch {
+    return null;
+  }
+}
+const siteHost = canonicalHost();
+const redirectVercelHosts =
+  process.env.VERCEL_ENV === "production" &&
+  siteHost !== null &&
+  !siteHost.endsWith(".vercel.app") &&
+  !siteHost.startsWith("localhost");
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    if (!redirectVercelHosts) return [];
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        destination: `https://${siteHost}/:path*`,
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

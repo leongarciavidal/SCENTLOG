@@ -9,6 +9,7 @@ import { ArticleCard, DemoBadge, pick } from "@/features/journal/components/Arti
 import { getArticleBySlug, getRelatedArticles } from "@/features/journal/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { siteUrl } from "@/lib/env";
 import { alternatesFor, openGraphFor } from "@/lib/seo";
 
@@ -86,15 +87,7 @@ export default async function ArticlePage({ params }: Props) {
 
   return (
     <>
-      {article.status === "published" && !article.is_demo ? (
-        <script
-          type="application/ld+json"
-          // JSON.stringify output with "<" escaped cannot break out of the tag.
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-          }}
-        />
-      ) : null}
+      {article.status === "published" && !article.is_demo ? <JsonLd data={jsonLd} /> : null}
 
       {article.status !== "published" ? (
         <p
