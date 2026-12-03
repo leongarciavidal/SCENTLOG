@@ -703,6 +703,9 @@ isOneToOne: false
 "bayesian_rating":
 { Args: { "c": number,"m": number,"r": number,"v": number }; Returns: number
                            },
+"brand_profile":
+{ Args: { "p_slug": string }; Returns: Json
+                           },
 "community_mean_rating":
 { Args: Record<PropertyKey, never>; Returns: number
                            },

@@ -85,6 +85,7 @@ export async function getRanking({
   concentration,
   gender,
   page,
+  limit = RANKINGS_PAGE_SIZE,
 }: {
   kind: RankingKind;
   brand: string | null;
@@ -92,6 +93,8 @@ export async function getRanking({
   concentration: Concentration | null;
   gender: string | null;
   page: number;
+  /** Page size (a short shelf instead of a full ranking page). */
+  limit?: number;
 }) {
   if (!getSupabaseConfig()) return { items: [], total: 0, pageCount: 0 };
   const supabase = await createClient();
@@ -101,8 +104,8 @@ export async function getRanking({
     p_family: family ?? undefined,
     p_concentration: concentration ?? undefined,
     p_gender: gender ?? undefined,
-    p_limit: RANKINGS_PAGE_SIZE,
-    p_offset: (page - 1) * RANKINGS_PAGE_SIZE,
+    p_limit: limit,
+    p_offset: (page - 1) * limit,
   });
   if (error) throw new Error(error.message);
   const ranked = rows ?? [];
@@ -123,7 +126,7 @@ export async function getRanking({
       return fragrance
         ? [
             {
-              position: (page - 1) * RANKINGS_PAGE_SIZE + i + 1,
+              position: (page - 1) * limit + i + 1,
               votes: r.votes,
               average: Number(r.average),
               score: Number(r.score),
@@ -133,6 +136,6 @@ export async function getRanking({
         : [];
     }),
     total,
-    pageCount: Math.ceil(total / RANKINGS_PAGE_SIZE),
+    pageCount: Math.ceil(total / limit),
   };
 }

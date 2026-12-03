@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const SORT_OPTIONS = ["popular", "rating", "newest", "az"] as const;
+export const SORT_OPTIONS = ["popular", "rating", "reviews", "newest", "az"] as const;
 export type SortOption = (typeof SORT_OPTIONS)[number];
 
 export const CONCENTRATIONS = ["edc", "edt", "edp", "parfum", "extrait", "other"] as const;
@@ -53,6 +53,8 @@ const catalogueSchema = z.object({
   q: z.string().trim().max(100).catch(""),
   family: slug.optional().catch(undefined),
   brand: slug.optional().catch(undefined),
+  /** A fragrance line: the original (by slug) and its editions and flankers. */
+  line: slug.optional().catch(undefined),
   note: slug.optional().catch(undefined),
   concentration: z.enum(CONCENTRATIONS).optional().catch(undefined),
   segment: z.enum(SEGMENTS).optional().catch(undefined),
@@ -70,6 +72,7 @@ export function parseCatalogueParams(raw: Record<string, string | string[] | und
     q: first(raw.q) ?? "",
     family: first(raw.family) || undefined,
     brand: first(raw.brand) || undefined,
+    line: first(raw.line) || undefined,
     note: first(raw.note) || undefined,
     concentration: first(raw.concentration) || undefined,
     segment: first(raw.segment) || undefined,
@@ -86,6 +89,7 @@ export function catalogueQuery(params: Partial<CatalogueParams>): string {
   if (params.q) search.set("q", params.q);
   if (params.family) search.set("family", params.family);
   if (params.brand) search.set("brand", params.brand);
+  if (params.line) search.set("line", params.line);
   if (params.note) search.set("note", params.note);
   if (params.concentration) search.set("concentration", params.concentration);
   if (params.segment) search.set("segment", params.segment);

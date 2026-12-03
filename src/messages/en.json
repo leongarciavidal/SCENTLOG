@@ -121,7 +121,8 @@
       "masculine": "Masculine",
       "feminine": "Feminine",
       "unisex": "Unisex"
-    }
+    },
+    "reviewCount": "{count, plural, one {# review} other {# reviews}}"
   },
   "Footer": {
     "rights": "© {year} SCENTLOG",
@@ -334,6 +335,7 @@
     "sorts": {
       "popular": "Most popular",
       "rating": "Highest rated",
+      "reviews": "Most reviewed",
       "newest": "Newest",
       "az": "A–Z"
     },
@@ -351,7 +353,9 @@
     "accord": "Accord",
     "allAccords": "All accords",
     "gender": "Marketed for",
-    "allGenders": "Any"
+    "allGenders": "Any",
+    "line": "Line",
+    "allLines": "All lines"
   },
   "FragrancePage": {
     "by": "by",
@@ -402,7 +406,35 @@
     "founded": "Founded {year}",
     "website": "Official website",
     "fragrances": "Fragrances",
-    "empty": "This house has no fragrances in the catalogue yet."
+    "empty": "This house has no fragrances in the catalogue yet.",
+    "metaTitle_brand": "{name}: fragrances, reviews and ratings",
+    "metaDescription_brand": "All {count, plural, one {# fragrance} other {# fragrances}} by {name} ({country}) on SCENTLOG, with community ratings and reviews.",
+    "metaDescription_brandNoCountry": "All {count, plural, one {# fragrance} other {# fragrances}} by {name} on SCENTLOG, with community ratings and reviews.",
+    "breadcrumb": "Breadcrumb",
+    "logoAlt": "{name} logo",
+    "releasedIn": "Fragrances from {year}",
+    "releasedBetween": "Fragrances from {from} to {to}",
+    "stats": {
+      "fragrances": "Fragrances",
+      "inCollections": "In collections",
+      "collectors": "{count, plural, one {by # person} other {by # people}}",
+      "reviews": "Reviews",
+      "ratings": "Ratings",
+      "average": "Average",
+      "averageHint": "Across all its ratings",
+      "mostPopular": "Most popular"
+    },
+    "shelves": {
+      "popular": "Most popular",
+      "best": "Highest rated",
+      "bestHint": "Bayesian community score",
+      "recent": "Recent releases",
+      "lines": "Lines and collections",
+      "seeAll": "See all"
+    },
+    "allFragrances": "All {name} fragrances",
+    "noMatches": "No fragrance from this house matches the filters.",
+    "loadError": "The fragrances couldn’t be loaded. Please try again."
   },
   "Perfumer": {
     "eyebrow": "Perfumer",

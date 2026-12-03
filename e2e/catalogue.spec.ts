@@ -89,7 +89,8 @@ test("fragrance page: details, notes, editions, perfumer and brand links", async
   await page.goto("/en/fragrances/dior-sauvage-edt");
   await page.locator("main").getByRole("link", { name: "Dior", exact: true }).first().click();
   await expect(page).toHaveURL(/\/en\/brands\/dior$/);
-  await expect(cards(page)).toHaveCount(15);
+  // The house's full catalogue (shelves above it repeat some cards).
+  await expect(page.locator("#catalogue article")).toHaveCount(15);
 
   // Records checked against a source show where and when.
   await page.goto("/en/fragrances/ysl-y-edp");

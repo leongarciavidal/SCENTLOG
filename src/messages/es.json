@@ -121,7 +121,8 @@
       "masculine": "Masculino",
       "feminine": "Femenino",
       "unisex": "Unisex"
-    }
+    },
+    "reviewCount": "{count, plural, one {# reseña} other {# reseñas}}"
   },
   "Footer": {
     "rights": "© {year} SCENTLOG",
@@ -334,6 +335,7 @@
     "sorts": {
       "popular": "Más populares",
       "rating": "Mejor valorados",
+      "reviews": "Más reseñados",
       "newest": "Más recientes",
       "az": "A–Z"
     },
@@ -351,7 +353,9 @@
     "accord": "Acorde",
     "allAccords": "Todos los acordes",
     "gender": "Género",
-    "allGenders": "Todos"
+    "allGenders": "Todos",
+    "line": "Línea",
+    "allLines": "Todas las líneas"
   },
   "FragrancePage": {
     "by": "de",
@@ -402,7 +406,35 @@
     "founded": "Fundada en {year}",
     "website": "Web oficial",
     "fragrances": "Perfumes",
-    "empty": "Esta casa aún no tiene perfumes en el catálogo."
+    "empty": "Esta casa aún no tiene perfumes en el catálogo.",
+    "metaTitle_brand": "{name}: perfumes, reseñas y valoraciones",
+    "metaDescription_brand": "Los {count, plural, one {# perfume} other {# perfumes}} de {name} ({country}) en SCENTLOG, con valoraciones y reseñas de la comunidad.",
+    "metaDescription_brandNoCountry": "Los {count, plural, one {# perfume} other {# perfumes}} de {name} en SCENTLOG, con valoraciones y reseñas de la comunidad.",
+    "breadcrumb": "Ruta de navegación",
+    "logoAlt": "Logotipo de {name}",
+    "releasedIn": "Perfumes de {year}",
+    "releasedBetween": "Perfumes de {from} a {to}",
+    "stats": {
+      "fragrances": "Perfumes",
+      "inCollections": "En colecciones",
+      "collectors": "{count, plural, one {de # persona} other {de # personas}}",
+      "reviews": "Reseñas",
+      "ratings": "Valoraciones",
+      "average": "Media",
+      "averageHint": "De todas sus valoraciones",
+      "mostPopular": "El más popular"
+    },
+    "shelves": {
+      "popular": "Los más populares",
+      "best": "Mejor valorados",
+      "bestHint": "Puntuación bayesiana de la comunidad",
+      "recent": "Lanzamientos recientes",
+      "lines": "Líneas y colecciones",
+      "seeAll": "Ver todos"
+    },
+    "allFragrances": "Todos los perfumes de {name}",
+    "noMatches": "Ningún perfume de esta casa coincide con los filtros.",
+    "loadError": "No se han podido cargar los perfumes. Inténtalo de nuevo."
   },
   "Perfumer": {
     "eyebrow": "Perfumista",
