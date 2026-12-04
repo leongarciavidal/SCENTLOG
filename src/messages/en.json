@@ -397,6 +397,35 @@
     },
     "performanceNote": "Longevity, projection and sillage come from community reviews and vary from person to person."
   },
+  "Banner": {
+    "title": "Profile banner",
+    "hint": "A wide photo for the top of your profile: your collection, your shelf or any image of your own. JPG, PNG or WebP, up to 8 MB. Landscape and at least 1,500 px wide works best.",
+    "upload": "Upload banner",
+    "change": "Change image",
+    "adjust": "Adjust framing",
+    "remove": "Remove banner",
+    "removeConfirm": "Remove the banner? Your profile will go back to the default header.",
+    "save": "Save banner",
+    "cancel": "Cancel",
+    "center": "Centre",
+    "saving": "Saving…",
+    "preparing": "Preparing image…",
+    "empty": "No banner: your profile shows the default SCENTLOG header.",
+    "frameLabel": "Banner framing. Drag the image or use the arrow keys to move it (Shift for bigger steps).",
+    "dragHint": "Drag the image to choose which part shows. Phones crop a little more at the sides.",
+    "mobile": "Phone",
+    "lowRes": "This image is small and may look slightly soft on large screens.",
+    "saved": "Banner saved.",
+    "removed": "Banner removed.",
+    "editOnProfile": "Change banner",
+    "addOnProfile": "Add banner",
+    "errors": {
+      "invalid": "Choose a JPG, PNG or WebP image.",
+      "tooLarge": "The image is too heavy (8 MB maximum). Choose another one.",
+      "sessionExpired": "Your session has expired. Please sign in again.",
+      "unknown": "The banner could not be saved. Please try again."
+    }
+  },
   "Brands": {
     "metaTitle": "Brands",
     "metaDescription": "Every fragrance house in the SCENTLOG catalogue.",

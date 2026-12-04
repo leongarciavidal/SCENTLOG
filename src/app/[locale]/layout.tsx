@@ -35,6 +35,7 @@ const CLIENT_NAMESPACES = [
   "Account",
   "Admin",
   "Auth",
+  "Banner",
   "Catalogue",
   "Diary",
   "Errors",

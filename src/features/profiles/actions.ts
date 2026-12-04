@@ -6,6 +6,7 @@ import { redirect } from "next/navigation";
 import { text, toFieldErrors, type FormState } from "@/lib/forms";
 import { createClient } from "@/lib/supabase/server";
 
+import { BANNER_BUCKET, BANNER_MAX_STORED_BYTES, clampPosition, sniffImageType } from "./banner";
 import { AVATAR_MAX_BYTES, AVATAR_MIME_TYPES, profileSchema } from "./schemas";
 
 type ProfileField = "username" | "display_name" | "bio" | "location" | "locale";
@@ -129,6 +130,107 @@ export async function removeAvatar(): Promise<AvatarResult> {
 async function removeOtherAvatars(userId: string, keepPath: string | null) {
   const supabase = await createClient();
   const storage = supabase.storage.from("avatars");
+  const { data: files } = await storage.list(userId);
+  const stale = (files ?? []).map((f) => `${userId}/${f.name}`).filter((p) => p !== keepPath);
+  if (stale.length > 0) await storage.remove(stale);
+}
+
+// ---------------------------------------------------------------------------
+// Banner
+// ---------------------------------------------------------------------------
+export type BannerResult =
+  | { ok: true; path: string | null; x: number; y: number }
+  | { ok: false; error: "invalid" | "tooLarge" | "sessionExpired" | "unknown" };
+
+async function currentUserId() {
+  const supabase = await createClient();
+  const { data: auth } = await supabase.auth.getClaims();
+  return { supabase, userId: auth?.claims?.sub ?? null };
+}
+
+/**
+ * Receives a banner already resized in the browser, checks its real type from
+ * the file's first bytes and stores it at profile-banners/<user id>/<time>.<ext>.
+ * The previous banner file is deleted once the profile points at the new one.
+ */
+export async function uploadBanner(formData: FormData): Promise<BannerResult> {
+  const file = formData.get("banner");
+  if (!(file instanceof File) || file.size === 0) return { ok: false, error: "invalid" };
+  if (file.size > BANNER_MAX_STORED_BYTES) return { ok: false, error: "tooLarge" };
+  const type = sniffImageType(new Uint8Array(await file.slice(0, 16).arrayBuffer()));
+  if (!type) return { ok: false, error: "invalid" };
+  const x = clampPosition(formData.get("x"));
+  const y = clampPosition(formData.get("y"));
+
+  const { supabase, userId } = await currentUserId();
+  if (!userId) return { ok: false, error: "sessionExpired" };
+
+  const path = `${userId}/${Date.now()}.${type.split("/")[1].replace("jpeg", "jpg")}`;
+  const storage = supabase.storage.from(BANNER_BUCKET);
+  const { error: uploadError } = await storage.upload(path, file, {
+    contentType: type,
+    cacheControl: "31536000",
+  });
+  if (uploadError) {
+    console.error("[banner]", uploadError.message);
+    return { ok: false, error: "unknown" };
+  }
+
+  // RLS and the column grants only let users change their own row.
+  const { error: updateError } = await supabase
+    .from("profiles")
+    .update({ banner_path: path, banner_position_x: x, banner_position_y: y })
+    .eq("id", userId);
+  if (updateError) {
+    console.error("[banner]", updateError.code, updateError.message);
+    await storage.remove([path]);
+    return { ok: false, error: "unknown" };
+  }
+
+  await removeOtherBanners(userId, path);
+  revalidatePath("/", "layout");
+  return { ok: true, path, x, y };
+}
+
+/** Saves a new framing for the current banner without uploading it again. */
+export async function setBannerPosition(xValue: number, yValue: number): Promise<BannerResult> {
+  const x = clampPosition(xValue);
+  const y = clampPosition(yValue);
+  const { supabase, userId } = await currentUserId();
+  if (!userId) return { ok: false, error: "sessionExpired" };
+
+  const { data, error } = await supabase
+    .from("profiles")
+    .update({ banner_position_x: x, banner_position_y: y })
+    .eq("id", userId)
+    .select("banner_path")
+    .single();
+  if (error) return { ok: false, error: "unknown" };
+
+  revalidatePath("/", "layout");
+  return { ok: true, path: data.banner_path, x, y };
+}
+
+/** Back to the default header; the stored file is deleted. */
+export async function removeBanner(): Promise<BannerResult> {
+  const { supabase, userId } = await currentUserId();
+  if (!userId) return { ok: false, error: "sessionExpired" };
+
+  const { error } = await supabase
+    .from("profiles")
+    .update({ banner_path: null, banner_position_x: 50, banner_position_y: 50 })
+    .eq("id", userId);
+  if (error) return { ok: false, error: "unknown" };
+
+  await removeOtherBanners(userId, null);
+  revalidatePath("/", "layout");
+  return { ok: true, path: null, x: 50, y: 50 };
+}
+
+/** Banner files are only used by their owner's profile, so old ones can go. */
+async function removeOtherBanners(userId: string, keepPath: string | null) {
+  const supabase = await createClient();
+  const storage = supabase.storage.from(BANNER_BUCKET);
   const { data: files } = await storage.list(userId);
   const stale = (files ?? []).map((f) => `${userId}/${f.name}`).filter((p) => p !== keepPath);
   if (stale.length > 0) await storage.remove(stale);

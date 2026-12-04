@@ -52,6 +52,12 @@ const redirectVercelHosts =
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: {
+    serverActions: {
+      // Profile banners (resized in the browser to at most 3.5 MB).
+      bodySizeLimit: "4mb",
+    },
+  },
   async redirects() {
     if (!redirectVercelHosts) return [];
     return [
