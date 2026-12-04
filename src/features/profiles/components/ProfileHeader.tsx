@@ -6,6 +6,7 @@ import { FollowButton } from "@/features/social/components/FollowButton";
 import { Link } from "@/i18n/navigation";
 
 import type { ProfileStats } from "../queries";
+import { ProfileBanner } from "./ProfileBanner";
 import { ProfileOptions } from "./ProfileOptions";
 
 type Profile = {
@@ -17,6 +18,9 @@ type Profile = {
   avatar_url: string | null;
   created_at: string;
   is_founder: boolean;
+  banner_path: string | null;
+  banner_position_x: number;
+  banner_position_y: number;
 };
 
 export const PROFILE_STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path: string }[] = [
@@ -55,15 +59,22 @@ export async function ProfileHeader({
   const name = profile.display_name || profile.username;
 
   return (
-    <div className="relative py-4 sm:py-10">
-      {/* Phones: settings top left, options top right; the identity stays clean. */}
-      <div className="absolute inset-x-0 top-3 flex items-start justify-between sm:hidden">
+    <div className="relative pb-4 sm:pb-10">
+      <ProfileBanner
+        username={profile.username}
+        path={profile.banner_path}
+        x={profile.banner_position_x}
+        y={profile.banner_position_y}
+        isOwn={isOwn}
+      />
+      {/* Phones: settings top left, options top right, over the banner. */}
+      <div className="absolute inset-x-0 top-3 z-10 flex items-start justify-between sm:hidden">
         {isOwn ? (
           <Link
             href="/settings/profile"
             aria-label={t("edit")}
             title={t("edit")}
-            className="flex size-9 items-center justify-center rounded-sm text-fg-muted hover:bg-elevated hover:text-fg"
+            className="flex size-9 items-center justify-center rounded-sm bg-canvas/70 text-fg-muted backdrop-blur-sm hover:bg-canvas hover:text-fg"
           >
             <svg
               viewBox="0 0 24 24"
@@ -89,26 +100,31 @@ export async function ProfileHeader({
 
       <div className="flex flex-col gap-7 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
         <div className="flex min-w-0 flex-1 flex-col items-center gap-2 text-center sm:flex-row sm:gap-7 sm:text-left">
-          {profile.is_founder ? (
-            <span className="relative inline-flex shrink-0" title={t("founderTitle")}>
-              <span className="rounded-full bg-gradient-to-br from-accent-hover via-accent to-accent/60 p-[3px]">
-                <span className="block rounded-full bg-surface p-[2px]">
-                  <Avatar url={profile.avatar_url} name={name} size="lg" priority />
+          {/* The photo overlaps the banner, framed in the header's own colour. */}
+          <div className="relative z-10 -mt-9 shrink-0 rounded-full bg-canvas sm:-mt-16">
+            <div className="rounded-full bg-surface p-1 lg:bg-surface/30">
+              {profile.is_founder ? (
+                <span className="relative inline-flex shrink-0" title={t("founderTitle")}>
+                  <span className="rounded-full bg-gradient-to-br from-accent-hover via-accent to-accent/60 p-[3px]">
+                    <span className="block rounded-full bg-surface p-[2px]">
+                      <Avatar url={profile.avatar_url} name={name} size="lg" priority />
+                    </span>
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="absolute -right-0.5 -bottom-0.5 flex size-6 items-center justify-center rounded-full bg-accent text-canvas ring-2 ring-surface sm:size-7"
+                  >
+                    <svg viewBox="0 0 24 24" className="size-3.5 sm:size-4" fill="currentColor">
+                      <path d="M12 2.5l2.94 6.26 6.81.83-5.02 4.7 1.3 6.76L12 17.77l-6.03 3.28 1.3-6.76-5.02-4.7 6.81-.83L12 2.5z" />
+                    </svg>
+                  </span>
                 </span>
-              </span>
-              <span
-                aria-hidden="true"
-                className="absolute -right-0.5 -bottom-0.5 flex size-6 items-center justify-center rounded-full bg-accent text-canvas ring-2 ring-surface sm:size-7"
-              >
-                <svg viewBox="0 0 24 24" className="size-3.5 sm:size-4" fill="currentColor">
-                  <path d="M12 2.5l2.94 6.26 6.81.83-5.02 4.7 1.3 6.76L12 17.77l-6.03 3.28 1.3-6.76-5.02-4.7 6.81-.83L12 2.5z" />
-                </svg>
-              </span>
-            </span>
-          ) : (
-            <Avatar url={profile.avatar_url} name={name} size="lg" priority />
-          )}
-          <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2">
+              ) : (
+                <Avatar url={profile.avatar_url} name={name} size="lg" priority />
+              )}
+            </div>
+          </div>
+          <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2 sm:pt-4">
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-start">
               <h1 className="font-serif text-h2 break-words sm:text-h1">{name}</h1>
               <div className="flex items-center gap-2 max-sm:hidden">
@@ -178,7 +194,7 @@ export async function ProfileHeader({
             </p>
           </div>
         </div>
-        <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-y-5 lg:pt-1">
+        <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-y-5 lg:pt-5">
           {PROFILE_STATS.map(({ key, path }) => (
             <div
               key={key}

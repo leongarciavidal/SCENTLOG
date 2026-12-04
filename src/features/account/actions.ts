@@ -32,8 +32,8 @@ export async function deleteAccount(
     return { status: "error", fieldErrors: { confirm: "confirmMismatch" } };
   }
 
-  // 1. Uploaded files (avatars, list covers) live in folders named after the user.
-  for (const bucket of ["avatars", "list-covers"]) {
+  // 1. Uploaded files (avatars, list covers, banners) live in folders named after the user.
+  for (const bucket of ["avatars", "list-covers", "profile-banners"]) {
     const { data: files } = await supabase.storage.from(bucket).list(userId, { limit: 1000 });
     const paths = (files ?? []).map((file) => `${userId}/${file.name}`);
     if (paths.length > 0) await supabase.storage.from(bucket).remove(paths);

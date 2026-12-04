@@ -29,7 +29,7 @@ export async function GET() {
   ] = await Promise.all([
     supabase
       .from("profiles")
-      .select("username, display_name, bio, location, avatar_url, locale, created_at")
+      .select("username, display_name, bio, location, avatar_url, banner_path, locale, created_at")
       .eq("id", userId)
       .single(),
     supabase

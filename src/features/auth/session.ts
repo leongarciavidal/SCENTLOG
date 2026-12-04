@@ -37,7 +37,9 @@ export const getCurrentProfile = cache(async () => {
   const supabase = await createClient();
   const { data } = await supabase
     .from("profiles")
-    .select("id, username, display_name, bio, location, avatar_url, locale, is_admin")
+    .select(
+      "id, username, display_name, bio, location, avatar_url, locale, is_admin, banner_path, banner_position_x, banner_position_y",
+    )
     .eq("id", user.id)
     .maybeSingle();
   return data;

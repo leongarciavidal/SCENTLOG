@@ -397,6 +397,35 @@
     },
     "performanceNote": "La duración, proyección y estela salen de las reseñas de la comunidad y varían de una persona a otra."
   },
+  "Banner": {
+    "title": "Banner del perfil",
+    "hint": "Una foto horizontal para la cabecera de tu perfil: tu colección, tu estantería o cualquier imagen tuya. JPG, PNG o WebP, hasta 8 MB. Mejor apaisada y de al menos 1.500 px de ancho.",
+    "upload": "Subir banner",
+    "change": "Cambiar imagen",
+    "adjust": "Ajustar encuadre",
+    "remove": "Quitar banner",
+    "removeConfirm": "¿Quitar el banner? Tu perfil volverá a la cabecera predeterminada.",
+    "save": "Guardar banner",
+    "cancel": "Cancelar",
+    "center": "Centrar",
+    "saving": "Guardando…",
+    "preparing": "Preparando la imagen…",
+    "empty": "Sin banner: tu perfil muestra la cabecera predeterminada de SCENTLOG.",
+    "frameLabel": "Encuadre del banner. Arrastra la imagen o usa las flechas del teclado para moverla (Mayús para pasos más grandes).",
+    "dragHint": "Arrastra la imagen para elegir qué parte se ve. En el móvil se recorta un poco más por los lados.",
+    "mobile": "Móvil",
+    "lowRes": "Esta imagen es pequeña y puede verse algo borrosa en pantallas grandes.",
+    "saved": "Banner guardado.",
+    "removed": "Banner eliminado.",
+    "editOnProfile": "Cambiar banner",
+    "addOnProfile": "Añadir banner",
+    "errors": {
+      "invalid": "Elige una imagen JPG, PNG o WebP.",
+      "tooLarge": "La imagen es demasiado pesada (máximo 8 MB). Elige otra.",
+      "sessionExpired": "Tu sesión ha caducado. Vuelve a entrar.",
+      "unknown": "No se ha podido guardar el banner. Inténtalo de nuevo."
+    }
+  },
   "Brands": {
     "metaTitle": "Marcas",
     "metaDescription": "Todas las casas de perfumería del catálogo de SCENTLOG.",

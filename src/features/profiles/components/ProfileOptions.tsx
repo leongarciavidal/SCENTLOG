@@ -40,7 +40,9 @@ export function ProfileOptions({
         aria-label={t("options")}
         className={cn(
           "flex cursor-pointer list-none items-center justify-center rounded-sm text-fg-muted hover:text-fg [&::-webkit-details-marker]:hidden",
-          plain ? "size-9 hover:bg-elevated" : "h-8 w-9 border border-line-strong bg-elevated",
+          plain
+            ? "size-9 bg-canvas/70 backdrop-blur-sm hover:bg-canvas"
+            : "h-8 w-9 border border-line-strong bg-elevated",
         )}
       >
         <svg

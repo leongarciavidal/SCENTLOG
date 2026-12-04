@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { getCurrentProfile, requireUser } from "@/features/auth/session";
 import { DeleteAccountForm } from "@/features/account/components/DeleteAccountForm";
 import { AvatarUploader } from "@/features/profiles/components/AvatarUploader";
+import { BannerEditor } from "@/features/profiles/components/BannerEditor";
 import { ProfileForm } from "@/features/profiles/components/ProfileForm";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
@@ -47,6 +48,12 @@ export default async function SettingsProfilePage({
           <AvatarUploader
             initialUrl={profile.avatar_url}
             name={profile.display_name || profile.username}
+          />
+
+          <BannerEditor
+            initialPath={profile.banner_path}
+            initialX={profile.banner_position_x}
+            initialY={profile.banner_position_y}
           />
 
           <ProfileForm
