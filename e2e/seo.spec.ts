@@ -43,6 +43,8 @@ test("sitemap and robots", async ({ request }) => {
   const robots = await (await request.get("/robots.txt")).text();
   expect(robots).toContain("Disallow: /*/settings");
   expect(robots).toContain("Sitemap:");
+  // Share images for lists live under /api/og/ and must stay readable by social crawlers.
+  expect(robots).toContain("Allow: /api/og/");
 
   const og = await request.get("/en/opengraph-image");
   expect(og.headers()["content-type"]).toBe("image/png");
