@@ -272,7 +272,9 @@ w("  if exists (");
 w("    select 1 from public.profiles p");
 w(`    where p.is_demo and p.id <> all (array[${users.map((p) => q(p.id)).join(", ")}]::uuid[])`);
 w("  ) then");
-w("    raise exception 'Demo seed aborted: an older version of the demo content is loaded. Run supabase/demo/remove-demo.sql first, then this script again.';");
+w(
+  "    raise exception 'Demo seed aborted: an older version of the demo content is loaded. Run supabase/demo/remove-demo.sql first, then this script again.';",
+);
 w("  end if;");
 w();
 w("  select string_agg(p.username, ', ') into taken");
