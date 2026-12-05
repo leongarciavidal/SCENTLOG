@@ -486,8 +486,7 @@
   "Demo": {
     "badge": "Demo",
     "hint": "Cuenta de demostración creada por el equipo de SCENTLOG para enseñar cómo funciona la plataforma. Sus reseñas y valoraciones son contenido de ejemplo, no opiniones de personas reales.",
-    "profileNotice": "Cuenta de demostración: su contenido es de ejemplo y no corresponde a una persona real.",
-    "ratingsNote": "Incluye valoraciones de cuentas de demostración."
+    "ratingsNote": "Incluye cuentas demo."
   },
   "Diary": {
     "title": "Tu colección",

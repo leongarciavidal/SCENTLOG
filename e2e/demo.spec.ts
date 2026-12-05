@@ -14,9 +14,6 @@ test.describe("demo content", () => {
 
   test("demo profiles are labelled and kept out of search engines", async ({ page }) => {
     await page.goto(DEMO_PROFILE);
-    await expect(
-      page.getByText("Cuenta de demostración: su contenido es de ejemplo"),
-    ).toBeVisible();
     await expect(page.locator(BADGE).first()).toBeVisible();
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
   });
@@ -44,7 +41,7 @@ test.describe("demo content", () => {
     page,
   }) => {
     await page.goto("/es/fragrances/lattafa-khamrah-edp");
-    await expect(page.getByText("Incluye valoraciones de cuentas de demostración.")).toBeVisible();
+    await expect(page.getByText("Incluye cuentas demo.")).toBeVisible();
     const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents();
     expect(jsonLd.join("")).not.toContain("aggregateRating");
   });
