@@ -9,14 +9,15 @@
 -- Counters and averages are computed by the database triggers, never written here.
 -- Remove everything with supabase/demo/remove-demo.sql.
 
-begin;
-
--- 1. Safety checks ------------------------------------------------------------
-do $$
+-- A single statement, so it runs the same from the SQL Editor, psql or
+-- `supabase db query`, and it is all-or-nothing: any error undoes everything.
+do $seed$
 declare
   missing text;
   taken text;
 begin
+
+-- 1. Safety checks ------------------------------------------------------------
   select string_agg(s, ', ') into missing
   from unnest(array['adp-blu-mediterraneo-fico-di-amalfi-edt', 'adp-colonia-edc', 'afnan-9pm-edp', 'afnan-supremacy-silver-edp', 'afnan-turathi-blue-edp', 'ajmal-amber-wood-edp', 'ajmal-wisal-edp', 'al-haramain-amber-oud-gold-edition-edp', 'al-haramain-amber-oud-rouge-edp', 'al-haramain-l-aventure-edp', 'amouage-epic-man-edp', 'amouage-guidance-edp', 'amouage-interlude-man-edp', 'amouage-jubilation-xxv-edp', 'amouage-memoir-man-edp', 'amouage-reflection-man-edp', 'antonio-banderas-the-golden-secret-edt', 'armaf-club-de-nuit-iconic-edp', 'armaf-club-de-nuit-intense-man-edt', 'armaf-club-de-nuit-untold-edp', 'armani-acqua-di-gio-edt', 'armani-stronger-with-you-edt', 'azzaro-wanted-edt', 'bdk-ambre-safrano-edp', 'bdk-citrus-riviera-edp', 'bdk-creme-de-cuir-edp', 'bdk-gris-charnel-edp', 'bdk-oud-abramad-edp', 'bdk-oud-paradisio-parfum', 'bdk-tubereuse-imperiale-edp', 'bdk-vanille-caviar-edp', 'bdk-vanille-leather-edp', 'bdk-velvet-tonka-edp', 'bdk-villa-neroli-edp', 'boss-boss-bottled-edt', 'bvlgari-aqva-amara-edt', 'bvlgari-aqva-pour-homme-edt', 'bvlgari-man-wood-essence-edp', 'byredo-gypsy-water-edp', 'byredo-mojave-ghost-edp', 'ch-good-girl-edp', 'chanel-allure-edp', 'chanel-allure-homme-edt', 'chanel-allure-homme-sport-edt', 'chanel-antaeus-edt', 'chanel-bleu-de-chanel-edt', 'chanel-chance-eau-fraiche-edt', 'chanel-chance-eau-tendre-edt', 'chanel-coco-mademoiselle-edp', 'chanel-coco-noir-edp', 'chanel-egoiste-edt', 'chanel-no-5-edp', 'chanel-pour-monsieur-edt', 'ck-ck-one-edt', 'creed-aventus-edp', 'creed-bois-du-portugal-edp', 'creed-green-irish-tweed-edp', 'creed-himalaya-edp', 'creed-love-in-white-edp', 'creed-millesime-imperial-edp', 'creed-original-vetiver-edp', 'creed-royal-oud-edp', 'creed-silver-mountain-water-edp', 'creed-viking-edp', 'creed-virgin-island-water-edp', 'davidoff-cool-water-edt', 'dg-light-blue-edt', 'dg-light-blue-pour-homme-edt', 'dg-the-one-for-men-edt', 'dior-eau-sauvage-edt', 'dior-fahrenheit-edt', 'dior-homme-edt', 'dior-homme-intense-edp', 'dior-homme-parfum', 'dior-j-adore-edp', 'dior-miss-dior-edp', 'dior-sauvage-edt', 'diptyque-do-son-edt', 'diptyque-eau-duelle-edt', 'diptyque-eau-rose-edt', 'diptyque-fleur-de-peau-edp', 'diptyque-orpheon-edp', 'diptyque-philosykos-edt', 'diptyque-tam-dao-edt', 'diptyque-tempo-edp', 'givenchy-gentleman-edp', 'givenchy-gentleman-reserve-privee-edp', 'givenchy-gentleman-society-edp', 'givenchy-l-interdit-edp', 'gucci-bloom-edp', 'gucci-flora-by-gucci-edt', 'guerlain-habit-rouge-edt', 'guerlain-l-homme-ideal-edt', 'guerlain-mon-guerlain-edp', 'guerlain-shalimar-edp', 'guerlain-vetiver-edt', 'halloween-halloween-man-edt', 'hermes-eau-d-orange-verte-edc', 'hermes-h24-edt', 'hermes-terre-d-hermes-eau-intense-vetiver-edp', 'hermes-terre-d-hermes-edt', 'hermes-terre-d-hermes-parfum', 'hermes-twilly-d-hermes-edp', 'hermes-un-jardin-sur-le-nil-edt', 'hermes-voyage-d-hermes-edt', 'initio-oud-for-greatness-edp', 'initio-rehab-edp', 'initio-side-effect-edp', 'issey-l-eau-d-issey-edt', 'issey-l-eau-d-issey-pour-homme-edt', 'issey-l-eau-d-issey-pour-homme-wood-and-wood-edp', 'jhag-musc-invisible-edp', 'jhag-not-a-perfume-edp', 'jo-malone-english-pear-and-freesia-edc', 'jo-malone-lime-basil-and-mandarin-edc', 'jo-malone-wood-sage-and-sea-salt-edc', 'jpg-le-beau-edt', 'jpg-le-male-edt', 'jpg-le-male-elixir-parfum', 'jpg-le-male-le-parfum-edp', 'kayali-vanilla-28-other', 'kayali-yum-pistachio-gelato-33-edp', 'kenzo-flower-by-kenzo-edp', 'kilian-angels-share-edp', 'kilian-black-phantom-edp', 'kilian-love-don-t-be-shy-edp', 'kilian-roses-on-ice-edp', 'lacoste-l-12-12-blanc-edt', 'lancome-idole-edp', 'lancome-la-vie-est-belle-edp', 'lancome-tresor-edp', 'lattafa-ana-abiyedh-edp', 'lattafa-asad-edp', 'lattafa-bade-e-al-oud-oud-for-glory-edp', 'lattafa-fakhar-edp', 'lattafa-hayaati-edp', 'lattafa-khamrah-edp', 'lattafa-qaed-al-fursan-edp', 'lattafa-teriaq-edp', 'lattafa-yara-edp', 'le-labo-another-13-edp', 'le-labo-bergamote-22-edp', 'le-labo-rose-31-edp', 'le-labo-santal-33-edp', 'loewe-001-man-edp', 'loewe-001-woman-edp', 'loewe-esencia-edt', 'maison-alhambra-kismet-angel-edp', 'maison-alhambra-salvo-edp', 'malle-musc-ravageur-edp', 'malle-portrait-of-a-lady-edp', 'mancera-red-tobacco-edp', 'mancera-roses-vanille-edp', 'marc-jacobs-daisy-edt', 'margiela-replica-beach-walk-edt', 'margiela-replica-by-the-fireplace-edt', 'margiela-replica-jazz-club-edt', 'margiela-replica-lazy-sunday-morning-edt', 'memo-african-leather-edp', 'memo-inle-edp', 'memo-irish-leather-edp', 'memo-marfa-edp', 'mercadona-borealia-shine-for-her-other', 'mercadona-cuir-other', 'mercadona-eau-de-illojuan-other', 'mfk-724-edp', 'mfk-a-la-rose-edp', 'mfk-aqua-universalis-edt', 'mfk-baccarat-rouge-540-edp', 'mfk-baccarat-rouge-540-extrait', 'mfk-gentle-fluidity-gold-edp', 'mfk-gentle-fluidity-silver-edp', 'mfk-grand-soir-edp', 'mfk-oud-satin-mood-edp', 'montale-arabians-tonka-edp', 'montale-black-aoud-edp', 'montale-chocolate-greedy-edp', 'montale-intense-cafe-edp', 'montale-roses-musk-edp', 'montale-starry-nights-edp', 'montblanc-explorer-edp', 'montblanc-explorer-ultra-blue-edp', 'mugler-a-men-edt', 'mugler-a-men-pure-havane-edt', 'mugler-alien-edp', 'mugler-angel-edp', 'narciso-rodriguez-for-her-edp', 'narciso-rodriguez-for-her-edt', 'nasomatto-black-afgano-extrait', 'nasomatto-pardon-extrait', 'nautica-voyage-edt', 'nishane-ani-extrait', 'nishane-hacivat-extrait', 'orto-parisi-boccanera-parfum', 'orto-parisi-cuoium-other', 'orto-parisi-megamare-parfum', 'orto-parisi-viride-other', 'pdm-delina-edp', 'pdm-greenley-edp', 'pdm-herod-edp', 'pdm-kalan-edp', 'pdm-layton-edp', 'pdm-pegasus-edp', 'prada-candy-edp', 'prada-infusion-d-iris-edp', 'prada-l-homme-edt', 'prada-luna-rossa-black-edp', 'prada-luna-rossa-carbon-edt', 'prada-luna-rossa-ocean-edt', 'prada-paradoxe-edp', 'rabanne-1-million-edt', 'rabanne-invictus-edt', 'rasasi-hawas-for-him-edp', 'rasasi-hawas-ice-edp', 'rasasi-la-yuqawam-pour-homme-edp', 'rl-polo-edt', 'swiss-arabian-layali-edp', 'swiss-arabian-shaghaf-oud-edp', 'tiziana-terenzi-andromeda-extrait', 'tiziana-terenzi-kirke-extrait', 'tom-ford-fucking-fabulous-edp', 'tom-ford-lost-cherry-edp', 'tom-ford-neroli-portofino-edp', 'tom-ford-ombre-leather-edp', 'tom-ford-oud-wood-edp', 'tom-ford-tobacco-vanille-edp', 'tom-ford-tuscan-leather-edp', 'valentino-donna-born-in-roma-edp', 'valentino-uomo-born-in-roma-edt', 'valentino-uomo-born-in-roma-intense-edp', 'versace-eros-edt', 'viktor-rolf-bonbon-edp', 'viktor-rolf-flowerbomb-edp', 'viktor-rolf-spicebomb-edt', 'vilhelm-black-citrus-other', 'vilhelm-dear-polly-other', 'vilhelm-peony-couture-other', 'vilhelm-smoke-show-other', 'xerjoff-alexandria-ii-parfum', 'xerjoff-erba-pura-edp', 'xerjoff-naxos-edp', 'ysl-black-opium-edp', 'ysl-kouros-edt', 'ysl-l-homme-edt', 'ysl-la-nuit-de-l-homme-edt', 'ysl-libre-edp', 'ysl-mon-paris-edp', 'ysl-y-edt', 'zara-amalfi-sunray-edp', 'zara-for-him-black-edition-edt', 'zara-orchid-edp', 'zara-sole-di-bergamotto-edp', 'zara-tobacco-collection-intense-dark-exclusive-edt', 'zara-tobacco-collection-rich-warm-addictive-edt', 'zara-vibrant-leather-edt', 'zoologist-bat-2020-other']) s
   where not exists (select 1 from public.fragrances f where f.slug = s);
@@ -31,7 +32,6 @@ begin
   if taken is not null then
     raise exception 'Demo seed aborted: usernames already used by real accounts: %', taken;
   end if;
-end $$;
 
 -- 2. Accounts -------------------------------------------------------------------
 -- No password, a reserved .invalid email domain and a permanent ban: nobody can
@@ -83,12 +83,9 @@ from (values
 ) v(id, username, display_name, bio, location, locale, created_at)
 where p.id = v.id and p.username = v.username;
 
-do $$
-begin
   if (select count(*) from public.profiles where is_demo) < 16 then
     raise exception 'Demo seed aborted: some demo profiles were not created';
   end if;
-end $$;
 
 -- 3. Collections and ratings ----------------------------------------------------
 insert into public.user_fragrances (user_id, fragrance_id, status, rating, added_on, created_at, updated_at)
@@ -1113,4 +1110,5 @@ update public.profiles p set updated_at = p.created_at where p.is_demo;
 
 set local session_replication_role = origin;
 
-commit;
+end
+$seed$;

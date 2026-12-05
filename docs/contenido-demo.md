@@ -96,17 +96,27 @@ exactamente a su valor anterior.
 En cuanto no queden cuentas demo, las etiquetas y avisos desaparecen solos (como
 mucho cinco minutos de caché).
 
-## Producción (pendiente de tu autorización)
+## Producción
 
-Ahora mismo el contenido demo **solo está cargado en la base de datos local**.
-Para producción, el orden sería:
+Desde tu carpeta, con el proyecto ya enlazado (lo mismo que usas para
+`db push`):
 
-1. Publicar la rama (incluye la migración `is_demo` y las etiquetas «Demo»). Antes,
-   aplicar la migración con `npx supabase db push --remote`.
-2. Cargar el contenido: Supabase → **SQL Editor** → pegar el contenido de
-   `supabase/demo/seed-demo.sql` → **Run**.
-3. Para retirarlo cuando haya comunidad real: lo mismo con
-   `supabase/demo/remove-demo.sql`.
+```bash
+npx supabase db query --remote -f supabase/demo/seed-demo.sql
+```
+
+Para retirarlo:
+
+```bash
+npx supabase db query --remote -f supabase/demo/remove-demo.sql
+```
+
+Pide confirmación antes de tocar la base de datos de producción (responde que
+sí). Cada script es un único bloque: o se aplica entero o no se aplica nada.
+
+No uses el SQL Editor del panel de Supabase para el script de carga: con un
+texto tan largo, el editor lo interpreta mal (da errores como
+`relation "dessert" does not exist`) aunque el SQL sea correcto.
 
 Riesgos a tener en cuenta:
 
@@ -114,5 +124,3 @@ Riesgos a tener en cuenta:
   enviar el correo a una dirección `.invalid`, que rebota. No da acceso a nadie.
 - El contenido demo cuenta en los rankings y en «populares» mientras exista. Por
   eso se indica en la propia página.
-- La carga se hace con permisos de administrador desde el SQL Editor y nunca desde
-  la app.
