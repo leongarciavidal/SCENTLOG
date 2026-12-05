@@ -1,6 +1,7 @@
 import { createClient } from "@supabase/supabase-js";
 import type { MetadataRoute } from "next";
 
+import { hasPublishedJournal } from "@/features/journal/queries";
 import { routing } from "@/i18n/routing";
 import { getSupabaseConfig, siteUrl } from "@/lib/env";
 import type { Database } from "@/types/database";
@@ -35,7 +36,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/fragrances", null, 0.9),
     entry("/brands", null, 0.7),
     entry("/lists", null, 0.7),
-    entry("/journal", null, 0.8),
+    // Hidden from navigation until it has a real story, so left out until then too.
+    ...((await hasPublishedJournal()) ? [entry("/journal", null, 0.8)] : []),
     entry("/rankings", null, 0.8),
     entry("/privacy", null, 0.1),
     entry("/terms", null, 0.1),
