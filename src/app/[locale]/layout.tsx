@@ -6,6 +6,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { hasPublishedJournal } from "@/features/journal/queries";
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/env";
 
@@ -101,7 +102,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <main id="main" className="flex-1">
             {children}
           </main>
-          <SiteFooter />
+          <SiteFooter showJournal={await hasPublishedJournal()} />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { getCurrentProfile } from "@/features/auth/session";
+import { hasPublishedJournal } from "@/features/journal/queries";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -32,7 +33,7 @@ const NAV: {
 
 export async function SiteHeader() {
   const t = await getTranslations("Nav");
-  const profile = await getCurrentProfile();
+  const [profile, journal] = await Promise.all([getCurrentProfile(), hasPublishedJournal()]);
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-canvas/90 backdrop-blur-md">
@@ -40,7 +41,9 @@ export async function SiteHeader() {
         <Wordmark />
         <div className="flex items-center gap-3 sm:gap-6">
           <nav aria-label={t("label")} className="flex items-center gap-3 sm:gap-4 lg:gap-6">
-            {NAV.filter((item) => !item.auth || profile).map((item) => (
+            {NAV.filter(
+              (item) => (!item.auth || profile) && (item.label !== "journal" || journal),
+            ).map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
