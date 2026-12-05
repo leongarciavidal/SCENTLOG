@@ -52,10 +52,9 @@ export async function ProfileHeader({
   viewerId: string | null;
   following: boolean;
 }) {
-  const [t, ts, td, format] = await Promise.all([
+  const [t, ts, format] = await Promise.all([
     getTranslations("Profile"),
     getTranslations("ProfileStats"),
-    getTranslations("Demo"),
     getFormatter(),
   ]);
   const isOwn = viewerId === profile.id;
@@ -167,11 +166,6 @@ export async function ProfileHeader({
             {profile.bio ? (
               <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted max-sm:order-last">
                 {profile.bio}
-              </p>
-            ) : null}
-            {profile.is_demo ? (
-              <p className="max-w-2xl rounded-sm border border-line px-3 py-2 text-xs text-fg-muted max-sm:order-last">
-                {td("profileNotice")}
               </p>
             ) : null}
             <p className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-fg-faint sm:justify-start">

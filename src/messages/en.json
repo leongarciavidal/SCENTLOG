@@ -486,8 +486,7 @@
   "Demo": {
     "badge": "Demo",
     "hint": "Demo account created by the SCENTLOG team to show how the platform works. Its reviews and ratings are example content, not opinions of real people.",
-    "profileNotice": "Demo account: its content is an example and does not belong to a real person.",
-    "ratingsNote": "Includes ratings from demo accounts."
+    "ratingsNote": "Includes demo accounts."
   },
   "Diary": {
     "title": "Your collection",

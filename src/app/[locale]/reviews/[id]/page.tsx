@@ -64,7 +64,6 @@ export default async function ReviewPage({ params }: Props) {
         <h1 className="mt-4 font-serif text-h1">
           {t("by", { name: review.author.display_name || review.author.username })}
         </h1>
-        {review.author.is_demo ? <DemoBadge className="mt-3" /> : null}
 
         <ReviewCard
           review={review}

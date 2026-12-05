@@ -31,10 +31,14 @@ const DIMENSIONS = ["longevity", "projection", "sillage", "versatility", "value"
 const errors = [];
 const fail = (msg) => errors.push(msg);
 
-/** Deterministic UUID, identical to md5('scentlog-demo:' || key)::uuid in SQL. */
+/**
+ * Deterministic UUID with the RFC 9562 version-4 layout (version nibble 4,
+ * variant 10xx), so the app's strict UUID validation (z.uuid()) accepts it.
+ */
 function demoUuid(key) {
   const h = createHash("md5").update(`scentlog-demo:${key}`).digest("hex");
-  return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+  const variant = ((parseInt(h[16], 16) & 0x3) | 0x8).toString(16);
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-4${h.slice(13, 16)}-${variant}${h.slice(17, 20)}-${h.slice(20)}`;
 }
 
 /** Stable pseudo-random integer in [min, max] for a key. */
@@ -261,6 +265,16 @@ w(`  from unnest(array[${[...allSlugs].sort().map(q).join(", ")}]) s`);
 w("  where not exists (select 1 from public.fragrances f where f.slug = s);");
 w("  if missing is not null then");
 w("    raise exception 'Demo seed aborted: perfumes missing from the catalogue: %', missing;");
+w("  end if;");
+w();
+w("  -- Demo accounts from an older version of this script (different ids).");
+w("  if exists (");
+w("    select 1 from public.profiles p");
+w(`    where p.is_demo and p.id <> all (array[${users.map((p) => q(p.id)).join(", ")}]::uuid[])`);
+w("  ) then");
+w(
+  "    raise exception 'Demo seed aborted: an older version of the demo content is loaded. Run supabase/demo/remove-demo.sql first, then this script again.';",
+);
 w("  end if;");
 w();
 w("  select string_agg(p.username, ', ') into taken");

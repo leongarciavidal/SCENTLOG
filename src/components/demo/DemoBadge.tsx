@@ -12,7 +12,7 @@ export async function DemoBadge({ className }: { className?: string }) {
     <span
       title={t("hint")}
       className={cn(
-        "inline-flex shrink-0 items-center rounded-sm border border-line-strong px-1.5 py-px text-[0.625rem] font-semibold tracking-[0.12em] text-fg-muted uppercase",
+        "inline-flex shrink-0 items-center text-[0.625rem] tracking-[0.08em] text-fg-faint lowercase",
         className,
       )}
     >
