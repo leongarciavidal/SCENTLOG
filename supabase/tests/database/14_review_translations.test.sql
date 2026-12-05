@@ -26,8 +26,10 @@ select throws_ok(
   '23505', null, 'one translation per review and language');
 
 set local role anon;
-select is((select count(*)::int from public.review_translations), 1, 'visitors only see finished translations');
-select is((select translated_body from public.review_translations), 'I love this fragrance.', 'the stored text');
+select is((select count(*)::int from public.review_translations
+           where review_id = 'e2222222-0000-0000-0000-00000000e0a1'), 1, 'visitors only see finished translations');
+select is((select translated_body from public.review_translations
+           where review_id = 'e2222222-0000-0000-0000-00000000e0a1'), 'I love this fragrance.', 'the stored text');
 select throws_ok(
   $$ insert into public.review_translations (review_id, target_language, status, translated_body)
      values ('e2222222-0000-0000-0000-00000000e0a1', 'de', 'done', 'fake') $$,
@@ -37,7 +39,8 @@ reset role;
 set local role authenticated;
 set local request.jwt.claims = '{"sub":"d1111111-0000-0000-0000-00000000d0a1","role":"authenticated"}';
 select throws_ok(
-  $$ update public.review_translations set translated_body = 'hacked' $$,
+  $$ update public.review_translations set translated_body = 'hacked'
+     where review_id = 'e2222222-0000-0000-0000-00000000e0a1' $$,
   '42501', null, 'not even the author can edit a translation');
 select throws_ok(
   $$ update public.reviews set language = 'en' where id = 'e2222222-0000-0000-0000-00000000e0a1' $$,

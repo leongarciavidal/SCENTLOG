@@ -28,11 +28,13 @@ set local request.jwt.claims = '{"sub":"a7000000-0000-0000-0000-000000000001","r
 select lives_ok(
   $$ insert into public.review_comments (review_id, user_id, body)
      select r.id, 'a7000000-0000-0000-0000-000000000001', 'comment ' || g
-     from public.reviews r, generate_series(1, 30) g $$,
+     from public.reviews r, generate_series(1, 30) g
+     where r.fragrance_id = 'e7000000-0000-0000-0000-000000000001' $$,
   '30 comments in a few minutes are accepted');
 select throws_like(
   $$ insert into public.review_comments (review_id, user_id, body)
-     select id, 'a7000000-0000-0000-0000-000000000001', 'one too many' from public.reviews $$,
+     select id, 'a7000000-0000-0000-0000-000000000001', 'one too many' from public.reviews
+     where fragrance_id = 'e7000000-0000-0000-0000-000000000001' $$,
   '%rate limit exceeded%', 'the 31st comment within 10 minutes is rejected');
 select lives_ok(
   $$ insert into public.lists (user_id, title) values ('a7000000-0000-0000-0000-000000000001', 'Fine') $$,

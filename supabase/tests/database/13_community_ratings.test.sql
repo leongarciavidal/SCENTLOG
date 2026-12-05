@@ -138,8 +138,17 @@ set local role anon;
 select ok(not exists (select 1 from public.fragrance_rankings('best', p_limit => 100) r
                       where r.fragrance_id = (select c from ids)),
   'unrated fragrances are not ranked');
-select is((select r.fragrance_id from public.fragrance_rankings('popular', p_limit => 1) r),
-  (select a from ids), 'popular: most ratings first');
+-- Checked as an ordering (not "A is first") so it holds on a database with other ratings.
+select ok(
+  exists (select 1 from public.fragrance_rankings('popular', p_limit => 100) r
+          where r.fragrance_id = (select a from ids) and r.votes = 3)
+  and not exists (
+    select 1 from (
+      select votes, lag(votes) over (order by n) as prev
+      from public.fragrance_rankings('popular', p_limit => 100)
+           with ordinality r(fragrance_id, votes, average, score, total, n)) x
+    where x.votes > x.prev),
+  'popular: most ratings first');
 select ok(exists (select 1 from public.fragrance_rankings('month') r where r.fragrance_id = (select a from ids)),
   'this month''s ranking uses ratings given this month');
 select throws_ok($$ select * from public.fragrance_rankings('nope') $$, '22023', null,
