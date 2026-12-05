@@ -26,6 +26,20 @@ test.describe("demo content", () => {
     expect(await page.locator(BADGE).count()).toBeGreaterThan(3);
   });
 
+  test("demo lists and reviews open from Discover", async ({ page }) => {
+    await page.goto("/es/discover");
+    const list = page.locator('a[href*="/lists/"]').first();
+    const listHref = await list.getAttribute("href");
+    await page.goto(listHref!);
+    await expect(page.locator(BADGE).first()).toBeVisible();
+    await expect(page.locator("h1")).not.toHaveText(/evaporado/i);
+
+    await page.goto("/es/discover");
+    const review = page.locator('a[href*="/reviews/"]').first();
+    await page.goto((await review.getAttribute("href"))!);
+    await expect(page.locator("h1")).toContainText("Reseña de");
+  });
+
   test("ratings that include demo accounts say so and are not offered to search engines", async ({
     page,
   }) => {
