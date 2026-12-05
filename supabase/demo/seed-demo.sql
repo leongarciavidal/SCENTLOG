@@ -28,7 +28,8 @@ begin
   select string_agg(p.username, ', ') into taken
   from public.profiles p
   where p.username = any (array['nicho_marta', 'oud_karim', 'designer_dani', 'citricos_lu', 'golosa_bea', 'clasicos_ramon', 'bolsillo_pablo', 'vetiver_jon', 'flor_de_ines', 'unisex_alex', 'samplehunter_tom', 'amber_noor', 'cuero_y_humo', 'clara_empieza', 'office_scents_mia', 'rafa_cdmx'])
-    and not p.is_demo;
+    -- A demo account left half-created by an earlier run has its fixed id: not a real user.
+    and p.id <> all (array['6ee47a15-f6b3-cf3d-4390-6cdb74ede7b0', '9ea02d0d-f8c4-2052-d0a5-56bf23f3afd6', 'ae5f4eb0-1324-148f-69f1-7e0629567ede', 'b133de4d-5d7f-20a4-1c71-a49f3a2c4647', 'db2fd171-fc4c-2241-f419-6e24bc9ac08d', '022e17e2-ab4a-4748-5597-e2eda7903435', '01f78528-354e-325f-75d0-f1662e7b34d1', '1aade3c8-06be-6713-2ce8-696ffc37d0a1', '541b16ac-ff95-9aea-87e8-4cc8aacde3cb', 'b914f463-cb35-d8a1-36ea-d5120e407c33', 'b9027ff1-9ab3-a66e-5c86-400b983b1c4b', '616efefe-2af4-459f-7dac-0005d6116a4a', 'e1e363a3-5e40-c646-81ca-8d5e315a2450', 'c2bddc6c-bfdb-3617-3863-cdd133caeb30', '4f9d8fa3-dcd9-546b-48ef-a4b7801067ba', '35241bd5-ec14-9814-534f-efd538022e55']::uuid[]);
   if taken is not null then
     raise exception 'Demo seed aborted: usernames already used by real accounts: %', taken;
   end if;
