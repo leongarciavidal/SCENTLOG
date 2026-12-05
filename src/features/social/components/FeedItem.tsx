@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { getFormatter, getTranslations } from "next-intl/server";
 
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
@@ -137,6 +138,7 @@ export async function FeedItem({
           <Link href={`/${event.actor.username}`} className="text-fg hover:text-fg-muted">
             {actorName}
           </Link>{" "}
+          {event.actor.is_demo && !isSelf ? <DemoBadge className="mr-1 align-middle" /> : null}
           {sentence}
         </p>
         {rating !== null ? (

@@ -1,5 +1,6 @@
 import { getFormatter, getTranslations } from "next-intl/server";
 
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { Avatar } from "@/components/profile/Avatar";
 import { RatingStars } from "@/components/ui/RatingStars";
 import { getCurrentProfile } from "@/features/auth/session";
@@ -52,6 +53,7 @@ export async function ReviewCard({
           <Avatar url={review.author.avatar_url} name={name} size="sm" />
           <span className="text-sm text-fg">{name}</span>
         </Link>
+        {review.author.is_demo ? <DemoBadge /> : null}
         {rating !== null ? (
           <RatingStars
             rating={rating}
@@ -114,10 +116,12 @@ export async function ReviewCard({
               <dt className="text-[0.625rem] tracking-[0.18em] text-fg-faint uppercase">
                 {t(`dimensions.${key}`)}
               </dt>
-              <dd className="flex gap-0.5" aria-label={`${review[key]}/5`}>
+              <dd className="flex gap-0.5">
+                <span className="sr-only">{review[key]}/5</span>
                 {[1, 2, 3, 4, 5].map((i) => (
                   <span
                     key={i}
+                    aria-hidden="true"
                     className={cn(
                       "h-1.5 w-3",
                       i <= (review[key] ?? 0) ? "bg-accent" : "bg-line-strong",

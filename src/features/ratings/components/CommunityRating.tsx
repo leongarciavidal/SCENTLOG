@@ -17,12 +17,19 @@ export async function CommunityRating({
   average,
   count,
   distribution,
+  demoNote = false,
 }: {
   average: number | null;
   count: number;
   distribution: number[];
+  /** Some ratings come from demo accounts: say so under the count. */
+  demoNote?: boolean;
 }) {
-  const [t, format] = await Promise.all([getTranslations("Ratings"), getFormatter()]);
+  const [t, td, format] = await Promise.all([
+    getTranslations("Ratings"),
+    getTranslations("Demo"),
+    getFormatter(),
+  ]);
   const fmt = ratingFormatter(format);
 
   return (
@@ -43,6 +50,7 @@ export async function CommunityRating({
             </p>
             <RatingStars rating={average} label={t("averageLabel", { rating: fmt(average) })} />
             <p className="text-xs text-fg-faint">{t("count", { count })}</p>
+            {demoNote ? <p className="text-xs text-fg-faint">{td("ratingsNote")}</p> : null}
           </>
         )}
       </div>

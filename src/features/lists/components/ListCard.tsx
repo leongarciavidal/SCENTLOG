@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
@@ -32,6 +33,7 @@ export async function ListCard({
         </h3>
         <p className="flex flex-wrap items-center gap-x-2 text-xs text-fg-faint">
           {showAuthor ? <span>{list.author.display_name || list.author.username}</span> : null}
+          {showAuthor && list.author.is_demo ? <DemoBadge /> : null}
           {showAuthor ? <span aria-hidden="true">·</span> : null}
           <span>{t("count", { count: list.item_count })}</span>
           <span aria-hidden="true">·</span>

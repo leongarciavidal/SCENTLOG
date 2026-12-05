@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 
 import { FragranceCard } from "@/components/fragrance/FragranceCard";
@@ -188,8 +189,9 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
                     translations={review.translations}
                     className="line-clamp-5 text-sm leading-relaxed text-fg-muted"
                   />
-                  <p className="text-xs text-fg-faint">
-                    {t("reviewBy", { username: review.author.username })} ·{" "}
+                  <p className="flex flex-wrap items-center gap-1.5 text-xs text-fg-faint">
+                    {t("reviewBy", { username: review.author.username })}
+                    {review.author.is_demo ? <DemoBadge /> : null} ·{" "}
                     {format.dateTime(new Date(review.created_at), { dateStyle: "medium" })}
                   </p>
                 </li>

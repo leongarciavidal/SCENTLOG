@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { getFormatter, getTranslations } from "next-intl/server";
 
 import { Avatar } from "@/components/profile/Avatar";
@@ -18,6 +19,7 @@ type Profile = {
   avatar_url: string | null;
   created_at: string;
   is_founder: boolean;
+  is_demo: boolean;
   banner_path: string | null;
   banner_position_x: number;
   banner_position_y: number;
@@ -50,9 +52,10 @@ export async function ProfileHeader({
   viewerId: string | null;
   following: boolean;
 }) {
-  const [t, ts, format] = await Promise.all([
+  const [t, ts, td, format] = await Promise.all([
     getTranslations("Profile"),
     getTranslations("ProfileStats"),
+    getTranslations("Demo"),
     getFormatter(),
   ]);
   const isOwn = viewerId === profile.id;
@@ -143,6 +146,7 @@ export async function ProfileHeader({
             </div>
             <p className="flex items-center gap-2 text-secondary text-fg-faint">
               @{profile.username}
+              {profile.is_demo ? <DemoBadge /> : null}
               {profile.is_founder ? (
                 <span
                   title={t("founderTitle")}
@@ -163,6 +167,11 @@ export async function ProfileHeader({
             {profile.bio ? (
               <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted max-sm:order-last">
                 {profile.bio}
+              </p>
+            ) : null}
+            {profile.is_demo ? (
+              <p className="max-w-2xl rounded-sm border border-line px-3 py-2 text-xs text-fg-muted max-sm:order-last">
+                {td("profileNotice")}
               </p>
             ) : null}
             <p className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-fg-faint sm:justify-start">

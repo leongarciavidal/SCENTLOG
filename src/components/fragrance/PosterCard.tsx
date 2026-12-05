@@ -18,11 +18,11 @@ type Poster = {
  */
 export function PosterCard({ fragrance, meta }: { fragrance: Poster; meta?: React.ReactNode }) {
   return (
-    <Link
-      href={`/fragrances/${fragrance.slug}`}
-      aria-label={fragrance.name}
-      className="group flex min-w-0 flex-col"
-    >
+    <Link href={`/fragrances/${fragrance.slug}`} className="group flex min-w-0 flex-col">
+      {/* On phones the house and name below are hidden; screen readers still get them. */}
+      <span className="sr-only sm:hidden">
+        {fragrance.brand.name} {fragrance.name}
+      </span>
       <FragranceArtwork
         name={fragrance.name}
         brand={fragrance.brand.name}

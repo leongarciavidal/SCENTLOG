@@ -16,6 +16,7 @@ import { getFragranceLikeCount, getMyLogsFor, isFragranceLiked } from "@/feature
 import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-params";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
+import { fragranceHasDemoRatings } from "@/features/demo/queries";
 import { CommunityRating } from "@/features/ratings/components/CommunityRating";
 import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
@@ -89,6 +90,7 @@ export default async function FragrancePage({ params }: Props) {
     liked,
     likeCount,
     myLogs,
+    demoRatings,
   ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
@@ -111,6 +113,7 @@ export default async function FragrancePage({ params }: Props) {
     isFragranceLiked(uid, fragrance.id),
     getFragranceLikeCount(fragrance.id),
     uid ? getMyLogsFor(uid, fragrance.id) : [],
+    fragrance.rating_count > 0 ? fragranceHasDemoRatings(fragrance.id) : false,
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
@@ -133,8 +136,9 @@ export default async function FragrancePage({ params }: Props) {
         ...(description ? { description } : {}),
         ...(fragrance.image_url ? { image: [fragrance.image_url] } : {}),
         ...(fragrance.release_year ? { releaseDate: String(fragrance.release_year) } : {}),
-        // Only real community ratings, never an invented score.
-        ...(rating !== null && fragrance.rating_count > 0
+        // Only real community ratings, never an invented score: a mean that
+        // includes demo accounts is not offered to search engines.
+        ...(rating !== null && fragrance.rating_count > 0 && !demoRatings
           ? {
               aggregateRating: {
                 "@type": "AggregateRating",
@@ -220,6 +224,7 @@ export default async function FragrancePage({ params }: Props) {
                 average={rating}
                 count={fragrance.rating_count}
                 distribution={fragrance.rating_dist}
+                demoNote={demoRatings}
               />
               <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-5">
                 {profile ? (

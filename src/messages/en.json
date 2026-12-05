@@ -483,6 +483,12 @@
     "creditRequired": "Add a credit or source for the image.",
     "forbidden": "Only admins can change catalogue images."
   },
+  "Demo": {
+    "badge": "Demo",
+    "hint": "Demo account created by the SCENTLOG team to show how the platform works. Its reviews and ratings are example content, not opinions of real people.",
+    "profileNotice": "Demo account: its content is an example and does not belong to a real person.",
+    "ratingsNote": "Includes ratings from demo accounts."
+  },
   "Diary": {
     "title": "Your collection",
     "signInPrompt": "Sign in to add this fragrance to your diary.",

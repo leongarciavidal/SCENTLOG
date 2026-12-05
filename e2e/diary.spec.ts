@@ -118,7 +118,7 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await page.getByRole("button", { name: "Save top four" }).click();
   await expect(page.getByRole("status")).toHaveText("Top four saved.");
   await page.goto(`/en/${user.username}`);
-  await expect(page.getByRole("link", { name: "Guerlain Habit Rouge" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Guerlain Habit Rouge", exact: true })).toBeVisible();
 
   // --- Remove from diary ---------------------------------------------------
   await page.goto(`/en/fragrances/${slug}`);

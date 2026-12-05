@@ -14,7 +14,7 @@ export async function isFollowing(viewerId: string | null | undefined, targetId:
   return Boolean(data);
 }
 
-const PERSON = "id, username, display_name, avatar_url, bio";
+const PERSON = "id, username, display_name, avatar_url, bio, is_demo";
 
 export async function getFollowers(userId: string) {
   const supabase = await createClient();
@@ -57,7 +57,7 @@ export const FEED_PAGE_SIZE = 30;
 
 const EVENT_COLUMNS = `
       id, type, created_at, actor_id,
-      actor:profiles!activity_events_actor_id_fkey ( username, display_name, avatar_url ),
+      actor:profiles!activity_events_actor_id_fkey ( username, display_name, avatar_url, is_demo ),
       target:profiles!activity_events_target_user_id_fkey ( username, display_name ),
       fragrance:fragrances!activity_events_fragrance_id_fkey ( slug, name, image_url, concentration, release_year, brand:brands!inner ( name ), family:fragrance_families ( slug ) ),
       entry:user_fragrances!activity_events_user_fragrance_id_fkey ( status, rating ),

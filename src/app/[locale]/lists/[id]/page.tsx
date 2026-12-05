@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
@@ -55,7 +56,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `/${locale}/lists/${id}`,
     },
     twitter: { card: "summary_large_image", title, description, images: [image] },
-    robots: list.is_public ? undefined : { index: false, follow: false },
+    // Private lists and demo accounts' lists stay out of search engines.
+    robots: list.is_public && !list.author.is_demo ? undefined : { index: false, follow: false },
   };
 }
 
@@ -105,6 +107,7 @@ export default async function ListPage({ params }: Props) {
                 <span className="text-sm text-fg group-hover:text-accent">{author}</span>
               </span>
             </Link>
+            {list.author.is_demo ? <DemoBadge className="-mt-4 self-start" /> : null}
 
             <h1 className="font-serif text-h1 text-balance">{list.title}</h1>
 
