@@ -27,7 +27,8 @@
     "myLists": "My lists",
     "journal": "Journal",
     "journalAdmin": "Journal · Dashboard",
-    "rankings": "Rankings"
+    "rankings": "Rankings",
+    "notifications": "Notifications"
   },
   "Home": {
     "heroEyebrow": "A diary of fragrance",
@@ -1126,5 +1127,20 @@
     "original": "Original text",
     "seeOriginal": "See original",
     "seeTranslation": "See translation"
+  },
+  "Notifications": {
+    "metaTitle": "Notifications",
+    "title": "Notifications",
+    "intro": "Who follows you and what people think of your reviews and lists.",
+    "follow": "started following you",
+    "reviewLike": "liked <r>your review</r> of {fragrance}",
+    "comment": "commented on <r>your review</r> of {fragrance}",
+    "listLike": "liked your list <l>{title}</l>",
+    "new": "New",
+    "empty": "No notifications yet.",
+    "emptyHint": "Write reviews and make lists: this is where you’ll see who reads and comments on them.",
+    "discover": "Go to Discover",
+    "bell": "Notifications",
+    "bellNew": "Notifications ({count, plural, one {# new} other {# new}})"
   }
 }

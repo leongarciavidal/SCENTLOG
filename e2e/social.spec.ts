@@ -13,6 +13,8 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
 
   // --- Ana writes a review (no diary entry yet → hidden "tested" entry) ------
   await ana.goto(`/en/fragrances/${slug}`);
+  // Other people may already have it in their diaries; Ana's review must not change that.
+  const diariesBefore = await ana.getByText(/In \d+ diar/).allInnerTexts();
   const editor = ana.getByRole("form", { name: "Write a review" });
   await editor.getByLabel("Review").fill("A soft desert haze: ambrette, magnolia and clean woods.");
   await editor.getByLabel("Longevity: 4/5").check({ force: true });
@@ -120,7 +122,7 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
       .getByRole("form", { name: "Your collection" })
       .getByRole("button", { name: "Add to collection" }),
   ).toBeVisible();
-  await expect(ana.getByText(/In \d+ diar/)).toHaveCount(0);
+  expect(await ana.getByText(/In \d+ diar/).allInnerTexts()).toEqual(diariesBefore);
 
   await anaContext.close();
   await benContext.close();

@@ -49,6 +49,9 @@ export async function UserMenu({
         <Link href="/feed" className={itemClass}>
           {t("feed")}
         </Link>
+        <Link href="/notifications" className={itemClass}>
+          {t("notifications")}
+        </Link>
         <Link href={`/${username}/collection`} className={itemClass}>
           {t("collection")}
         </Link>

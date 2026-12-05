@@ -27,7 +27,8 @@
     "myLists": "Mis listas",
     "journal": "Journal",
     "journalAdmin": "Journal · Panel",
-    "rankings": "Rankings"
+    "rankings": "Rankings",
+    "notifications": "Notificaciones"
   },
   "Home": {
     "heroEyebrow": "Un diario de perfumes",
@@ -1126,5 +1127,20 @@
     "original": "Texto original",
     "seeOriginal": "Ver original",
     "seeTranslation": "Ver traducción"
+  },
+  "Notifications": {
+    "metaTitle": "Notificaciones",
+    "title": "Notificaciones",
+    "intro": "Quién te sigue y qué opinan de tus reseñas y listas.",
+    "follow": "empezó a seguirte",
+    "reviewLike": "le gustó <r>tu reseña</r> de {fragrance}",
+    "comment": "comentó <r>tu reseña</r> de {fragrance}",
+    "listLike": "le gustó tu lista <l>{title}</l>",
+    "new": "Nuevo",
+    "empty": "Todavía no tienes notificaciones.",
+    "emptyHint": "Escribe reseñas y crea listas: aquí verás quién las lee y comenta.",
+    "discover": "Ir a Descubrir",
+    "bell": "Notificaciones",
+    "bellNew": "Notificaciones ({count, plural, one {# nueva} other {# nuevas}})"
   }
 }

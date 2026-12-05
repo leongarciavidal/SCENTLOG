@@ -58,7 +58,7 @@ test("rate, change and remove a rating; community stats, profile and rankings fo
 
   // Rankings: the fragrance is ranked; filters work.
   await page.goto("/en/rankings?kind=popular&brand=hermes");
-  await expect(page.getByRole("link", { name: /Terre d'Hermès/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Terre d'Hermès/ }).first()).toBeVisible();
   await page.goto("/en/rankings?kind=popular&brand=hermes&gender=feminine&concentration=extrait");
   await expect(page.getByText("No rated fragrance matches these filters.")).toBeVisible();
 

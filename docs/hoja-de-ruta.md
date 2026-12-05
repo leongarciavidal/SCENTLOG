@@ -1,6 +1,6 @@
 # SCENTLOG — Hoja de ruta y checklist
 
-Actualizada: 2 de diciembre de 2026.
+Actualizada: 5 de diciembre de 2026.
 
 Cómo leerla:
 
@@ -23,7 +23,7 @@ Cómo leerla:
       bayesianos
 - [x] Journal: páginas y panel de administración (sin fuentes activas todavía)
 - [x] Seguridad (RLS), SEO, páginas legales, accesibilidad y tests automáticos
-- [x] Publicado en https://scentlog-eta.vercel.app
+- [x] Publicado en https://www.scentlog.app
 
 ---
 
@@ -31,8 +31,8 @@ Cómo leerla:
 
 Objetivo: que la web esté lista para que entre gente que no conoces.
 
-- [ ] **(Tú)** Comprar el dominio (recomendado `scentlog.app`, libre el 3/12/2026)
-- [ ] **(Tú + Claude)** Conectar el dominio siguiendo [dominio.md](dominio.md)
+- [x] **(Tú)** Comprar el dominio `scentlog.app`
+- [x] **(Tú + Claude)** Conectar el dominio siguiendo [dominio.md](dominio.md)
       (el código ya está preparado: redirección, sitemap, canónicas)
 - [ ] **(Tú)** Crear cuenta en Resend (emails), verificar el dominio y pegar la
       clave en Supabase → Authentication → SMTP (nunca en el chat)
@@ -67,8 +67,9 @@ Objetivo: los primeros 50–100 usuarios reales.
       foros, Discord)
 - [ ] **(Claude)** Menú desplegable en el perfil del móvil, al estilo
       Letterboxd (en lugar de las pestañas que se deslizan)
-- [ ] **(Claude)** Notificaciones dentro de la web (te siguen, les gusta tu
-      reseña, comentan)
+- [x] **(Claude)** Notificaciones dentro de la web (te siguen, les gusta tu
+      reseña o lista, comentan): campana en la cabecera y página
+      `/notificaciones` (`/notifications`), sin cambios en la base de datos
 - [ ] **(Claude)** Bienvenida para usuarios nuevos: valora tus primeros
       5 perfumes
 - [ ] **(Claude)** Botones para compartir perfil, listas y reseñas con imagen

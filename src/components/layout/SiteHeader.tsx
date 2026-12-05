@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import { LocaleSwitcher } from "./LocaleSwitcher";
+import { NotificationsBell } from "./NotificationsBell";
 import { UserMenu } from "./UserMenu";
 import { Wordmark } from "./Wordmark";
 
@@ -57,6 +58,7 @@ export async function SiteHeader() {
             ))}
           </nav>
           <LocaleSwitcher className="hidden sm:flex" />
+          {profile ? <NotificationsBell userId={profile.id} /> : null}
           {profile ? (
             <UserMenu
               username={profile.username}

@@ -27,7 +27,7 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   await log.getByRole("button", { name: "Log it" }).click();
   await expect(log.getByText(/Tags: up to 10/)).toBeVisible();
 
-  await page.getByRole("button", { name: "Like" }).click();
+  await page.getByRole("button", { name: /^Like( \d+)?$/ }).click();
   await expect(page.getByRole("button", { name: "Liked" })).toHaveAttribute("aria-pressed", "true");
 
   // Re-rating a fragrance in the collection appears as its own activity.

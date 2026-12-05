@@ -104,7 +104,9 @@ test("a small house: no empty sections, a working page", async ({ page }) => {
     await expect(page.getByRole("heading", { name: heading })).toHaveCount(0);
   }
   // Stats without data are not shown (no zero rows).
-  await expect(page.locator("dl dt", { hasText: /^Reseñas$/ })).toHaveCount(0);
+  // (Checked on every stat, so it holds whether or not the house has reviews.)
+  const values = await page.locator("dl dd").allInnerTexts();
+  expect(values.map((v) => v.trim())).not.toContain("0");
 
   const missing = await page.goto("/es/brands/no-existe");
   expect(missing?.status()).toBe(404);

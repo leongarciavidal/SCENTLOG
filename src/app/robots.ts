@@ -13,6 +13,7 @@ export default function robots(): MetadataRoute.Robots {
         "/auth/",
         "/*/settings",
         "/*/feed",
+        "/*/notifications",
         "/*/login",
         "/*/signup",
         "/*/forgot-password",
