@@ -5,7 +5,8 @@ import { Link } from "@/i18n/navigation";
 
 import { LocaleSwitcher } from "./LocaleSwitcher";
 
-export function SiteFooter() {
+/** `showJournal`: the Journal is listed only once it has published stories. */
+export function SiteFooter({ showJournal = false }: { showJournal?: boolean }) {
   const t = useTranslations("Footer");
   const tc = useTranslations("Common");
   const tn = useTranslations("Nav");
@@ -16,8 +17,8 @@ export function SiteFooter() {
     ["/brands", tn("brands")],
     ["/lists", tn("lists")],
     ["/rankings", tn("rankings")],
-    ["/journal", tn("journal")],
-  ] as const;
+    ...(showJournal ? ([["/journal", tn("journal")]] as const) : []),
+  ];
 
   return (
     <footer className="mt-16 border-t border-line">

@@ -1,5 +1,6 @@
 import "server-only";
 
+import { createClient as createAnonClient } from "@supabase/supabase-js";
 import { cache } from "react";
 
 import { FRAGRANCE_CARD_COLUMNS } from "@/features/fragrances/queries";
@@ -25,6 +26,29 @@ function cards(supabase: ServerClient) {
 export type ArticleCardData = NonNullable<Awaited<ReturnType<typeof cards>>["data"]>[number];
 
 export const JOURNAL_PAGE_SIZE = 12;
+
+/**
+ * Whether the Journal has at least one real published story. Navigation hides
+ * the section until then, so visitors never land on an empty page. Public data
+ * read without cookies and cached for 5 minutes, so it adds no per-page query.
+ */
+export const hasPublishedJournal = cache(async (): Promise<boolean> => {
+  const config = getSupabaseConfig();
+  if (!config) return false;
+  const supabase = createAnonClient(config.url, config.publishableKey, {
+    auth: { persistSession: false },
+    global: {
+      fetch: (input, init) => fetch(input, { ...init, next: { revalidate: 300 } }),
+    },
+  });
+  const { data, error } = await supabase
+    .from("news_articles")
+    .select("id")
+    .eq("status", "published")
+    .eq("is_demo", false)
+    .limit(1);
+  return !error && (data?.length ?? 0) > 0;
+});
 
 /** Homepage block: the latest featured story plus the most recent others. */
 export async function getJournalHighlights(

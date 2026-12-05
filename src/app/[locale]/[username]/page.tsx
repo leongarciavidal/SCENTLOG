@@ -38,6 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       image: profile.avatar_url,
     }),
     description: profile.bio ?? undefined,
+    // Demo accounts are examples, not people: keep them out of search engines.
+    robots: profile.is_demo ? { index: false, follow: true } : undefined,
   };
 }
 
@@ -84,11 +86,10 @@ export default async function ProfileOverviewPage({ params }: Props) {
               return (
                 <li key={position}>
                   {fragrance ? (
-                    <Link
-                      href={`/fragrances/${fragrance.slug}`}
-                      className="group block"
-                      aria-label={`${fragrance.brand.name} ${fragrance.name}`}
-                    >
+                    <Link href={`/fragrances/${fragrance.slug}`} className="group block">
+                      <span className="sr-only">
+                        {fragrance.brand.name} {fragrance.name}
+                      </span>
                       <FragranceArtwork
                         name={fragrance.name}
                         brand={fragrance.brand.name}

@@ -10,7 +10,7 @@ export const getProfileByUsername = cache(async (username: string) => {
   const { data, error } = await supabase
     .from("profiles")
     .select(
-      "id, username, display_name, bio, location, avatar_url, created_at, is_founder, banner_path, banner_position_x, banner_position_y",
+      "id, username, display_name, bio, location, avatar_url, created_at, is_founder, is_demo, banner_path, banner_position_x, banner_position_y",
     )
     .eq("username", username.toLowerCase())
     .maybeSingle();

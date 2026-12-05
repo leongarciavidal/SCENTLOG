@@ -9,7 +9,7 @@ import { createClient } from "@/lib/supabase/server";
 const LIST_CARD_COLUMNS = `
   id, title, description, cover_image_url, is_public, is_ranked, item_count, like_count, created_at, updated_at, user_id,
   video_url, video_title, video_platform,
-  author:profiles!lists_user_id_fkey ( username, display_name, avatar_url ),
+  author:profiles!lists_user_id_fkey ( username, display_name, avatar_url, is_demo ),
   preview:list_fragrances ( position, fragrance:fragrances ( name, brand:brands ( name ), family:fragrance_families ( slug ) ) )
 ` as const;
 

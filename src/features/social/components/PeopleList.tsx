@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { Avatar } from "@/components/profile/Avatar";
 import { Link } from "@/i18n/navigation";
 
@@ -9,6 +10,7 @@ type Person = {
   display_name: string | null;
   avatar_url: string | null;
   bio: string | null;
+  is_demo?: boolean;
 };
 
 export function PeopleList({
@@ -29,7 +31,10 @@ export function PeopleList({
             <Link href={`/${person.username}`} className="flex min-w-0 flex-1 items-center gap-4">
               <Avatar url={person.avatar_url} name={name} size="md" />
               <span className="flex min-w-0 flex-col gap-1">
-                <span className="text-body font-semibold">{name}</span>
+                <span className="flex items-center gap-2 text-body font-semibold">
+                  {name}
+                  {person.is_demo ? <DemoBadge /> : null}
+                </span>
                 <span className="text-xs text-fg-faint">@{person.username}</span>
                 {person.bio ? (
                   <span className="truncate text-sm text-fg-muted">{person.bio}</span>

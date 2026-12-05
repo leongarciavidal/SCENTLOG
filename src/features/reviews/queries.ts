@@ -11,7 +11,7 @@ export const REVIEW_COLUMNS = `
   id, user_id, fragrance_id, body, language, created_at, updated_at, like_count, comment_count,
   translations:review_translations ( target_language, translated_body ),
   longevity, projection, sillage, versatility, value,
-  author:profiles!reviews_user_id_fkey ( username, display_name, avatar_url ),
+  author:profiles!reviews_user_id_fkey ( username, display_name, avatar_url, is_demo ),
   entry:user_fragrances!reviews_diary_entry_fk ( rating ),
   fragrance:fragrances!reviews_fragrance_id_fkey ( slug, name, concentration, release_year, image_url, brand:brands!inner ( name ), family:fragrance_families ( slug ) )
 ` as const;
@@ -100,7 +100,7 @@ export async function getReviewComments(reviewId: string) {
   const { data } = await supabase
     .from("review_comments")
     .select(
-      "id, user_id, body, created_at, author:profiles!review_comments_user_id_fkey ( username, display_name, avatar_url )",
+      "id, user_id, body, created_at, author:profiles!review_comments_user_id_fkey ( username, display_name, avatar_url, is_demo )",
     )
     .eq("review_id", reviewId)
     .order("created_at", { ascending: true });

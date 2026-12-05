@@ -1,3 +1,4 @@
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       fragrance: review.fragrance.name,
     }),
     description: review.body.slice(0, 160),
+    robots: review.author.is_demo ? { index: false, follow: true } : undefined,
   };
 }
 
@@ -62,6 +64,7 @@ export default async function ReviewPage({ params }: Props) {
         <h1 className="mt-4 font-serif text-h1">
           {t("by", { name: review.author.display_name || review.author.username })}
         </h1>
+        {review.author.is_demo ? <DemoBadge className="mt-3" /> : null}
 
         <ReviewCard
           review={review}
@@ -97,6 +100,7 @@ export default async function ReviewPage({ params }: Props) {
                         >
                           {name}
                         </Link>
+                        {comment.author.is_demo ? <DemoBadge /> : null}
                         <time dateTime={comment.created_at} className="text-xs text-fg-faint">
                           {format.relativeTime(new Date(comment.created_at))}
                         </time>

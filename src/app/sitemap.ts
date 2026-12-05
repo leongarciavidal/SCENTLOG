@@ -71,13 +71,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     all((a, b) =>
       supabase
         .from("lists")
-        .select("id, updated_at")
+        .select("id, updated_at, author:profiles!lists_user_id_fkey!inner ( is_demo )")
         .eq("is_public", true)
+        .eq("author.is_demo", false)
         .gt("item_count", 0)
         .order("id")
         .range(a, b),
     ),
-    all((a, b) => supabase.from("profiles").select("username, updated_at").order("id").range(a, b)),
+    all((a, b) =>
+      supabase
+        .from("profiles")
+        .select("username, updated_at")
+        .eq("is_demo", false)
+        .order("id")
+        .range(a, b),
+    ),
     all((a, b) =>
       supabase
         .from("news_articles")
