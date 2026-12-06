@@ -223,7 +223,13 @@ for (const file of fragranceFiles) {
       parent: parent || null,
       credits,
       pyramid,
+      // "pyramid=official": the pyramid comes from the brand and replaces an
+      // earlier unsourced one (otherwise notes are only ever added).
+      replacePyramid: flags.pyramid === "official",
     });
+    if (flags.pyramid && flags.pyramid !== "official") fail(where, `bad pyramid flag ${flags.pyramid}`);
+    if (flags.pyramid === "official" && (!source || pyramid.length === 0))
+      fail(where, "pyramid=official needs src= and a pyramid");
   }
 }
 
@@ -411,6 +417,12 @@ ${values(fragrances.flatMap((f) => f.credits.map((c) => [q(f.slug), q(c)])))}
 join public.fragrances fr on fr.slug = x.fragrance
 join public.perfumers p on p.slug = x.perfumer
 on conflict do nothing;
+
+-- Official pyramids replace earlier unsourced ones (flag pyramid=official).
+delete from public.fragrance_notes fn
+using public.fragrances fr
+where fn.fragrance_id = fr.id
+  and fr.slug in (${fragrances.filter((f) => f.replacePyramid).map((f) => q(f.slug)).join(", ") || "null"});
 
 insert into public.fragrance_notes (fragrance_id, note_id, layer, position)
 select fr.id, nt.id, x.layer::public.note_layer, x.pos

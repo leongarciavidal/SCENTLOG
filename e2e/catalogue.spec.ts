@@ -6,9 +6,18 @@ import { makeAdmin, signOut, signUpAndConfirm, accountMenu } from "./helpers";
 
 const cards = (page: import("@playwright/test").Page) => page.locator("main article");
 
+// The catalogue grows with every import, so tests read the count shown on the
+// page instead of hard-coding it.
+async function resultCount(page: import("@playwright/test").Page) {
+  const text = await page.getByText(/^[\d,]+ fragrances?$/).first().textContent();
+  return Number((text ?? "").replace(/[^\d]/g, ""));
+}
+
 test("catalogue lists, searches accent-insensitively and filters", async ({ page }) => {
   await page.goto("/en/fragrances");
-  await expect(page.getByText("1,658 fragrances")).toBeVisible();
+  const total = await resultCount(page);
+  expect(total).toBeGreaterThan(1600);
+  await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
   await expect(cards(page)).toHaveCount(24); // first page
 
   // "hermes" (no accent) finds "Hermès" fragrances; brand name is searchable.
@@ -25,7 +34,7 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await expect(page.getByText("Parfum · 2009")).toBeVisible();
 
   await page.getByRole("link", { name: "Clear filters" }).click();
-  await expect(page.getByText("1,658 fragrances")).toBeVisible();
+  await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
 
   // Every word must match, in any order; single letters match whole words.
   await page.goto("/en/fragrances?q=edp+y+laurent");
@@ -39,9 +48,13 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await page.goto("/en/fragrances");
   await page.getByLabel("Category").selectOption("middle_eastern");
   await expect(page).toHaveURL(/segment=middle_eastern/);
-  await expect(page.getByText("322 fragrances")).toBeVisible();
+  const middleEastern = await resultCount(page);
+  expect(middleEastern).toBeGreaterThan(300);
+  expect(middleEastern).toBeLessThan(total);
   await page.goto("/en/fragrances?accord=tobacco&gender=masculine");
-  await expect(page.getByText("15 fragrances")).toBeVisible();
+  const tobacco = await resultCount(page);
+  expect(tobacco).toBeGreaterThanOrEqual(15);
+  expect(tobacco).toBeLessThan(middleEastern);
 
   await page.goto("/en/fragrances?q=zzzz");
   await expect(page.getByText("No fragrances match these filters.")).toBeVisible();
@@ -55,7 +68,7 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
     "/en/fragrances?sort=hack&page=-4&concentration=x&segment=y&accord=z",
   );
   expect(response?.status()).toBe(200);
-  await expect(page.getByText("1,658 fragrances")).toBeVisible();
+  await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
 });
 
 test("fragrance page: details, notes, editions, perfumer and brand links", async ({ page }) => {
@@ -74,7 +87,8 @@ test("fragrance page: details, notes, editions, perfumer and brand links", async
   await page.getByRole("link", { name: "Ambroxan" }).click();
   await expect(page).toHaveURL(/note=ambroxan/);
   await expect(page.getByRole("link", { name: "Remove filter" })).toContainText("Ambroxan");
-  await expect(cards(page)).toHaveCount(13);
+  expect(await resultCount(page)).toBeGreaterThanOrEqual(13);
+  await expect(cards(page).first()).toBeVisible();
 
   await page.goto("/en/fragrances/dior-sauvage-edt");
   // Accords link to the filtered catalogue; gender and category are shown.

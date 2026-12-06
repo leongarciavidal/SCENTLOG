@@ -44,10 +44,10 @@ narciso-rodriguez|For Her|edp|2006|floral|f|||||musky,rose,powdery|narciso-rodri
 narciso-rodriguez|Narciso|edp|2014|floral|f|||||musky,floral,woody||
 # --- Niche ------------------------------------------------------------------------------------------------
 creed|Bois du Portugal|edp|1987|woody|m|||||woody,aromatic,lavender||
-creed|Virgin Island Water|edp|2007|citrus|u|||||citrus,coconut,tropical,fresh||
-creed|Erolfa|edp|1992|aquatic|m|||||marine,citrus,fresh||
-parfums-de-marly|Kalan|edp|2019|amber|u|||||warm-spicy,amber,citrus||
-parfums-de-marly|Galloway|edp|2018|citrus|u|||||citrus,floral,fresh||
+creed|Virgin Island Water|edp|2007|citrus|u||lime,bergamot,tropical-fruits|coconut,jasmine,white-flowers|tonka-bean,musk,patchouli|citrus,coconut,tropical,fresh||src=https://creedboutique.com/products/virgin-island-water;verified=2026-12-06;conf=medium;sizes=50/100/240/500
+creed|Erolfa|edp|1992|aquatic|m|||||marine,citrus,fresh||src=https://creedboutique.com/products/erolfa;verified=2026-12-06;conf=medium;sizes=50/100/240/500
+parfums-de-marly|Kalan|edp|2019|amber|m||blood-orange,pepper|lavender,wormwood,orange-blossom|tonka-bean,cedar,moss|warm-spicy,amber,citrus||src=https://parfums-de-marly.com/products/kalan;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Galloway|edp|2018|citrus|m||lemon,pepper,elemi|cardamom,iris|musk,ambroxan,cypriol|citrus,floral,fresh||src=https://parfums-de-marly.com/products/galloway;verified=2026-12-06;conf=medium;sizes=75/125
 maison-francis-kurkdjian|Amyris Homme|edt|2012|woody|m|Francis Kurkdjian||||woody,iris,citrus||
 byredo|Mixed Emotions|edp|2021|woody|u|||||woody,smoky,fruity||
 le-labo|Patchouli 24|edp|2006|leather|u|||||smoky,leather,vanilla||

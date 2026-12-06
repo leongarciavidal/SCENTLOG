@@ -1,34 +1,34 @@
 # brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
 # --- Creed -----------------------------------------------------------------------------------------------
-creed|Aventus|edp|2010|chypre-fruity|m|Olivier Creed,Erwin Creed|pineapple,bergamot,blackcurrant,apple|birch,patchouli,jasmine|musk,oakmoss,ambergris,vanilla|fruity,smoky,woody,citrus||slug=creed-aventus-edp
+creed|Aventus|edp|2010|chypre-fruity|m|Olivier Creed,Erwin Creed|bergamot,lemon,blackcurrant|pineapple,pink-pepper,jasmine|birch,patchouli,musk|fruity,smoky,woody,citrus||slug=creed-aventus-edp;pyramid=official;src=https://creedboutique.com/products/aventus;verified=2026-12-06;conf=medium;sizes=30/50/100/240/490/980
 creed|Absolu Aventus|edp|2023|chypre-fruity|m|||||fruity,smoky,woody,citrus|creed-aventus-edp|
-creed|Aventus for Her|edp|2016|chypre-fruity|f|||||fruity,floral,woody||
-creed|Green Irish Tweed|edp|1985|aromatic-fougere|m|||||green,aromatic,fresh,woody||
-creed|Silver Mountain Water|edp|1995|citrus|m|||||fresh,citrus,green,musky||
-creed|Viking|edp|2017|aromatic|m|||||fresh-spicy,aromatic,woody||
-creed|Millésime Impérial|edp|1995|citrus|u|||||citrus,marine,fresh||
-creed|Royal Oud|edp|2011|woody|u|||||woody,oud,fresh-spicy||
-creed|Himalaya|edp|2002|woody|m|||||woody,citrus,fresh||
-creed|Original Vetiver|edp|2004|woody|m|||||woody,earthy,citrus,green||
-creed|Love in White|edp|2005|floral|f|||||floral,powdery,fresh||
+creed|Aventus for Her|edp|2016|chypre-fruity|f||lemon,bergamot,apple|rose,pink-pepper,pineapple|patchouli,birch,musk|fruity,floral,woody||src=https://creedboutique.com/products/aventus-for-her;verified=2026-12-06;conf=medium;sizes=30/75/240/500/1000
+creed|Green Irish Tweed|edp|1985|aromatic-fougere|m||mint,verbena,lemon,bergamot,galbanum|geranium,lavender,violet|sandalwood,cedar,ambroxan,oakmoss|green,aromatic,fresh,woody||src=https://creedboutique.com/products/green-irish-tweed;verified=2026-12-06;conf=medium;sizes=50/100/240/490/980
+creed|Silver Mountain Water|edp|1995|citrus|u||bergamot,blackcurrant,galbanum,orange|tea,ozonic-notes|musk,sandalwood|fresh,citrus,green,musky||src=https://creedboutique.com/products/silver-mountain-water;verified=2026-12-06;conf=medium;sizes=30/50/100/240/500/1000
+creed|Viking|edp|2017|aromatic|m||bergamot,lemon,orange,mint,pink-pepper,wormwood|allspice,clove,jasmine,lavender,iris,rose|cedar,tonka-bean,vetiver,musk|fresh-spicy,aromatic,woody||src=https://creedboutique.com/products/viking;verified=2026-12-06;conf=medium;sizes=50/100/240/500
+creed|Millésime Impérial|edp|1995|citrus|u||bergamot,blackcurrant,violet-leaf|iris,marine-notes|cedar,musk,sandalwood|citrus,marine,fresh||src=https://creedboutique.com/products/millesime-imperial;verified=2026-12-06;conf=medium;sizes=50/100/240/500/980
+creed|Royal Oud|edp|2011|woody|m||grapefruit,cardamom|angelica,geranium|oud,incense,benzoin,cedar|woody,oud,fresh-spicy||src=https://creedboutique.com/products/royal-oud;verified=2026-12-06;conf=medium;sizes=100/240/500
+creed|Himalaya|edp|2002|woody|m||lemon,mandarin,bergamot|gunpowder,juniper,nutmeg,pepper,lavender,jasmine|sandalwood,vetiver,cedar|woody,citrus,fresh||src=https://creedboutique.com/products/himalaya;verified=2026-12-06;conf=medium;sizes=50/100/250/490
+creed|Original Vetiver|edp|2004|woody|m||lemon,green-notes|ginger,cypress|vetiver,musk|woody,earthy,citrus,green||src=https://creedboutique.com/products/original-vetiver;verified=2026-12-06;conf=medium;sizes=100/240/490
+creed|Love in White|edp|2005|floral|f||orange,apple,apricot|narcissus,iris,jasmine,magnolia,rice,rose|musk,cedar|floral,powdery,fresh||src=https://creedboutique.com/products/love-in-white;verified=2026-12-06;conf=medium;sizes=75/240/500/980
 # --- Xerjoff --------------------------------------------------------------------------------------------
 xerjoff|Naxos|edp|2015|aromatic-fougere|u|||||honey,tobacco,lavender,sweet||
 xerjoff|Erba Pura|edp|2019|floral-fruity|u|||||fruity,sweet,musky,citrus||
 xerjoff|1888|edp||amber|u|||||amber,citrus,warm-spicy||
 xerjoff|Alexandria II|parfum||woody|u|||||oud,woody,rose,amber||
 # --- Parfums de Marly ------------------------------------------------------------------------------------
-parfums-de-marly|Layton|edp|2016|amber|m|Hamid Merati-Kashani|apple,lavender,bergamot,mandarin|geranium,violet,jasmine|vanilla,cardamom,sandalwood,pepper|sweet,lavender,warm-spicy,vanilla,fruity||
-parfums-de-marly|Herod|edp|2012|amber|m|||||tobacco,warm-spicy,vanilla,sweet||
-parfums-de-marly|Pegasus|edp|2011|amber|m|||||sweet,powdery,vanilla,aromatic||
-parfums-de-marly|Sedley|edp|2019|aromatic|m|||||fresh,citrus,aromatic,green||
-parfums-de-marly|Greenley|edp|2020|citrus|m|||||citrus,green,fruity,fresh||
-parfums-de-marly|Percival|edp|2018|aromatic|m|||||fresh,aromatic,citrus,musky||
-parfums-de-marly|Carlisle|edp|2015|amber|u|||||sweet,fruity,amber,warm-spicy||
-parfums-de-marly|Oajan|edp|2013|amber|u|||||honey,sweet,warm-spicy,amber||
-parfums-de-marly|Haltane|edp|2021|woody|m|||||woody,oud,warm-spicy||
-parfums-de-marly|Althaïr|edp|2023|amber|m|||||vanilla,sweet,warm-spicy||
-parfums-de-marly|Delina|edp|2017|floral|f|Quentin Bisch||||rose,fruity,floral,powdery||
-parfums-de-marly|Valaya|edp|2023|floral|f|||||musky,floral,fresh||
+parfums-de-marly|Layton|edp|2016|amber|m|Hamid Merati-Kashani|apple,bergamot,cardamom|lavender,violet,geranium|patchouli,vanilla,guaiac-wood,praline|sweet,lavender,warm-spicy,vanilla,fruity||pyramid=official;src=https://parfums-de-marly.com/products/layton;verified=2026-12-06;conf=medium;sizes=75/125/200
+parfums-de-marly|Herod|edp|2012|amber|m||cinnamon,pepper|tobacco,incense,labdanum,osmanthus|vanilla,musk,cedar|tobacco,warm-spicy,vanilla,sweet||src=https://parfums-de-marly.com/products/herod;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Pegasus|edp|2011|amber|m||anise,bergamot,almond|cypress,violet-leaf,orange-blossom|ambroxan,vanilla,sandalwood|sweet,powdery,vanilla,aromatic||src=https://parfums-de-marly.com/products/pegasus;verified=2026-12-06;conf=medium;sizes=75/125/200
+parfums-de-marly|Sedley|edp|2019|aromatic|m||bergamot,mint,orange|geranium,lavandin,pine-needles|sandalwood,ambroxan,musk|fresh,citrus,aromatic,green||src=https://parfums-de-marly.com/products/sedley;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Greenley|edp|2020|citrus|m||bergamot,mandarin,apple|petitgrain|ambroxan,amberwood,cedar|citrus,green,fruity,fresh||src=https://parfums-de-marly.com/products/greenley;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Percival|edp|2018|aromatic|m||bergamot,mandarin,pink-pepper|lavender,iris,cardamom|fir-resin,tonka-bean,ambroxan,musk|fresh,aromatic,citrus,musky||src=https://parfums-de-marly.com/products/percival;verified=2026-12-06;conf=medium;sizes=75/125/200
+parfums-de-marly|Carlisle|edp|2015|amber|m||apple,nutmeg,saffron|tonka-bean,rose,osmanthus,davana|vanilla,patchouli,opoponax|sweet,fruity,amber,warm-spicy||src=https://parfums-de-marly.com/products/carlisle;verified=2026-12-06;conf=medium;sizes=125
+parfums-de-marly|Oajan|edp|2013|amber|m||honey,cinnamon,osmanthus|amber,labdanum,benzoin|vanilla,tonka-bean,patchouli,davana|honey,sweet,warm-spicy,amber||src=https://parfums-de-marly.com/products/oajan;verified=2026-12-06;conf=medium;sizes=125
+parfums-de-marly|Haltane|edp|2021|woody|m||bergamot,pink-pepper|saffron,praline,lavender,clary-sage|oud,patchouli,vetiver,leather|woody,oud,warm-spicy||src=https://parfums-de-marly.com/products/haltane;verified=2026-12-06;conf=medium;sizes=75/125/200
+parfums-de-marly|Althaïr|edp|2023|amber|m||bergamot,mandarin,elemi|orange-blossom,cinnamon,cardamom|vanilla,guaiac-wood,praline|vanilla,sweet,warm-spicy||src=https://parfums-de-marly.com/products/althair;verified=2026-12-06;conf=medium;sizes=75/125/200
+parfums-de-marly|Delina|edp|2017|floral|f|Quentin Bisch|bergamot,lychee,rhubarb|rose,nutmeg|cashmeran,musk,vetiver|rose,fruity,floral,powdery||src=https://parfums-de-marly.com/products/delina;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Valaya|edp|2023|floral|f||bergamot,mandarin,peach|orange-blossom,white-flowers|musk,akigalawood,vanilla,vetiver|musky,floral,fresh||src=https://parfums-de-marly.com/products/valaya;verified=2026-12-06;conf=medium;sizes=75
 # --- Maison Francis Kurkdjian ---------------------------------------------------------------------------
 maison-francis-kurkdjian|Baccarat Rouge 540|edp|2015|amber-floral|u|Francis Kurkdjian|saffron|jasmine,amberwood|ambergris,fir-resin,cedar|amber,woody,sweet,floral||slug=mfk-baccarat-rouge-540-edp
 maison-francis-kurkdjian|Baccarat Rouge 540|extrait|2017|amber-floral|u|Francis Kurkdjian||||amber,woody,sweet,fruity|mfk-baccarat-rouge-540-edp|
@@ -110,10 +110,10 @@ orto-parisi|Megamare|parfum||aquatic|u|Alessandro Gualtieri||||marine,aquatic,fr
 orto-parisi|Terroni|parfum||woody|u|Alessandro Gualtieri||||smoky,earthy,woody||
 orto-parisi|Boccanera|parfum||amber|u|Alessandro Gualtieri||||coffee,woody,sweet||
 orto-parisi|Brutale|parfum||aromatic|u|Alessandro Gualtieri||||aromatic,fresh-spicy,woody||
-nasomatto|Black Afgano|extrait|2009|woody|u|Alessandro Gualtieri||||smoky,woody,oud,earthy||
-nasomatto|Baraonda|extrait||woody|u|Alessandro Gualtieri||||woody,musky,amber||
-nasomatto|Pardon|extrait||amber|u|Alessandro Gualtieri||||sweet,woody,gourmand||
-nasomatto|Duro|extrait||woody|u|Alessandro Gualtieri||||woody,leather,smoky||
+nasomatto|Black Afgano|extrait|2009|woody|u|Alessandro Gualtieri||||smoky,woody,oud,earthy||src=https://nasomatto.com/products/black-afgano;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Baraonda|extrait||woody|u|Alessandro Gualtieri||||woody,musky,amber||src=https://nasomatto.com/products/baraonda;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Pardon|extrait||amber|u|Alessandro Gualtieri||||sweet,woody,gourmand||src=https://nasomatto.com/products/pardon;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Duro|extrait||woody|u|Alessandro Gualtieri||||woody,leather,smoky||src=https://nasomatto.com/products/duro;verified=2026-12-06;conf=medium;sizes=30
 # --- Tiziana Terenzi ------------------------------------------------------------------------------------
 tiziana-terenzi|Kirke|extrait||chypre-fruity|u|||||fruity,sweet,musky||
 tiziana-terenzi|Andromeda|extrait||amber|u|||||sweet,fruity,amber||
@@ -123,7 +123,7 @@ maison-crivelli|Oud Maracujá|extrait||woody|u|||||oud,fruity,tropical,leather||
 maison-crivelli|Hibiscus Mahajad|extrait||floral|u|||||floral,fruity,leather||conf=low
 # --- Roja Parfums ---------------------------------------------------------------------------------------
 roja-parfums|Elysium Pour Homme|other|2017|citrus|m|||||citrus,fresh,aromatic||conf=low
-roja-parfums|Enigma Pour Homme|parfum||amber|m|||||tobacco,sweet,warm-spicy||conf=low
+roja-parfums|Enigma Pour Homme|parfum||amber|m|||||tobacco,sweet,warm-spicy||conf=low;src=https://rojaparfums.com/products/enigma-homme;verified=2026-12-06;sizes=50/100
 # --- Clive Christian ------------------------------------------------------------------------------------
 clive-christian|1872 for Men|parfum||citrus|m|||||citrus,aromatic,fresh||
 clive-christian|X for Men|parfum||amber|m|||||warm-spicy,woody,amber||

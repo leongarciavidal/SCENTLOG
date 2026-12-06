@@ -1,0 +1,569 @@
+# Brand-by-brand expansion, December 2026 (see CATALOG_EXPANSION_PROGRESS.md).
+# brand | name | conc | year | family | gender(m/f/u) | perfumers | top | heart | base | accords | parent slug | flags
+# --- Diptyque: official store diptyqueparis.com (fr-fr), Eau de parfum + Eau de toilette ---
+diptyque|L'Ombre dans l'Eau|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-ombre-dans-eau-ombrep75cv2;verified=2026-12-06;conf=medium
+diptyque|Do Son|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-do-son-dosonp75cv1;verified=2026-12-06;conf=medium
+diptyque|Eau de Minthé|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-eau-de-minthe-mintp75cv2;verified=2026-12-06;conf=medium
+diptyque|Orphéon|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-orpheon-orphedt100;verified=2026-12-06;conf=medium
+diptyque|Fleur de Peau|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-fleur-de-peau-fleur100;verified=2026-12-06;conf=medium
+diptyque|L'Eau Trois|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-trois-trois100v2;verified=2026-12-06;conf=medium
+diptyque|Vetyverio|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-vetyverio-vety100v2;verified=2026-12-06;conf=medium
+diptyque|Volutes|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-volutes-volutep75cv1;verified=2026-12-06;conf=medium
+diptyque|Lilyphéa|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-lilyphea-lilyphea100;verified=2026-12-06;conf=medium
+diptyque|Bois Corsé|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-bois-corse-boiscor100;verified=2026-12-06;conf=medium
+diptyque|Lunamaris|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-lunamaris-lunamar100;verified=2026-12-06;conf=medium
+diptyque|Corail Oscuro|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-corail-oscuro-corail100;verified=2026-12-06;conf=medium
+diptyque|Rose Roche|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-rose-roche-roseroc100;verified=2026-12-06;conf=medium
+diptyque|Vetyverio|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-vetyverio-vetyp75cv1;verified=2026-12-06;conf=medium
+diptyque|L'Ombre dans l'Eau|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-ombre-dans-eau-ombre50v3;verified=2026-12-06;conf=medium
+diptyque|Ilio|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-ilio-ilio100v4;verified=2026-12-06;conf=medium
+diptyque|Benjoin Bohème|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-benjoin-boheme-bohemep75c;verified=2026-12-06;conf=medium
+diptyque|34 Boulevard Saint Germain|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-34-boulevard-saint-germain-34bedt100v1;verified=2026-12-06;conf=medium
+diptyque|Lazulio|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-lazulio-prem06100;verified=2026-12-06;conf=medium
+diptyque|Geranium Odorata|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-geranium-odorata-gera100v2;verified=2026-12-06;conf=medium
+diptyque|Eau Nabati|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-eau-nabati-nabatip75c;verified=2026-12-06;conf=medium
+diptyque|L'Eau Papier|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-papier-papier100;verified=2026-12-06;conf=medium
+diptyque|Eau Capitale|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-eau-capitale-capitap75cv1;verified=2026-12-06;conf=medium
+diptyque|Eau Duelle|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-eau-duelle-duellep75cv1;verified=2026-12-06;conf=medium
+diptyque|L'Eau de Néroli|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-de-neroli-nero100v2;verified=2026-12-06;conf=medium
+diptyque|L'Eau des Hespérides|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-des-hesperides-hesp100v2;verified=2026-12-06;conf=medium
+diptyque|Eau de Lierre|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-de-lierre-lierre100v3;verified=2026-12-06;conf=medium
+diptyque|Tam Dao|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-tam-dao-tamdaop75cv1;verified=2026-12-06;conf=medium
+diptyque|Oyédo|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-oyedo-oyedo100v3;verified=2026-12-06;conf=medium
+diptyque|34 Boulevard Saint Germain|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-34-boulevard-saint-germain-34bedp75v1;verified=2026-12-06;conf=medium
+diptyque|Eau Mohéli|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-moheli-mohe100v2;verified=2026-12-06;conf=medium
+diptyque|Eau des Sens|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-des-sens-eau-de-toilette-sens50v2;verified=2026-12-06;conf=medium
+diptyque|Olène|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-olene-olene100v3;verified=2026-12-06;conf=medium
+diptyque|Eau Lente|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-lente-lente100v2;verified=2026-12-06;conf=medium
+diptyque|Ofrésia|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-ofresia-ofresia100v2;verified=2026-12-06;conf=medium
+diptyque|Eau Rose|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-eau-rose-rosep75c;verified=2026-12-06;conf=medium
+diptyque|Eau Rihla|edp||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-parfum-eau-rihla-meastp75c;verified=2026-12-06;conf=medium
+diptyque|L'Eau|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-eau100v2;verified=2026-12-06;conf=medium
+diptyque|L'Autre|edt||||||||||src=https://www.diptyqueparis.com/fr-fr/products/eau-de-toilette-autre-autre100v2;verified=2026-12-06;conf=medium
+# --- Parfums de Marly: official store parfums-de-marly.com; concentration from each product page title, pyramids as published ---
+parfums-de-marly|Crécy|extrait|||m|||||||src=https://parfums-de-marly.com/products/crecy;verified=2026-12-06;conf=medium;sizes=100
+parfums-de-marly|Althaïr Exclusif|parfum|||m||bergamot,amaretto,saffron|cinnamon,orange-blossom,cardamom,praline|vanilla,guaiac-wood,ambroxan|||src=https://parfums-de-marly.com/products/althair-exclusif;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Pegasus Exclusif|parfum|||m||pink-pepper,cardamom,almond|lavender,orange-blossom,geranium|vanilla,ambroxan,oud,guaiac-wood|||src=https://parfums-de-marly.com/products/pegasus-exclusif;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Palatine|edp|||||mandarin,bergamot,pear|violet,lavandin,jasmine|sandalwood,patchouli,musk,praline|||src=https://parfums-de-marly.com/products/palatine;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Athénaïs|other|||f||neroli,bergamot,yuzu|orange-blossom,jasmine|tonka-bean,vanilla,ambroxan|||src=https://parfums-de-marly.com/products/athenais;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Oriana|edp|||f||mandarin,lemon,grapefruit|orange-blossom,jasmine,chantilly|marshmallow,ambroxan,praline,musk|||src=https://parfums-de-marly.com/products/oriana;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Valero|extrait|||m|||||||src=https://parfums-de-marly.com/products/valero;verified=2026-12-06;conf=medium;sizes=100
+parfums-de-marly|Eragon|extrait|||m|||||||src=https://parfums-de-marly.com/products/eragon;verified=2026-12-06;conf=medium;sizes=100
+parfums-de-marly|Carios|extrait|||m|||||||src=https://parfums-de-marly.com/products/carios;verified=2026-12-06;conf=medium;sizes=100
+parfums-de-marly|Castley|other|||m|||||||src=https://parfums-de-marly.com/products/castley;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Valaya Exclusif|edp||||||||||src=https://parfums-de-marly.com/products/valaya-exclusif;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Perseus|edp|||m|||||||src=https://parfums-de-marly.com/products/perseus;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Layton Exclusif|parfum|||m||bergamot,pink-pepper,cardamom|geranium,lavender,lavandin|oud,sandalwood,patchouli,leather|||src=https://parfums-de-marly.com/products/layton-exclusif;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Athalia|edp|||f||bitter-orange,incense|orange-blossom,iris|amber,suede,vanilla|||src=https://parfums-de-marly.com/products/athalia;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Godolphin|edp|||m||thyme,saffron,raspberry|rose,iris,jasmine|leather,ambroxan,woody-notes|||src=https://parfums-de-marly.com/products/godolphin;verified=2026-12-06;conf=medium;sizes=75/125
+parfums-de-marly|Delina La Rosée|edp|||f||bergamot,pink-pepper,lychee,pear|rose,peony|musk,vanilla,vetiver|||src=https://parfums-de-marly.com/products/delina-la-rosee;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Safanad|edp|||f||orange,pear,petitgrain|ylang-ylang,orange-blossom,jasmine|ambroxan,vanilla,sandalwood|||src=https://parfums-de-marly.com/products/safanad;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Meliora|edp|||f||blackcurrant,raspberry,lemon|rose,ylang-ylang,jasmine-tea|vanilla,musk,praline|||src=https://parfums-de-marly.com/products/meliora;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Delina Exclusif|parfum|||f||bergamot,pear,lychee|rose,incense|vanilla,musk,moss,tonka-bean|||src=https://parfums-de-marly.com/products/delina-exclusif;verified=2026-12-06;conf=medium;sizes=75
+parfums-de-marly|Cassili|edp|||f||currant,plum,peach|rose,mimosa,white-flowers|sandalwood,tonka-bean,vanilla|||src=https://parfums-de-marly.com/products/cassili;verified=2026-12-06;conf=medium;sizes=75
+# --- Creed: official US store creedboutique.com; concentration and pyramid from each product page ---
+creed|Royal Water|edp|||u||verbena,mandarin,bergamot|allspice,basil,cumin|cedar,musk|||src=https://creedboutique.com/products/royal-water;verified=2026-12-06;conf=medium;sizes=50/100/250/500
+creed|Eladaria|edp|||f||mandarin,bergamot,pink-pepper|rose,peony,lily-of-the-valley,powdery-notes|musk,vanilla,ambroxan,cashmeran|||src=https://creedboutique.com/products/eladaria;verified=2026-12-06;conf=medium;sizes=30/75
+creed|Royal Mayfair|edp|||u|||||||src=https://creedboutique.com/products/royal-mayfair;verified=2026-12-06;conf=medium;sizes=100
+creed|Delphinus|edp|||u|||||||src=https://creedboutique.com/products/delphinus;verified=2026-12-06;conf=medium;sizes=50/100
+creed|Centaurus|edp|||u|||||||src=https://creedboutique.com/products/centaurus;verified=2026-12-06;conf=medium;sizes=50/100
+creed|Queen of Silk|edp|||f|||||||src=https://creedboutique.com/products/queen-of-silk;verified=2026-12-06;conf=medium;sizes=30/75
+creed|Millésime 1849|edp|||u||bergamot,lemon,grapefruit,cypress|jasmine,ylang-ylang,iris,rose|cedar,sandalwood,incense,oud,thyme,bay-leaf|||src=https://creedboutique.com/products/millesime-1849-100ml;verified=2026-12-06;conf=medium;sizes=100
+creed|Carmina|edp|||f||cherry,saffron,pink-pepper|rose,violet,cashmeran,peony|incense,myrrh,amber,musk|||src=https://creedboutique.com/products/carmina;verified=2026-12-06;conf=medium;sizes=30/75/240/490/980
+creed|Spring Flower|edp|||f||bergamot,grapefruit,green-notes,lemon|apricot,jasmine,peach,white-flowers|ambroxan,cedar,musk|||src=https://creedboutique.com/products/spring-flower;verified=2026-12-06;conf=medium;sizes=30/75/240/490
+creed|Wind Flowers|edp|||f||jasmine,orange-blossom,peach|jasmine,tuberose,rose|iris,orange-blossom,musk,sandalwood,praline|||src=https://creedboutique.com/products/wind-flowers;verified=2026-12-06;conf=medium;sizes=30/250
+creed|Aventus Cologne|edp|||u||bergamot,mandarin,marine-notes|ginger,pineapple,pink-pepper|musk,patchouli,birch||creed-aventus-edp|src=https://creedboutique.com/products/aventus-cologne;verified=2026-12-06;conf=medium;sizes=50/100/240/500/1000
+creed|Love in White for Summer|edp|||f||apple,cranberry,red-berries,peach,lemon,bergamot|rice,iris,freesia,jasmine,magnolia|cedar||creed-love-in-white-edp|src=https://creedboutique.com/products/love-in-white-for-summer;verified=2026-12-06;conf=medium;sizes=75
+creed|Royal Princess Oud|edp|||f||raspberry,bergamot,cardamom|rose,angelica,jasmine|oud,patchouli,iris,labdanum|||src=https://creedboutique.com/products/royal-princess-oud;verified=2026-12-06;conf=medium;sizes=30/75/240/490/1000
+creed|Love in Black|edp|||f||violet-leaf,raspberry,cranberry|rose,violet,iris,jasmine|cedar,musk,leather|||src=https://creedboutique.com/products/love-in-black;verified=2026-12-06;conf=medium;sizes=75/250/500
+creed|Original Santal|edp|||u||ginger,juniper,bergamot,rosemary,coriander,mandarin|lavender,geranium,orange-blossom,sandalwood|oakmoss,musk,tonka-bean,cedar|||src=https://creedboutique.com/products/original-santal;verified=2026-12-06;conf=medium;sizes=50/100/240/500
+creed|Tabarome Millésime|edp|||m||ginger,pink-pepper,grapefruit|tea,coffee,rum,blackcurrant|sandalwood,tobacco|||src=https://creedboutique.com/products/tabarome-millesime;verified=2026-12-06;conf=medium;sizes=50/100/250/490
+creed|Fleurissimo|edp|||f||mandarin,violet-leaf,bergamot|tuberose,jasmine,rose,ylang-ylang,neroli|iris,sandalwood,cedar|||src=https://creedboutique.com/products/fleurissimo;verified=2026-12-06;conf=medium;sizes=75/240/490
+creed|White Amber|edp|||u|||||||src=https://creedboutique.com/products/white-amber;verified=2026-12-06;conf=medium;sizes=75/250
+creed|Jardin d'Amalfi|edp|||u||pink-pepper,tangerine,lemon,bergamot,green-notes|rose,jasmine,apple|cedar,musk,vetiver|||src=https://creedboutique.com/products/jardin-d-amalfi;verified=2026-12-06;conf=medium;sizes=250
+creed|Pure White Cologne|edp|||u||grapefruit,green-notes,petitgrain,bitter-orange|jasmine,iris,watermelon|musk,ambroxan,cedar|||src=https://creedboutique.com/products/pure-white-cologne;verified=2026-12-06;conf=medium;sizes=75/250
+# --- Roja Parfums: official store rojaparfums.com; concentration = product type (Parfum / Eau de Parfum). Crystal and Harry Potter packaging editions excluded; Elysium Pour Homme pending review (existing record without concentration) ---
+roja-parfums|Espresso Aoud|parfum||||||||||src=https://rojaparfums.com/products/espresso-aoud-50;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Taif Aoud|parfum||||||||||src=https://rojaparfums.com/products/taif-aoud-copy;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Reckless Pour Homme|parfum|||m|||||||src=https://rojaparfums.com/products/reckless-homme;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Reckless Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/reckless-femme-edp;verified=2026-12-06;conf=medium;sizes=75
+roja-parfums|Danger Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/danger-femme-parfum;verified=2026-12-06;conf=medium;sizes=75
+roja-parfums|Kingdom of Saudi Arabia|parfum||||||||||src=https://rojaparfums.com/products/kingdom-of-saudi-arabia;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Elysium Eau Intense|edp||||||||||src=https://rojaparfums.com/products/elysium-eau-intense;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Elysium Absolue|edp||||||||||src=https://rojaparfums.com/products/elysium-absolue-1;verified=2026-12-06;conf=medium;sizes=75
+roja-parfums|Sweetie Aoud|parfum||||||||||src=https://rojaparfums.com/products/sweetie-aoud-100ml;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Amber Aoud|parfum||||||||||src=https://rojaparfums.com/products/amber-aoud-100ml;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Aoud Extraordinaire|parfum||||||||||src=https://rojaparfums.com/products/aoud-extraordinaire;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Aoud|parfum||||||||||src=https://rojaparfums.com/products/aoud-50ml;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|United Arab Emirates|parfum||||||||||src=https://rojaparfums.com/products/united-arab-emirates-new;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Sultanate of Oman|parfum||||||||||src=https://rojaparfums.com/products/sultanate-of-oman-new;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Qatar|parfum||||||||||src=https://rojaparfums.com/products/qatar-new;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Enigma Aoud|parfum||||||||||src=https://rojaparfums.com/products/enigma-aoud-100ml;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|NüWa|edp||||||||||src=https://rojaparfums.com/products/nuwa-edp;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Serenity Blend|edp||||||||||src=https://rojaparfums.com/products/serenity-blend;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|A Midsummer Dream|edp||||||||||src=https://rojaparfums.com/products/midsummer-dream;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|NüWa|parfum||||||||||src=https://rojaparfums.com/products/nuwa;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Isola Snow|parfum||||||||||src=https://rojaparfums.com/products/isola-snow;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Harrods Black Tier|parfum||||||||||src=https://rojaparfums.com/products/black-tier;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Neiman Marcus|parfum||||||||||src=https://rojaparfums.com/products/neiman-marcus-parfum;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Parfum de la Nuit|parfum||||||||||src=https://rojaparfums.com/products/parfum-de-la-nuit;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Elysium Noir|edp||||||||||src=https://rojaparfums.com/products/elysium-noir;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Apex Pour Homme|edp|||m|||||||src=https://rojaparfums.com/products/apex-pour-homme;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Apex Pour Homme|parfum|||m|||||||src=https://rojaparfums.com/products/apex-parfum;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Elixir Pour Femme|parfum|||f|||||||src=https://rojaparfums.com/products/elixir-femme-parfum;verified=2026-12-06;conf=medium;sizes=50/75
+roja-parfums|Great Britain|parfum||||||||||src=https://rojaparfums.com/products/great-britain-1;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Oceania|parfum||||||||||src=https://rojaparfums.com/products/oceania-2;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Harrods Pour Homme|parfum|||m|||||||src=https://rojaparfums.com/products/harrods-homme;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Isola Verde|parfum||||||||||src=https://rojaparfums.com/products/isola-verde;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Apex Eau Intense|edp||||||||||src=https://rojaparfums.com/products/apex-eau-intense-edp;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Lost in Paris|parfum||||||||||src=https://rojaparfums.com/products/lost-in-paris;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Roja|parfum||||||||||src=https://rojaparfums.com/products/roja;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Elysium Pour Femme|parfum|||f|||||||src=https://rojaparfums.com/products/elysium-femme-parfum;verified=2026-12-06;conf=medium;sizes=50/75
+roja-parfums|Goodman's|parfum||||||||||src=https://rojaparfums.com/products/goodmans;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Isola Sol|parfum||||||||||src=https://rojaparfums.com/products/isola-sol;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Elysium Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/elysium-pour-femme;verified=2026-12-06;conf=medium;sizes=50/75
+roja-parfums|Diaghilev|parfum||||||||||src=https://rojaparfums.com/products/diaghilev;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Harrods Aoud|parfum||||||||||src=https://rojaparfums.com/products/harrods-aoud;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Chypré Extraordinaire|parfum||||||||||src=https://rojaparfums.com/products/chypre-extraordinaire;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Manhattan|edp||||||||||src=https://rojaparfums.com/products/manhattan;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|Enigma Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/enigma-femme-edp;verified=2026-12-06;conf=medium;sizes=50/75
+roja-parfums|Burlington 1819|edp||||||||||src=https://rojaparfums.com/products/burlington-1819;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|51 Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/51-femme-edp;verified=2026-12-06;conf=medium;sizes=50/75
+roja-parfums|Elixir Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/elixir-femme-edp;verified=2026-12-06;conf=medium;sizes=50/75
+roja-parfums|Scandal Pour Femme|edp|||f|||||||src=https://rojaparfums.com/products/scandal-femme-edp;verified=2026-12-06;conf=medium;sizes=75
+roja-parfums|Isola Blu|parfum||||||||||src=https://rojaparfums.com/products/isola-blu;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Madison Pour Homme|parfum|||m|||||||src=https://rojaparfums.com/products/madison-homme;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Madison Pour Femme|parfum|||f|||||||src=https://rojaparfums.com/products/madison-femme;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Enigma Pour Femme|parfum|||f|||||||src=https://rojaparfums.com/products/enigma-femme-parfum;verified=2026-12-06;conf=medium;sizes=50
+roja-parfums|Enigma Pour Homme|edp|||m|||||||src=https://rojaparfums.com/products/enigma-homme-edp;verified=2026-12-06;conf=medium;sizes=50/100
+roja-parfums|A Goodnight Kiss|parfum||||||||||src=https://rojaparfums.com/products/goodnight-kiss;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|Harrods Pour Femme|parfum|||f|||||||src=https://rojaparfums.com/products/harrods-femme;verified=2026-12-06;conf=medium;sizes=100
+roja-parfums|51 Pour Femme|parfum|||f|||||||src=https://rojaparfums.com/products/51-femme-parfum;verified=2026-12-06;conf=medium;sizes=50/75
+# --- Nasomatto: official store nasomatto.com; every reference is sold as 30 ml Extrait de Parfum ---
+nasomatto|Micodelirio|extrait||||||||||src=https://nasomatto.com/products/micodelirio;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Sadonaso|extrait||||||||||src=https://nasomatto.com/products/sadonaso;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Fantomas|extrait||||||||||src=https://nasomatto.com/products/fantomas;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Nudiflorum|extrait||||||||||src=https://nasomatto.com/products/nudiflorum;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Blamage|extrait||||||||||src=https://nasomatto.com/products/blamage;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Silver Musk|extrait||||||||||src=https://nasomatto.com/products/silver-musk;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Absinth|extrait||||||||||src=https://nasomatto.com/products/absinth;verified=2026-12-06;conf=medium;sizes=30
+nasomatto|Narcotic V.|extrait||||||||||src=https://nasomatto.com/products/narcotic-v;verified=2026-12-06;conf=medium;sizes=30
+# --- Armaf: official US store armaf.com (FRAGRANCE products). Names cleaned of SKU codes and sizes; sets, travel and UAE National Day editions excluded; pyramids only where the description states 'Opening with … the heart reveals … resting on a base of …' and every note maps. Concentration 'other' where the store does not state it ---
+armaf|Scentasy Acaiii Bowl|other|||u|||||||src=https://armaf.com/products/scentasy-acaiii-bowl;verified=2026-12-06;conf=medium
+armaf|Waterfall|other|||m|||||||src=https://armaf.com/products/waterfall;verified=2026-12-06;conf=medium
+armaf|Odyssey Toro|other|||m|||||||src=https://armaf.com/products/odyssey-toro;verified=2026-12-06;conf=medium
+armaf|Odyssey Orange Soda Pop|other|||u|||||||src=https://armaf.com/products/odyssey-orange-soda-pop;verified=2026-12-06;conf=medium
+armaf|Odyssey Diam Black|other|||m|||||||src=https://armaf.com/products/odyssey-diam-black;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Timeless|edp|||m|||||||src=https://armaf.com/products/club-de-nuit-timeless;verified=2026-12-06;conf=medium
+armaf|UNIQ OUD FOREVER|edp|||u|||||||src=https://armaf.com/products/uniq-oud-forever-2-0-oz;verified=2026-12-06;conf=medium
+armaf|UNIQ EFFECTS OF UNIQ|edp|||u|||||||src=https://armaf.com/products/uniq-effects-of-uniq-2-0-oz;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Intenso Fuego|edp|||m|||||||src=https://armaf.com/products/club-de-nuit-intenso-fuego;verified=2026-12-06;conf=medium
+armaf|Odyssey Bloody Hot|other|||m|||||||src=https://armaf.com/products/odyssey-bloody-hot;verified=2026-12-06;conf=medium
+armaf|Odyssey Jalapeach-O|other|||m|||||||src=https://armaf.com/products/odyssey-jalapeach-o;verified=2026-12-06;conf=medium
+armaf|Odyssey Ring My Bell|other|||m|||||||src=https://armaf.com/products/odyssey-ring-my-bell;verified=2026-12-06;conf=medium
+armaf|Odyssey Limoni|other|||m|||||||src=https://armaf.com/products/odyssey-limoni-3-4;verified=2026-12-06;conf=medium
+armaf|Odyssey Candee Special Edition|other|||f||green-notes,orange|honeysuckle,tuberose,jasmine|vanilla,iris,sandalwood|||src=https://armaf.com/products/odyssey-candee-special-edition-311931;verified=2026-12-06;conf=medium
+armaf|Odyssey Wild One|other|||m||bergamot,pepper,lemon,mint|pink-pepper,lavender,vetiver,ginger|patchouli,sandalwood,vetiver,cedar,elemi,musk|||src=https://armaf.com/products/odyssey-wild-one-34774;verified=2026-12-06;conf=medium
+armaf|Odyssey Tyrant|other|||m|||||||src=https://armaf.com/products/odyssey-tyrant-34766;verified=2026-12-06;conf=medium
+armaf|Odyssey Aqua|other|||m||grapefruit,orange,artemisia|lavender,mint|cypress,patchouli,ambroxan|||src=https://armaf.com/products/odyssey-aqua-34767;verified=2026-12-06;conf=medium
+armaf|Odyssey Aoud|other|||m||saffron,nutmeg,lavender|oud,woody-notes|patchouli,musk,ambroxan|||src=https://armaf.com/products/odyssey-aoud-34765;verified=2026-12-06;conf=medium
+armaf|Odyssey Spectra|other|||m||cinnamon,bergamot,apple|lavender,cinnamon,lily-of-the-valley,orange-blossom|tobacco,amber,tonka-bean,patchouli,vanilla|||src=https://armaf.com/products/odyssey-spectra-311930;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Imperiale|other|||f||lychee,bergamot,nutmeg|rose,peony,musk,vanilla|cashmeran,cedar,incense,vetiver|||src=https://armaf.com/products/club-de-nuit-imperiale-34769;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Intense Woman|other|||f||rose,saffron,geranium|nutmeg,pepper,violet,caraway|patchouli,oud,vanilla,amber|||src=https://armaf.com/products/club-de-nuit-intense-woman-copy;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Elite|other|||m|||||||src=https://armaf.com/products/club-de-nuit-elite-1;verified=2026-12-06;conf=medium
+armaf|Odyssey Nexus|other|||m|||||||src=https://armaf.com/products/odyssey-nexus;verified=2026-12-06;conf=medium
+armaf|Odyssey French Kiss|other|||f|||||||src=https://armaf.com/products/odyssey-french-kiss;verified=2026-12-06;conf=medium
+armaf|Oros Oud|other|||||raspberry,saffron,rose|orange-blossom,carnation|oud,patchouli,amber,musk,vanilla,sandalwood|||src=https://armaf.com/products/oros-oud;verified=2026-12-06;conf=medium
+armaf|Niche Red Ruby|other|||||lily-of-the-valley,mandarin,bergamot|lychee,tuberose|musk,vanilla,sandalwood|||src=https://armaf.com/products/armaf-niche-red-ruby;verified=2026-12-06;conf=medium
+armaf|Hunter for Man|other|||m||cardamom,cedar,rosemary,grapefruit|incense,ylang-ylang,tuberose|cedar,sandalwood,vetiver|||src=https://armaf.com/products/hunter-for-man;verified=2026-12-06;conf=medium
+armaf|Aura|other|||m||apple,cardamom,lemon,bergamot|geranium,lavender,pepper,violet,iris|amber,musk,sandalwood,vetiver|||src=https://armaf.com/products/aura;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Attitude|other|||f||almond,rose,jasmine,bergamot|tuberose,orange-blossom,narcissus,coffee|vanilla,tonka-bean,amber,sandalwood,cedar|||src=https://armaf.com/products/miss-armaf-attitude;verified=2026-12-06;conf=medium
+armaf|Let's Move Tango|other|||u||bergamot,raspberry,rose,violet,peach|rose,geranium,iris,violet-leaf|leather,cacao,cedar,musk|||src=https://armaf.com/products/lets-move-tango;verified=2026-12-06;conf=medium
+armaf|The Lion's Club Courageux|other|||m|||||||src=https://armaf.com/products/the-lions-club-courageux;verified=2026-12-06;conf=medium
+armaf|Legasi Man|other|||m||lavender,rosemary,petitgrain|rose,jasmine,galbanum,sage|sandalwood,musk,cedar,oakmoss|||src=https://armaf.com/products/legesi-man;verified=2026-12-06;conf=medium
+armaf|Mirage Woman|other|||f||mandarin,orange,petitgrain,blackcurrant|lavender,orange-blossom,jasmine|vanilla,musk,cedar,amber|||src=https://armaf.com/products/mirage-woman;verified=2026-12-06;conf=medium
+armaf|Odyssey Mandarin Sky Vintage Edition|other|||m||green-notes,orange|honeysuckle,tuberose,jasmine|vanilla,iris,sandalwood|||src=https://armaf.com/products/odyssey-mandarin-sky-vintage-edition;verified=2026-12-06;conf=medium
+armaf|Delights Bon Bon|other|||u|||||||src=https://armaf.com/products/bon-bon;verified=2026-12-06;conf=medium
+armaf|Red Velvet|other|||f|||||||src=https://armaf.com/products/red-velvet;verified=2026-12-06;conf=medium
+armaf|Delights Dubai Delicacy Cotton Candy|other|||f||raspberry,pink-pepper,cacao|jasmine,rose|vanilla,benzoin,cedar|||src=https://armaf.com/products/cotton-candy;verified=2026-12-06;conf=medium
+armaf|Just for You Femme Woman|other|||f||orange-blossom,bergamot|vanilla,patchouli,amber|musk,osmanthus,orange|||src=https://armaf.com/products/just-for-you-femme;verified=2026-12-06;conf=medium
+armaf|Vanity Femme Essence Woman|other|||f||freesia,orange-blossom,peach|jasmine,magnolia,rose|amber,musk,vanilla|||src=https://armaf.com/products/vanity-femme-essence-6;verified=2026-12-06;conf=medium
+armaf|Momento Fleur Woman|other|||f||neroli,mandarin,peach,magnolia,melon|narcissus,tuberose,jasmine,lily|vanilla,blackcurrant,musk|||src=https://armaf.com/products/momento-fleur;verified=2026-12-06;conf=medium
+armaf|Kunafa Chocolate|other|||u|||||||src=https://armaf.com/products/kunafa-chocolate;verified=2026-12-06;conf=medium
+armaf|Scentasy Matcha Magix|other|||u|||||||src=https://armaf.com/products/scentasy-matcha-magix;verified=2026-12-06;conf=medium
+armaf|Mirage Man|other|||||bergamot,spices,citrus|pepper,aromatic-notes,lavender|woody-notes,musk,amber,patchouli|||src=https://armaf.com/products/mirage;verified=2026-12-06;conf=medium
+armaf|SHK IV by Saoud Alkaabi|other|||||bergamot,mandarin,pink-pepper,nutmeg,elemi,honey|jasmine,orange-blossom,cinnamon,cashmeran,saffron,patchouli|pear,raspberry,violet,leather,musk,oakmoss,amber,oud,vetiver|||src=https://armaf.com/products/shk-iv-by-saoud-alkaabi;verified=2026-12-06;conf=medium
+armaf|SHK III by Saoud Alkaabi|other||||||||||src=https://armaf.com/products/shk-ii-by-saoud-alkaabi-copy;verified=2026-12-06;conf=medium
+armaf|Ombre D'or|other|||u|||||||src=https://armaf.com/products/ombre-dor;verified=2026-12-06;conf=medium
+armaf|Dunescape|other|||u||lemon,mandarin,bergamot,blood-orange,ginger,juniper,sage|cashmeran,ozonic-notes,geranium,rose,apple|amber,musk,sandalwood|||src=https://armaf.com/products/dunescape-1;verified=2026-12-06;conf=medium
+armaf|The Lion's Club Majestueux|other|||u||cinnamon,pepper|tobacco,osmanthus,incense,labdanum|vanilla,cedar,musk,cypriol,vetiver|||src=https://armaf.com/products/the-lions-club-valer-copy;verified=2026-12-06;conf=medium
+armaf|The Lion's Club Valer|other|||u|||||||src=https://armaf.com/products/the-lions-club-valer;verified=2026-12-06;conf=medium
+armaf|Cloud 9|other|||u|||||||src=https://armaf.com/products/cloud-9;verified=2026-12-06;conf=medium
+armaf|Luna|other|||u|||||||src=https://armaf.com/products/luna;verified=2026-12-06;conf=medium
+armaf|Checkmate White Knight|other||||||||||src=https://armaf.com/products/checkmate-white-knight-1;verified=2026-12-06;conf=medium
+armaf|Checkmate Black Knight|other||||||||||src=https://armaf.com/products/checkmate-black-knight;verified=2026-12-06;conf=medium
+armaf|Le Parfait Adika|other||||||||||src=https://armaf.com/products/le-parfait-adika;verified=2026-12-06;conf=medium
+armaf|Sehr Aleuyun Zarqaa|other|||u||pear,bergamot,clove,lemon|cinnamon,amyris|patchouli,sandalwood,tonka-bean,amber|||src=https://armaf.com/products/sehr-aleuyun-zarqaa;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Bling|other|||u|||||||src=https://armaf.com/products/club-de-nuit-bling;verified=2026-12-06;conf=medium
+armaf|Scentasy Noir De Peche|other|||u|||||||src=https://armaf.com/products/scentasy-noir-de-peche;verified=2026-12-06;conf=medium
+armaf|Seine Amour Belvico|other|||u||pear,bergamot,pink-pepper|rose,jasmine,iris|patchouli,vanilla,musk,amber|||src=https://armaf.com/products/seine-amour-belvico;verified=2026-12-06;conf=medium
+armaf|Orchestra Legato Lux|other||||||||||src=https://armaf.com/products/orchestra-legato-lux;verified=2026-12-06;conf=medium
+armaf|Island Breeze|other|||||peach,red-berries|rose|musk|||src=https://armaf.com/products/island-breeze;verified=2026-12-06;conf=medium
+armaf|Sehr Aleuyun Sawdaa|other|||||bergamot,cardamom,saffron|rose,oud,patchouli|amber,sandalwood,musk|||src=https://armaf.com/products/sehr-aleuyun-sawdaa;verified=2026-12-06;conf=medium
+armaf|Mosaic Topaz Malaky|other|||u||bergamot,saffron,pink-pepper|rose,oud,patchouli|amber,sandalwood,musk,vanilla|||src=https://armaf.com/products/mosaic-topaz-malaky;verified=2026-12-06;conf=medium
+armaf|Mosaic Opal Malaky|other|||||saffron,cardamom,cinnamon|rose,jasmine,oud|sandalwood,amber,musk|||src=https://armaf.com/products/mosaic-opal-malaky;verified=2026-12-06;conf=medium
+armaf|Odyssey Black Forest|other|||u|||||||src=https://armaf.com/products/odyssey-toffee-coffee-copy-1;verified=2026-12-06;conf=medium
+armaf|Perle D'or|other|||u||bergamot,pear,pink-pepper|rose,jasmine,iris|vanilla,patchouli,musk,amber|||src=https://armaf.com/products/perle-dor;verified=2026-12-06;conf=medium
+armaf|Orchestra Tempo Tune|other|||u||orange,aldehydes|lavender,geranium,honey|amber,patchouli,musk|||src=https://armaf.com/products/orchestra-tempo-tune;verified=2026-12-06;conf=medium
+armaf|Odyssey Toffee Coffee|other|||u|||||||src=https://armaf.com/products/odyssey-toffee-coffee;verified=2026-12-06;conf=medium
+armaf|Odyssey Spectra Blue Edition|other|||u||cinnamon,bergamot,apple|lavender,cinnamon,lily-of-the-valley,orange-blossom|tobacco,amber,tonka-bean,patchouli,vanilla|||src=https://armaf.com/products/odyssey-spectra-blue-edition;verified=2026-12-06;conf=medium
+armaf|Odyssey Ba Ha Mas|other|||u|||||||src=https://armaf.com/products/odyssey-ba-ha-mas;verified=2026-12-06;conf=medium
+armaf|Odyssey Go Mango|other|||u|||||||src=https://armaf.com/products/odyssey-go-mango;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Precieux IV|other|||u|||||||src=https://armaf.com/products/club-de-nuit-precieux-iv;verified=2026-12-06;conf=medium
+armaf|Odyssey Marshmallow|other||||||||||src=https://armaf.com/products/odyssey-marshmallow;verified=2026-12-06;conf=medium
+armaf|Christian Provenzano III|other|||u||bergamot,tangerine,neroli,pink-pepper|apple,rose,cedar|musk,vetiver,cinnamon|||src=https://armaf.com/products/christian-provenzano-iii;verified=2026-12-06;conf=medium
+armaf|Christian Provenzano IV|other|||u|||||||src=https://armaf.com/products/christian-provenzano-iv;verified=2026-12-06;conf=medium
+armaf|Christian Provenzano II|other|||u||passion-fruit,saffron,fruity-notes|oud,patchouli,benzoin|patchouli,leather,amber|||src=https://armaf.com/products/christian-provenzano-ii;verified=2026-12-06;conf=medium
+armaf|Christian Provenzano I|other|||u|||||||src=https://armaf.com/products/christian-provenzano;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Intense Man Extreme Edition|parfum||||||||||src=https://armaf.com/products/club-de-nuit-intense-man-parfum-extreme-edition;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Woman Extreme Edition|parfum||||||||||src=https://armaf.com/products/club-de-nuit-woman-parfum-extreme-edition;verified=2026-12-06;conf=medium
+armaf|Le Parfait Pour Femme|other|||f|||||||src=https://armaf.com/products/le-parfait-femme;verified=2026-12-06;conf=medium
+armaf|La Rosa Pour Femme|other|||f|||||||src=https://armaf.com/products/la-rosa;verified=2026-12-06;conf=medium
+armaf|Odyssey Eau De Montagne|other|||u|||||||src=https://armaf.com/products/odyssey-eau-de-montagne;verified=2026-12-06;conf=medium
+armaf|Match Point|other|||||pineapple,bergamot,cardamom|lavender,geranium,cinnamon|patchouli,cedar,musk|||src=https://armaf.com/products/armaf-match-point;verified=2026-12-06;conf=medium
+armaf|Odyssey Revolution Ultra Edition|edp|||u||green-notes,orange|honeysuckle,tuberose,jasmine|vanilla,iris,sandalwood|||src=https://armaf.com/products/odyssey-revolution-ultra-edition-edp-spr;verified=2026-12-06;conf=medium
+armaf|Cool Ace|edp||||||||||src=https://armaf.com/products/cool-ace-edp-spr;verified=2026-12-06;conf=medium
+armaf|Le Parfait Azure Femme|other|||f||cardamom,bergamot,peach,rose|plum,osmanthus,jasmine,apple,tuberose|sandalwood,vanilla,tobacco|||src=https://armaf.com/products/le-parfait-azure-femme;verified=2026-12-06;conf=medium
+armaf|The Pride of Armaf Pour Femme|other|||f||mandarin,jasmine,orange-blossom|almond,coffee|tonka-bean,cacao,patchouli|||src=https://armaf.com/products/the-pride-of-armaf-pour-femme;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Maleka|other|||||lychee,bergamot,pink-pepper|iris|praline,sandalwood,ambroxan|||src=https://armaf.com/products/club-de-nuit-maleka;verified=2026-12-06;conf=medium
+armaf|Odyssey Artisto|other|||u|||||||src=https://armaf.com/products/odyssey-artisto;verified=2026-12-06;conf=medium
+armaf|Aura Fresh|other|||m|||||||src=https://armaf.com/products/armaf-aura-fresh;verified=2026-12-06;conf=medium
+armaf|Le Parfait Panache|other|||f||pink-pepper,floral-notes|jasmine,iris|patchouli,musk,vanilla|||src=https://armaf.com/products/le-parfait-panache;verified=2026-12-06;conf=medium;sizes=200
+armaf|La Rosa Gold Edition|other|||||bergamot,mandarin,aldehydes|lavender,orange-blossom|vanilla,coumarin,amber|||src=https://armaf.com/products/la-rosa-gold-edition;verified=2026-12-06;conf=medium
+armaf|Le Parfait Opus|other|||||mandarin,blackcurrant,petitgrain,lavender|orange-blossom,lavender,jasmine|vanilla,cedar,amber,musk|||src=https://armaf.com/products/le-parfait-opus-1;verified=2026-12-06;conf=medium
+armaf|Le Parfait Mon Amour|other||||||||||src=https://armaf.com/products/le-parfait-mon-amour;verified=2026-12-06;conf=medium
+armaf|Seduction Pour Femme|other|||f|||||||src=https://armaf.com/products/seduction-pour-femme-1;verified=2026-12-06;conf=medium
+armaf|Niche Purple Amethyst|other|||f||lychee,rose,lemon|rose,magnolia,iris,orange-blossom|musk,patchouli,amber|||src=https://armaf.com/products/niche-purple-amethyst-1;verified=2026-12-06;conf=medium
+armaf|Oros Limited Edition|other|||m|||||||src=https://armaf.com/products/oros-limited-edition-1;verified=2026-12-06;conf=medium
+armaf|Oros Pure Blooming Maguey|other|||u||orange,fruity-notes,floral-notes,pink-pepper|saffron,pear,blackcurrant|amber,patchouli,cashmeran,vanilla|||src=https://armaf.com/products/oros-pure-blooming-maguey-1;verified=2026-12-06;conf=medium
+armaf|Oros Pure Evening Rose|other|||u|||||||src=https://armaf.com/products/oros-pure-evening-rose-1;verified=2026-12-06;conf=medium
+armaf|Oros Holiday Edition|other|||f||grapefruit,bergamot,raspberry,blackcurrant,peach|violet,cedar,rose,jasmine,cinnamon|amber,musk,vanilla|||src=https://armaf.com/products/oros-holiday-edition-1;verified=2026-12-06;conf=medium
+armaf|Oros Fleur|other|||f|||||||src=https://armaf.com/products/oros-fleur-2;verified=2026-12-06;conf=medium
+armaf|Oros|other|||f||bergamot,lily,pear|ylang-ylang,tuberose,jasmine|musk,patchouli,amber|||src=https://armaf.com/products/oros-4;verified=2026-12-06;conf=medium
+armaf|Beau Star Men|other|||m|||||||src=https://armaf.com/products/beau-star-1;verified=2026-12-06;conf=medium
+armaf|Hunter Intense|other|||m||bergamot,grapefruit,mandarin,lemon|lavender,geranium,ylang-ylang,tuberose|pepper,cardamom|||src=https://armaf.com/products/hunter-intense-1;verified=2026-12-06;conf=medium
+armaf|Odyssey Homme White Edition|other|||m|||||||src=https://armaf.com/products/odyssey-homme-white-edition;verified=2026-12-06;conf=medium
+armaf|Tag Her|other|||f||bergamot,pink-pepper,neroli|honeysuckle,jasmine,orange-blossom,rose,iris|labdanum,musk,vanilla,caramel|||src=https://armaf.com/products/tag-her;verified=2026-12-06;conf=medium
+armaf|Odyssey Femme White Edition|other|||f||green-notes,orange|honeysuckle,tuberose,jasmine|vanilla,iris,sandalwood|||src=https://armaf.com/products/odyssey-femme-white-edition;verified=2026-12-06;conf=medium
+armaf|SHK II by Saoud Alkaabi|other|||u||bergamot,mandarin,pink-pepper,nutmeg,elemi,honey|jasmine,orange-blossom,cinnamon,cashmeran,saffron,patchouli|pear,raspberry,violet,leather,musk,oakmoss,amber,oud,vetiver|||src=https://armaf.com/products/shk-ii-by-saoud-alkaabi;verified=2026-12-06;conf=medium
+armaf|SHK I by Saoud Alkaabi|other|||||bergamot,mandarin,pink-pepper,nutmeg,elemi,honey|jasmine,orange-blossom,cinnamon,cashmeran,saffron,patchouli|pear,raspberry,violet,leather,musk,oakmoss,amber,oud,vetiver|||src=https://armaf.com/products/shk-i-by-saoud-alkaabi;verified=2026-12-06;conf=medium
+armaf|Odyssey Dubai Chocolate|other|||u|||||||src=https://armaf.com/products/odyssey-dubai-chocolat-gourmand-edition-for-men;verified=2026-12-06;conf=medium
+armaf|Magnificent Satin|other|||u||jasmine,lime|orange-blossom,heliotrope,apricot,vetiver|woody-notes,ambroxan|||src=https://armaf.com/products/magnificient-satin-spray;verified=2026-12-06;conf=medium
+armaf|Dubai Nights Umbra|other|||u|||||||src=https://armaf.com/products/dubai-nights-umbra-spr;verified=2026-12-06;conf=medium
+armaf|Dubai Nights Midnight|other|||||bergamot,citrus|orange-blossom|amber,patchouli|||src=https://armaf.com/products/dubai-nights-midnight-spr;verified=2026-12-06;conf=medium
+armaf|Blue Sky|other|||||bergamot,lemon,apple,blackcurrant,pink-pepper,mandarin,pineapple|jasmine,patchouli|vanilla,ambroxan,tobacco,orchid,amber,moss,cedar|||src=https://armaf.com/products/blue-sky-spr;verified=2026-12-06;conf=medium
+armaf|Red Sky|edp|||u||bergamot,saffron,pink-pepper|rose,jasmine,cinnamon|amber,patchouli,sandalwood,musk|||src=https://armaf.com/products/red-sky-3-4-edp-spr;verified=2026-12-06;conf=medium
+armaf|Beach Party|other|||u|||||||src=https://armaf.com/products/beach-party-spr;verified=2026-12-06;conf=medium
+armaf|The Lion's Club Rugir|other|||m||apple,lavender,mandarin,bergamot|geranium,violet,jasmine|vanilla,cardamom,guaiac-wood,amber,sandalwood,pink-pepper,patchouli|||src=https://armaf.com/products/the-lions-club-rugir;verified=2026-12-06;conf=medium
+armaf|The Lion's Club Monarque|other|||m|||||||src=https://armaf.com/products/the-lions-club-monarque;verified=2026-12-06;conf=medium
+armaf|The Lion's Club Feroce|other|||m||bergamot,lavender,clary-sage|praline,saffron|oud,cedar,vetiver|||src=https://armaf.com/products/the-lions-club-feroce;verified=2026-12-06;conf=medium
+armaf|Island Bliss|other||||||||||src=https://armaf.com/products/island-bliss-delights-spr;verified=2026-12-06;conf=medium
+armaf|Infinity Silver|other||||||||||src=https://armaf.com/products/infinity-spr-1;verified=2026-12-06;conf=medium
+armaf|Connoisseur Man|other|||||apple,grapefruit,ginger,aldehydes|geranium,lavender,sage|incense,tonka-bean,patchouli,cedar|||src=https://armaf.com/products/connoisseur-spr-1;verified=2026-12-06;conf=medium
+armaf|Checkmate King|other||||||||||src=https://armaf.com/products/checkmate-king-spr;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Lionheart Man|other|||||lavender,mint|benzoin,vanilla|honey,tonka-bean,tobacco|||src=https://armaf.com/products/cdn-lion-heart-man-spr;verified=2026-12-06;conf=medium
+armaf|Yum Yum|other|||||red-berries,cherry,orange,bergamot|rose,white-flowers,vanilla|powdery-notes,musk,amber|||src=https://armaf.com/products/yum-yum-spr;verified=2026-12-06;conf=medium
+armaf|Magnificent Jardin|other|||u|||||||src=https://armaf.com/products/magnificient-jardin-spray;verified=2026-12-06;conf=medium
+armaf|Infinity Gold|other|||||pear,lavender,rose|ylang-ylang,jasmine|vanilla,musk,moss|||src=https://armaf.com/products/infinity-spr;verified=2026-12-06;conf=medium
+armaf|Connoisseur Woman|other|||||bergamot,tangerine,pear|orange-blossom,jasmine,neroli|benzoin,vanilla,amber,musk,tonka-bean|||src=https://armaf.com/products/connoisseur-spr;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Lionheart Woman|other|||||lavender,mint|benzoin,vanilla|honey,tonka-bean,tobacco|||src=https://armaf.com/products/cdn-lion-heart-spr;verified=2026-12-06;conf=medium
+armaf|Fade Denim Edition|other|||m||mandarin,bergamot|geranium,apple,oakmoss|vanilla,cedar,amber|||src=https://armaf.com/products/fade-denim-edition;verified=2026-12-06;conf=medium
+armaf|Falcon|other|||m||pineapple,bergamot,cardamom,davana|amber,geranium,rosemary|leather,oud,amber,musk,patchouli,vetiver|||src=https://armaf.com/products/falcon;verified=2026-12-06;conf=medium
+armaf|Nomad|other|||m||bergamot,cardamom,pink-pepper|lavender,geranium,jasmine|sandalwood,cedar,patchouli,amber|||src=https://armaf.com/products/nomad;verified=2026-12-06;conf=medium
+armaf|Seduction Pour Homme|other|||m|||||||src=https://armaf.com/products/seduction-pour-homme;verified=2026-12-06;conf=medium
+armaf|Niche Sapphire|other|||f|||||||src=https://armaf.com/products/niche-saphire;verified=2026-12-06;conf=medium
+armaf|Niche Purple Amethyst Fleur|other|||f||lemon,lychee,rose|magnolia,orange-blossom,rose,iris|amber,musk,patchouli|||src=https://armaf.com/products/niche-purple-amethyst-fleur;verified=2026-12-06;conf=medium
+armaf|Tag Him Prestige|other|||m|||||||src=https://armaf.com/products/tag-him-prestige;verified=2026-12-06;conf=medium
+armaf|Eternia Man Limited Edition|other|||m||pepper,grapefruit,orange,bergamot|vetiver,incense,amber|saffron,sage,cypress,rose|||src=https://armaf.com/products/eternia-man-limited-edition;verified=2026-12-06;conf=medium
+armaf|Eternia Italia|other|||u|||||||src=https://armaf.com/products/eternia-italia;verified=2026-12-06;conf=medium
+armaf|Eternia Imperia|other|||m|||||||src=https://armaf.com/products/eternia-imperia;verified=2026-12-06;conf=medium
+armaf|Le Parfait Pour Homme|other|||m||blackcurrant,pineapple,lemon,bergamot|spices,jasmine,rose|ambergris,musk,patchouli,vanilla|||src=https://armaf.com/products/le-parfait-pour-homme;verified=2026-12-06;conf=medium
+armaf|Ego Panthera|other|||u||lemon,pink-pepper,incense,cardamom|clary-sage,lavender|amber,vetiver,leather,sandalwood,cedar,ambroxan|||src=https://armaf.com/products/ego-panthera;verified=2026-12-06;conf=medium
+armaf|Eter Desert Star|other|||u|||||||src=https://armaf.com/products/eter-desert-star;verified=2026-12-06;conf=medium
+armaf|Eter Desert Rose|other|||f|||||||src=https://armaf.com/products/eter-desert-rose;verified=2026-12-06;conf=medium
+armaf|Eter Desert Night|other|||u|||||||src=https://armaf.com/products/eter-desert-night;verified=2026-12-06;conf=medium
+armaf|Bucephalus No. XV|other|||||lemon,bergamot|rose,violet,patchouli|amber,musk|||src=https://armaf.com/products/bucephalus-no-xv;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Urban Man|other|||m||bergamot,mint,grapefruit,cardamom|lavender,cedar,ginger,nutmeg|patchouli,vetiver,sandalwood,oakmoss|||src=https://armaf.com/products/club-de-nuit-iconic;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Man|other|||m||mandarin,grapefruit,mint|cinnamon,clove,ginger,pepper|amber,spices,woody-notes,leather,patchouli|||src=https://armaf.com/products/club-de-nuit-man1;verified=2026-12-06;conf=medium
+armaf|Art Du' Abstracto|parfum|||m||citrus,cardamom|lavender,coffee|woody-notes,vanilla,musk,vetiver|||src=https://armaf.com/products/art-duparfum-abstracto;verified=2026-12-06;conf=medium
+armaf|Checkmate Queen|other|||f||tuberose,green-notes|fig,spices|sandalwood,powdery-notes|||src=https://armaf.com/products/checkmate-queen;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Intense Man Pure|parfum|||m||apple,bergamot,blackcurrant,pineapple,lemon|rose,birch,jasmine|musk,ambergris,patchouli,vanilla|||src=https://armaf.com/products/armaf-club-de-nuit-intense-man-pure-perfume;verified=2026-12-06;conf=medium
+armaf|Oros Sacre Blue|other||||||||||src=https://armaf.com/products/oros-sacre-blue-1;verified=2026-12-06;conf=medium
+armaf|Eter Perfume Oasis|other|||u|||||||src=https://armaf.com/products/eter-perfume-oasis;verified=2026-12-06;conf=medium
+armaf|Eter Desert Breeze|other|||||jasmine,lily-of-the-valley,lemon|oud|sandalwood,musk|||src=https://armaf.com/products/eter-desert-breeze;verified=2026-12-06;conf=medium
+armaf|Eter Arabian Sky|other||||||||||src=https://armaf.com/products/eter-arabian-sky;verified=2026-12-06;conf=medium
+armaf|Eter Desert Flower|other||||||||||src=https://armaf.com/products/eter-magical-oud-copy;verified=2026-12-06;conf=medium
+armaf|Eter Magical Oud|other|||||saffron,pink-pepper|lily-of-the-valley,cedar|oud,vetiver,sandalwood,tobacco|||src=https://armaf.com/products/eter-magical-oud;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Precieux 1|extrait|||u|||||||src=https://armaf.com/products/club-de-nuit-precieux-1-extrait-de-parfum-55ml;verified=2026-12-06;conf=medium
+armaf|High Street Woman|other|||f|||||||src=https://armaf.com/products/high-street;verified=2026-12-06;conf=medium
+armaf|Tres Nuit Man|other|||m||lemon,verbena,iris|lavender,spices,violet|ambergris,sandalwood|||src=https://armaf.com/products/tres-nuit;verified=2026-12-06;conf=medium
+armaf|Tres Jour Woman|other|||f|||||||src=https://armaf.com/products/tres-jour-1;verified=2026-12-06;conf=medium
+armaf|Blue Homme|other|||m||bergamot,lemon,mandarin,neroli,lime|lavender,rosemary,jasmine|amber,cedar,vanilla,oakmoss|||src=https://armaf.com/products/blue-homme;verified=2026-12-06;conf=medium
+armaf|Le Femme|other|||f||gardenia,orange,plum,bergamot|lily-of-the-valley,jasmine,saffron,rose|patchouli,musk,vanilla|||src=https://armaf.com/products/le-femme;verified=2026-12-06;conf=medium
+armaf|Voyage Bleu Man|other|||m||bergamot,grapefruit,pink-pepper,lemon|mint,nutmeg,ginger|cedar,patchouli,sandalwood,vetiver|||src=https://armaf.com/products/voyage-bleu;verified=2026-12-06;conf=medium
+armaf|Voyage Brown Man|other|||m||grapefruit,sage,cardamom,iris|violet-leaf,cinnamon,lavender|woody-notes,tonka-bean|||src=https://armaf.com/products/voyage-brown;verified=2026-12-06;conf=medium
+armaf|Ventana Pour Homme|parfum|||m|||||||src=https://armaf.com/products/ventana-pour-homme;verified=2026-12-06;conf=medium
+armaf|The Pride of Armaf Pour Homme|other|||m||bergamot,lemon,verbena|cinnamon,nutmeg,oakmoss|sandalwood,vanilla,tonka-bean|||src=https://armaf.com/products/the-pride-of-armaf-pour-homme;verified=2026-12-06;conf=medium
+armaf|Radical Blue Man|edp|||m||watermelon,verbena|lavender,basil,ginger|tonka-bean,patchouli,cashmeran|||src=https://armaf.com/products/radical-edp-for-men-slate-blue-btl;verified=2026-12-06;conf=medium
+armaf|Radical Brown Man|edp|||m||lemon,cinnamon,pepper|lavender,geranium,incense,tobacco|cedar,vetiver,labdanum,amber|||src=https://armaf.com/products/radical-edp-for-men-chocolate-brown-btl;verified=2026-12-06;conf=medium
+armaf|Sauville Pour Homme|other|||m||mint,lemon,pepper|sage,pink-pepper,lavender|vetiver,ambroxan,patchouli,cedar,labdanum|||src=https://armaf.com/products/sauville-pour-homme;verified=2026-12-06;conf=medium
+armaf|Magnificent Pour Homme|other|||m||bergamot,galbanum,grapefruit,ginger,apple|spices,vanilla,suede,woody-notes|cedar,musk,patchouli|||src=https://armaf.com/products/magnificent-pour-homme;verified=2026-12-06;conf=medium
+armaf|Magnificent Pour Femme|other|||f||pink-pepper,raspberry,blackcurrant|rose,geranium|musk,patchouli|||src=https://armaf.com/products/magnificent-pour-femme;verified=2026-12-06;conf=medium
+armaf|Craze Man|parfum|||m|||||||src=https://armaf.com/products/armaf-craze;verified=2026-12-06;conf=medium
+armaf|Venetian Man|other|||m||petitgrain,citrus,orange,cardamom|lavender,rose,lily-of-the-valley,jasmine|vetiver,oakmoss,musk|||src=https://armaf.com/products/venetian;verified=2026-12-06;conf=medium
+armaf|Venetian Ambre Edition Man|other|||m||tagetes,pepper|tuberose,orange-blossom|vanilla,patchouli,vetiver,amber|||src=https://armaf.com/products/venetian-ambre-edition;verified=2026-12-06;conf=medium
+armaf|Bucephalus No. IX|other||||||||||src=https://armaf.com/products/bucephalus-no-ix;verified=2026-12-06;conf=medium
+armaf|Bucephalus No. XI|other||||||||||src=https://armaf.com/products/bucephalus-no-xi-fragrances-uae;verified=2026-12-06;conf=medium
+armaf|Excellus Man|other|||m||neroli,bergamot,grapefruit|nutmeg,woody-notes,jasmine|leather,sandalwood,vetiver,amber|||src=https://armaf.com/products/excellus;verified=2026-12-06;conf=medium
+armaf|Excellus Woman|other|||f|||||||src=https://armaf.com/products/excellus-1;verified=2026-12-06;conf=medium
+armaf|Legasi Pour Femme|other|||f||bergamot,lemon,peach,lychee|jasmine,cinnamon,apple,lily-of-the-valley|sandalwood,musk,cedar|||src=https://armaf.com/products/legasi;verified=2026-12-06;conf=medium
+armaf|Tag Him Man|other|||m||pink-pepper,bergamot,grapefruit,lemon|ginger,mint,nutmeg|cedar,patchouli,sandalwood,vetiver|||src=https://armaf.com/products/tag-him-for-men;verified=2026-12-06;conf=medium
+armaf|Oros Black|other||||||||||src=https://armaf.com/products/oros-2;verified=2026-12-06;conf=medium
+armaf|Shades Men|other|||||bergamot,cardamom,lime,pineapple,plum,violet-leaf|cedar,geranium,jasmine,rosemary,sage|ambergris,cedar,patchouli,sandalwood,musk|||src=https://armaf.com/products/shades-men;verified=2026-12-06;conf=medium
+armaf|Oros The Inventor Black|other|||u|||||||src=https://armaf.com/products/the-inventor-black;verified=2026-12-06;conf=medium
+armaf|Hunter|other|||m||cardamom,cedar,rosemary,grapefruit|incense,ylang-ylang,tuberose|cedar,sandalwood,vetiver|||src=https://armaf.com/products/hunter;verified=2026-12-06;conf=medium
+armaf|Ombre Oud Intense Man|other|||m|||||||src=https://armaf.com/products/ombre-oud-intense;verified=2026-12-06;conf=medium
+armaf|Niche White Diamond|other|||m||caraway,sage,spices,bergamot|cedar,iris,pepper|leather,patchouli,vanilla,amber|||src=https://armaf.com/products/niche-white-diamond;verified=2026-12-06;conf=medium
+armaf|Oros Donna Woman|other||||||||||src=https://armaf.com/products/oros-donna-women;verified=2026-12-06;conf=medium
+armaf|Niche Black Onyx|other|||u||cardamom,lemon,cinnamon|myrrh,oud,rose|amber,musk,patchouli|||src=https://armaf.com/products/armaf-niche-black-onyx;verified=2026-12-06;conf=medium
+armaf|Niche Oud|other|||u||caraway,sage,spices,bergamot|cedar,iris,pepper|leather,patchouli,vanilla,amber|||src=https://armaf.com/products/armaf-niche-oud;verified=2026-12-06;conf=medium
+armaf|Niche Pink Coral|other|||f||orange,bergamot|rose,jasmine|musk,patchouli,vetiver,vanilla|||src=https://armaf.com/products/armaf-niche-pink-coral;verified=2026-12-06;conf=medium
+armaf|Niche Platinum|other||||||||||src=https://armaf.com/products/armaf-niche-platinum;verified=2026-12-06;conf=medium
+armaf|Beau Acute Men|other|||m||lemon,orange,petitgrain,bergamot|jasmine,lavender,rose,sage,rosemary|cedar,musk,sandalwood,vetiver|||src=https://armaf.com/products/beau-acute-2;verified=2026-12-06;conf=medium
+armaf|Beau Elegant Women|other|||f|||||||src=https://armaf.com/products/beau-elegant-woman-1;verified=2026-12-06;conf=medium
+armaf|The Warrior Man|other|||m||citrus,pink-pepper,vetiver|cedar,grapefruit,labdanum|incense,ginger,sandalwood|||src=https://armaf.com/products/the-warrior-3;verified=2026-12-06;conf=medium
+armaf|Derby Club House Man|other|||m|||||||src=https://armaf.com/products/derby-club-house-2;verified=2026-12-06;conf=medium
+armaf|Edition One Man|other|||m|||||||src=https://armaf.com/products/edition-one-men-1;verified=2026-12-06;conf=medium
+armaf|Italiano Nero Ummo Man|other|||m|||||||src=https://armaf.com/products/italiano;verified=2026-12-06;conf=medium
+armaf|Victory Man|other|||m|||||||src=https://armaf.com/products/victory;verified=2026-12-06;conf=medium
+armaf|Passion Woman|other|||f|||||||src=https://armaf.com/products/armaf-passion-woman;verified=2026-12-06;conf=medium
+armaf|Eternia Man|other|||m||pepper,grapefruit,orange,bergamot|vetiver,incense,amber|saffron,sage,cypress,rose|||src=https://armaf.com/products/eternia-man;verified=2026-12-06;conf=medium
+armaf|Futura La Femme Woman|other|||f||mandarin,pink-pepper,rose|musk,vanilla|apricot,peach|||src=https://armaf.com/products/futura-la-femme-1;verified=2026-12-06;conf=medium
+armaf|Momento Lace Woman|other|||f||bergamot,mandarin,pink-pepper,peach|vanilla,vetiver,patchouli,tonka-bean|jasmine,peony,geranium,tuberose,iris|||src=https://armaf.com/products/momento-lace;verified=2026-12-06;conf=medium
+armaf|Q Essence Woman|other|||f|||||||src=https://armaf.com/products/q-essence-perfume;verified=2026-12-06;conf=medium
+armaf|Q Intense Perfume Man|other|||m|||||||src=https://armaf.com/products/q-intense-perfume;verified=2026-12-06;conf=medium
+armaf|Q Uomo Perfume Man|other|||m|||||||src=https://armaf.com/products/q-uomo-perfume-1;verified=2026-12-06;conf=medium
+armaf|Shades Blue|other|||m|||||||src=https://armaf.com/products/shades-1;verified=2026-12-06;conf=medium
+armaf|Skye Pour Femme Woman|other|||f|||||||src=https://armaf.com/products/skye-pour-femme;verified=2026-12-06;conf=medium
+armaf|Tres Nuit Lyric Man|other|||m|||||||src=https://armaf.com/products/tres-nuit-lyric;verified=2026-12-06;conf=medium
+armaf|Oros Uomo|other||||||||||src=https://armaf.com/products/oros-uomo;verified=2026-12-06;conf=medium
+armaf|El Cielo Man|other|||m||melon,apple,bergamot,lemon|cypress,violet,lavender|cedar,amber,musk,vanilla|||src=https://armaf.com/products/el-cielo-men;verified=2026-12-06;conf=medium
+armaf|The Pride of Armaf Rouge|other|||f|||||||src=https://armaf.com/products/the-pride-of-armaf-white-women;verified=2026-12-06;conf=medium
+armaf|Magnificent Blue Pour Homme|other|||m|||||||src=https://armaf.com/products/magnificent-blue-pour-homme;verified=2026-12-06;conf=medium
+armaf|Venice Noir Woman|edp|||f||citrus,orange-blossom|pink-pepper,magnolia,honeysuckle|amber,vanilla,musk,cashmeran|||src=https://armaf.com/products/venice-noir-eau-de-parfum-100ml;verified=2026-12-06;conf=medium
+armaf|Futura La Homme|edp|||m||citrus,pink-pepper,vetiver|cedar,grapefruit,labdanum|incense,ginger,sandalwood|||src=https://armaf.com/products/futura-la-homme-edp-men-100ml;verified=2026-12-06;conf=medium
+armaf|Ombre Oud Intense Black|other|||m|||||||src=https://armaf.com/products/ombre-oud-intense-black;verified=2026-12-06;conf=medium
+armaf|Oros Pure Affecte|other|||u|||||||src=https://armaf.com/products/pure-affect;verified=2026-12-06;conf=medium
+armaf|Oros Pure Cloisonne|other|||u|||||||src=https://armaf.com/products/oros-pure-cloissone;verified=2026-12-06;conf=medium
+armaf|Oros Pure Leather Gold|other||||||||||src=https://armaf.com/products/oros-pure-leather-gold;verified=2026-12-06;conf=medium
+armaf|Oros Pure Twist Debois|other|||u|||||||src=https://armaf.com/products/oros-pure-twist-debois;verified=2026-12-06;conf=medium
+armaf|Venetian Gold|other|||u|||||||src=https://armaf.com/products/venetian-gold;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Urban Man Elixir|other|||m|||||||src=https://armaf.com/products/club-de-nuit-urban-elixir-100ml;verified=2026-12-06;conf=medium
+armaf|Bucephalus No. XII|other|||||lemon,orange-blossom,mint|spices,pepper,ginger,nutmeg|musk,amber,sandalwood,patchouli,vetiver|||src=https://armaf.com/products/bucephalus-no-xii-man;verified=2026-12-06;conf=medium
+armaf|Tres Nuit Valentina|other|||||lychee,pear,bergamot|rose,geranium,incense|vanilla,amber,woody-notes|||src=https://armaf.com/products/tres-nuit-valentina;verified=2026-12-06;conf=medium
+armaf|Voyage Titan Pour Homme|parfum|||m||bergamot,pink-pepper,cardamom,cinnamon|geranium,jasmine,lavender,incense,labdanum|sandalwood,vanilla,oud,tobacco,vetiver,ambroxan|||src=https://armaf.com/products/copy-of-ventana-pour-homme-parfum;verified=2026-12-06;conf=medium
+armaf|Art Du' Pour Homme|parfum|||||patchouli,vanilla,musk,tonka-bean|lavender,nutmeg,ginger|sandalwood,amber,patchouli,vetiver|||src=https://armaf.com/products/art-du-parfum;verified=2026-12-06;conf=medium
+armaf|Caballo Pour Homme|edp|||m|||||||src=https://armaf.com/products/caballo-pour-homme;verified=2026-12-06;conf=medium
+armaf|Royal Amber Oud Pour Homme|other|||m|||||||src=https://armaf.com/products/royal-amber-oud-pour-homme;verified=2026-12-06;conf=medium
+armaf|Amber Arabia Oud|other|||m||saffron,nutmeg,orange|tagetes,lavender|patchouli,musk,oud,ambroxan|||src=https://armaf.com/products/amber-arabia-oud-pour-homme;verified=2026-12-06;conf=medium
+armaf|Special Amber Oud Pour Homme|other|||m||saffron,apple,bergamot,cinnamon,coriander,lime,strawberry,marine-notes|jasmine,lily-of-the-valley,rose,lavender|amber,musk,leather,sandalwood,labdanum,oakmoss,cedar,incense,patchouli,vetiver,vanilla|||src=https://armaf.com/products/special-amber-oud-pour-homme;verified=2026-12-06;conf=medium
+armaf|Art D' Amour Pour Femme|other|||f||orange,bergamot,lemon,lychee,pear|rose,jasmine,fruity-notes|patchouli,vanilla,musk,tonka-bean|||src=https://armaf.com/products/art-d-amour-pour-femme;verified=2026-12-06;conf=medium
+armaf|Le Parfait Azure Pour Femme|other|||f||cardamom,bergamot,peach,rose|plum,osmanthus,jasmine,apple,tuberose|sandalwood,vanilla,tobacco|||src=https://armaf.com/products/le-parfait-azure-pour-femme-1;verified=2026-12-06;conf=medium;sizes=200
+armaf|Fraiche Intense|other|||m||bergamot,lemon,aromatic-notes|lavender,geranium,green-notes|musk,woody-notes,amber|||src=https://armaf.com/products/fraiche-intense;verified=2026-12-06;conf=medium
+armaf|L' Homme Intense|parfum|||m||bergamot,cardamom,pink-pepper|lavender,geranium,iris|vetiver,amber,musk,sandalwood|||src=https://armaf.com/products/l-homme-parfum-intense;verified=2026-12-06;conf=medium
+armaf|Hunter Jungle Man|other|||m||cardamom,lavender,bergamot,green-notes,cumin|rose,cumin,cinnamon,nutmeg,violet,jasmine|leather,oud,cedar,patchouli,amber,sandalwood|||src=https://armaf.com/products/copy-of-hunter-intense-man;verified=2026-12-06;conf=medium
+armaf|Hunter Killer Man|other|||m||cinnamon,saffron,nutmeg,incense,apple,pepper|jasmine,patchouli,lavender|tobacco,vanilla,amber,vetiver,guaiac-wood|||src=https://armaf.com/products/hunter-killer-man;verified=2026-12-06;conf=medium
+armaf|Venetian Girl Edition Rouge Red|other|||f||tagetes,pepper|tuberose,orange-blossom|vanilla,patchouli,vetiver,amber|||src=https://armaf.com/products/venetian-red;verified=2026-12-06;conf=medium
+armaf|Venetian Girl From Venice With Love|other|||f|||||||src=https://armaf.com/products/venetian-girl-from-venice-with-love;verified=2026-12-06;conf=medium
+armaf|Ego Exotic|other|||f|||||||src=https://armaf.com/products/ego-exotic;verified=2026-12-06;conf=medium
+armaf|Ego Tigre|other|||m|||||||src=https://armaf.com/products/ego-tiger;verified=2026-12-06;conf=medium
+armaf|Black Saffron|other|||m||lavender,ginger|patchouli,vanilla,musk,tonka-bean|amber,sandalwood,vetiver|||src=https://armaf.com/products/black-saffron-man;verified=2026-12-06;conf=medium
+armaf|Space Age|other|||m||lychee,pear,bergamot,orange,lemon|jasmine,rose|musk,vanilla,tonka-bean,patchouli|||src=https://armaf.com/products/space-age-man;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Private Key To My Dreams|other|||u|||||||src=https://armaf.com/products/club-de-nuit-private-key-to-my-dreams-100ml;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Private Key To My Life|other|||u||grapefruit,bergamot,lemon,lime,pink-pepper,pepper,pineapple,melon,plum|lily-of-the-valley,freesia,jasmine,magnolia,geranium,rose|musk,woody-notes,leather,amber,patchouli|||src=https://armaf.com/products/club-de-nuit-private-key-to-my-life-100ml;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Private Key To My Love|other|||u|||||||src=https://armaf.com/products/club-de-nuit-private-key-to-my-love-100ml;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Private Key To My Success|other|||u||bergamot,chili,ginger|lavender,spices|akigalawood,vetiver|||src=https://armaf.com/products/copy-of-club-de-nuit-private-key-to-my-success-100ml;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Voce Viva|other|||f||mandarin,pear,pink-pepper|orange-blossom,jasmine,heliotrope|cedar,sandalwood,musk|||src=https://armaf.com/products/miss-armaf-voce-viva;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Dazzling|other|||f||rose,pear,pineapple,citrus,bergamot|jasmine,gardenia,pink-pepper|vanilla,vetiver,amber,sandalwood,patchouli|||src=https://armaf.com/products/miss-armaf-dazzling;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Grandeur|other|||f||floral-notes,bergamot,rose|fruity-notes,peach|amber,musk,patchouli|||src=https://armaf.com/products/miss-armaf-grandeur;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Catwalk|other|||f||mandarin,orange,citrus|peach,jasmine,lily|vanilla,musk,ambroxan|||src=https://armaf.com/products/miss-armaf-catwalk;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Mystique|other|||f||pear,tangerine,bergamot,orange|vanilla,strawberry,mimosa,rose,ylang-ylang,jasmine,passion-fruit|vanilla,coffee,tonka-bean,patchouli,vetiver|||src=https://armaf.com/products/miss-armaf-mystique;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Magnifiq|other|||f||mandarin,orange,bergamot|rose,jasmine,mimosa,ylang-ylang|musk,patchouli,vanilla,vetiver,tonka-bean|||src=https://armaf.com/products/miss-armaf-magnifiq;verified=2026-12-06;conf=medium
+armaf|Miss Armaf Chic|other|||f|||||||src=https://armaf.com/products/miss-armaf-chic;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Oud|other|||m|||||||src=https://armaf.com/products/club-de-nuit-oud;verified=2026-12-06;conf=medium
+armaf|Ventana Marine|other|||m|||||||src=https://armaf.com/products/ventana-marine;verified=2026-12-06;conf=medium
+armaf|Tag Him Uomo Rosso|other|||m||lavender,cardamom,aromatic-notes|spices,pepper|incense,patchouli,vanilla,tonka-bean|||src=https://armaf.com/products/tag-him-uomo-rosso-red;verified=2026-12-06;conf=medium
+armaf|Tag Him Uomo Nero|other|||m||lemon,bergamot,coriander,lavender,pepper|violet-leaf,lily-of-the-valley,rose|patchouli,ambergris,vanilla|||src=https://armaf.com/products/tag-him-uomo-nero-black;verified=2026-12-06;conf=medium
+armaf|Tag Her Donna Colorata|other|||f||mandarin,blackcurrant,petitgrain|jasmine,orange-blossom,lavender|vanilla,musk,cedar,ambergris|||src=https://armaf.com/products/tag-her-donna-colorata-purple;verified=2026-12-06;conf=medium
+armaf|Tag Her Donna Di Terra|other|||f|||||||src=https://armaf.com/products/tag-her-donna-di-terra-beige;verified=2026-12-06;conf=medium
+armaf|Club de Nuit Private Key To My Soul|other|||u|||||||src=https://armaf.com/products/club-de-nuit-private-key-to-my-soul-100ml;verified=2026-12-06;conf=medium;sizes=100
+armaf|The Pride of Armaf Rose Oud|other|||f||lemon,tangerine,pineapple,lychee|orange-blossom,orchid,coconut|vanilla,musk,amber|||src=https://armaf.com/products/the-pride-of-armaf-rose-oud;verified=2026-12-06;conf=medium
+armaf|Beau Star Women|other|||f|||||||src=https://armaf.com/products/beau-star;verified=2026-12-06;conf=medium
+armaf|The Pride of Armaf Admiral|other|||m||cardamom,pink-pepper|lavender,incense|vanilla,tonka-bean,amber,patchouli|||src=https://armaf.com/products/the-pride-of-armaf-admiral;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 01 Acqua Mia|other|||m||bergamot,lemon,mandarin,cardamom,basil,mint|lavender,jasmine,iris,rose|oud,sandalwood,patchouli,vetiver,tonka-bean,oakmoss,ambergris,musk|||src=https://armaf.com/products/profumi-d-art-01-acqua-mia;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 02 Voglie Di Mare|other|||m|||||||src=https://armaf.com/products/profumi-d-art-02-voglie-di-mare;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 03 Legni Dolci Bruciati|other|||m|||||||src=https://armaf.com/products/profumi-d-art-03-legni-dolci-bruciati;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 04 The One And Only Oud|other|||m|||||||src=https://armaf.com/products/profumi-d-art-04-the-one-and-only-oud;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 07 Rosa Del Deserto|other|||m|||||||src=https://armaf.com/products/profumi-d-art-07-rosa-del-deserto;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 10 Belin Ché Cana|other|||m|||||||src=https://armaf.com/products/profumi-d-art-10-belin-che-cana;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 11 Acqua Tua|other|||m|||||||src=https://armaf.com/products/profumi-d-art-11-acqua-tua;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 12 Per Me Ma|other|||m||bergamot,milk|iris,rose,geranium,jasmine,heliotrope|chocolate,vanilla,tonka-bean,amber,musk|||src=https://armaf.com/products/copy-of-profumi-d-art-12-per-me-ma;verified=2026-12-06;conf=medium
+armaf|Profumi D'art 13 Tanta Roba|other|||m|||||||src=https://armaf.com/products/profumi-dart-13-e-tanta-roba;verified=2026-12-06;conf=medium
+# --- Khadlaj: official store khadlaj-perfumes.com (PERFUME SPRAY products; oils, bakhoor, sets and the La Fede sub-brand excluded). Concentration from the product handle/title ---
+khadlaj|Panache Eleganza|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/panache-eleganza-100-ml-extrait-de-parfum-spray-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Aruba Night Under Stars|edp|||f||mandarin,pear,bergamot|jasmine,rose,orange-blossom|amber,vanilla,sandalwood|||src=https://khadlaj-perfumes.com/products/aruba-night-under-stars-100-ml-edp-spray-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Atyaab Oud al Lail|edp|||u|||||||src=https://khadlaj-perfumes.com/products/atyaab-oud-al-lail;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Onyx Galaxy|edp|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-onyx-galaxy-100-ml-eau-de-parfum-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Sueno|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/sueno-100ml-extrait-de-parfum-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Muse|edp|||f|||||||src=https://khadlaj-perfumes.com/products/khadlaj-muse-100-ml-eau-de-parfum-spray-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Island Sun|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-island-sun-100-ml-extrait-de-parfum;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Biscotti Date Toffee|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/biscotti-date-toffee-100-ml-extrait-de-parfum-spray-for-unisex-gourmand-lover-fragrances;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Biscotti Caramel Pop|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/biscotti-caramel-pop-100-ml-extrait-de-parfum-spray-for-men-women-gourmand-lovers-fragrance-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shiyaaka Sky|other|||m|||||||src=https://khadlaj-perfumes.com/products/special-edition-shiyaaka-sky-100-ml;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Karus Gold Absolu|edp|||u|||||||src=https://khadlaj-perfumes.com/products/karus-gold-absolu-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Saraya|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-saraya-60-ml-extrait-de-parfum-spray-for-men-women;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Zayaan Silver|edp|||m|||||||src=https://khadlaj-perfumes.com/products/zayaan-silver-fresh-aquatic-spicy-woody-eau-de-parfum-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Ihthiraam|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/ihthraam-extrait-de-parfum-spray-oriental-unisex-fragrance;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Qarar|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-qarar-unisex-bold-oriental-extrait-de-parfum;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Icon|edp|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-icon-100-ml-eau-de-parfum-spray-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Panache Angel Dust|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/panache-angel-dust-100-ml-extrait-de-parfum-spray-for-women-shop-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Onyx Silver|edp|||f|||||||src=https://khadlaj-perfumes.com/products/khadlaj-onyx-silver-100-ml-eau-de-parfum-for-men-and-women-online-dubai-uae;verified=2026-12-06;conf=medium
+khadlaj|Nuha Bon Bon|edp|||f|||||||src=https://khadlaj-perfumes.com/products/nuha-bon-bon-strawberry-vanilla-ice-cream-gourmand-perfume-for-women-online;verified=2026-12-06;conf=medium;sizes=85
+khadlaj|Strawberry Shake|edp|||f|||||||src=https://khadlaj-perfumes.com/products/strawberry-shake-eau-de-parfum-spray-for-women-dubai-uae-online;verified=2026-12-06;conf=medium
+khadlaj|Sawaar Vanille Blanc|edp|||f|||||||src=https://khadlaj-perfumes.com/products/sawaar-vanille-blanc-100-ml-eau-de-parfum-spray-for-women;verified=2026-12-06;conf=medium
+khadlaj|Onyx Gold|edp|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-onyx-gold-100-ml-eau-de-parfum-for-men-luxury-perfume-online-dubai-uae;verified=2026-12-06;conf=medium
+khadlaj|Shiyaaka Snow|edp|||m|||||||src=https://khadlaj-perfumes.com/products/special-edition-shiyaaka-snow-100-ml-eau-de-parfum-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Nafais Magrib|edp|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-nafais-magrib-100-ml-eau-de-parfum-for-men-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pure Oud Jumeirah|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-pure-oud-barakat-60-ml-master-perfumer-collection-edp-spray-for-men-women-copy;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Oud Pure Oud Barakat|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-pure-oud-barakat-60-ml-master-perfumer-collection-edp-spray-for-men-women;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Oud Pure Oud Galazaid|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-pure-oud-galazaid-60-ml-master-perfumer-collection-edp-spray-for-men-women;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Ria|edp|||f|||||||src=https://khadlaj-perfumes.com/products/khadlaj-ria-100-ml-eau-de-parfum-spray-for-women-fruity-sweet-fragrance-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Mansion|edp|||u|||||||src=https://khadlaj-perfumes.com/products/mansion-eau-de-parfum-spray-for-unisex-scents-by-khadlaj-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Peach Velvet|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/peach-velvet-100-ml-extrait-de-parfum-for-women-top-women-fragrance-brand-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Titan|edp|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-titan-100-ml-eau-de-parfum-spray-for-men-refreshing-scents-to-buy-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Island Dreams|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/island-dreams-100-ml-extrait-de-parfum;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Zayaan Gold|edp|||m|||||||src=https://khadlaj-perfumes.com/products/zayaan-gold-100-ml-eau-de-parfum-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Private Blend Musk Ice|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/private-blend-musk-ice-extrait-de-parfum-100-ml-designer-fragrance;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shiyaaka Shadow|edp|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-special-edition-shiyaaka-shadow-edp-men-fresh-fragrance-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Nafais Sharq|edp|||f|||||||src=https://khadlaj-perfumes.com/products/khadlaj-nafais-sharq-edp-designer-fragrance-for-women-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pour Leather|edp|||m|||||||src=https://khadlaj-perfumes.com/products/oud-pour-leather-100ml-edp-spray-for-men-and-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Cloud Candy|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/cloud-candy-100-ml-extrait-de-parfum-fruity-marshmallow-fragrance-for-women-to-shop-online-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Island Vanilla Dunes|extrait|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-island-vanilla-dunes-100-ml-extrait-de-parfum-spray-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Maison L' Imaginaire|edp|||u|||||||src=https://khadlaj-perfumes.com/products/maison-l-imaginaire-100ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Private Blend|extrait|||m|||||||src=https://khadlaj-perfumes.com/products/private-blend-tobac-extra-extrait-de-parfum-100-ml-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Mocha Latte|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/mocha-latte-100-ml-extrait-de-parfum-spray-for-unisex-coffee-fragrance-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Nuha Cherry Blush|edp|||f|||||||src=https://khadlaj-perfumes.com/products/nuha-cherry-blush-85-ml-edp-spray-for-women-online-shopping-uae;verified=2026-12-06;conf=medium;sizes=85
+khadlaj|Nuha Vanilla Pearl|edp|||f|||||||src=https://khadlaj-perfumes.com/products/nuha-vanilla-pearl-85-ml-edp-spray-for-women-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=85
+khadlaj|Desert Rose|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/desert-rose-100-ml-extrait-de-parfum-for-women-fragrance-to-shop-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=85
+khadlaj|Bleu Glace|extrait|||m|||||||src=https://khadlaj-perfumes.com/products/bleu-glace-100-ml-extrait-de-parfum-for-men-fresh-fragrance-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Opus Reborn|edp|||m|||||||src=https://khadlaj-perfumes.com/products/opus-reborn-100-ml-edp-spray-for-men-fragrance-to-shop-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Azure Velvet|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/azure-velvet-100-ml-extrait-de-parfum-unisex-fragrance-to-buy-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Rasayel Vid|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/rasayel-vid-100-ml-extrait-de-parfum-spray-copy;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Rasayel Shagaf|edp|||m|||||||src=https://khadlaj-perfumes.com/products/rasayel-shagaf-100-ml-edp-de-parfum-spray-for-men;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Saqr Al Badiya|extrait|||m|||||||src=https://khadlaj-perfumes.com/products/saqr-al-badiya-extrait-de-parfum-spray-for-men-with-aquatic-notes-shop-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Caffe Latte|extrait|||u|||||||src=https://khadlaj-perfumes.com/products/caffe-latte-100-ml-extrait-de-parfum-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Pour Amber|edp|||f|||||||src=https://khadlaj-perfumes.com/products/musk-pour-amber-edp-spray-best-designer-perfume-for-women-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Fursan Brown|edp|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-fursan-brown-100-ml-edp-spray-perfume-for-him-and-her;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Fursan White|edp|||f|||||||src=https://khadlaj-perfumes.com/products/khadlaj-fursan-white-100-ml-edp-spray-perfume-for-women-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Couture|edp|||u|||||||src=https://khadlaj-perfumes.com/products/musk-couture-edp-spray-100-ml-best-perfume-for-men-and-women-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Sara|extrait|||f|||||||src=https://khadlaj-perfumes.com/products/khadlaj-sara-100-ml-extrait-de-parfum-spray-for-women-best-price-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Ghadeer Gold|edp|||f|||||||src=https://khadlaj-perfumes.com/products/ghadeer-gold-100-ml-edp-spray-for-women-best-price-perfume-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Ghadeer Silver|edp|||u|||||||src=https://khadlaj-perfumes.com/products/ghadeer-silver-100-ml-edp-spray-for-men-women-best-edp-perfume-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Al Sabah|edp|||u|||||||src=https://khadlaj-perfumes.com/products/musk-al-sabah-100-ml-edp-spray-buy-online-best-price-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Al Sabah|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-al-sabah-100-ml-edp-spray-dubai-uae-amber-oud-fragrance;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Pure Musk Blend Creation of Mr. Iqbal|edp|||u|||||||src=https://khadlaj-perfumes.com/products/musk-pure-musk-blend-creation-of-iqbal-65-ml-edp-spray-perfume-for-men-and-women-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Le Prestige Bold|edp|||u|||||||src=https://khadlaj-perfumes.com/products/le-prestige-bold-100-ml-edp-spray-trending-perfume-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Le Prestige Empress|edp|||u|||||||src=https://khadlaj-perfumes.com/products/le-prestige-empress-100-ml-edp-spray-elegant-women-perfume-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Le Prestige King|edp|||u|||||||src=https://khadlaj-perfumes.com/products/le-prestige-king-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Le Prestige Royal|edp|||u|||||||src=https://khadlaj-perfumes.com/products/le-prestige-royal-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Khadlaj 25 Loyalty|edp|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-25-loyalty-100-ml-edp-spray-best-women-perfume-to-shop-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Khadlaj 25 Trust|edp|||u|||||||src=https://khadlaj-perfumes.com/products/buy-khadlaj-25-trust-100-ml-edp-spray-best-gourmand-perfume-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Khadlaj 25 Experience|edp|||m|||||||src=https://khadlaj-perfumes.com/products/khadlaj-25-experience-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Khadlaj 25 Heritage|edp|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-25-heritage-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Khadlaj 25 Integrity|edp|||u|||||||src=https://khadlaj-perfumes.com/products/khadlaj-25-integrity-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Valor Enigma|edp|||m|||||||src=https://khadlaj-perfumes.com/products/valor-enigma-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Valor Mystique|edp|||m|||||||src=https://khadlaj-perfumes.com/products/valor-mystique-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Valor Honor|edp|||m|||||||src=https://khadlaj-perfumes.com/products/valor-honor-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Valor Chivalry|edp|||m|||||||src=https://khadlaj-perfumes.com/products/valor-chivalry-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Empire Regent|edp|||u|||||||src=https://khadlaj-perfumes.com/products/empire-regent-100-ml-edp-spray-luxury-perfume-for-men-and-women-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Empire Crown|edp|||u|||||||src=https://khadlaj-perfumes.com/products/empire-crown-100-ml-edp-spray-best-perfume-spray-for-men-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Empire Empress|edp|||u|||||||src=https://khadlaj-perfumes.com/products/empire-empress-100-ml-edp-spray-buy-top-women-perfume-online-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Empire Victor|edp|||u|||||||src=https://khadlaj-perfumes.com/products/empire-victor-100-ml-edp-spray-best-perfume-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Karus Amber Gold|edp|||u|||||||src=https://khadlaj-perfumes.com/products/karus-amber-gold-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Karus Oud Fire|edp|||u|||||||src=https://khadlaj-perfumes.com/products/karus-oud-fire-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Karus Secret Musk|edp|||u|||||||src=https://khadlaj-perfumes.com/products/karus-secret-musk-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Karus Blu Spice|edp|||u|||||||src=https://khadlaj-perfumes.com/products/karus-blu-spice-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Hareem Al Sultan|edp|||u|||||||src=https://khadlaj-perfumes.com/products/tiktk-viral-hareem-al-sultan-perfume-in-75-ml-edp-spray-by-khadlaj-dubai;verified=2026-12-06;conf=medium;sizes=75
+khadlaj|Wow Oud|edp|||u|||||||src=https://khadlaj-perfumes.com/products/wow-oud-100-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Gaith|edp|||u|||||||src=https://khadlaj-perfumes.com/products/gaith-100-ml-edp-spray-men-perfumes-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Nuha|edp|||f|||||||src=https://khadlaj-perfumes.com/products/nuha-85-ml-edp-spray-perfume-for-women-dubai-uae;verified=2026-12-06;conf=medium;sizes=85
+khadlaj|The Proposal Special Occasion|edp|||f|||||||src=https://khadlaj-perfumes.com/products/the-proposal-special-occasion-100-ml-edp-spray;verified=2026-12-06;conf=medium
+khadlaj|The Proposal Date Night|edp|||f|||||||src=https://khadlaj-perfumes.com/products/the-proposal-date-night-100-ml-edp-spray;verified=2026-12-06;conf=medium
+khadlaj|Maison Epoque Artistique|edp|||u|||||||src=https://khadlaj-perfumes.com/products/maison-epoque-artistique-100ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Maison L' Or Noir|edp|||u|||||||src=https://khadlaj-perfumes.com/products/maison-l-or-noir-100ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Maison Flor Oud|edp|||u|||||||src=https://khadlaj-perfumes.com/products/maison-flor-oud-100ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Maison Creation De Reve|other|||u|||||||src=https://khadlaj-perfumes.com/products/maison-creation-de-reve-100ml;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Infini Absolute|edp|||u|||||||src=https://khadlaj-perfumes.com/products/infini-absolute-edp-spray-100-ml;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Magnate Noble|edp|||m|||||||src=https://khadlaj-perfumes.com/products/magnate-noble-100ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Magnate Premier|edp|||u|||||||src=https://khadlaj-perfumes.com/products/magnate-premier-100ml-edp-spray;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Rose Couture|edp|||f|||||||src=https://khadlaj-perfumes.com/products/rose-couture-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Mystical Indian Oud Pure|edp|||u|||||||src=https://khadlaj-perfumes.com/products/mystical-indian-oud-pure-60-ml-edp-spray;verified=2026-12-06;conf=medium;sizes=60
+khadlaj|Stellar Oud|edp|||u|||||||src=https://khadlaj-perfumes.com/products/stellar-oud-100-ml-edp-spray-for-men-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Stellar Musk|edp|||f|||||||src=https://khadlaj-perfumes.com/products/stellar-musk-100-ml-edp-spray-for-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Cashmere Sunshine Musk|edp|||u|||||||src=https://khadlaj-perfumes.com/products/cashmere-sunshine-musk100-ml-edp-spray-for-men-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Cashmere Warm Oud|edp|||u|||||||src=https://khadlaj-perfumes.com/products/cashmere-warm-oud-100-ml-edp-spray-for-men-women;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Barwaaz Solid Grey|edp|||m|||||||src=https://khadlaj-perfumes.com/products/barwaaz-solid-grey-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Barwaaz Saddle Brown|edp|||m|||||||src=https://khadlaj-perfumes.com/products/barwaaz-saddle-brown-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Wa Oud|edp|||u|||||||src=https://khadlaj-perfumes.com/products/musk-wa-oud-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Wa Ward|edp|||f|||||||src=https://khadlaj-perfumes.com/products/musk-wa-ward-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Uno Intimo|edp|||f|||||||src=https://khadlaj-perfumes.com/products/uno-intimo-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Rasaas|edp|||u|||||||src=https://khadlaj-perfumes.com/products/musk-rasaas-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Uno Durable|edp|||f|||||||src=https://khadlaj-perfumes.com/products/uno-durable-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Uno Lusso|edp|||f|||||||src=https://khadlaj-perfumes.com/products/uno-lusso-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Uno Sensuale|edp|||f|||||||src=https://khadlaj-perfumes.com/products/uno-sensuale-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shahi Oud|edp|||m|||||||src=https://khadlaj-perfumes.com/products/shahi-oud-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Sahra|edp|||u|||||||src=https://khadlaj-perfumes.com/products/musk-sahra-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Rose and Romance|edp|||f|||||||src=https://khadlaj-perfumes.com/products/rose-and-romance-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shiyaaka Blue|edp|||m|||||||src=https://khadlaj-perfumes.com/products/shiyaaka-blue-100ml-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shiyaaka Men|edp|||m|||||||src=https://khadlaj-perfumes.com/products/shiyaaka-for-men-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shiyaaka White|edp|||f|||||||src=https://khadlaj-perfumes.com/products/shiyaaka-for-women-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Shiyaaka Gold|edp|||f|||||||src=https://khadlaj-perfumes.com/products/shiyaaka-gold-100ml-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Musk Pour Narcis|edp|||f|||||||src=https://khadlaj-perfumes.com/products/musk-pour-narcis-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pour Blueberry|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-pour-blueberry-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pour Klassik|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-pour-klassik-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pour Noble|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-pour-noble-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pour Rouge|edp|||m|||||||src=https://khadlaj-perfumes.com/products/oud-pour-rouge-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Pour Shaikh|edp|||m|||||||src=https://khadlaj-perfumes.com/products/oud-pour-shaikh-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Pure Musk|edp|||u|||||||src=https://khadlaj-perfumes.com/products/pure-musk-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Ombre Notes|edp|||u|||||||src=https://khadlaj-perfumes.com/products/ombre-notes-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Infini|edp|||u|||||||src=https://khadlaj-perfumes.com/products/infini-edp-spray-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Sensuos Night|edp|||f|||||||src=https://khadlaj-perfumes.com/products/sensous-night-edp-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Oud Noir|edp|||u|||||||src=https://khadlaj-perfumes.com/products/oud-noir-100ml-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Code Marron Oud|edp|||u|||||||src=https://khadlaj-perfumes.com/products/code-marron-oud-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Code Rouge Amour|edp|||m|||||||src=https://khadlaj-perfumes.com/products/code-rouge-amour-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Code Verde Sublime|edp|||u|||||||src=https://khadlaj-perfumes.com/products/code-verde-sublime-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Code Viola Nectar|edp|||f|||||||src=https://khadlaj-perfumes.com/products/code-viola-nectar-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=100
+khadlaj|Wild Indonesian Oud Pure|edp|||m|||||||src=https://khadlaj-perfumes.com/products/wild-indonesian-oud-spray-shop-online-best-price-in-dubai-uae;verified=2026-12-06;conf=medium;sizes=60
+# --- French Avenue: official store frenchavenue.com, only products whose vendor is 'French Avenue' (the other 134 are labelled 'Fragrance World': brand attribution pending review). Concentration not stated ---
+french-avenue|Prune Hypnos|other||||||||||src=https://frenchavenue.com/products/prune-hypnos;verified=2026-12-06;conf=medium
+french-avenue|Papa Yeah|other||||||||||src=https://frenchavenue.com/products/papa-yeah;verified=2026-12-06;conf=medium
+french-avenue|Noble Cedar|other||||||||||src=https://frenchavenue.com/products/noble-cedar;verified=2026-12-06;conf=medium
+french-avenue|Imperial Ocean|other||||||||||src=https://frenchavenue.com/products/imperial-ocean;verified=2026-12-06;conf=medium
+french-avenue|Spirito Ignite|other||||||||||src=https://frenchavenue.com/products/spirito-ignite;verified=2026-12-06;conf=medium
+french-avenue|Eclipse Nova|extrait||||||||||src=https://frenchavenue.com/products/eclipse-nova-extrait;verified=2026-12-06;conf=medium
+french-avenue|Eclipse|other||||||||||src=https://frenchavenue.com/products/eclipse;verified=2026-12-06;conf=medium
+french-avenue|Spirito Mystic|other||||||||||src=https://frenchavenue.com/products/spirito-mystic;verified=2026-12-06;conf=medium
+# --- Marc-Antoine Barrois: official store marcantoinebarrois.com, Extrait editions (the EDPs were already in the catalogue) ---
+marc-antoine-barrois|B87.135|extrait||||||||||src=https://marcantoinebarrois.com/products/b87-135-extrait;verified=2026-12-06;conf=medium;sizes=50
+marc-antoine-barrois|Ganymede|extrait|||||||||mab-ganymede-edp|src=https://marcantoinebarrois.com/products/ganymede-extrait;verified=2026-12-06;conf=medium;sizes=50
+marc-antoine-barrois|B683|extrait|||||||||mab-b683-edp|src=https://marcantoinebarrois.com/products/b683-extrait;verified=2026-12-06;conf=medium;sizes=50

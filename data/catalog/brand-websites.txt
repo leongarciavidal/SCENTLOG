@@ -23,3 +23,12 @@ vilhelm-parfumerie|https://vilhelmparfumerie.com
 xerjoff|https://www.xerjoff.com
 zara|https://www.zara.com
 zoologist|https://zoologistperfumes.com
+armaf|https://armaf.com
+creed|https://www.creedboutique.com
+diptyque|https://www.diptyqueparis.com
+french-avenue|https://frenchavenue.com
+khadlaj|https://khadlaj-perfumes.com
+marc-antoine-barrois|https://marcantoinebarrois.com
+nasomatto|https://nasomatto.com
+parfums-de-marly|https://parfums-de-marly.com
+roja-parfums|https://rojaparfums.com

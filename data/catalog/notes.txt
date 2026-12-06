@@ -154,3 +154,39 @@ honeysuckle|Honeysuckle|Madreselva
 orchid|Orchid|Orquídea
 powdery-notes|Powdery notes|Notas atalcadas
 sugar-cane|Sugar cane|Caña de azúcar
+# --- Added for the brand-by-brand expansion (December 2026), official pyramids ---
+lavandin|Lavandin|Lavandín
+amaretto|Amaretto|Amaretto
+marshmallow|Marshmallow|Malvavisco
+bitter-orange|Bitter orange|Naranja amarga
+blood-orange|Blood orange|Naranja sanguina
+currant|Currant|Grosella
+white-flowers|White flowers|Flores blancas
+chantilly|Chantilly cream|Nata montada
+jasmine-tea|Jasmine tea|Té de jazmín
+osmanthus|Osmanthus|Osmanto
+davana|Davana|Davana
+wormwood|Wormwood|Ajenjo
+cypriol|Cypriol|Cypriol
+anise|Anise|Anís
+verbena|Verbena|Verbena
+cranberry|Cranberry|Arándano rojo
+rice|Rice|Arroz
+narcissus|Narcissus|Narciso
+gunpowder|Gunpowder|Pólvora
+passion-fruit|Passion fruit|Maracuyá
+allspice|Allspice|Pimienta de Jamaica
+hay|Hay|Heno
+frangipani|Frangipani|Frangipani
+watermelon|Watermelon|Sandía
+tea|Tea|Té
+angelica|Angelica|Angélica
+ozonic-notes|Ozonic notes|Notas ozónicas
+tropical-fruits|Tropical fruits|Frutas tropicales
+eucalyptus|Eucalyptus|Eucalipto
+lily|Lily|Lirio
+carnation|Carnation|Clavel
+artemisia|Artemisia|Artemisa
+fruity-notes|Fruity notes|Notas afrutadas
+floral-notes|Floral notes|Notas florales
+aromatic-notes|Aromatic notes|Notas aromáticas

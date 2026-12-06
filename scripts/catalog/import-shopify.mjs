@@ -38,6 +38,9 @@ const file = process.argv[2];
 const brand = arg("brand");
 const source = arg("source");
 const conc = arg("conc") ?? "other";
+// Store base URL (e.g. https://brand.example/fr-fr): each line then cites its own
+// product page (<store>/products/<handle>) instead of the collection URL.
+const store = arg("store")?.replace(/\/$/, "") ?? null;
 // Only these product_type values (comma-separated, case-insensitive), e.g. "Eau de Parfum,Extrait".
 const onlyTypes =
   arg("types")
@@ -98,11 +101,85 @@ const ALIASES = {
   "pink berries": "pink-pepper",
   orris: "iris",
   "lemon zest": "lemon",
+  ambrox: "ambroxan",
+  guaicwood: "guaiac-wood",
+  "guaiac": "guaiac-wood",
+  "damascena rose": "rose",
+  "rose damascena": "rose",
+  "bourbon vanilla": "vanilla",
+  lavander: "lavender",
+  davan: "davana",
+  "fir balsam": "fir-resin",
+  spearmint: "mint",
+  "green apple": "apple",
+  "white peach": "peach",
+  "violet leaves": "violet-leaf",
+  "violet leaf": "violet-leaf",
+  opopanax: "opoponax",
+  "blond woods": "woody-notes",
+  "tobacco leaf": "tobacco",
+  pine: "pine-needles",
+  "juniper berries": "juniper",
+  "juniper berry": "juniper",
+  "black cherry": "cherry",
+  redcurrant: "currant",
+  "red currant": "currant",
+  "petit grain": "petitgrain",
+  "jasmine petal": "jasmine",
+  "salty marine": "marine-notes",
+  "musk acord": "musk",
+  "trio of rose": "rose",
+  "rose de mai": "rose",
+  cashmere: "cashmeran",
+  "cashmere wood": "cashmeran",
+  "javanese patchouli": "patchouli",
+  agarwood: "oud",
+  "coconut milk": "coconut",
+  absinthe: "wormwood",
+  peppermint: "mint",
+  bigarade: "bitter-orange",
+  narcissis: "narcissus",
+  "rice notes": "rice",
+  "orange zest": "orange",
+  ozonic: "ozonic-notes",
+  "dry woods": "dry-wood",
+  "leathery notes": "leather",
+  "jamaican pepper": "allspice",
+  "white musks": "musk",
+  litchi: "lychee",
+  "black currant": "blackcurrant",
+  citruses: "citrus",
+  "citrus notes": "citrus",
+  "citrus accords": "citrus",
+  "mandarin orange": "mandarin",
+  woody: "woody-notes",
+  "woody accords": "woody-notes",
+  "spicy notes": "spices",
+  "spicy accords": "spices",
+  "oak moss": "oakmoss",
+  affron: "saffron",
+  "grape fruit": "grapefruit",
+  cardamon: "cardamom",
+  tagetus: "tagetes",
+  "sandal wood": "sandalwood",
+  andalwood: "sandalwood",
+  "sweet orange": "orange",
+  "agarwood oud": "oud",
+  "dry amber": "amber",
+  "whipped cream": "chantilly",
+  guaiacwood: "guaiac-wood",
+  "wild berries": "red-berries",
+  "marine note": "marine-notes",
+  passionfruit: "passion-fruit",
+  "tuscan iris": "iris",
+  "frangipani blossom": "frangipani",
+  "hay notes": "hay",
 };
 
 function mapNote(raw) {
   const plain = normalise(raw);
   if (notes.has(plain)) return notes.get(plain);
+  if (ALIASES[plain]) return ALIASES[plain];
   const stripped = normalise(raw.replace(NOISE, " "));
   if (stripped && notes.has(stripped)) return notes.get(stripped);
   for (const candidate of [stripped, stripped.replace(/s$/, "")]) {
@@ -250,7 +327,7 @@ for (const p of products) {
     );
     return m
       ? m[1]
-          .split(/,|\band\b/)
+          .split(/,|&|\band\b/)
           .map((s) => s.trim())
           .filter(Boolean)
       : [];
@@ -274,7 +351,7 @@ for (const p of products) {
     (p.tags ?? []).map((t) => GENDERS_BY_LABEL[t.trim().toLowerCase()]).find(Boolean) ??
     "";
   const [top, heart, base] = mapped.map((l) => [...new Set(l)].join(","));
-  const row = { name, conc: theConc, gender, top, heart, base, sizes };
+  const row = { name, conc: theConc, gender, top, heart, base, sizes, handle: p.handle };
   seen.set(key, row);
   out.push(row);
 }
@@ -305,7 +382,8 @@ function titleCase(s) {
 console.log(
   out
     .map((r) => {
-      const flags = [`src=${source}`, `verified=${today}`, "conf=medium"];
+      const src = store ? `${store}/products/${r.handle}` : source;
+      const flags = [`src=${src}`, `verified=${today}`, "conf=medium"];
       if (r.sizes.length) flags.push(`sizes=${r.sizes.join("/")}`);
       return [
         brand,
