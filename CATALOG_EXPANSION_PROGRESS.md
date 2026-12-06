@@ -242,6 +242,11 @@ de imagen):
 Cuando lo apruebes, se hará en una migración separada, con tests pgTAP para la
 seguridad (RLS) de cada tabla nueva.
 
+## Peticiones de Leo para la próxima sesión (2026-12-06)
+
+1. **Añadir la marca Gisada** (casa suiza; web oficial por confirmar, probablemente gisada.com). Es una marca nueva: hay que darla de alta en `data/catalog/brands.txt` y luego importar su catálogo desde la fuente oficial, con las mismas reglas.
+2. **Añadir más perfumes de mujer.** Dar prioridad a las líneas femeninas de las marcas con fuente oficial y a las grandes marcas de diseñador con perfumes femeninos populares, revisados a mano en su web oficial. Hoy hay pocos perfumes con género "femenino" en el catálogo.
+
 ## Siguiente lote (C)
 
 - **Pirámides oficiales:** leer, de forma pausada, la página oficial de cada producto (donde las marcas ponen las notas) para las ~1.950 fichas sin notas que tienen enlace a su web oficial.
