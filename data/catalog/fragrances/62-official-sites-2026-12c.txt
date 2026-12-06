@@ -30,7 +30,7 @@ afnan|Abiyad Musk|other|||f|||||||src=https://afnan.com/collections/all;verified
 afnan|Abiyad Sandal|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium
 afnan|Souvenir Blooming Bliss|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
 afnan|Cherry Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
-afnan|Supremacy Not Only Intense - Luxury Collection|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100/150
+afnan|Supremacy Not Only Intense - Luxury Collection|other|||||bergamot,apple,blackcurrant|lavender,patchouli,oakmoss|saffron,musk,ambergris|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100/150
 afnan|Supremacy In Oud - Luxury Collection|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100/150
 afnan|Supremacy Tapis Rouge - Luxury Collection|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
 afnan|Supremacy Gala - Luxury Collection|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=90
@@ -40,7 +40,7 @@ afnan|Oud Rising|other|||f|||||||src=https://afnan.com/collections/all;verified=
 afnan|Mystique Bouquet|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
 afnan|Rare Passion|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
 afnan|9 AM - Pour Femme|other||||||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
-afnan|9 PM - Pour Femme|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
+afnan|9 PM - Pour Femme|other|||f||raspberry,apple,violet,orange|rose,peony,iris,jasmine|cedar,cypress,pine-needles,amber|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
 afnan|Edict Ouddiction|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
 afnan|Edict Musctique|other|||f||musk,cardamom,saffron|lily-of-the-valley,vanilla|mint,musk,oud|||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80
 afnan|Edict Amberythme|other|||f|||||||src=https://afnan.com/collections/all;verified=2026-12-03;conf=medium;sizes=80

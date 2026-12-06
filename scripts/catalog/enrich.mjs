@@ -64,7 +64,31 @@ for (const cand of readFileSync(process.argv[2], "utf8").split("\n")) {
   const nf = flagsOf(n[12]);
   const notes = [];
   if (ef.has("src")) {
-    console.log(`kept (already sourced): ${e[0]} ${e[1]} ${e[2]} ← ${ef.get("src")}`);
+    // Same official site: only EMPTY cells (pyramid, gender) may be filled.
+    const host = (u) => {
+      try {
+        return new URL(u).hostname.replace(/^www\./, "");
+      } catch {
+        return null;
+      }
+    };
+    const sameSite = nf.has("src") && host(ef.get("src")) === host(nf.get("src"));
+    const fill = [];
+    if (sameSite && [e[7], e[8], e[9]].join("") === "" && [n[7], n[8], n[9]].join("") !== "") {
+      [e[7], e[8], e[9]] = [n[7], n[8], n[9]];
+      fill.push("pyramid added");
+    }
+    if (sameSite && !e[5] && n[5]) {
+      e[5] = n[5];
+      fill.push(`gender ${n[5]}`);
+    }
+    if (fill.length === 0) {
+      console.log(`kept (already sourced): ${e[0]} ${e[1]} ${e[2]} ← ${ef.get("src")}`);
+      continue;
+    }
+    texts.get(file)[i] = e.join("|");
+    changed += 1;
+    console.log(`${file}:${i + 1} ${e[0]} ${e[1]} ${e[2]}: ${fill.join("; ")} (same source)`);
     continue;
   }
   const pyrOld = [e[7], e[8], e[9]].join("|");

@@ -62,7 +62,7 @@ etat-libre-d-orange|Jasmin Et Cigarette|other||||||||||src=https://www.etatlibre
 etat-libre-d-orange|She Was An Anomaly|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
 etat-libre-d-orange|Une Amourette|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
 etat-libre-d-orange|Divin'enfant|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
-etat-libre-d-orange|Eau De Protection|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
+etat-libre-d-orange|Eau De Protection|other|||||bitter-orange,ginger,pepper|rose,jasmine,heliotrope|tonka-bean,benzoin,patchouli|||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
 etat-libre-d-orange|Putain Des Palaces|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
 etat-libre-d-orange|Frustration|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=100
 etat-libre-d-orange|La Fin Du Monde|other||||||||||src=https://www.etatlibredorange.com/collections/fragrances;verified=2026-12-02;conf=medium;sizes=50/100
@@ -146,111 +146,111 @@ rayhaan|Vantage|other|||u|||||||src=https://rayhaanperfumes.me/collections/all;v
 rayhaan|Wolf|other|||u|||||||src=https://rayhaanperfumes.me/collections/all;verified=2026-12-02;conf=medium
 rayhaan|Wood Noir|other|||m|||||||src=https://rayhaanperfumes.me/collections/all;verified=2026-12-02;conf=medium
 # --- Xerjoff (missing references) (124) ---
-xerjoff|Torino21|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Avanguardia|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Torino21|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Avanguardia|edp|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Erba Gold|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|40 Knots|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Fierezza|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Perseveranza|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|40 Knots|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Fierezza|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Perseveranza|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Renaissance|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|La Capitale|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|La Capitale|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Uden|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Accento|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Torino25|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
-xerjoff|Gibeon|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|More Than Words|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Tony Iommi Monkey Special|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Purple Accento|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Torino24|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
+xerjoff|Accento|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Torino25|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
+xerjoff|Gibeon|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|More Than Words|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Tony Iommi Monkey Special|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Purple Accento|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Torino24|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
 xerjoff|White On White|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Opera|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Coro|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Opera|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Coro|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Starlight|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Torino22|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
-xerjoff|Tony Iommi Deified|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Louis XV 1722 Rosé|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Torino22|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
+xerjoff|Tony Iommi Deified|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Louis XV 1722 Rosé|other|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Nio|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Apollonia|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Cruz Del Sur II|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Duran Duran Black Moonlight|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Uden Overdose|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Apollonia|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Cruz Del Sur II|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Duran Duran Black Moonlight|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Uden Overdose|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Via Cavour 1|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Ubelia|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Ubelia|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Richwood|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Aridal|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Ouverture|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Golden Dallah|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Emery|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
-xerjoff|Pikovaya Dama|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Ouverture|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Golden Dallah|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Emery|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
+xerjoff|Pikovaya Dama|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|K' Bridge Club|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Nero70|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Nero70|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|400|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Accento Overdose|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Louis XV 1722|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Don|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Astaral|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Comandante!|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Zefiro|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Symphonium|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Torino23|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
-xerjoff|Golden Moka|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Ivory Route|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Aqua Regia|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Muse|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Accento Overdose|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Louis XV 1722|parfum|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Don|edp|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Astaral|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Comandante!|edp|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Zefiro|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Symphonium|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Torino23|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=15
+xerjoff|Golden Moka|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Ivory Route|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Aqua Regia|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Muse|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Alexandria III|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|P.13 Limited Edition|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Amber Star & Star Musk|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Decas|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Decas|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|P.70 Limited Edition|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|P.18 Limited Edition|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Golden Green|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Lua|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Wardasina|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Empiryan|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Soprano|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Oesel|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Shunkoin|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Homme|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Lua|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Wardasina|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Empiryan|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Soprano|edp|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Oesel|parfum|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Shunkoin|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Homme|other|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Newcleus|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Save Me|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Fars|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Irisss|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Save Me|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Fars|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Irisss|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Alexandria Orientale|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Laylati|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Laylati|edp|||m|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Kobe|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Duran Duran NeoRio|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Coexistence|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|P.33|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Blue Hope|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Damarose|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Gao|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Elle|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Mamluk|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Amabile|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
-xerjoff|Aurum|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|'Ilm|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Allende|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Fatal Charme|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Coexistence|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|P.33|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Blue Hope|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Damarose|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Gao|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Elle|parfum|||f|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Mamluk|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Amabile|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Aurum|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|'Ilm|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Allende|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Fatal Charme|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Groove Xcape|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Holysm|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Xxy|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Holysm|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Xxy|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Amber Gold & Rose Gold|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Red Hoba|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Layla|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Al-Khatt|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Hayat|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
+xerjoff|Red Hoba|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Layla|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Al-Khatt|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Hayat|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50/100
 xerjoff|Luxor|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Ether|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Ether|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Ceylon|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Luna|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Luna|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Tempest|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Ascot Moon|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Jabir|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Zafar|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Kemi|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|Malesia|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|40 Noeuds|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
-xerjoff|Cruz Del Sur I|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Jabir|other|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Zafar|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Kemi|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|Malesia|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|40 Noeuds|other|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
+xerjoff|Cruz Del Sur I|parfum|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Six|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Sixth Floor|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Verde Accento|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
@@ -264,7 +264,7 @@ xerjoff|Via Manzoni 20|other||||||||||src=https://www.xerjoff.com/collections/xe
 xerjoff|Modoc|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Torino|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Olissipo|other||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
-xerjoff|1986|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
+xerjoff|1986|edp|||u|||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Begum|parfum||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100
 xerjoff|Birdie|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=50
 xerjoff|Hermetic|edp||||||||||src=https://www.xerjoff.com/collections/xerjoff-perfumes;verified=2026-12-02;conf=medium;sizes=100

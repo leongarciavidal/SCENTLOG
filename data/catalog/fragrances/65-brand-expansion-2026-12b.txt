@@ -1,0 +1,58 @@
+# Brand expansion — batch B (2026-12-06).
+# Source: each house's OFFICIAL store (public Shopify /products.json); every line cites its product page.
+# Only products whose official type is a fragrance; sets, samples, travel sizes, refills, rollerballs, candles,
+# home and body products are excluded. Year, perfumer, family and accords are left empty (not stated).
+# Xerjoff: the Casamorati line (vendor "CM" on xerjoff.com) is filed under Xerjoff, as the house sells it.
+# Amouage: the "Essence" line; concentration not stated by the store (other). Attars excluded.
+amouage|Elsewhere|other||||||||||src=https://amouage.com/products/elsewhere;verified=2026-12-06;conf=medium;sizes=100
+amouage|Sequence|other||||||||||src=https://amouage.com/products/sequence;verified=2026-12-06;conf=medium;sizes=100
+amouage|Remain|other||||||||||src=https://amouage.com/products/remain;verified=2026-12-06;conf=medium;sizes=100
+amouage|Line 618|other||||||||||src=https://amouage.com/products/line-618;verified=2026-12-06;conf=medium;sizes=100
+amouage|Outlands|other||||||||||src=https://amouage.com/products/new-outlands;verified=2026-12-06;conf=medium;sizes=100
+amouage|Reasons|other||||||||||src=https://amouage.com/products/new-reasons;verified=2026-12-06;conf=medium;sizes=100
+amouage|Lustre|other||||||||||src=https://amouage.com/products/new-lustre;verified=2026-12-06;conf=medium;sizes=100
+xerjoff|Tempio d'Acqua|edp||||||||||src=https://www.xerjoff.com/products/tempio-acqua-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Goetheplatz|parfum||||||||||src=https://www.xerjoff.com/products/goetheplatz-parfum;verified=2026-12-06;conf=medium;sizes=50
+xerjoff|Fiore d'Ulivo|edp|||u|||||||src=https://www.xerjoff.com/products/fiore-dulivo-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|La Tosca|edp|||u|||||||src=https://www.xerjoff.com/products/la-tosca-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Lira|edp|||u|||||||src=https://www.xerjoff.com/products/lira-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Fiero|edp|||m|||||||src=https://www.xerjoff.com/products/fiero-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Gran Ballo|edp|||u|||||||src=https://www.xerjoff.com/products/gran-ballo-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Regio|edp|||m|||||||src=https://www.xerjoff.com/products/regio-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Levar del Sole|edp|||u|||||||src=https://www.xerjoff.com/products/levar-del-sole-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Mefisto Gentiluomo|edp|||u|||||||src=https://www.xerjoff.com/products/mefistogentiluomo-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=100
+xerjoff|Casafutura|edp|||u|||||||src=https://www.xerjoff.com/products/casafutura-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Bouquet Ideale|edp|||u|||||||src=https://www.xerjoff.com/products/bouquet-ideale-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Dama Bianca|edp|||u|||||||src=https://www.xerjoff.com/products/dama-bianca-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Quattro Pizzi|edp|||u|||||||src=https://www.xerjoff.com/products/quattro-pizzi-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Dolce Amalfi|edp|||u|||||||src=https://www.xerjoff.com/products/dolce-amalfi-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Italica|edp|||u|||||||src=https://www.xerjoff.com/products/italica-au-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Mefisto|edp|||m|||||||src=https://www.xerjoff.com/products/mefisto-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+mizensir|Chiffre Royal|extrait||||||||||src=https://mizensir.com/products/chiffre-royal-extrait-de-parfum;verified=2026-12-06;conf=medium
+essential-parfums|The Musc|extrait||||||||||src=https://essentialparfums.com/products/the-musc-extrait-de-parfum-vaporisateur-30-ml;verified=2026-12-06;conf=medium;sizes=30
+essential-parfums|Nice Bergamote|extrait||||||||||src=https://essentialparfums.com/products/nice-bergamote-extrait-de-parfum-vaporisateur-30-ml;verified=2026-12-06;conf=medium;sizes=30
+essential-parfums|Bois Impérial|extrait||||||||||src=https://essentialparfums.com/products/bois-imperial-extrait-de-parfum-vaporisateur-30-ml;verified=2026-12-06;conf=medium;sizes=30
+the-different-company|Le 15|extrait||||||||||src=https://www.thedifferentcompany.com/products/le-15-edition-limitee;verified=2026-12-06;conf=medium;sizes=50
+the-different-company|Into the White|edt||||||||||src=https://www.thedifferentcompany.com/products/into-the-white;verified=2026-12-06;conf=medium;sizes=50
+ellis-brooklyn|Plum Tonic|edp||||||||||src=https://ellisbrooklyn.com/products/plum-tonic-eau-de-parfum;verified=2026-12-06;conf=medium
+ellis-brooklyn|Vanilla Rice|edp||||||||||src=https://ellisbrooklyn.com/products/vanilla-rice-eau-de-parfum;verified=2026-12-06;conf=medium
+ellis-brooklyn|Isla Sirena|edp||||||||||src=https://ellisbrooklyn.com/products/isla-sirena-eau-de-parfum;verified=2026-12-06;conf=medium
+ellis-brooklyn|Myth|edp||||||||||src=https://ellisbrooklyn.com/products/myth-eau-de-parfum;verified=2026-12-06;conf=medium
+imaginary-authors|First Peach of the Season|other||||||||||src=https://imaginaryauthors.com/products/first-peach-of-the-season-fragrance;verified=2026-12-06;conf=medium;sizes=50
+imaginary-authors|The Abandoned Mansion|other||||||||||src=https://imaginaryauthors.com/products/the-abandoned-mansion-fragrance;verified=2026-12-06;conf=medium;sizes=50
+afnan|Abiyad Mukhallat|edp||||||||||src=https://www.afnan.com/products/mukhallat-abiyad;verified=2026-12-06;conf=medium
+floraiku|First Dream of the Year|edp||||||||||src=https://floraiku.com/products/first-dream-of-the-year-eau-de-parfum-50-10ml;verified=2026-12-06;conf=medium
+snif|Lychee Lacquer|other||||||||||src=https://snif.co/products/lychee-lacquer;verified=2026-12-06;conf=medium;sizes=30
+snif|Crumb Couture|other||||||||||src=https://snif.co/products/crumb-couture;verified=2026-12-06;conf=medium;sizes=30
+snif|Swede Tooth|other||||||||||src=https://snif.co/products/swede-tooth;verified=2026-12-06;conf=medium;sizes=30
+snif|Naughty Nonna|other||||||||||src=https://snif.co/products/naughty-nonna;verified=2026-12-06;conf=medium;sizes=30
+snif|Honey Suite|other||||||||||src=https://snif.co/products/honey-suite;verified=2026-12-06;conf=medium;sizes=30
+snif|Slice Society|other||||||||||src=https://snif.co/products/slice-society;verified=2026-12-06;conf=medium;sizes=30
+snif|Soda Snob|other||||||||||src=https://snif.co/products/soda-snob;verified=2026-12-06;conf=medium;sizes=30
+snif|Citrus Circus|other||||||||||src=https://snif.co/products/citrus-circus;verified=2026-12-06;conf=medium;sizes=30
+snif|Vow Factor|other||||||||||src=https://snif.co/products/vow-factor;verified=2026-12-06;conf=medium;sizes=30
+snif|Ace Ace Baby|other||||||||||src=https://snif.co/products/ace-ace-baby;verified=2026-12-06;conf=medium;sizes=30
+snif|Golden Ticket|other||||||||||src=https://snif.co/products/golden-ticket;verified=2026-12-06;conf=medium;sizes=30
+snif|Tart Deco|other||||||||||src=https://snif.co/products/tart-deco;verified=2026-12-06;conf=medium;sizes=30
+snif|Suganami|other||||||||||src=https://snif.co/products/suganami;verified=2026-12-06;conf=medium;sizes=30
+snif|Strawberry Moon|other||||||||||src=https://snif.co/products/strawberrymoon;verified=2026-12-06;conf=medium;sizes=30

@@ -2,24 +2,26 @@
 
 Documento de seguimiento. Se actualiza al final de cada lote.
 
-- **Última actualización:** 2026-12-06 (lote A)
+- **Última actualización:** 2026-12-06 (lotes A y B)
 - **Inventario inicial:** `data/catalog/expansion/inventory-2026-12-06.json`
 - **Inventario tras el lote A:** `data/catalog/expansion/inventory-after-batch-a.json`
+- **Inventario tras el lote B:** `data/catalog/expansion/inventory-after-batch-b.json`
 - **Auditoría:** `node --env-file=.env.local scripts/catalog/audit.mjs --json <salida>`
 
 ## Resumen
 
-| Métrica | Antes | Después del lote A |
-|---|---:|---:|
-| Perfumes | 1.658 | 2.216 |
-| Sin notas | 1.536 | 1.903 |
-| Con pirámide | 122 | 313 |
-| Sin año | 1.281 | 1.839 |
-| Sin perfumista | 1.483 | 2.041 |
-| Sin concentración ("other") | 424 | 683 |
-| Sin fuente | 493 | 462 |
-| Sin descripción | 1.658 | 2.216 |
-| Fichas completas | 75 | 76 |
+| Métrica | Antes | Tras lote A | Tras lote B |
+|---|---:|---:|---:|
+| Perfumes | 1.658 | 2.216 | 2.268 |
+| Sin notas | 1.536 | 1.903 | 1.951 |
+| Con pirámide | 122 | 313 | 317 |
+| Sin año | 1.281 | 1.839 | 1.891 |
+| Sin perfumista | 1.483 | 2.041 | 2.093 |
+| Sin concentración ("other") | 424 | 683 | 706 |
+| Sin género | 899 | 1.046 | 1.004 |
+| Sin fuente | 493 | 462 | 450 |
+| Sin descripción | 1.658 | 2.216 | 2.268 |
+| Fichas completas | 75 | 76 | 76 |
 
 Los huecos (año, perfumista, familia) crecen en números absolutos porque las
 tiendas oficiales casi nunca publican esos datos y **no se inventan**. Los
@@ -52,55 +54,55 @@ históricos, que necesitan otra fuente legítima.
 |---|---:|---:|---:|---:|---:|---|---|---|
 | Acqua di Parma | 2 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Adolfo Domínguez | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Afnan | 75 | — | 0 | 0 | 0 | 1 flanker(s) sin enlazar | — | Pendiente |
+| Afnan | 75 | 76 | 1 | 2 | 0 | Abiyad Mukhallat: etiquetas de género contradictorias, género vacío. Desodorantes excluidos. | afnan.com | Revisión manual necesaria |
 | Ajmal | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Al Haramain | 5 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Amouage | 60 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Amouage | 60 | 67 | 7 | 5 | 0 | Línea "Essence" sin concentración en la tienda (other). Attars excluidos. | amouage.com | Revisión manual necesaria |
 | Antonio Banderas | 6 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Armaf | 12 | 282 | 270 | 0 | 0 | La mayoría sin concentración en la fuente ("other"). 4 flankers sin enlazar a su perfume base. | armaf.com | Revisión manual necesaria |
-| Atelier des Ors | 28 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Atelier des Ors | 28 | 28 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | atelierdesors.com | Validando |
 | Azzaro | 6 | — | 0 | 0 | 0 | — | — | Pendiente |
-| BDK Parfums | 26 | — | 0 | 0 | 0 | — | — | Pendiente |
+| BDK Parfums | 26 | 26 | 0 | 3 | 0 | — | bdkparfums.com | Validando |
 | Burberry | 7 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Bvlgari | 6 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Byredo | 7 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Calvin Klein | 9 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Carner Barcelona | 37 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Carner Barcelona | 37 | 37 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | carnerbarcelona.com | Validando |
 | Carolina Herrera | 7 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Chanel | 21 | — | 0 | 0 | 0 | 2 flanker(s) sin enlazar | — | Pendiente |
-| Clean Beauty Collective | 36 | — | 0 | 0 | 0 | 1 flanker(s) sin enlazar | — | Pendiente |
+| Clean Beauty Collective | 36 | 36 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | cleanbeauty.com | Validando |
 | Clive Christian | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Creed | 14 | 34 | 20 | 12 | 0 | Género: Royal Oud u→m, Silver Mountain Water m→u. Pirámide de Aventus reemplazada por la oficial. | creedboutique.com | Revisión manual necesaria |
-| D.S. & Durga | 29 | — | 0 | 0 | 0 | — | — | Pendiente |
+| D.S. & Durga | 29 | 29 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | dsanddurga.com | Validando |
 | Davidoff | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Dior | 15 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Diptyque | 9 | 48 | 39 | 0 | 0 | Pirámides solo en prosa: no importadas. Ediciones de fiesta/formatos excluidos. | diptyqueparis.com | Revisión manual necesaria |
 | Dolce & Gabbana | 9 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Ellis Brooklyn | 13 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Essential Parfums | 11 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Etat Libre d'Orange | 37 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Floraïku | 30 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Ellis Brooklyn | 13 | 17 | 4 | 0 | 0 | Rollerballs excluidos. | ellisbrooklyn.com | Validando |
+| Essential Parfums | 11 | 14 | 3 | 0 | 0 | Versiones extrait de 3 perfumes añadidas como ediciones propias. | essentialparfums.com | Validando |
+| Etat Libre d'Orange | 37 | 37 | 0 | 1 | 0 | — | etatlibredorange.com | Validando |
+| Floraïku | 30 | 31 | 1 | 0 | 0 | Sand and Skin Limited Edition (edición) no importada. | floraiku.com | Validando |
 | Fragrance World | 2 | — | 0 | 0 | 0 | 1 flanker(s) sin enlazar | — | Pendiente |
 | French Avenue | 4 | 12 | 8 | 0 | 0 | 134 productos vendidos como "Fragrance World" en la tienda de French Avenue: atribución de marca pendiente. | frenchavenue.com | Revisión manual necesaria |
 | Frédéric Malle | 9 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Giorgio Armani | 13 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Givenchy | 7 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Goldfield & Banks | 20 | — | 0 | 0 | 0 | 1 flanker(s) sin enlazar | — | Pendiente |
+| Goldfield & Banks | 20 | 20 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | goldfieldandbanks.com | Validando |
 | Gucci | 5 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Guerlain | 8 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Guess | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Halloween | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Henry Rose | 11 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Henry Rose | 11 | 11 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | henryrose.com | Validando |
 | Hermès | 8 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Histoires de Parfums | 29 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Histoires de Parfums | 29 | 29 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | histoiresdeparfums.com | Validando |
 | Hugo Boss | 7 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Imaginary Authors | 27 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Initio Parfums Privés | 21 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Imaginary Authors | 27 | 29 | 2 | 0 | 0 | Hall of Hallucination (exclusiva oculta) no importado. | imaginaryauthors.com | Validando |
+| Initio Parfums Privés | 21 | 21 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | initioparfums.com | Validando |
 | Issey Miyake | 19 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Jean Paul Gaultier | 10 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Jimmy Choo | 2 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Jo Malone London | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Juliette Has a Gun | 30 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Juliette Has a Gun | 30 | 30 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | juliettehasagun.com | Validando |
 | Kayali | 36 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Kenzo | 2 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Khadlaj | 2 | 136 | 134 | 0 | 0 | Infini Absolute sin enlazar a Infini. La Fede (submarca) excluida. | khadlaj-perfumes.com | Revisión manual necesaria |
@@ -113,15 +115,15 @@ históricos, que necesitan otra fuente legítima.
 | Maison Alhambra | 8 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Maison Crivelli | 21 | — | 0 | 0 | 1 | 1 posible(s) duplicado(s) | — | Pendiente |
 | Maison Francis Kurkdjian | 10 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Maison Louis Marie | 8 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Maison Louis Marie | 8 | 8 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | maisonlouismarie.com | Validando |
 | Maison Margiela | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Maison Matine | 17 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Maison Matine | 17 | 17 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | maisonmatine.com | Validando |
 | Mancera | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Marc Jacobs | 2 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Marc-Antoine Barrois | 5 | 8 | 3 | 0 | 0 | — | marcantoinebarrois.com | Validando |
-| Memo Paris | 40 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Memo Paris | 40 | 40 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | memoparis.com | Validando |
 | Mercadona | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Mizensir | 42 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Mizensir | 42 | 43 | 1 | 0 | 0 | La tienda tiene casi 600 productos, la mayoría de hogar y viaje; solo 1 perfume nuevo. | mizensir.com | Validando |
 | Montale | 6 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Montblanc | 6 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Mugler | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
@@ -129,8 +131,8 @@ históricos, que necesitan otra fuente legítima.
 | Nasomatto | 4 | 12 | 8 | 4 | 0 | — | nasomatto.com | Validando |
 | Nautica | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Nishane | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Ormonde Jayne | 29 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Orto Parisi | 13 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Ormonde Jayne | 29 | 29 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | ormondejayne.com | Validando |
+| Orto Parisi | 13 | 13 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | ortoparisi.com | Validando |
 | Parfums de Marly | 14 | 34 | 20 | 14 | 0 | Género u→m en Oajan, Galloway, Kalan, Carlisle (según tienda oficial). Pirámide de Layton reemplazada por la oficial. | parfums-de-marly.com | Revisión manual necesaria |
 | Paris Corner | 101 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Police | 1 | — | 0 | 0 | 0 | — | — | Pendiente |
@@ -138,27 +140,27 @@ históricos, que necesitan otra fuente legítima.
 | Rabanne | 11 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Ralph Lauren | 8 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Rasasi | 5 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Rayhaan | 45 | — | 0 | 0 | 0 | 2 flanker(s) sin enlazar | — | Pendiente |
+| Rayhaan | 45 | 45 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | rayhaanperfumes.me | Validando |
 | Riiffs | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Rochas | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Roja Parfums | 2 | 58 | 56 | 1 | 0 | Elysium Pour Homme: registro existente con concentración "other" pendiente de revisar. Ediciones Crystal/Harry Potter excluidas. | rojaparfums.com | Revisión manual necesaria |
-| Snif | 19 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Sniff London | 11 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Snif | 19 | 33 | 14 | 0 | 0 | Productos ocultos/duplicados de la tienda descartados. | snif.co | Validando |
+| Sniff London | 11 | 11 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | sniff-london.com | Validando |
 | STR8 | 2 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Swiss Arabian | 21 | — | 0 | 0 | 0 | 1 flanker(s) sin enlazar | — | Pendiente |
-| The Different Company | 23 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Swiss Arabian | 21 | 21 | 0 | 0 | 0 | 77 productos sin tipo: mezcla de aceites concentrados (CPO), bakhoor y artículos "no a la venta". No importados hasta revisarlos a mano. | swissarabian.com | Revisión manual necesaria |
+| The Different Company | 23 | 25 | 2 | 0 | 0 | Le 15 es edición limitada. | thedifferentcompany.com | Validando |
 | Tiziana Terenzi | 3 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Tom Ford | 17 | — | 0 | 0 | 0 | 1 flanker(s) sin enlazar | — | Pendiente |
 | Tous | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Valentino | 5 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Versace | 9 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Viktor&Rolf | 4 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Vilhelm Parfumerie | 31 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Xerjoff | 128 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Vilhelm Parfumerie | 31 | 31 | 0 | 1 | 0 | Ediciones especiales (Dear Polly, Morning Chess) no importadas. | vilhelmparfumerie.com | Validando |
+| Xerjoff | 128 | 145 | 17 | 89 | 0 | Línea Casamorati (vendedor "CM") añadida bajo Xerjoff. Ediciones de botella (Blank Page, Anniversary, Pride, Crystal, Duran Duran NeoRio por colores) y "Harrods" no importadas: pendientes de decidir si son perfumes distintos. 1888: género u→m según la tienda. | xerjoff.com | Revisión manual necesaria |
 | Yves Saint Laurent | 12 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Zara | 12 | — | 0 | 0 | 0 | — | — | Pendiente |
 | Zimaya | 6 | — | 0 | 0 | 0 | — | — | Pendiente |
-| Zoologist | 43 | — | 0 | 0 | 0 | — | — | Pendiente |
+| Zoologist | 43 | 43 | 0 | 0 | 0 | Tienda oficial revisada: sin perfumes nuevos (solo velas, cuerpo, muestras o ediciones). | zoologistperfumes.com | Validando |
 
 ## Método del lote A
 
@@ -178,6 +180,16 @@ históricos, que necesitan otra fuente legítima.
 6. **Importación:** migración idempotente
    `supabase/migrations/20261217100000_catalogue_brand_expansion_1.sql`. Nunca
    borra perfumes y los campos vacíos no sobrescriben datos guardados.
+
+## Lote B (2026-12-06)
+
+- **Tiendas revisadas:** 31 tiendas oficiales con listado público (las de la expansión anterior y 14 nuevas: Afnan, Mizensir, Clean, Atelier des Ors, The Different Company, Goldfield & Banks, Snif, Maison Matine, Ellis Brooklyn, Orto Parisi, Essential Parfums, Henry Rose, Sniff London, Maison Louis Marie).
+- **Añadidos:** 52 perfumes (17 Xerjoff, sobre todo de la línea Casamorati; 14 Snif; 7 Amouage; 4 Ellis Brooklyn; 3 Essential Parfums; 2 The Different Company; 2 Imaginary Authors; 1 Mizensir; 1 Afnan; 1 Floraïku).
+- **Enriquecidos:** 95 fichas. Se ha rellenado el género vacío de 85 fichas de Xerjoff, se han añadido 4 pirámides oficiales y se ha añadido la fuente a 9 fichas que no tenían ninguna.
+- **Regla nueva del enriquecimiento:** si una ficha ya cita la misma web oficial, solo se rellenan los campos vacíos (pirámide, género). Nunca se sobrescribe nada.
+- **Descartado:** casi todo lo "nuevo" de estas tiendas eran velas, ambientadores, cuidado corporal, muestras, tamaños de viaje, recargas, sets o accesorios.
+- **Lección:** casi ninguna de estas tiendas incluye la pirámide en el listado; está en la página de cada producto. El siguiente paso para las pirámides es leer esas páginas oficiales, de forma pausada.
+- **Migración:** `supabase/migrations/20261218100000_catalogue_brand_expansion_2.sql`.
 
 ## Incidencias para revisión manual
 
@@ -230,8 +242,8 @@ de imagen):
 Cuando lo apruebes, se hará en una migración separada, con tests pgTAP para la
 seguridad (RLS) de cada tabla nueva.
 
-## Siguiente lote (B)
+## Siguiente lote (C)
 
-- Marcas restantes con tienda oficial que ofrezca catálogo público.
-- Enriquecer con pirámides oficiales las fichas existentes de las marcas del lote A que aún no tienen fuente.
-- Revisar a mano las marcas grandes de diseñador, empezando por las de más fichas sin notas.
+- **Pirámides oficiales:** leer, de forma pausada, la página oficial de cada producto (donde las marcas ponen las notas) para las ~1.950 fichas sin notas que tienen enlace a su web oficial.
+- **Revisar a mano:** Swiss Arabian, las ediciones de botella de Xerjoff y las marcas de diseñador grandes.
+- **Marcas sin tienda pública:** necesitan revisión manual en la web oficial o un dataset con licencia.

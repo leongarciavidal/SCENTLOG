@@ -403,7 +403,7 @@ vilhelm-parfumerie|To My Father|other||||||||||src=https://vilhelmparfumerie.com
 vilhelm-parfumerie|Basilico & Fellini|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 vilhelm-parfumerie|Mango Skin|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 vilhelm-parfumerie|The Oud Affair|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
-vilhelm-parfumerie|Smoke Show|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
+vilhelm-parfumerie|Smoke Show|other|||||pink-pepper,saffron|rose,leather|vetiver,cedar,oud|||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 vilhelm-parfumerie|Dirty Velvet|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 vilhelm-parfumerie|Darling Nikki|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100
 vilhelm-parfumerie|Moon Carnival|other||||||||||src=https://vilhelmparfumerie.com/collections/all;verified=2026-12-02;conf=medium;sizes=50/100

@@ -12,10 +12,10 @@ creed|Himalaya|edp|2002|woody|m||lemon,mandarin,bergamot|gunpowder,juniper,nutme
 creed|Original Vetiver|edp|2004|woody|m||lemon,green-notes|ginger,cypress|vetiver,musk|woody,earthy,citrus,green||src=https://creedboutique.com/products/original-vetiver;verified=2026-12-06;conf=medium;sizes=100/240/490
 creed|Love in White|edp|2005|floral|f||orange,apple,apricot|narcissus,iris,jasmine,magnolia,rice,rose|musk,cedar|floral,powdery,fresh||src=https://creedboutique.com/products/love-in-white;verified=2026-12-06;conf=medium;sizes=75/240/500/980
 # --- Xerjoff --------------------------------------------------------------------------------------------
-xerjoff|Naxos|edp|2015|aromatic-fougere|u|||||honey,tobacco,lavender,sweet||
-xerjoff|Erba Pura|edp|2019|floral-fruity|u|||||fruity,sweet,musky,citrus||
-xerjoff|1888|edp||amber|u|||||amber,citrus,warm-spicy||
-xerjoff|Alexandria II|parfum||woody|u|||||oud,woody,rose,amber||
+xerjoff|Naxos|edp|2015|aromatic-fougere|u|||||honey,tobacco,lavender,sweet||src=https://www.xerjoff.com/products/naxos-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=100
+xerjoff|Erba Pura|edp|2019|floral-fruity|u|||||fruity,sweet,musky,citrus||src=https://www.xerjoff.com/products/erba-pura-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=50/100
+xerjoff|1888|edp||amber|m|||||amber,citrus,warm-spicy||src=https://www.xerjoff.com/products/1888-eau-de-parfum;verified=2026-12-06;conf=medium;sizes=30/100
+xerjoff|Alexandria II|parfum||woody|u|||||oud,woody,rose,amber||src=https://www.xerjoff.com/products/alexandria-ll-parfum;verified=2026-12-06;conf=medium;sizes=15/50/100
 # --- Parfums de Marly ------------------------------------------------------------------------------------
 parfums-de-marly|Layton|edp|2016|amber|m|Hamid Merati-Kashani|apple,bergamot,cardamom|lavender,violet,geranium|patchouli,vanilla,guaiac-wood,praline|sweet,lavender,warm-spicy,vanilla,fruity||pyramid=official;src=https://parfums-de-marly.com/products/layton;verified=2026-12-06;conf=medium;sizes=75/125/200
 parfums-de-marly|Herod|edp|2012|amber|m||cinnamon,pepper|tobacco,incense,labdanum,osmanthus|vanilla,musk,cedar|tobacco,warm-spicy,vanilla,sweet||src=https://parfums-de-marly.com/products/herod;verified=2026-12-06;conf=medium;sizes=75/125
@@ -40,12 +40,12 @@ maison-francis-kurkdjian|Gentle Fluidity Silver|edp|2019|aromatic|u|Francis Kurk
 maison-francis-kurkdjian|À la Rose|edp|2014|floral|f|Francis Kurkdjian||||rose,fresh,floral||
 maison-francis-kurkdjian|724|edp|2021|floral|u|Francis Kurkdjian||||musky,fresh,white-floral||
 # --- Amouage --------------------------------------------------------------------------------------------
-amouage|Interlude Man|edp|2012|amber|m|Pierre Negrin||||smoky,amber,balsamic,warm-spicy||
-amouage|Reflection Man|edp|2007|floral|m|Lucas Sieuzac||||white-floral,powdery,woody,fresh||
+amouage|Interlude Man|edp|2012|amber|m|Pierre Negrin||||smoky,amber,balsamic,warm-spicy||src=https://amouage.com/products/interlude-man-100ml;verified=2026-12-06;conf=medium;sizes=100
+amouage|Reflection Man|edp|2007|floral|m|Lucas Sieuzac||||white-floral,powdery,woody,fresh||src=https://amouage.com/products/reflection-man-100ml;verified=2026-12-06;conf=medium;sizes=100
 amouage|Jubilation XXV|edp|2008|amber|m|Bertrand Duchaufour||||amber,fruity,smoky,woody||
-amouage|Epic Man|edp|2009|amber|m|||||warm-spicy,smoky,woody||
-amouage|Memoir Man|edp|2010|aromatic|m|||||aromatic,smoky,leather||
-amouage|Guidance|edp|2022|amber|u|||||sweet,fruity,amber||
+amouage|Epic Man|edp|2009|amber|m|||||warm-spicy,smoky,woody||src=https://amouage.com/products/epic-man-100ml;verified=2026-12-06;conf=medium;sizes=100
+amouage|Memoir Man|edp|2010|aromatic|m|||||aromatic,smoky,leather||src=https://amouage.com/products/memoir-man;verified=2026-12-06;conf=medium;sizes=100
+amouage|Guidance|edp|2022|amber|u|||||sweet,fruity,amber||src=https://amouage.com/products/100ml-guidance;verified=2026-12-06;conf=medium;sizes=100
 # --- Initio ---------------------------------------------------------------------------------------------
 initio|Oud for Greatness|edp|2018|woody|u|||||oud,warm-spicy,woody,smoky||
 initio|Side Effect|edp|2016|amber|u|||||tobacco,vanilla,warm-spicy,sweet||
@@ -129,9 +129,9 @@ clive-christian|1872 for Men|parfum||citrus|m|||||citrus,aromatic,fresh||
 clive-christian|X for Men|parfum||amber|m|||||warm-spicy,woody,amber||
 clive-christian|No. 1 for Men|parfum||amber|m|||||warm-spicy,woody,amber||
 # --- BDK Parfums ----------------------------------------------------------------------------------------
-bdk-parfums|Gris Charnel|edp||woody|u|||||woody,iris,warm-spicy||
-bdk-parfums|Rouge Smoking|edp||amber|u|||||fruity,sweet,vanilla||
-bdk-parfums|Pas ce Soir|edp||amber|f|||||sweet,white-floral,vanilla||
+bdk-parfums|Gris Charnel|edp||woody|u|||||woody,iris,warm-spicy||src=https://bdkparfums.com/products/gris-charnel-parfums;verified=2026-12-06;conf=medium;sizes=50/100
+bdk-parfums|Rouge Smoking|edp||amber|u|||||fruity,sweet,vanilla||src=https://bdkparfums.com/products/rouge-smoking;verified=2026-12-06;conf=medium;sizes=50/100
+bdk-parfums|Pas ce Soir|edp||amber|f|||||sweet,white-floral,vanilla||src=https://bdkparfums.com/products/pas-ce-soir-perfume;verified=2026-12-06;conf=medium;sizes=50/100
 # --- Acqua di Parma / Jo Malone London ------------------------------------------------------------------
 acqua-di-parma|Colonia|edc|1916|citrus|u|||||citrus,aromatic,fresh||
 acqua-di-parma|Blu Mediterraneo Fico di Amalfi|edt|2006|green|u|||||green,fruity,citrus||

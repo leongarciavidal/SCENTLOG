@@ -32,3 +32,17 @@ marc-antoine-barrois|https://marcantoinebarrois.com
 nasomatto|https://nasomatto.com
 parfums-de-marly|https://parfums-de-marly.com
 roja-parfums|https://rojaparfums.com
+afnan|https://www.afnan.com
+atelier-des-ors|https://atelierdesors.com
+clean-beauty-collective|https://cleanbeauty.com
+ellis-brooklyn|https://ellisbrooklyn.com
+essential-parfums|https://essentialparfums.com
+goldfield-banks|https://goldfieldandbanks.com
+henry-rose|https://henryrose.com
+maison-louis-marie|https://maisonlouismarie.com
+maison-matine|https://maisonmatine.com
+mizensir|https://mizensir.com
+orto-parisi|https://ortoparisi.com
+sniff-london|https://sniff-london.com
+snif|https://snif.co
+the-different-company|https://www.thedifferentcompany.com
