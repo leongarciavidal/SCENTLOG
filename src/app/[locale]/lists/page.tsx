@@ -34,10 +34,10 @@ export default async function ListsPage({ params }: PageProps<"/[locale]/lists">
 
   return (
     <Container className="py-10 sm:py-12">
-      <header className="mb-8 flex flex-col gap-6 border-b border-line pb-6 sm:flex-row sm:items-end sm:justify-between">
+      <header className="mb-8 flex flex-col gap-6 border-b border-rule pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div className="flex flex-col gap-4">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h1 className="font-serif text-h1">{t("title")}</h1>
+          <h1 className="font-serif text-display">{t("title")}</h1>
         </div>
         {viewer ? (
           <Link href="/lists/new" className={buttonClasses("primary", "self-start sm:self-end")}>
@@ -51,7 +51,7 @@ export default async function ListsPage({ params }: PageProps<"/[locale]/lists">
       ) : (
         <div className="flex flex-col gap-12">
           <section aria-labelledby="popular-lists">
-            <h2 id="popular-lists" className="section-title mb-6 border-b border-line pb-3">
+            <h2 id="popular-lists" className="section-title mb-6 border-b border-rule pb-3">
               {t("popular")}
             </h2>
             <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -61,7 +61,7 @@ export default async function ListsPage({ params }: PageProps<"/[locale]/lists">
             </div>
           </section>
           <section aria-labelledby="recent-lists">
-            <h2 id="recent-lists" className="section-title mb-6 border-b border-line pb-3">
+            <h2 id="recent-lists" className="section-title mb-6 border-b border-rule pb-3">
               {t("recent")}
             </h2>
             <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">

@@ -62,7 +62,7 @@ export default async function DiaryPage({ params, searchParams }: Props) {
   return (
     <Container className="py-10">
       <div className="flex max-w-4xl flex-col gap-8">
-        <div className="flex flex-col gap-2 border-b border-line pb-5">
+        <div className="flex flex-col gap-2 border-b border-rule pb-5">
           <h2 className="section-title">{t("count", { count: logs.total })}</h2>
           <p className="text-xs text-fg-faint">{t("explain")}</p>
         </div>

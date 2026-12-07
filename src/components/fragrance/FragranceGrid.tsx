@@ -14,7 +14,10 @@ export function FragranceGrid({
 }) {
   return (
     <div
-      className={cn("grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5", className)}
+      className={cn(
+        "grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-7",
+        className,
+      )}
     >
       {items.map((fragrance) => (
         <FragranceCard key={fragrance.id} fragrance={fragrance} showReviews={showReviews} />

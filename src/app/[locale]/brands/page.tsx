@@ -34,9 +34,9 @@ export default async function BrandsPage({ params }: PageProps<"/[locale]/brands
 
   return (
     <Container className="py-10 sm:py-12">
-      <header className="mb-8 flex flex-col gap-4 border-b border-line pb-6">
+      <header className="mb-8 flex flex-col gap-4 border-b border-rule pb-6">
         <p className="eyebrow">{t("eyebrow")}</p>
-        <h1 className="font-serif text-h1">{t("title")}</h1>
+        <h1 className="font-serif text-display">{t("title")}</h1>
       </header>
 
       <div className="flex flex-col">

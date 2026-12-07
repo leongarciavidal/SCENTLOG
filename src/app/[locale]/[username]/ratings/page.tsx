@@ -91,7 +91,7 @@ export default async function ProfileRatingsPage({ params, searchParams }: Props
     <Container className="flex flex-col gap-8 py-10">
       <section
         aria-label={t("summary")}
-        className="grid gap-6 border-b border-line pb-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] sm:gap-10"
+        className="grid gap-6 border-b border-rule pb-8 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] sm:gap-10"
       >
         <dl className="grid grid-cols-2 gap-4 self-start">
           <div className="flex flex-col gap-1">

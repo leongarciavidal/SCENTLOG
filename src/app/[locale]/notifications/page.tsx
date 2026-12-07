@@ -32,8 +32,8 @@ export default async function NotificationsPage({ params }: PageProps<"/[locale]
   return (
     <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
-        <header className="mb-6 flex flex-col gap-4 border-b border-line pb-6">
-          <h1 className="font-serif text-h1">{t("title")}</h1>
+        <header className="mb-6 flex flex-col gap-4 border-b border-rule pb-6">
+          <h1 className="font-serif text-display">{t("title")}</h1>
           <p className="text-fg-muted">{t("intro")}</p>
         </header>
 

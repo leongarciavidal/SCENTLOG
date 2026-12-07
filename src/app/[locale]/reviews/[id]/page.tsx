@@ -58,7 +58,10 @@ export default async function ReviewPage({ params }: Props) {
   return (
     <Container className="py-10 sm:py-12">
       <div className="max-w-3xl">
-        <Link href={`/fragrances/${review.fragrance.slug}`} className="eyebrow hover:text-fg">
+        <Link
+          href={`/fragrances/${review.fragrance.slug}`}
+          className="eyebrow relative z-10 hover:text-fg"
+        >
           ← {review.fragrance.brand.name} · {review.fragrance.name}
         </Link>
         <h1 className="mt-4 font-serif text-h1">

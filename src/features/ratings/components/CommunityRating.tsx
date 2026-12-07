@@ -43,14 +43,12 @@ export async function CommunityRating({
         ) : (
           <>
             <p className="flex items-baseline gap-1.5">
-              <span className="text-[2.5rem] leading-none font-semibold text-fg tabular-nums">
-                {fmt(average)}
-              </span>
-              <span className="text-sm text-fg-faint">/ 5</span>
+              <span className="numeral text-[4.5rem] leading-[0.85] text-fg">{fmt(average)}</span>
+              <span className="font-serif text-h3 text-fg-faint italic">/ 5</span>
             </p>
             <RatingStars rating={average} label={t("averageLabel", { rating: fmt(average) })} />
-            <p className="text-xs text-fg-faint">{t("count", { count })}</p>
-            {demoNote ? <p className="text-xs text-fg-faint">{td("ratingsNote")}</p> : null}
+            <p className="folio">{t("count", { count })}</p>
+            {demoNote ? <p className="folio">{td("ratingsNote")}</p> : null}
           </>
         )}
       </div>

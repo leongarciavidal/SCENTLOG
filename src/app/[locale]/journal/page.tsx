@@ -65,7 +65,7 @@ export default async function JournalPage({ params, searchParams }: Props) {
       <section className="border-b border-line">
         <Container className="flex flex-col gap-4 pt-10 sm:pt-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="font-serif text-h1">{t("homeTitle")}</h1>
+          <h1 className="font-serif text-display">{t("homeTitle")}</h1>
           <nav aria-label={t("categoriesLabel")} className="-mx-4 mt-4 overflow-x-auto px-4">
             <ul className="flex gap-6 whitespace-nowrap">
               {tabs.map((tab) => {

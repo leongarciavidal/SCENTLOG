@@ -12,7 +12,7 @@ import { saveLog, type LogField } from "../actions";
 import { OCCASIONS } from "../schemas";
 
 const CONTROL =
-  "h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";
+  "h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";
 
 export type EditableLog = {
   id: string;
@@ -53,7 +53,7 @@ export function LogForm({
       className={
         compact
           ? "flex flex-col gap-5 pt-4"
-          : "flex flex-col gap-5 rounded-xl border border-line bg-surface p-5 sm:p-6"
+          : "flex flex-col gap-5 border-t-2 border-rule bg-surface/70 p-5 sm:p-6"
       }
     >
       {compact ? null : (
@@ -74,7 +74,7 @@ export function LogForm({
             required
             defaultValue={v?.worn_on ?? log?.worn_on ?? today}
             aria-invalid={state.fieldErrors?.worn_on ? true : undefined}
-            className={`${CONTROL} [color-scheme:dark]`}
+            className={`${CONTROL} [color-scheme:light]`}
           />
           {state.fieldErrors?.worn_on ? (
             <span className="text-sm text-danger">{te(state.fieldErrors.worn_on)}</span>
@@ -106,7 +106,7 @@ export function LogForm({
           maxLength={2000}
           defaultValue={v?.note ?? log?.note ?? ""}
           placeholder={t("notePlaceholder")}
-          className="min-h-20 resize-y rounded-sm border border-line-strong bg-elevated px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+          className="min-h-20 resize-y border border-line-strong bg-canvas/60 px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
         />
         {state.fieldErrors?.note ? (
           <span className="text-sm text-danger">{te(state.fieldErrors.note)}</span>

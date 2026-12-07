@@ -19,19 +19,19 @@ export async function ListCard({
   const t = await getTranslations("Lists");
   return (
     <article className={cn("group relative flex flex-col gap-4", className)}>
-      <div className="overflow-hidden border border-line transition-colors group-hover:border-line-strong">
+      <div className="overflow-hidden transition-opacity group-hover:opacity-90">
         <ListCover list={list} />
       </div>
       <div className="flex flex-col gap-1.5">
-        <h3 className="text-body leading-snug font-semibold">
+        <h3 className="font-serif text-h3 leading-snug">
           <Link
             href={`/lists/${list.id}`}
-            className="group-hover:text-fg-muted after:absolute after:inset-0"
+            className="group-hover:text-accent after:absolute after:inset-0"
           >
             {list.title}
           </Link>
         </h3>
-        <p className="flex flex-wrap items-center gap-x-2 text-xs text-fg-faint">
+        <p className="folio flex flex-wrap items-center gap-x-2">
           {showAuthor ? <span>{list.author.display_name || list.author.username}</span> : null}
           {showAuthor && list.author.is_demo ? <DemoBadge /> : null}
           {showAuthor ? <span aria-hidden="true">·</span> : null}

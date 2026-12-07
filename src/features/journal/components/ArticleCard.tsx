@@ -6,14 +6,14 @@ import { cn } from "@/lib/utils";
 import type { NewsCategory } from "../categories";
 import type { ArticleCardData } from "../queries";
 
-/** Muted tones per category (slate base, faint tint) for the typographic covers. */
+/** Paper tints per category for the typographic covers (same stock as the specimen labels). */
 const CATEGORY_TONES: Record<NewsCategory, string> = {
-  new_releases: "#2a2520",
-  industry: "#1f2829",
-  trends: "#28222a",
-  niche: "#232823",
-  ingredients: "#29281f",
-  events: "#25252a",
+  new_releases: "#e4d2b4",
+  industry: "#d3dcd5",
+  trends: "#e9d6d1",
+  niche: "#d9dbc3",
+  ingredients: "#ebe0b8",
+  events: "#ddd3c2",
 };
 
 /** The text for the active language, falling back to the other one. */
@@ -50,26 +50,26 @@ export function JournalCover({
       aria-hidden="true"
       style={{ backgroundColor: CATEGORY_TONES[category] }}
       className={cn(
-        "relative flex aspect-[16/10] flex-col justify-between overflow-hidden rounded-md p-4 ring-1 ring-line transition-shadow duration-150 ring-inset group-hover:ring-2 group-hover:ring-accent",
+        "relative flex aspect-[16/10] flex-col justify-between overflow-hidden p-4 text-ink outline outline-1 -outline-offset-[6px] outline-ink/60 transition-[outline-color] duration-300 group-hover:outline-accent",
         size === "large" && "sm:p-7",
         size === "small" && "aspect-square p-2.5",
         className,
       )}
     >
-      <span className="text-[0.625rem] font-semibold tracking-[0.18em] text-accent uppercase">
+      <span className="text-[0.625rem] font-semibold tracking-[0.18em] text-[#7a1d2a] uppercase [font-stretch:72%]">
         {categoryLabel}
       </span>
       {size === "small" ? null : (
         <span
           className={cn(
-            "line-clamp-4 font-serif leading-tight text-fg/90",
+            "line-clamp-4 font-serif leading-[1.05] text-ink italic",
             size === "large" ? "text-h3 sm:text-h1" : "text-base sm:text-h3",
           )}
         >
           {title}
         </span>
       )}
-      <span className="text-[0.5625rem] font-semibold tracking-[0.22em] text-fg-faint uppercase">
+      <span className="text-[0.5625rem] font-semibold tracking-[0.22em] text-ink/70 uppercase [font-stretch:72%]">
         Scentlog Journal
       </span>
     </div>
@@ -78,7 +78,7 @@ export function JournalCover({
 
 export function DemoBadge() {
   return (
-    <span className="rounded-sm bg-danger/20 px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-fg uppercase">
+    <span className="border border-danger px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-fg uppercase">
       Demo
     </span>
   );

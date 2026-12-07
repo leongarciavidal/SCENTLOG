@@ -29,7 +29,7 @@ export default async function NewListPage({
   return (
     <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
-        <header className="mb-8 flex flex-col gap-4 border-b border-line pb-6">
+        <header className="mb-8 flex flex-col gap-4 border-b border-rule pb-6">
           <p className="eyebrow text-accent">{t("title")}</p>
           <h1 className="font-serif text-h1">{t("newTitle")}</h1>
           <p className="leading-relaxed text-fg-muted">{t("newIntro")}</p>

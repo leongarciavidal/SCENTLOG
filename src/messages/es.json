@@ -64,7 +64,8 @@
     "reviewBy": "por {username}",
     "notConfigured": "Supabase no está configurado. Copia .env.example como .env.local y añade las claves de tu proyecto (ver README).",
     "loadError": "No se ha podido cargar el catálogo. Inténtalo de nuevo en un momento.",
-    "viewAll": "Ver todos los perfumes"
+    "viewAll": "Ver todos los perfumes",
+    "leadLabel": "Espécimen del día"
   },
   "Fragrance": {
     "notRated": "Sin puntuar",

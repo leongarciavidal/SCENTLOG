@@ -30,9 +30,7 @@ export async function ProfileStatsInline({
         {PROFILE_STATS.map(({ key, path }) => (
           <li key={key}>
             <Link href={`/${username}${path}`} className="hover:text-fg">
-              <span className="font-semibold text-fg-muted tabular-nums">
-                {format.number(stats[key])}
-              </span>{" "}
+              <span className="numeral text-[1.0625rem] text-fg">{format.number(stats[key])}</span>{" "}
               <span className="lowercase">{ts(key)}</span>
             </Link>
           </li>

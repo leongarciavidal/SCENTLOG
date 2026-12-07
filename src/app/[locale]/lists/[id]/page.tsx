@@ -99,7 +99,7 @@ export default async function ListPage({ params }: Props) {
           <div className="flex flex-col justify-end gap-6 lg:col-span-6">
             <Link
               href={`/${list.author.username}`}
-              className="group flex items-center gap-3 self-start"
+              className="group relative z-10 flex items-center gap-3 self-start"
             >
               <Avatar url={list.author.avatar_url} name={author} size="sm" />
               <span className="flex flex-col">

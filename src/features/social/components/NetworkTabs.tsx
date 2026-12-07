@@ -13,7 +13,7 @@ export async function NetworkTabs({
 }) {
   const t = await getTranslations("Social");
   return (
-    <nav aria-label={t("networkLabel")} className="flex gap-2 border-b border-line pb-5">
+    <nav aria-label={t("networkLabel")} className="flex gap-2 border-b border-rule pb-5">
       {(["followers", "following"] as const).map((key) => (
         <Link
           key={key}

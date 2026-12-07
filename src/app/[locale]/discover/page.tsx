@@ -65,7 +65,9 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
       <section className="border-b border-line">
         <Container className="flex flex-col gap-5 py-10 sm:py-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="max-w-3xl font-serif text-h1 text-balance">{t("title")}</h1>
+          <h1 className="max-w-5xl font-serif text-[clamp(2.75rem,6vw,5.5rem)] leading-[0.95] tracking-[-0.02em] text-balance">
+            {t("title")}
+          </h1>
         </Container>
       </section>
 
@@ -152,7 +154,7 @@ function Section({
   return (
     <section className="border-b border-line last:border-b-0">
       <Container className="py-10 sm:py-12">
-        <div className="mb-6 flex items-end justify-between gap-6 border-b border-line pb-4">
+        <div className="mb-6 flex items-end justify-between gap-6 border-b border-rule pb-4">
           <div className="flex flex-col gap-2">
             <h2 className="font-serif text-h2">{title}</h2>
             {hint ? <p className="text-xs text-fg-faint">{hint}</p> : null}

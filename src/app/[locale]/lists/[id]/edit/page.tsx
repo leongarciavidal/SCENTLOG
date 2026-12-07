@@ -40,7 +40,7 @@ export default async function EditListPage({ params }: Props) {
   return (
     <Container className="py-10 sm:py-12">
       <div className="max-w-3xl">
-        <header className="mb-8 flex flex-col gap-6 border-b border-line pb-6 sm:flex-row sm:items-end sm:justify-between">
+        <header className="mb-8 flex flex-col gap-6 border-b border-rule pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="flex flex-col gap-4">
             <p className="eyebrow text-accent">{t("editTitle")}</p>
             <h1 className="font-serif text-h1">{list.title}</h1>

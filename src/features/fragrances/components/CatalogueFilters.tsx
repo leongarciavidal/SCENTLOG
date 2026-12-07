@@ -35,7 +35,7 @@ export type BrandScope = {
 };
 
 const CONTROL =
-  "h-10 w-full rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
+  "h-10 w-full border-0 border-b border-line-strong bg-transparent px-0 text-sm text-fg hover:border-fg focus:border-accent focus:outline-none";
 
 /**
  * A plain GET form: every filter combination has its own shareable URL and the
@@ -84,7 +84,7 @@ export function CatalogueFilters({
     <Form ref={formRef} action={`/${locale}${path}`} role="search" className="flex flex-col gap-4">
       {params.note ? <input type="hidden" name="note" value={params.note} /> : null}
 
-      <div className="flex gap-3">
+      <div className="flex items-end gap-3 border-b border-rule pb-2 focus-within:border-accent">
         <label className="sr-only" htmlFor="catalogue-q">
           {t("searchLabel")}
         </label>
@@ -96,14 +96,14 @@ export function CatalogueFilters({
           placeholder={t("searchPlaceholder")}
           maxLength={100}
           autoComplete="off"
-          className={`${CONTROL} flex-1`}
+          className="h-12 min-w-0 flex-1 bg-transparent font-serif text-[1.375rem] text-fg italic placeholder:text-fg-faint focus:outline-none sm:h-14 sm:text-h2"
         />
         <button type="submit" className={buttonClasses("primary", "h-10")}>
           {t("search")}
         </button>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-8">
         {scope && scope.lines.length > 0 ? (
           <Select label={t("line")} name="line" value={params.line} onChange={submit}>
             <option value="">{t("allLines")}</option>

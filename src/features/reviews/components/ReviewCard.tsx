@@ -51,7 +51,7 @@ export async function ReviewCard({
       <header className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <Link href={`/${review.author.username}`} className="relative z-10 flex items-center gap-3">
           <Avatar url={review.author.avatar_url} name={name} size="sm" />
-          <span className="text-sm text-fg">{name}</span>
+          <span className="text-sm font-semibold text-fg">{name}</span>
         </Link>
         {review.author.is_demo ? <DemoBadge /> : null}
         {rating !== null ? (
@@ -62,7 +62,7 @@ export async function ReviewCard({
             })}
           />
         ) : null}
-        <time dateTime={review.created_at} className="text-xs text-fg-faint">
+        <time dateTime={review.created_at} className="folio">
           {format.dateTime(new Date(review.created_at), { dateStyle: "medium" })}
           {edited ? ` · ${t("edited")}` : null}
         </time>
@@ -104,7 +104,7 @@ export async function ReviewCard({
         language={review.language}
         translations={review.translations}
         className={cn(
-          "max-w-3xl leading-relaxed whitespace-pre-line text-fg/90",
+          "max-w-3xl font-serif text-[1.1875rem] leading-[1.55] whitespace-pre-line text-fg",
           !full && "line-clamp-6",
         )}
       />
@@ -113,9 +113,7 @@ export async function ReviewCard({
         <dl className="flex flex-wrap gap-x-6 gap-y-3">
           {dimensions.map((key) => (
             <div key={key} className="flex items-center gap-2">
-              <dt className="text-[0.625rem] tracking-[0.18em] text-fg-faint uppercase">
-                {t(`dimensions.${key}`)}
-              </dt>
+              <dt className="eyebrow text-fg-faint">{t(`dimensions.${key}`)}</dt>
               <dd className="flex gap-0.5">
                 <span className="sr-only">{review[key]}/5</span>
                 {[1, 2, 3, 4, 5].map((i) => (
@@ -123,8 +121,8 @@ export async function ReviewCard({
                     key={i}
                     aria-hidden="true"
                     className={cn(
-                      "h-1.5 w-3",
-                      i <= (review[key] ?? 0) ? "bg-accent" : "bg-line-strong",
+                      "h-[3px] w-3.5",
+                      i <= (review[key] ?? 0) ? "bg-fg" : "bg-line-strong/50",
                     )}
                   />
                 ))}
@@ -141,10 +139,7 @@ export async function ReviewCard({
           count={review.like_count}
           mode={!viewerId ? "signin" : isOwn ? "readonly" : "interactive"}
         />
-        <Link
-          href={`/reviews/${review.id}`}
-          className="relative z-10 text-xs text-fg-faint hover:text-fg"
-        >
+        <Link href={`/reviews/${review.id}`} className="folio relative z-10 hover:text-fg">
           {full
             ? t("comments", { count: review.comment_count })
             : `${t("comments", { count: review.comment_count })} · ${t("readMore")}`}
@@ -152,7 +147,7 @@ export async function ReviewCard({
         {isOwn ? (
           <Link
             href={`/fragrances/${review.fragrance.slug}#review`}
-            className="relative z-10 text-xs text-fg-faint hover:text-fg"
+            className="folio relative z-10 hover:text-fg"
           >
             {t("editLink")}
           </Link>

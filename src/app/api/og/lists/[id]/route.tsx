@@ -61,8 +61,8 @@ export async function GET(request: Request, ctx: RouteContext<"/api/og/lists/[id
         width: "100%",
         height: "100%",
         display: "flex",
-        background: "#0e0e0d",
-        color: "#ede8df",
+        background: "#efe8da",
+        color: "#1b1712",
       }}
     >
       <div
@@ -78,7 +78,7 @@ export async function GET(request: Request, ctx: RouteContext<"/api/og/lists/[id
           SCENTLOG
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
-          <div style={{ display: "flex", fontSize: 26, color: "#9a958c" }}>
+          <div style={{ display: "flex", fontSize: 26, color: "#4a4236" }}>
             {copy.by} {author} · {copy.count(list.item_count)}
           </div>
           <div
@@ -92,7 +92,7 @@ export async function GET(request: Request, ctx: RouteContext<"/api/og/lists/[id
           >
             {list.title.length > 90 ? `${list.title.slice(0, 88)}…` : list.title}
           </div>
-          <div style={{ display: "flex", width: 120, height: 2, background: "#6f9a7d" }} />
+          <div style={{ display: "flex", width: 120, height: 2, background: "#7a1d2a" }} />
           <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
             {preview.slice(0, 4).map((item, index) => (
               <div
@@ -101,7 +101,7 @@ export async function GET(request: Request, ctx: RouteContext<"/api/og/lists/[id
                   display: "flex",
                   fontSize: 20,
                   letterSpacing: 3,
-                  color: "#7d786f",
+                  color: "#625849",
                   textTransform: "uppercase",
                 }}
               >

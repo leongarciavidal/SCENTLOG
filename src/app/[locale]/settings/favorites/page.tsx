@@ -34,7 +34,7 @@ export default async function FavoritesPage({ params }: PageProps<"/[locale]/set
   return (
     <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
-        <header className="mb-8 flex flex-col gap-4 border-b border-line pb-6">
+        <header className="mb-8 flex flex-col gap-4 border-b border-rule pb-6">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
           <h1 className="font-serif text-h1">{t("title")}</h1>
           <p className="leading-relaxed text-fg-muted">{t("intro")}</p>

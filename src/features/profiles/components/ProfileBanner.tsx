@@ -31,7 +31,7 @@ export async function ProfileBanner({
   return (
     <div
       className={cn(
-        "relative -mx-4 overflow-hidden sm:mx-0 sm:mt-6 sm:rounded-sm",
+        "relative -mx-4 overflow-hidden border-b border-rule sm:mx-0 sm:mt-6 sm:border",
         url
           ? // Height follows the real width: 5:2 edge to edge on phones, 3:1 inside
             // the page margins from tablets up, never taller than 300px.

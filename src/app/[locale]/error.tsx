@@ -24,7 +24,7 @@ export default function ErrorPage({
   return (
     <Container className="flex min-h-[60vh] flex-col items-start justify-center gap-6 py-24">
       <p className="eyebrow">{t("eyebrow")}</p>
-      <h1 className="max-w-3xl font-serif text-h1">{t("title")}</h1>
+      <h1 className="max-w-4xl font-serif text-display">{t("title")}</h1>
       <p className="max-w-md text-fg-muted">{t("body")}</p>
       {error.digest ? (
         <p className="text-xs text-fg-faint">{t("reference", { digest: error.digest })}</p>

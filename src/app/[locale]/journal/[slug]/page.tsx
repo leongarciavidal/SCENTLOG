@@ -108,7 +108,7 @@ export default async function ArticlePage({ params }: Props) {
               {article.is_demo ? <DemoBadge /> : null}
               <Link
                 href={`/journal?category=${slugForCategory(article.category)}`}
-                className="font-semibold tracking-[0.14em] text-accent uppercase hover:text-accent-hover"
+                className="eyebrow relative z-10 text-accent hover:text-accent-hover"
               >
                 {t(`categories.${article.category}`)}
               </Link>
@@ -167,7 +167,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {fragrances.length > 0 ? (
           <Container className="pb-10 sm:pb-14">
-            <h2 className="section-title mb-5 border-b border-line pb-3">{t("fragrances")}</h2>
+            <h2 className="section-title mb-5 border-b border-rule pb-3">{t("fragrances")}</h2>
             <FragranceGrid items={fragrances} />
           </Container>
         ) : null}
@@ -176,7 +176,7 @@ export default async function ArticlePage({ params }: Props) {
       {related.length > 0 ? (
         <section aria-labelledby="related-title" className="border-t border-line">
           <Container className="py-10 sm:py-12">
-            <div className="mb-6 flex items-end justify-between gap-4 border-b border-line pb-3">
+            <div className="mb-6 flex items-end justify-between gap-4 border-b border-rule pb-3">
               <h2 id="related-title" className="section-title">
                 {t("related")}
               </h2>

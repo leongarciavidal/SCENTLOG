@@ -33,7 +33,7 @@ export default async function ProfileLayout({
 
   return (
     <>
-      <div className="border-b border-line bg-surface lg:bg-surface/30">
+      <div className="border-b border-rule">
         <Container>
           <ProfileHeader
             profile={profile}

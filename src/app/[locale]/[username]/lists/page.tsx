@@ -36,7 +36,7 @@ export default async function UserListsPage({ params }: Props) {
 
   return (
     <Container className="flex flex-col gap-8 py-10">
-      <div className="flex items-end justify-between gap-4 border-b border-line pb-5">
+      <div className="flex items-end justify-between gap-4 border-b border-rule pb-5">
         <h2 className="section-title">{t("userListsCount", { count: lists.length })}</h2>
         {isOwn ? (
           <Link href="/lists/new" className={buttonClasses("primary", undefined, "sm")}>

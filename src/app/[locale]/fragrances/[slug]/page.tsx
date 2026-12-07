@@ -169,10 +169,10 @@ export default async function FragrancePage({ params }: Props) {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <section className="border-b border-line">
-        <Container className="grid gap-12 py-8 sm:py-10 lg:grid-cols-12 lg:gap-16">
+      <section className="border-b border-rule">
+        <Container className="grid gap-10 py-8 sm:py-12 lg:grid-cols-12 lg:gap-16">
           {/* ---------------------------------------------------------- Visual */}
-          <div className="flex flex-col gap-3 lg:col-span-5">
+          <div className="mx-auto flex w-full max-w-[18rem] flex-col gap-3 sm:max-w-sm lg:sticky lg:top-24 lg:col-span-5 lg:max-w-none lg:self-start">
             <FragranceArtwork
               name={fragrance.name}
               brand={fragrance.brand.name}
@@ -184,9 +184,7 @@ export default async function FragrancePage({ params }: Props) {
               priority
             />
             {fragrance.image_url && fragrance.image_credit ? (
-              <p className="text-xs text-fg-faint">
-                {t("imageCredit", { credit: fragrance.image_credit })}
-              </p>
+              <p className="folio">{t("imageCredit", { credit: fragrance.image_credit })}</p>
             ) : null}
             {profile?.is_admin ? (
               <FragranceImageAdmin
@@ -199,18 +197,18 @@ export default async function FragrancePage({ params }: Props) {
           </div>
 
           {/* --------------------------------------------------------- Details */}
-          <div className="flex flex-col gap-10 lg:col-span-7 lg:pt-4">
-            <header className="flex flex-col gap-5">
+          <div className="flex flex-col gap-10 lg:col-span-7">
+            <header className="flex flex-col gap-4 border-b border-rule pb-8">
               <Link
                 href={`/brands/${fragrance.brand.slug}`}
-                className="eyebrow self-start transition-colors hover:text-fg"
+                className="eyebrow relative z-10 self-start transition-colors hover:text-fg"
               >
                 {fragrance.brand.name}
               </Link>
-              <h1 className="font-serif text-h1 text-balance sm:text-[2.25rem]">
+              <h1 className="font-serif text-[clamp(2.75rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.02em] text-balance">
                 {fragrance.name}
               </h1>
-              <p className="text-lg text-fg-muted">
+              <p className="font-serif text-h3 text-fg-muted italic">
                 {tc(fragrance.concentration)}
                 {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
               </p>
@@ -218,7 +216,7 @@ export default async function FragrancePage({ params }: Props) {
 
             <section
               aria-labelledby="community-rating-title"
-              className="flex flex-col gap-6 border-y border-line py-6"
+              className="flex flex-col gap-6 border-b border-rule pb-8"
             >
               <CommunityRating
                 average={rating}
@@ -242,30 +240,36 @@ export default async function FragrancePage({ params }: Props) {
                     {tRatings("signInToRate")}
                   </Link>
                 )}
-                <span className="text-xs text-fg-faint">
-                  {t("inDiaries", { count: fragrance.diary_count })}
-                </span>
+                <span className="folio">{t("inDiaries", { count: fragrance.diary_count })}</span>
               </div>
             </section>
 
-            <div className="flex flex-wrap items-start gap-3">
-              {profile ? (
-                <>
-                  <FragranceLikeButton fragranceId={fragrance.id} liked={liked} count={likeCount} />
-                  <AddToListMenu fragranceId={fragrance.id} lists={myLists} />
-                </>
-              ) : likeCount > 0 ? (
-                <span className="text-xs text-fg-faint">
-                  {tl("likeCount", { count: likeCount })}
-                </span>
-              ) : null}
-            </div>
-
-            {description ? (
-              <p className="max-w-2xl font-serif text-h3 leading-snug text-fg/90">{description}</p>
+            {profile || likeCount > 0 ? (
+              <div className="flex flex-wrap items-start gap-3">
+                {profile ? (
+                  <>
+                    <FragranceLikeButton
+                      fragranceId={fragrance.id}
+                      liked={liked}
+                      count={likeCount}
+                    />
+                    <AddToListMenu fragranceId={fragrance.id} lists={myLists} />
+                  </>
+                ) : likeCount > 0 ? (
+                  <span className="text-xs text-fg-faint">
+                    {tl("likeCount", { count: likeCount })}
+                  </span>
+                ) : null}
+              </div>
             ) : null}
 
-            <dl className="grid gap-6 sm:grid-cols-3">
+            {description ? (
+              <p className="max-w-2xl font-serif text-h3 leading-snug text-fg first-letter:float-left first-letter:mr-2 first-letter:text-[3.6rem] first-letter:leading-[0.8] first-letter:text-accent">
+                {description}
+              </p>
+            ) : null}
+
+            <dl className="grid grid-cols-2 gap-x-6 sm:grid-cols-3">
               {fragrance.family ? (
                 <Fact label={t("family")}>
                   <Link
@@ -321,7 +325,7 @@ export default async function FragrancePage({ params }: Props) {
 
             {fragrance.accords.length > 0 ? (
               <section aria-labelledby="accords-title" className="flex flex-col gap-4">
-                <h2 id="accords-title" className="section-title border-b border-line pb-3">
+                <h2 id="accords-title" className="section-title rule-title">
                   {t("accords")}
                 </h2>
                 <ul className="flex flex-wrap gap-2">
@@ -329,7 +333,7 @@ export default async function FragrancePage({ params }: Props) {
                     <li key={accord}>
                       <Link
                         href={`/fragrances?accord=${accord}`}
-                        className="inline-flex h-8 items-center rounded-sm border border-line-strong bg-elevated px-3 text-secondary font-semibold text-fg-muted hover:border-accent hover:text-fg"
+                        className="font-condensed inline-flex h-8 items-center border border-fg/70 px-3 text-[0.8125rem] font-semibold tracking-[0.08em] text-fg uppercase hover:border-accent hover:bg-accent hover:text-canvas"
                       >
                         {tr(`accords.${accord as Accord}`)}
                       </Link>
@@ -340,13 +344,13 @@ export default async function FragrancePage({ params }: Props) {
             ) : null}
 
             <section aria-labelledby="notes-title" className="flex flex-col gap-5">
-              <h2 id="notes-title" className="section-title border-b border-line pb-3">
+              <h2 id="notes-title" className="section-title rule-title">
                 {t("notes")}
               </h2>
               <NotesPyramid notes={fragrance.notes} />
             </section>
 
-            <div className="flex flex-col gap-1 text-xs text-fg-faint">
+            <div className="folio flex flex-col gap-1">
               <p>
                 {fragrance.data_source === "verified" && fragrance.source_url
                   ? t.rich("sourceVerified", {
@@ -386,7 +390,7 @@ export default async function FragrancePage({ params }: Props) {
                 <DiaryPanel fragranceId={fragrance.id} entry={diaryEntry} today={today} />
                 <LogForm fragranceId={fragrance.id} today={today} />
                 {myLogs.length > 0 ? (
-                  <p className="text-xs text-fg-faint">
+                  <p className="folio">
                     {tl("yourLogs", { count: myLogs.length })} ·{" "}
                     <Link href={`/${profile.username}/diary`} className="link-underline">
                       {tl("viewDiary")}
@@ -395,7 +399,7 @@ export default async function FragrancePage({ params }: Props) {
                 ) : null}
               </div>
             ) : (
-              <div className="flex flex-col items-start gap-4 rounded-xl border border-line bg-surface p-5 sm:p-6">
+              <div className="flex flex-col items-start gap-4 border-y border-rule py-6">
                 <h2 className="font-serif text-h2">{td("title")}</h2>
                 <p className="text-fg-muted">{td("signInPrompt")}</p>
                 <div className="flex flex-wrap gap-3">
@@ -425,7 +429,7 @@ export default async function FragrancePage({ params }: Props) {
       {/* ---------------------------------------------------------- Reviews */}
       <Section title={t("reviews")}>
         <div className="flex flex-col gap-10">
-          <p className="-mt-4 text-xs text-fg-faint">{t("performanceNote")}</p>
+          <p className="folio -mt-4">{t("performanceNote")}</p>
           {profile ? (
             <ReviewEditor fragranceId={fragrance.id} existing={myReview} />
           ) : (
@@ -441,7 +445,7 @@ export default async function FragrancePage({ params }: Props) {
           {reviews.length === 0 ? (
             <p className="max-w-lg font-serif text-h3 text-fg-muted italic">{t("reviewsEmpty")}</p>
           ) : (
-            <div className="flex flex-col divide-y divide-line border-t border-line">
+            <div className="flex flex-col divide-y divide-line">
               {reviews.map((review) => (
                 <ReviewCard
                   key={review.id}
@@ -480,9 +484,9 @@ type Segment = (typeof SEGMENTS)[number];
 
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-1.5 border-t border-line py-4">
       <dt className="eyebrow">{label}</dt>
-      <dd className="text-fg">{children}</dd>
+      <dd className="font-serif text-[1.1875rem] leading-snug text-fg">{children}</dd>
     </div>
   );
 }
@@ -497,10 +501,10 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <section className="border-b border-line last:border-b-0">
-      <Container className="py-10 sm:py-12">
-        <div className="mb-6 flex items-end justify-between gap-6 border-b border-line pb-4">
-          <h2 className="font-serif text-h2">{title}</h2>
+    <section>
+      <Container className="py-12 sm:py-16">
+        <div className="rule-title mb-8 items-end">
+          <h2 className="font-serif text-h1">{title}</h2>
           {aside}
         </div>
         {children}

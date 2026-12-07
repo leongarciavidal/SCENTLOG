@@ -154,7 +154,7 @@ export function FavoritesPicker({
             onChange={(event) => setQuery(event.target.value)}
             placeholder={t("searchPlaceholder")}
             autoComplete="off"
-            className="h-10 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+            className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
           />
         </label>
         <p className="text-xs text-fg-faint" aria-live="polite">

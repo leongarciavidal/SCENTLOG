@@ -180,7 +180,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
       {/* ---------------------------------------------------------------- Header */}
       <section className="border-b border-line">
         <Container className="flex flex-col gap-8 py-8 sm:py-12">
-          <nav aria-label={t("breadcrumb")} className="text-xs text-fg-faint">
+          <nav aria-label={t("breadcrumb")} className="folio relative z-10">
             <ol className="flex items-center gap-2">
               <li>
                 <Link href="/brands" className="hover:text-fg">
@@ -347,7 +347,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
       {/* ------------------------------------------------------------- Catalogue */}
       <section id="catalogue" aria-labelledby="catalogue-title" className="scroll-mt-16">
         <Container className="py-10 sm:py-12">
-          <div className="mb-6 flex items-end justify-between gap-6 border-b border-line pb-4">
+          <div className="mb-6 flex items-end justify-between gap-6 border-b border-rule pb-4">
             <h2 id="catalogue-title" className="font-serif text-h2">
               {t("allFragrances", { name: brand.name })}
             </h2>

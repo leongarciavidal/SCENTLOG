@@ -1,78 +1,89 @@
 @import "tailwindcss";
 
 /* =============================================================================
-   SCENTLOG design system
+   SCENTLOG — "Le Cahier" design system
    -----------------------------------------------------------------------------
-   Single source of truth for colour, type, radius and motion. Components use
-   the generated utilities (bg-canvas, text-fg-muted, border-line, text-h2…)
-   and never raw hex values.
+   The identity of a perfumer's notebook turned into an editorial archive:
+   bone paper, warm ink, a single oxblood accent (sealing wax), hairline rules,
+   square corners, no shadows. Typography carries the brand: Bodoni Moda for
+   everything editorial (titles, names, numbers, quotes) and Archivo — with its
+   width axis — for the interface, condensed for labels and metadata.
+
+   Components use the semantic utilities (bg-canvas, text-fg-muted, border-line,
+   text-h2…) and never raw hex values. `.inverse` flips the palette for ink
+   sections (footer, feature bands) without touching component code.
 
    Colour hierarchy
-     canvas    page background
-     surface   cards, panels, dropdowns
-     elevated  inputs, hovered rows, selected chips
-     line      hairline separators        line-strong  control borders
-     fg        primary text               fg-muted     secondary text
-     fg-faint  tertiary text / metadata (AA-safe on every surface)
-     accent    brand gold: primary actions, active states, ratings, focus
+     canvas    page (bone paper)        surface   a sheet laid on the page
+     elevated  inputs, hovered rows     line      hairline   line-strong  controls
+     rule      ink rules (editorial dividers)
+     fg        ink                      fg-muted  secondary  fg-faint  metadata (AA)
+     accent    oxblood: primary actions, active states, ratings, focus
+     moss      secondary mark colour (tags, small details only)
      danger    errors and destructive actions only
    ============================================================================= */
 
 @theme {
-  /* Surfaces */
-  --color-canvas: #14181c;
-  --color-surface: #1d242c;
-  --color-elevated: #2c3440;
+  /* Paper */
+  --color-canvas: #efe8da;
+  --color-surface: #e7dfcd;
+  --color-elevated: #ddd3be;
 
   /* Lines */
-  --color-line: #2c3440;
-  --color-line-strong: #445566;
+  --color-line: #d2c6ae;
+  --color-line-strong: #8f826b;
+  --color-rule: #1b1712;
 
-  /* Text */
-  --color-fg: #ffffff;
-  --color-fg-muted: #99aabb;
-  /* Reference muted (#667788) is only 3.9:1 on the background; this value
-     keeps the hierarchy while meeting WCAG AA (≥ 4.3:1 on every surface). */
-  --color-fg-faint: #8899aa;
+  /* Ink */
+  --color-fg: #1b1712;
+  --color-fg-muted: #4a4236;
+  --color-fg-faint: #625849; /* ≥ 4.6:1 on canvas, ≥ 4.5:1 on surface */
 
-  /* Brand */
-  --color-accent: #c49a65;
-  --color-accent-hover: #d7b17a;
-  --color-danger: #e8806f;
+  /* Marks */
+  --color-accent: #7a1d2a;
+  --color-accent-hover: #5c1520;
+  --color-moss: #4c5a2b;
+  --color-danger: #a3301e;
+
+  /* Fixed tones for inverse (ink) sections */
+  --color-ink: #1b1712;
+  --color-paper: #efe8da;
 
   /* Type */
-  --font-sans: var(--font-inter), "Geist", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-dm-serif), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-archivo), "Helvetica Neue", Arial, ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-bodoni), "Didot", "Bodoni 72", Georgia, serif;
 
-  /* Type scale */
-  --text-display: clamp(2.25rem, 4.4vw, 3.25rem); /* homepage hero only */
-  --text-display--line-height: 1.05;
-  --text-display--letter-spacing: -0.01em;
-  --text-h1: clamp(1.625rem, 2.4vw, 1.875rem); /* 26–30px */
-  --text-h1--line-height: 1.15;
-  --text-h2: 1.375rem; /* 22px */
-  --text-h2--line-height: 1.2;
-  --text-h3: 1.125rem; /* 18px */
-  --text-h3--line-height: 1.3;
-  --text-body: 0.9375rem; /* 15px */
+  /* Type scale — large contrasts are part of the identity */
+  --text-display: clamp(3rem, 8.5vw, 7.75rem); /* homepage masthead */
+  --text-display--line-height: 0.9;
+  --text-display--letter-spacing: -0.025em;
+  --text-h1: clamp(2.25rem, 4.6vw, 3.75rem);
+  --text-h1--line-height: 1;
+  --text-h1--letter-spacing: -0.015em;
+  --text-h2: clamp(1.625rem, 2.6vw, 2.125rem);
+  --text-h2--line-height: 1.1;
+  --text-h3: 1.3125rem; /* 21px */
+  --text-h3--line-height: 1.25;
+  --text-body: 1rem; /* 16px */
   --text-body--line-height: 1.6;
-  --text-secondary: 0.8125rem; /* 13px */
+  --text-secondary: 0.875rem; /* 14px */
   --text-secondary--line-height: 1.5;
-  --text-meta: 0.6875rem; /* 11px */
-  --text-meta--line-height: 1.4;
+  --text-meta: 0.75rem; /* 12px */
+  --text-meta--line-height: 1.35;
 
-  /* Radii: 4px small controls · 6px cards · 12px panels (Tailwind defaults
-     rounded-sm / rounded-md / rounded-xl) */
-  --radius-sm: 0.25rem;
-  --radius-md: 0.375rem;
-  --radius-xl: 0.75rem;
+  /* Square corners everywhere; only avatars and dots stay round (rounded-full). */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
 
   --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 @layer base {
   :root {
-    color-scheme: dark;
+    color-scheme: light;
   }
 
   html {
@@ -83,7 +94,15 @@
 
   body {
     @apply bg-canvas font-sans text-body text-fg;
-    font-feature-settings: "cv11", "ss01";
+    font-variant-numeric: lining-nums;
+    /* A barely-there paper grain (static SVG noise, 1 KB). */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.05 0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Editorial type is Bodoni at its optical size. */
+  .font-serif {
+    font-optical-sizing: auto;
+    font-weight: 400;
   }
 
   ::selection {
@@ -91,25 +110,45 @@
   }
 
   :focus-visible {
-    @apply rounded-sm outline-2 outline-offset-2 outline-accent;
+    @apply outline-2 outline-offset-2 outline-accent;
   }
 
-  /* Default motion: colour changes 150ms */
+  /* Default motion: colour changes 180ms */
   a,
   button,
   summary,
   input,
   select,
   textarea {
-    transition-property: color, background-color, border-color, opacity, box-shadow;
-    transition-duration: 150ms;
+    transition-property: color, background-color, border-color, opacity, text-decoration-color;
+    transition-duration: 180ms;
     transition-timing-function: var(--ease-out-soft);
+  }
+
+  hr {
+    @apply border-line;
   }
 }
 
 @layer components {
-  /* Read-only star row (RatingStars): one masked element per row instead of
-     five SVGs. Each star is 14px wide with a 3px gap (17px tile). */
+  /* Ink section: the same components, printed in reverse. */
+  .inverse {
+    --color-canvas: #1b1712;
+    --color-surface: #24201a;
+    --color-elevated: #2f2a22;
+    --color-line: #3d362c;
+    --color-line-strong: #7d7260;
+    --color-rule: #efe8da;
+    --color-fg: #efe8da;
+    --color-fg-muted: #c9bfac;
+    --color-fg-faint: #a89d89;
+    --color-accent: #d98a7c;
+    --color-accent-hover: #ebab9f;
+    background-color: var(--color-canvas);
+    color: var(--color-fg);
+  }
+
+  /* Read-only star row (RatingStars): one masked element per row. */
   .star-row {
     display: block;
     height: 14px;
@@ -121,20 +160,57 @@
       0 0 / 17px 14px repeat-x;
   }
 
-  /* Small uppercase label for metadata and section names (11–12px). */
+  /* Archive label: condensed grotesque, uppercase — houses, categories, metadata. */
   .eyebrow {
-    @apply font-sans text-meta font-semibold tracking-[0.12em] text-fg-faint uppercase;
+    @apply font-sans text-meta font-semibold tracking-[0.14em] text-fg-muted uppercase;
+    font-stretch: 72%;
   }
 
-  /* Section heading: the uppercase rule-underlined title Letterboxd-style
-     interfaces use above rows of content. */
+  /* Condensed grotesque without the caps (nav, buttons, chips). */
+  .font-condensed {
+    font-stretch: 75%;
+  }
+
+  /* Section heading: an italic Bodoni line, like a chapter title in a catalogue. */
   .section-title {
-    @apply text-secondary font-semibold tracking-[0.08em] text-fg-muted uppercase;
+    @apply font-serif text-h3 tracking-normal text-fg normal-case italic;
+  }
+
+  /* Big editorial numerals (ratings, counts, folios). */
+  .numeral {
+    @apply font-serif tabular-nums;
+    font-variant-numeric: lining-nums tabular-nums;
+    font-optical-sizing: auto;
+  }
+
+  /* Catalogue folio: "Nº 042". */
+  .folio {
+    @apply font-sans text-meta font-medium tracking-[0.08em] text-fg-faint tabular-nums;
+    font-stretch: 72%;
+  }
+
+  /* An ink rule with a title sitting on it — the house section divider. */
+  .rule-title {
+    @apply flex items-baseline justify-between gap-4 border-t border-rule pt-3;
   }
 
   /* Underlined text link. */
   .link-underline {
-    @apply underline decoration-line-strong decoration-1 underline-offset-4 hover:text-fg hover:decoration-accent;
+    @apply underline decoration-line-strong decoration-1 underline-offset-4 hover:text-accent hover:decoration-accent;
+  }
+
+  /* Gentle reveal for images once they load (opacity only: no layout shift). */
+  .fade-in {
+    animation: scentlog-fade 420ms var(--ease-out-soft) both;
+  }
+}
+
+@keyframes scentlog-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
 

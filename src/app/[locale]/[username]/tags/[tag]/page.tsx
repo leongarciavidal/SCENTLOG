@@ -52,8 +52,11 @@ export default async function TagPage({ params }: Props) {
   return (
     <Container className="py-10">
       <div className="flex flex-col gap-8">
-        <div className="flex flex-col gap-2 border-b border-line pb-5">
-          <Link href={`/${profile.username}/tags`} className="eyebrow self-start hover:text-fg">
+        <div className="flex flex-col gap-2 border-b border-rule pb-5">
+          <Link
+            href={`/${profile.username}/tags`}
+            className="eyebrow relative z-10 self-start hover:text-fg"
+          >
             ← {t("allTags")}
           </Link>
           <h2 className="text-h2 font-semibold tracking-[0.04em] uppercase">#{tag}</h2>

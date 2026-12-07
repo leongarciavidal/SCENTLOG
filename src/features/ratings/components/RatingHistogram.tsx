@@ -39,11 +39,8 @@ export async function RatingHistogram({
               ) : (
                 <span className="text-right">{label}</span>
               )}
-              <span className="h-2 overflow-hidden rounded-[2px] bg-elevated">
-                <span
-                  className="block h-full rounded-[2px] bg-accent/80"
-                  style={{ width: `${(n / max) * 100}%` }}
-                />
+              <span className="h-[7px] overflow-hidden border-b border-line-strong/60">
+                <span className="block h-full bg-fg" style={{ width: `${(n / max) * 100}%` }} />
               </span>
               <span>
                 <span className="sr-only">{t("bucketLabel", { value, count: n })} · </span>

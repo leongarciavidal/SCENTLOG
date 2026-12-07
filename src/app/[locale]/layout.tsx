@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DM_Serif_Display, Inter } from "next/font/google";
+import { Archivo, Bodoni_Moda } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -12,18 +12,20 @@ import { siteUrl } from "@/lib/env";
 
 import "../globals.css";
 
-const serif = DM_Serif_Display({
+// Editorial face: Bodoni Moda (SIL OFL), variable weight + optical size.
+const serif = Bodoni_Moda({
   subsets: ["latin"],
-  weight: "400",
   style: ["normal", "italic"],
-  variable: "--font-dm-serif",
+  axes: ["opsz"],
+  variable: "--font-bodoni",
   display: "swap",
 });
 
-const sans = Inter({
+// Interface face: Archivo (SIL OFL), variable weight + width (condensed labels).
+const sans = Archivo({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
+  axes: ["wdth"],
+  variable: "--font-archivo",
   display: "swap",
 });
 

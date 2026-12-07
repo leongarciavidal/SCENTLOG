@@ -37,7 +37,7 @@ export const PROFILE_STATS: { key: Exclude<keyof ProfileStats, "wishlist">; path
 ];
 
 /**
- * Letterboxd-style header: identity on the left, counters at the top right.
+ * Profile masthead: identity on the left, counters as a ledger at the top right.
  * On small screens the counters move to a quiet line at the end of the page
  * (ProfileStatsInline) so the header stays clean.
  */
@@ -104,11 +104,11 @@ export async function ProfileHeader({
         <div className="flex min-w-0 flex-1 flex-col items-center gap-2 text-center sm:flex-row sm:gap-7 sm:text-left">
           {/* The photo overlaps the banner, framed in the header's own colour. */}
           <div className="relative z-10 -mt-9 shrink-0 rounded-full bg-canvas sm:-mt-16">
-            <div className="rounded-full bg-surface p-1 lg:bg-surface/30">
+            <div className="rounded-full bg-canvas p-1">
               {profile.is_founder ? (
                 <span className="relative inline-flex shrink-0" title={t("founderTitle")}>
                   <span className="rounded-full bg-gradient-to-br from-accent-hover via-accent to-accent/60 p-[3px]">
-                    <span className="block rounded-full bg-surface p-[2px]">
+                    <span className="block rounded-full bg-canvas p-[2px]">
                       <Avatar url={profile.avatar_url} name={name} size="lg" priority />
                     </span>
                   </span>
@@ -128,7 +128,9 @@ export async function ProfileHeader({
           </div>
           <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2 sm:pt-4">
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-start">
-              <h1 className="font-serif text-h2 break-words sm:text-h1">{name}</h1>
+              <h1 className="font-serif text-h1 break-words sm:text-[clamp(2.75rem,5vw,4.25rem)] sm:leading-[0.95]">
+                {name}
+              </h1>
               <div className="flex items-center gap-2 max-sm:hidden">
                 {isOwn ? (
                   <Link
@@ -143,13 +145,13 @@ export async function ProfileHeader({
                 <ProfileOptions username={profile.username} isOwn={isOwn} />
               </div>
             </div>
-            <p className="flex items-center gap-2 text-secondary text-fg-faint">
+            <p className="folio flex items-center gap-2 text-secondary">
               @{profile.username}
               {profile.is_demo ? <DemoBadge /> : null}
               {profile.is_founder ? (
                 <span
                   title={t("founderTitle")}
-                  className="inline-flex items-center gap-1 rounded-sm bg-accent/15 px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-accent uppercase"
+                  className="inline-flex items-center gap-1 border border-accent px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-accent uppercase"
                 >
                   <svg
                     viewBox="0 0 24 24"
@@ -164,11 +166,11 @@ export async function ProfileHeader({
               ) : null}
             </p>
             {profile.bio ? (
-              <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted max-sm:order-last">
+              <p className="max-w-2xl font-serif text-[1.1875rem] leading-snug whitespace-pre-line text-fg-muted italic max-sm:order-last">
                 {profile.bio}
               </p>
             ) : null}
-            <p className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-fg-faint sm:justify-start">
+            <p className="folio flex flex-wrap justify-center gap-x-4 gap-y-1 sm:justify-start">
               {profile.location ? (
                 <span className="inline-flex items-center gap-1.5">
                   <svg
@@ -197,19 +199,14 @@ export async function ProfileHeader({
             </p>
           </div>
         </div>
-        <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-y-5 lg:pt-5">
+        <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-x-3 lg:gap-y-5 lg:pt-5">
           {PROFILE_STATS.map(({ key, path }) => (
-            <div
-              key={key}
-              className="flex flex-col items-center text-center lg:border-l lg:border-line lg:[&:nth-child(4n+1)]:border-l-0"
-            >
-              <dt className="order-2 text-[0.625rem] font-semibold tracking-[0.12em] text-fg-faint uppercase">
-                {ts(key)}
-              </dt>
+            <div key={key} className="flex flex-col items-start border-t border-rule pt-2 pr-3">
+              <dt className="eyebrow order-2 text-[0.625rem] text-fg-faint">{ts(key)}</dt>
               <dd className="order-1">
                 <Link
                   href={`/${profile.username}${path}`}
-                  className="text-h2 font-semibold text-fg tabular-nums hover:text-accent"
+                  className="numeral text-[2.25rem] leading-none text-fg hover:text-accent"
                 >
                   {format.number(stats[key])}
                 </Link>

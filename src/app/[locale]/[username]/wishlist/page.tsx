@@ -39,7 +39,7 @@ export default async function WishlistPage({ params }: Props) {
 
   return (
     <Container className="flex flex-col gap-8 py-10">
-      <h2 className="section-title border-b border-line pb-5">
+      <h2 className="section-title border-b border-rule pb-5">
         {t("count", { count: entries.length })}
       </h2>
       {entries.length === 0 ? (

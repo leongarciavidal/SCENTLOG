@@ -120,11 +120,11 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   };
   const filtered = Boolean(query.q || query.family || query.year);
   const control =
-    "h-9 rounded-sm border border-line-strong bg-elevated px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
+    "h-9 border border-line-strong bg-canvas/60 px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
 
   return (
     <Container className="flex flex-col gap-8 py-10">
-      <div className="flex flex-col gap-4 border-b border-line pb-5 lg:flex-row lg:items-end lg:justify-between">
+      <div className="flex flex-col gap-4 border-b border-rule pb-5 lg:flex-row lg:items-end lg:justify-between">
         <h2 className="section-title">
           {t("ownedCount", { count: entries.length })}
           {filtered ? (

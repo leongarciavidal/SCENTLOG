@@ -20,19 +20,16 @@ export async function JournalHomeSection({
   if (!featured) return null;
 
   return (
-    <section aria-labelledby="journal-title" className="border-t border-line">
-      <Container className="py-10 sm:py-12">
-        <div className="mb-8 flex items-end justify-between gap-6 border-b border-line pb-4">
-          <div className="flex flex-col gap-4">
+    <section aria-labelledby="journal-title">
+      <Container className="py-12 sm:py-16">
+        <div className="rule-title mb-10">
+          <div className="flex flex-col gap-2">
             <p className="eyebrow">{t("eyebrow")}</p>
-            <h2 id="journal-title" className="font-serif text-h2">
+            <h2 id="journal-title" className="font-serif text-h1">
               {t("homeTitle")}
             </h2>
           </div>
-          <Link
-            href="/journal"
-            className="shrink-0 text-xs font-semibold tracking-[0.12em] text-fg-muted uppercase hover:text-accent"
-          >
+          <Link href="/journal" className="eyebrow shrink-0 hover:text-accent">
             {t("viewAll")} →
           </Link>
         </div>
@@ -44,7 +41,7 @@ export async function JournalHomeSection({
           {others.length > 0 ? (
             <ul className="flex flex-col gap-6 lg:col-span-5">
               {others.map((article) => (
-                <li key={article.id} className="border-b border-line pb-6 last:border-0">
+                <li key={article.id} className="border-b border-rule pb-6 last:border-0">
                   <ArticleCard article={article} locale={locale} variant="row" />
                 </li>
               ))}

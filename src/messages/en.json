@@ -64,7 +64,8 @@
     "reviewBy": "by {username}",
     "notConfigured": "Supabase is not configured. Copy .env.example to .env.local and add your project keys (see README).",
     "loadError": "The catalogue could not be loaded right now. Please try again in a moment.",
-    "viewAll": "View all fragrances"
+    "viewAll": "View all fragrances",
+    "leadLabel": "Today's specimen"
   },
   "Fragrance": {
     "notRated": "Not yet rated",

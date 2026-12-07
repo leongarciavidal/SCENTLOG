@@ -39,7 +39,7 @@ export default async function UserReviewsPage({ params }: Props) {
   return (
     <Container className="py-10">
       <div className="flex max-w-4xl flex-col gap-2">
-        <h2 className="section-title border-b border-line pb-5">
+        <h2 className="section-title border-b border-rule pb-5">
           {t("userReviewsCount", { count: reviews.length })}
         </h2>
         {reviews.length === 0 ? (

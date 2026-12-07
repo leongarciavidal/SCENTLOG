@@ -80,7 +80,7 @@ export default async function SourcesPage({
       )}
 
       <section className="flex flex-col gap-4">
-        <h2 className="section-title border-b border-line pb-3">{t("addSource")}</h2>
+        <h2 className="section-title border-b border-rule pb-3">{t("addSource")}</h2>
         <SourceForm />
       </section>
     </div>

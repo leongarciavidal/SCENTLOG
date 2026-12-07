@@ -9,8 +9,8 @@ export default function GlobalError({ reset }: { error: Error; reset: () => void
     <html lang="en">
       <body
         style={{
-          background: "#0e0e0d",
-          color: "#ede8df",
+          background: "#1b1712",
+          color: "#efe8da",
           fontFamily: "Georgia, serif",
           padding: "15vh 8vw",
         }}
@@ -24,8 +24,8 @@ export default function GlobalError({ reset }: { error: Error; reset: () => void
           style={{
             marginTop: 24,
             padding: "12px 24px",
-            background: "#ede8df",
-            color: "#0e0e0d",
+            background: "#efe8da",
+            color: "#1b1712",
             border: 0,
             cursor: "pointer",
           }}

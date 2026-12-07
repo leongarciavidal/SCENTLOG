@@ -23,8 +23,7 @@ export async function UserMenu({
 }) {
   const t = await getTranslations("Nav");
   const locale = await getLocale();
-  const itemClass =
-    "block rounded-sm px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
+  const itemClass = "block px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
 
   return (
     <DropdownDetails className="group relative">
@@ -42,7 +41,7 @@ export async function UserMenu({
           <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       </summary>
-      <div className="absolute right-0 z-50 mt-2 w-52 rounded-md border border-line bg-surface p-1.5 shadow-xl shadow-black/40">
+      <div className="absolute right-0 z-50 mt-3 w-56 border border-rule bg-canvas p-1.5 shadow-[6px_6px_0_0_rgba(27,23,18,0.12)]">
         <Link href={`/${username}`} className={itemClass}>
           {t("profile")}
         </Link>
@@ -66,7 +65,7 @@ export async function UserMenu({
             {t("journalAdmin")}
           </Link>
         ) : null}
-        <div className="my-1.5 h-px bg-line" />
+        <div className="my-1.5 h-px bg-line-strong" />
         <form action={signOut.bind(null, locale)}>
           <button type="submit" className={`${itemClass} w-full text-left`}>
             {t("signOut")}

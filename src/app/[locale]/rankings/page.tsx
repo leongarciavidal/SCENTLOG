@@ -88,14 +88,14 @@ export default async function RankingsPage({ params, searchParams }: Props) {
     filters.brand || filters.family || filters.concentration || filters.gender,
   );
   const selectClass =
-    "h-9 rounded-sm border border-line-strong bg-elevated px-2 text-sm text-fg focus:border-accent focus:outline-none";
+    "h-9 border-0 border-b border-line-strong bg-transparent px-0 text-sm font-normal tracking-normal text-fg normal-case [font-stretch:100%] focus:border-accent focus:outline-none";
 
   return (
     <>
       <section className="border-b border-line">
         <Container className="flex flex-col gap-4 pt-10 sm:pt-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="font-serif text-h1">{t("title")}</h1>
+          <h1 className="font-serif text-display">{t("title")}</h1>
           {demoNote ? <p className="text-xs text-fg-faint">{td("ratingsNote")}</p> : null}
           <nav aria-label={t("kindsLabel")} className="-mx-4 mt-4 overflow-x-auto px-4">
             <ul className="flex gap-6 whitespace-nowrap">
@@ -133,7 +133,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
           {filters.kind !== "best" ? (
             <input type="hidden" name="kind" value={filters.kind} />
           ) : null}
-          <label className="flex flex-col gap-1 text-xs text-fg-faint">
+          <label className="eyebrow flex flex-col gap-1.5">
             {t("brand")}
             <select name="brand" defaultValue={filters.brand ?? ""} className={selectClass}>
               <option value="">{t("any")}</option>
@@ -144,7 +144,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
               ))}
             </select>
           </label>
-          <label className="flex flex-col gap-1 text-xs text-fg-faint">
+          <label className="eyebrow flex flex-col gap-1.5">
             {t("family")}
             <select name="family" defaultValue={filters.family ?? ""} className={selectClass}>
               <option value="">{t("any")}</option>
@@ -155,7 +155,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
               ))}
             </select>
           </label>
-          <label className="flex flex-col gap-1 text-xs text-fg-faint">
+          <label className="eyebrow flex flex-col gap-1.5">
             {t("concentration")}
             <select
               name="concentration"
@@ -170,7 +170,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
               ))}
             </select>
           </label>
-          <label className="flex flex-col gap-1 text-xs text-fg-faint">
+          <label className="eyebrow flex flex-col gap-1.5">
             {t("gender")}
             <select name="gender" defaultValue={filters.gender ?? ""} className={selectClass}>
               <option value="">{t("any")}</option>
@@ -183,7 +183,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
           </label>
           <button
             type="submit"
-            className="h-9 rounded-sm border border-line-strong px-4 text-sm text-fg-muted hover:border-accent hover:text-fg"
+            className="font-condensed h-9 border border-fg px-4 text-[0.8125rem] font-semibold tracking-[0.08em] text-fg uppercase hover:bg-fg hover:text-canvas"
           >
             {t("apply")}
           </button>
@@ -202,14 +202,14 @@ export default async function RankingsPage({ params, searchParams }: Props) {
             {hasFilters ? t("emptyFiltered") : t("empty")}
           </p>
         ) : (
-          <ol className="flex flex-col divide-y divide-line border-y border-line">
+          <ol className="flex flex-col divide-y divide-line border-y border-rule">
             {ranking.items.map(({ position, votes, average, fragrance }) => (
               <li key={fragrance.id}>
                 <Link
                   href={`/fragrances/${fragrance.slug}`}
                   className="group grid grid-cols-[2rem_3.5rem_minmax(0,1fr)] items-center gap-3 py-3 sm:grid-cols-[2.5rem_4rem_minmax(0,1fr)_auto] sm:gap-5"
                 >
-                  <span className="text-right font-serif text-h3 text-fg-faint tabular-nums">
+                  <span className="numeral text-right text-[1.75rem] text-accent italic">
                     {position}
                   </span>
                   <FragranceArtwork
@@ -223,7 +223,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                   />
                   <span className="flex min-w-0 flex-col gap-0.5">
                     <span className="eyebrow truncate">{fragrance.brand.name}</span>
-                    <span className="truncate font-semibold text-fg group-hover:text-accent">
+                    <span className="truncate font-serif text-[1.25rem] leading-tight text-fg group-hover:text-accent">
                       {fragrance.name}
                     </span>
                     <span className="text-xs text-fg-faint">
@@ -231,7 +231,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                       {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
                     </span>
                     <span className="mt-1 flex items-center gap-2 text-xs text-fg-muted sm:hidden">
-                      <span className="font-semibold text-fg tabular-nums">{fmt(average)}</span>
+                      <span className="numeral text-[1.125rem] text-fg">{fmt(average)}</span>
                       <RatingStars
                         rating={average}
                         label={tr("averageLabel", { rating: fmt(average) })}
@@ -245,7 +245,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                         rating={average}
                         label={tr("averageLabel", { rating: fmt(average) })}
                       />
-                      <span className="w-10 text-right text-h3 font-semibold text-fg tabular-nums">
+                      <span className="numeral w-14 text-right text-[2rem] leading-none text-fg">
                         {fmt(average)}
                       </span>
                     </span>

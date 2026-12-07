@@ -20,7 +20,7 @@ export function RatingStars({
 
   return (
     <span role="img" aria-label={label} className={cn("relative inline-flex", className)}>
-      <span aria-hidden="true" className="star-row text-line-strong" />
+      <span aria-hidden="true" className="star-row text-line-strong/60" />
       <span
         aria-hidden="true"
         className="star-row absolute inset-y-0 left-0 text-accent"

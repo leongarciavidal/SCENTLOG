@@ -60,7 +60,7 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
           }}
           placeholder={t("searchPlaceholder")}
           aria-label={t("searchPlaceholder")}
-          className="h-12 rounded-sm border border-line-strong bg-elevated px-4 text-fg placeholder:text-fg-faint focus:border-fg focus:outline-none"
+          className="h-12 border border-line-strong bg-canvas/60 px-4 text-fg placeholder:text-fg-faint focus:border-fg focus:outline-none"
         />
         {results.length > 0 ? (
           <ul
@@ -212,7 +212,7 @@ function ItemNote({ listId, item }: { listId: string; item: Item }) {
         autoFocus
         onChange={(e) => setValue(e.target.value)}
         aria-describedby={`${id}-hint`}
-        className="min-h-16 w-full resize-y rounded-sm border border-line-strong bg-elevated px-3 py-2 text-sm leading-relaxed text-fg focus:border-accent focus:outline-none"
+        className="min-h-16 w-full resize-y border border-line-strong bg-canvas/60 px-3 py-2 text-sm leading-relaxed text-fg focus:border-accent focus:outline-none"
       />
       <p id={`${id}-hint`} className="text-xs text-fg-faint">
         {failed ? <span className="text-danger">{t("noteError")} </span> : null}

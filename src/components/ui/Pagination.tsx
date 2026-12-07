@@ -29,12 +29,12 @@ export async function Pagination({
   if (pageCount <= 1) return null;
   const t = await getTranslations("Catalogue");
   const linkClass =
-    "inline-flex h-10 min-w-10 items-center justify-center px-3 text-sm transition-colors";
+    "numeral inline-flex h-10 min-w-10 items-center justify-center px-3 text-body transition-colors";
 
   return (
     <nav
       aria-label={t("pagination")}
-      className="flex items-center justify-between gap-4 border-t border-line pt-8"
+      className="flex items-center justify-between gap-4 border-t border-rule pt-6"
     >
       {page > 1 ? (
         <Link
@@ -60,9 +60,7 @@ export async function Pagination({
                 aria-current={item === page ? "page" : undefined}
                 className={cn(
                   linkClass,
-                  item === page
-                    ? "border border-line-strong text-fg"
-                    : "text-fg-faint hover:text-fg",
+                  item === page ? "bg-fg text-canvas" : "text-fg-faint hover:text-fg",
                 )}
               >
                 {item}

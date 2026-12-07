@@ -74,7 +74,7 @@ export default async function ActivityPage({ params, searchParams }: Props) {
       <div className="flex max-w-3xl flex-col gap-6">
         <nav
           aria-label={t("filtersLabel")}
-          className="flex flex-wrap gap-2 border-b border-line pb-5"
+          className="flex flex-wrap gap-2 border-b border-rule pb-5"
         >
           {FILTERS.map((key) => (
             <Link

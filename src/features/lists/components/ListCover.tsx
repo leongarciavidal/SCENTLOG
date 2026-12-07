@@ -22,7 +22,7 @@ export function ListCover({
       <img
         src={list.cover_image_url}
         alt=""
-        className={cn("aspect-[3/2] w-full rounded-md object-cover", className)}
+        className={cn("fade-in aspect-[3/2] w-full object-cover", className)}
       />
     );
   }
@@ -32,12 +32,12 @@ export function ListCover({
     <div
       aria-hidden="true"
       className={cn(
-        "relative flex aspect-[3/2] w-full flex-col justify-between overflow-hidden bg-surface p-5",
+        "relative flex aspect-[3/2] w-full flex-col justify-between overflow-hidden border border-rule bg-canvas p-5",
         large && "p-8 sm:p-10",
         className,
       )}
     >
-      <div className="absolute inset-y-0 right-0 flex w-1/3">
+      <div className="absolute inset-y-0 right-0 flex w-1/3 border-l border-rule">
         {(preview.length ? preview : [{ fragrance: null }]).map((item, index) => (
           <span
             key={index}
@@ -48,7 +48,7 @@ export function ListCover({
       </div>
       <span
         className={cn(
-          "relative max-w-[60%] font-serif leading-[0.95] text-fg/90",
+          "relative max-w-[60%] font-serif leading-[0.95] text-fg italic",
           large ? "line-clamp-4 text-[1.625rem] sm:text-[2.5rem]" : "line-clamp-2 text-xl",
         )}
       >
@@ -63,10 +63,7 @@ export function ListCover({
       >
         {preview.map((item, index) =>
           item.fragrance ? (
-            <li
-              key={index}
-              className="truncate text-[0.625rem] tracking-[0.15em] text-fg/50 uppercase"
-            >
+            <li key={index} className="folio truncate text-fg-muted">
               {item.fragrance.name}
             </li>
           ) : null,

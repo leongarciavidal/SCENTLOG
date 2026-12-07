@@ -42,7 +42,7 @@ export function ProfileOptions({
           "flex cursor-pointer list-none items-center justify-center rounded-sm text-fg-muted hover:text-fg [&::-webkit-details-marker]:hidden",
           plain
             ? "size-9 bg-canvas/70 backdrop-blur-sm hover:bg-canvas"
-            : "h-8 w-9 border border-line-strong bg-elevated",
+            : "h-8 w-9 border border-line-strong bg-canvas/60",
         )}
       >
         <svg
@@ -56,7 +56,7 @@ export function ProfileOptions({
           <circle cx="13" cy="8" r="1.4" />
         </svg>
       </summary>
-      <div className="absolute right-0 z-30 mt-2 w-56 rounded-md border border-line bg-surface p-1.5 shadow-xl shadow-black/40">
+      <div className="absolute right-0 z-30 mt-2 w-56 border border-rule bg-canvas p-1.5 shadow-[6px_6px_0_0_rgba(27,23,18,0.12)]">
         <button type="button" onClick={copyLink} className={ITEM}>
           <span aria-live="polite">{copied ? t("linkCopied") : t("copyLink")}</span>
         </button>

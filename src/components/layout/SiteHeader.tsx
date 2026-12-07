@@ -37,8 +37,8 @@ export async function SiteHeader() {
   const [profile, journal] = await Promise.all([getCurrentProfile(), hasPublishedJournal()]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-canvas/90 backdrop-blur-md">
-      <Container className="flex h-14 items-center justify-between gap-3 sm:h-16 sm:gap-6">
+    <header className="sticky top-0 z-40 border-b border-rule bg-canvas/95 backdrop-blur-sm">
+      <Container className="flex h-14 items-center justify-between gap-3 sm:h-[4.25rem] sm:gap-6">
         <Wordmark />
         <div className="flex items-center gap-3 sm:gap-6">
           <nav aria-label={t("label")} className="flex items-center gap-3 sm:gap-4 lg:gap-6">
@@ -49,7 +49,7 @@ export async function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-xs font-semibold tracking-[0.02em] text-fg-muted uppercase hover:text-fg sm:text-secondary sm:tracking-[0.06em]",
+                  "font-condensed text-[0.75rem] font-semibold tracking-[0.1em] text-fg-muted uppercase decoration-accent decoration-1 underline-offset-[6px] hover:text-fg hover:underline sm:text-[0.8125rem] sm:tracking-[0.14em]",
                   !item.mobile && "hidden lg:inline",
                 )}
               >
@@ -67,10 +67,10 @@ export async function SiteHeader() {
               isAdmin={profile.is_admin}
             />
           ) : (
-            <div className="flex items-center gap-4 border-l border-line pl-3 sm:border-0 sm:pl-0">
+            <div className="flex items-center gap-4 border-l border-line-strong pl-3 sm:border-0 sm:pl-0">
               <Link
                 href="/login"
-                className="text-xs font-semibold tracking-[0.02em] text-fg-muted uppercase hover:text-fg sm:text-secondary sm:tracking-[0.06em]"
+                className="font-condensed text-[0.75rem] font-semibold tracking-[0.1em] text-fg-muted uppercase decoration-accent decoration-1 underline-offset-[6px] hover:text-fg hover:underline sm:text-[0.8125rem] sm:tracking-[0.14em]"
               >
                 {t("signIn")}
               </Link>

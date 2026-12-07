@@ -35,7 +35,7 @@ export default async function TagsPage({ params }: Props) {
 
   return (
     <Container className="flex flex-col gap-8 py-10">
-      <div className="flex flex-col gap-2 border-b border-line pb-5">
+      <div className="flex flex-col gap-2 border-b border-rule pb-5">
         <h2 className="section-title">{t("count", { count: tags.length })}</h2>
         <p className="text-xs text-fg-faint">{t("explain")}</p>
       </div>

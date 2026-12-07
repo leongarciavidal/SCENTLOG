@@ -23,9 +23,11 @@ export async function AuthShell({
 
   return (
     <Container className="grid min-h-[calc(100dvh-4rem)] gap-16 py-16 lg:grid-cols-12 lg:gap-12 lg:py-0">
-      <aside className="relative hidden overflow-hidden border-r border-line lg:col-span-6 lg:flex lg:items-end lg:pr-12 lg:pb-20">
-        <div className="absolute inset-y-16 right-12 left-0 bg-[radial-gradient(ellipse_at_30%_20%,rgba(111,154,125,0.10),transparent_60%)]" />
-        <blockquote className="relative max-w-md font-serif text-[2.5rem] leading-[1.1] text-fg/90 italic">
+      <aside className="relative hidden flex-col justify-between border-r border-rule lg:col-span-6 lg:flex lg:pt-20 lg:pr-12 lg:pb-20">
+        <span aria-hidden="true" className="font-serif text-[9rem] leading-[0.6] text-accent">
+          &ldquo;
+        </span>
+        <blockquote className="relative max-w-md font-serif text-[2.75rem] leading-[1.08] text-fg italic">
           {t("asideQuote")}
         </blockquote>
       </aside>
@@ -39,7 +41,7 @@ export async function AuthShell({
           </header>
           {children}
           {footer ? (
-            <div className="border-t border-line pt-6 text-sm text-fg-muted">{footer}</div>
+            <div className="border-t border-rule pt-6 text-sm text-fg-muted">{footer}</div>
           ) : null}
         </div>
       </section>

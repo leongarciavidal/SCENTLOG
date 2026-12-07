@@ -12,7 +12,7 @@ export async function LegalPage({ doc, locale }: { doc: LegalDoc; locale: string
   return (
     <Container className="py-10 sm:py-12">
       <article className="max-w-2xl">
-        <header className="mb-8 flex flex-col gap-4 border-b border-line pb-6">
+        <header className="mb-8 flex flex-col gap-4 border-b border-rule pb-6">
           <p className="eyebrow">{t("eyebrow")}</p>
           <h1 className="font-serif text-h1">{document.title}</h1>
           <p className="text-xs text-fg-faint">

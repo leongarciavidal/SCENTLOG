@@ -1,28 +1,10 @@
 import Image from "next/image";
 
+import { listTone } from "@/features/lists/tones";
 import { cn } from "@/lib/utils";
-
-/** Muted background tones per olfactive family, used when there is no photo. */
-// Slate base (#1d242c) with a faint tint per family, in tune with the palette.
-const FAMILY_TONES: Array<[prefix: string, tone: string]> = [
-  ["amber", "#2a2520"],
-  ["gourmand", "#2b241e"],
-  ["leather", "#28231f"],
-  ["floral", "#28222a"],
-  ["chypre", "#232823"],
-  ["citrus", "#29281f"],
-  ["green", "#1f2a25"],
-  ["aromatic", "#1f2829"],
-  ["woody", "#25252a"],
-];
 
 function isLocalUrl(url: string) {
   return /^https?:\/\/(127\.0\.0\.1|localhost)(:|\/)/.test(url);
-}
-
-function toneFor(familySlug: string | null | undefined) {
-  if (!familySlug) return "#1d242c";
-  return FAMILY_TONES.find(([prefix]) => familySlug.startsWith(prefix))?.[1] ?? "#1d242c";
 }
 
 type Props = {
@@ -61,7 +43,7 @@ export function FragranceArtwork({
     return (
       <div
         className={cn(
-          "relative aspect-[4/5] overflow-hidden rounded-md bg-surface ring-1 ring-line transition-shadow duration-150 ring-inset group-hover:ring-2 group-hover:ring-accent",
+          "relative aspect-[4/5] overflow-hidden bg-surface outline outline-1 -outline-offset-1 outline-line",
           className,
         )}
       >
@@ -76,7 +58,7 @@ export function FragranceArtwork({
           sizes={
             size === "large" ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 25vw, 50vw"
           }
-          className="object-cover"
+          className="fade-in object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none"
         />
       </div>
     );
@@ -85,18 +67,15 @@ export function FragranceArtwork({
   return (
     <div
       aria-hidden="true"
-      className={cn(
-        "relative aspect-[4/5] overflow-hidden rounded-md ring-1 ring-line transition-shadow duration-150 ring-inset group-hover:ring-2 group-hover:ring-accent",
-        className,
-      )}
-      style={{ backgroundColor: toneFor(familySlug) }}
+      className={cn("relative aspect-[4/5] overflow-hidden text-ink", className)}
+      style={{ backgroundColor: listTone(familySlug) }}
     >
-      {/* Soft vignette for depth */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(255,255,255,0.05),transparent_65%)]" />
+      {/* Light falling across the paper */}
+      <div className="absolute inset-0 bg-[linear-gradient(160deg,rgba(255,255,255,0.35),transparent_55%)]" />
 
       <div
         className={cn(
-          "absolute flex flex-col justify-between rounded-sm border border-fg/10",
+          "absolute flex flex-col justify-between border border-ink/70 transition-colors duration-300 group-hover:border-accent",
           size === "large"
             ? "inset-5 p-5 sm:inset-6 sm:p-6"
             : size === "compact"
@@ -108,7 +87,7 @@ export function FragranceArtwork({
       >
         <span
           className={cn(
-            "truncate font-semibold text-fg/60 uppercase",
+            "truncate font-semibold text-ink/70 uppercase [font-stretch:72%]",
             size === "thumb" && "hidden",
             size === "compact"
               ? "text-[0.5rem] tracking-[0.06em] sm:text-[0.625rem] sm:tracking-[0.12em]"
@@ -120,7 +99,7 @@ export function FragranceArtwork({
 
         <span
           className={cn(
-            "font-serif leading-[1.05] text-balance text-fg/90",
+            "font-serif leading-[1.02] text-balance text-ink italic",
             size === "large"
               ? "text-[2rem] sm:text-[2.5rem]"
               : size === "compact"
@@ -135,7 +114,7 @@ export function FragranceArtwork({
 
         <span
           className={cn(
-            "items-end justify-between text-fg/50",
+            "items-end justify-between border-t border-ink/30 pt-1 text-ink/65 [font-stretch:72%]",
             size === "compact" ? "hidden sm:flex" : size === "thumb" ? "hidden" : "flex",
           )}
         >
