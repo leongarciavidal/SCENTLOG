@@ -1,0 +1,134 @@
+# Penhaligon's — complete catalogue expansion (2026-12-07).
+# Sources:
+#  - Current products: the OFFICIAL product sitemaps published by penhaligons.com (UK, US, international).
+#    Name and concentration come from each product's official URL; when the URL states no concentration,
+#    it stays "other" (conf=low). Samples, travel sizes, "unboxed" duplicates, sets and home/body products excluded.
+#  - Launch years, perfumers and historic names: Wikipedia's Penhaligon's article (secondary source).
+#    Lines enriched from it carry "ysrc=wikipedia"; historic lines cite it as src with conf=low.
+#    Wikipedia does not say which historic fragrances are discontinued, so no status is set.
+# Not imported (pending review): "Eau de Audacity" (spelt "Eau the Audacity" in the official URL),
+#  "The Dandy" (2024; possibly the same as A London Dandy), "Mr Harrod" (2017; possibly
+#  The Remarkable Success of Mr Harrod). The "-intense" pages are linked to their originals.
+penhaligons|Castile|edt|1998|||Olivier Cresp||||||src=https://www.penhaligons.com/uk/en/p/castile-eau-de-toilette-100ml--000000000065161333;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Hammam Bouquet|edt|1872|||William Penhaligon||||||src=https://www.penhaligons.com/uk/en/p/hammam-bouquet-eau-de-toilette-100ml--000000000065161332;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Blenheim Bouquet|edt|1902|||William Penhaligon||||||src=https://www.penhaligons.com/uk/en/p/blenheim-bouquet-eau-de-toilette-30ml--000000000065173449;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Bluebell|edt|1978|||Michael Pickthall||||||src=https://www.penhaligons.com/uk/en/p/bluebell-eau-de-toilette-100ml--000000000065223836;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Lily of the Valley|edt|1976|||Michael Pickthall||||||src=https://www.penhaligons.com/uk/en/p/lily-of-the-valley-eau-de-toilette-100ml--000000000065223845;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Orange Blossom|edt|1976|||||||||src=https://www.penhaligons.com/us/en/p/orange-blossom-eau-de-toilette-15ml--000000000065155376;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Gardenia|edt|1976|||||||||src=https://www.penhaligons.com/us/en/p/gardenia-eau-de-toilette-100ml--000000000065161329;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Sartorial|edt|2010|||Bertrand Duchaufour||||||src=https://www.penhaligons.com/uk/en/p/sartorial-eau-de-toilette-100ml--000000000065229708;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Juniper Sling|edt|2011|||Olivier Cresp||||||src=https://www.penhaligons.com/uk/en/p/juniper-sling-eau-de-toilette-100ml--000000000065227797;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Opus 1870|edt|2005|||||||||src=https://www.penhaligons.com/uk/en/p/opus-1870-eau-de-toilette-100ml--000000000065223842;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Luna|edt|2016|||||||||src=https://www.penhaligons.com/uk/en/p/luna-eau-de-toilette-30ml--000000000065223850;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Lothair|edt|2014|||Bertrand Duchaufour||||||src=https://www.penhaligons.com/us/en/p/lothair-edt-100ml-unboxed-100ml--000000006512158801;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Bayolea|edt|2014|||||||||src=https://www.penhaligons.com/us/en/p/bayolea-edt-100ml-unboxed-100ml--000000000065121587;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Racquets|edt||||||||||src=https://www.penhaligons.com/us/en/p/racquets-eau-de-toilette-30ml--000000000065172494;verified=2026-12-07;conf=medium
+penhaligons|Racquets|edp||||||||||src=https://www.penhaligons.com/us/en/p/racquets-eau-de-parfum-100ml--000000000065148171;verified=2026-12-07;conf=medium
+penhaligons|Empressa|edp|2014|||Mike Parrott||||||src=https://www.penhaligons.com/uk/en/p/empressa-eau-de-parfum-10ml--000000000065194614;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Empressa|edt||||||||||src=https://www.penhaligons.com/us/en/p/empressa-eau-de-toilette-30ml--000000000065151254;verified=2026-12-07;conf=medium
+penhaligons|Endymion|edc|2003|||||||||src=https://www.penhaligons.com/uk/en/p/endymion-eau-de-cologne-10ml--000000000065194615;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Endymion Concentré|edp|||||||||penhaligons-endymion-edc|src=https://www.penhaligons.com/uk/en/p/endymion-concentre-eau-de-parfum-30ml--000000000065191702;verified=2026-12-07;conf=medium
+penhaligons|Quercus|edc|1996|||Christian Provenzano||||||src=https://www.penhaligons.com/uk/en/p/quercus-eau-de-cologne-10ml--000000000065201545;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Douro|edc|1911|||||||||src=https://www.penhaligons.com/us/en/p/douro-eau-de-cologne-100ml--000000000065168766;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Halfeti|edp|2015|||Christian Provenzano||||||src=https://www.penhaligons.com/uk/en/p/halfeti-eau-de-parfum-10ml--000000000065194611;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Halfeti Leather|edp|2020|||Christian Provenzano|||||penhaligons-halfeti-edp|src=https://www.penhaligons.com/uk/en/p/halfeti-leather-eau-de-parfum-100ml--000000000065225963;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Halfeti Cedar|other|2020|||Christian Provenzano|||||penhaligons-halfeti-edp|src=https://www.penhaligons.com/uk/en/p/halfeti-cedar-5ml-5ml--000000000065171282;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Babylon|edp|2019|||||||||src=https://www.penhaligons.com/uk/en/p/babylon-eau-de-parfum-100ml--000000000065225907;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Cairo|edp|2019|||Christophe Raynaud||||||src=https://www.penhaligons.com/uk/en/p/cairo-eau-de-parfum-30ml--000000000065190236;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Vaara|edp|2013|||Bertrand Duchaufour||||||src=https://www.penhaligons.com/us/en/p/vaara-eau-de-parfum-100ml--000000000065120946;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Oud de Nil|edp|2016|||Christian Provenzano||||||src=https://www.penhaligons.com/us/en/p/oud-del-nil-unboxed-eau-de-parfum-100ml--000000000065124202;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Agarwood|edp|2017|||Christian Provenzano||||||src=https://www.penhaligons.com/us/en/p/agarwood-unboxed-eau-de-parfum-100ml--000000000065161935;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Elisabethan Rose|edp|1910|||||||||src=https://www.penhaligons.com/uk/en/p/elisabethan-rose-eau-de-parfum-100ml--000000000065223837;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Artemisia|edp|2002|||||||||src=https://www.penhaligons.com/uk/en/p/artemisia-eau-de-parfum-30ml--000000000065168728;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Savoy Steam|edp|2017|||Juliette Karagueuzoglou||||||src=https://www.penhaligons.com/us/en/p/savoy-steam-unboxed-eau-de-parfum-100ml--000000000065142488;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Highgrove Bouquet|edp|2022|||Julie Pluchet||||||src=https://www.penhaligons.com/uk/en/p/highgrove-bouquet-eau-de-parfum-100ml--000000000065184049;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Daphne Bouquet|edp|2025|||Antoine Maisondieu||||||src=https://www.penhaligons.com/uk/en/p/daphne-bouquet-eau-de-parfum-100ml--000000000065207524;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Liquid Love|edp|2023|||Nicolas Beaulieu||||||src=https://www.penhaligons.com/uk/en/p/liquid-love-eau-de-parfum-50ml--000000000065217590;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|A Kiss of Bliss|edp|2023|||||||||src=https://www.penhaligons.com/uk/en/p/a-kiss-of-bliss-eau-de-parfum-50ml--000000000065217586;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|A Balm of Calm|edp|2023|||||||||src=https://www.penhaligons.com/uk/en/p/a-balm-of-calm-eau-de-parfum-50ml--000000000065217587;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Solaris|edp|2023|||Alienor Massenet||||||src=https://www.penhaligons.com/uk/en/p/solaris-eau-de-parfum-30ml--000000000065223852;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Sports Car Club|edp|2022|||||||||src=https://www.penhaligons.com/uk/en/p/sports-car-club-eau-de-parfum-100ml--000000000065210830;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Vra Vra Vroom|edp|2023|||Quentin Bisch||||||src=https://www.penhaligons.com/uk/en/p/vra-vra-vroom-eau-de-parfum-10ml--000000000065220037;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Cut|edp|2025|||Paul Guerlain||||||src=https://www.penhaligons.com/uk/en/p/the-cut-eau-de-parfum-30ml--000000000065218207;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Bold Blend|edp|2026|||Paul Guerlain||||||src=https://www.penhaligons.com/uk/en/p/bold-blend-eau-de-parfum-50ml--000000000065229592;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Kensington Amber|edp|2018|||Fabrice Pellegrin||||||src=https://www.penhaligons.com/us/en/p/kensington-amber-eau-de-parfum-100ml--000000000065140010_1;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|AlUla|edp|2024|||Fanny Bal||||||src=https://www.penhaligons.com/uk/en/p/penhaligon-s-alula-eau-de-parfum-100ml--000000000065225849;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|A London Dandy|edp||||||||||src=https://www.penhaligons.com/uk/en/p/a-london-dandy-eau-de-parfum-100ml--000000000065223847;verified=2026-12-07;conf=medium
+penhaligons|The Tragedy of Lord George|edp|2016|||Alberto Morillas||||||src=https://www.penhaligons.com/uk/en/p/the-tragedy-of-lord-george-eau-de-parfum-75ml--000000000065173406;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Tragedy of Lord George Intense|edp|||||||||penhaligons-the-tragedy-of-lord-george-edp|src=https://www.penhaligons.com/uk/en/p/the-tragedy-of-lord-george-intense-eau-de-parfum-75ml--000000000065242001;verified=2026-12-07;conf=medium
+penhaligons|The Coveted Duchess Rose|edp|2016|||Christophe Raynaud||||||src=https://www.penhaligons.com/uk/en/p/the-coveted-duchess-rose-eau-de-parfum-10ml--000000000065220038;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Coveted Duchess Rose Intense|edp|||||||||penhaligons-the-coveted-duchess-rose-edp|src=https://www.penhaligons.com/uk/en/p/the-coveted-duchess-rose-intense-eau-de-parfum-75ml--000000000065242002;verified=2026-12-07;conf=medium
+penhaligons|Changing Constance|edp|2018|||||||||src=https://www.penhaligons.com/uk/en/p/changing-constance-eau-de-parfum-75ml--000000000065173423;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Changing Constance Intense|edp|||||||||penhaligons-changing-constance-edp|src=https://www.penhaligons.com/uk/en/p/changing-constance-intense-eau-de-parfum-75ml--000000000065242004;verified=2026-12-07;conf=medium
+penhaligons|The Blazing Mister Sam|edp|2018|||||||||src=https://www.penhaligons.com/uk/en/p/the-blazing-mister-sam-eau-de-parfum-75ml--000000000065173422;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Blazing Mister Sam Intense|edp|||||||||penhaligons-the-blazing-mister-sam-edp|src=https://www.penhaligons.com/uk/en/p/the-blazing-mister-sam-intense-eau-de-parfum-75ml--000000000065242003;verified=2026-12-07;conf=medium
+penhaligons|Much Ado About the Duke|edp|2016|||Daphné Bugey||||||src=https://www.penhaligons.com/uk/en/p/much-ado-about-the-duke-eau-de-parfum-75ml--000000000065173408;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Revenge of Lady Blanche|edp|2016|||Daphné Bugey||||||src=https://www.penhaligons.com/uk/en/p/the-revenge-of-lady-blanche-eau-de-parfum-75ml--000000000065173407;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Clandestine Clara|edp|2017|||||||||src=https://www.penhaligons.com/us/en/p/clandestine-clara-eau-de-parfum-15ml--000000000065132138;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Bewitching Yasmine|edp|2017|||||||||src=https://www.penhaligons.com/uk/en/p/the-bewitching-yasmine-eau-de-parfum-75ml--000000000065173403;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Inimitable William Penhaligon|edp|2020|||Alberto Morillas||||||src=https://www.penhaligons.com/uk/en/p/the-inimitable-william-penhaligon-eau-de-parfum-75ml--000000000065164054;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The World According to Arthur|edp|2021|||||||||src=https://www.penhaligons.com/uk/en/p/the-world-according-to-arthur-eau-de-parfum-75ml--000000000065167748;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Monsieur Beauregard|edp|2017|||||||||src=https://www.penhaligons.com/us/en/p/monsieur-beauregard-eau-de-parfum-15ml--000000000065130958;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Heartless Helen|edp|2019|||||||||src=https://www.penhaligons.com/us/en/p/heartless-helen-eau-de-parfum-15ml--000000000065150238;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Terrible Teddy|edp|2019|||||||||src=https://www.penhaligons.com/uk/en/p/terrible-teddy-eau-de-parfum-75ml--000000000065173441;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Favourite|edp|2020|||Alienor Massenet||||||src=https://www.penhaligons.com/uk/en/p/the-favourite-eau-de-parfum-10ml--000000000065194616;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|Fortuitous Finley|edp|2025|||Caroline Dumur||||||src=https://www.penhaligons.com/uk/en/p/fortuitous-finley-eau-de-parfum-75ml--000000000065200469;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Uncompromising Sohan|edp|2017|||||||||src=https://www.penhaligons.com/us/en/p/the-uncompromising-sohan-eau-de-parfum-15ml--000000000065132125;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Omniscient Mister Thompson|edp|2023|||||||||src=https://www.penhaligons.com/uk/en/p/the-omniscient-mister-thompson-eau-de-parfum-75ml--000000000065171067;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Manoeuvres of the Baroness|edp|2026|||Daphné Bugey||||||src=https://www.penhaligons.com/uk/en/p/the-manoeuvres-of-the-baroness-eau-de-parfum-75ml--000000000065228443;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Legacy of Petra|edp|2022|||Nathalie Gracia-Cetto||||||src=https://www.penhaligons.com/ww/en/p/the-legacy-of-petra-eau-de-parfum-100-ml--000000000065171022;verified=2026-12-07;conf=medium;ysrc=wikipedia
+penhaligons|The Impudent Cousin Matthew|other|2019|||||||||src=https://www.penhaligons.com/us/en/p/the-impudent-cousin-matthew-15ml--000000000065145368;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|The Remarkable Success of Mr Harrod|other||||||||||src=https://www.penhaligons.com/us/en/p/remarkable-success-of-mr-harrod--000000000065131561;verified=2026-12-07;conf=low
+penhaligons|Ellenisia|other|2005|||Steve DeMercado||||||src=https://www.penhaligons.com/us/en/p/ellenisia-15ml--000000000065132145;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Peoneve|other|2012|||Olivier Cresp||||||src=https://www.penhaligons.com/us/en/p/peoneve-15ml--000000000065121497;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|English Fern|other|1890|||William Penhaligon||||||src=https://www.penhaligons.com/us/en/p/english-fern-15ml--000000000065157473;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Equinox Bloom|other|2016|||Olivier Cresp||||||src=https://www.penhaligons.com/us/en/p/equinox-bloom-50ml--000000000065121090;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Lavandula|other|2002|||||||||src=https://www.penhaligons.com/us/en/p/lavandula-15ml--000000000065157470;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Malabah|other|2003|||||||||src=https://www.penhaligons.com/us/en/p/malabah-100ml--000000000065136465;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Zizonia|other|1891|||||||||src=https://www.penhaligons.com/us/en/p/zizonia-100ml--000000000065120977;verified=2026-12-07;conf=low;ysrc=wikipedia
+penhaligons|Eau de Verveine|other|1870|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Eau Sans Pareil|other|1870|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Esprit de Lavande|other|1870|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Esprit du Roi|other|1870|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Extract of Limes|other|1870|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Patrician Essence|other||||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Maréchal|other||||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Cornubian Bouquet|other||||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Brise de Violette|other|1891|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Wallflower|other|1891|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|White Lilac|other|1891|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Cornubia|other|1910|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Eau de Cologne|other|1927|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Primrose|other|1976|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Night Scented Stock|other|1976|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Violetta|other|1976|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Jubilee Bouquet|other|1977|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Ormolu|other|1977|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Victorian Posy|other|1979|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Racquets Formula|other|1989|||Francis Pickthall||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|LP No. 9|other|1998|||Christian Provenzano||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Neroli|other|1998|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|LP No. 9 for Men|other|1999|||Christian Provenzano||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Lily & Spice|other|2006|||Mathilde Bijaoui||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Elixir|other|2008|||Olivia Giacobetti||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Amaranthine|other|2009|||Bertrand Duchaufour||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Iris Prima|other|2013|||Alberto Morillas||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Levantium|other|2014|||Christian Provenzano||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Tralala|other|2014|||Bertrand Duchaufour||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|As Sawira|other|2015|||Christian Provenzano||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Blasted Heath|other|2015|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Blasted Bloom|other|2015|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Ninevah|other|2015|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|No. 33|other|2015|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Ostara|other|2015|||Bertrand Duchaufour||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Alizarin|other|2016|||Christian Provenzano||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Roaring Radcliff|other|2016|||Daphné Bugey||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Agarbathi|other|2017|||Alex Lee||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Paithani|other|2017|||Alex Lee||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|The Ruthless Countess Dorothea|other|2017|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Belgravia Chypre|other|2018|||Fabrice Pellegrin||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Marylebone Wood|other|2018|||Fabrice Pellegrin||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|The Ingénue Cousin Flora|other|2019|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Brilliantly British|other|2020|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Constantinople|other|2021|||Christophe Raynaud,Marie Salamagne||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low
+penhaligons|Halfeti Amber|other|2026|||||||||src=https://en.wikipedia.org/wiki/Penhaligon%27s;verified=2026-12-07;conf=low

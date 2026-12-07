@@ -1,0 +1,238 @@
+# Zara — catalogue expansion (2026-12-07).
+# Source: the OFFICIAL product sitemap published by zara.com (us/en). Name and concentration come from
+# each product's official URL ("&" restored from "---"). Gender is not in the URL and stays empty.
+# Excluded: sets, two-packs, discovery boxes, body/hair products, "Into Red" bundles, URLs whose name is
+# incomplete ("Day/Night a fragrance by…"), and the children's line (61 licensed EDT/EDC products: Disney,
+# Marvel, Sanrio…; pending a decision). Not imported as possible aliases of existing records:
+# Tobacco 01 / Tobacco 02 Intense / Tobacco 01 Frosted Woods (Tobacco Collection renamed?), "Zaraillusion".
+# Seasonal and concentrated variants (Winter, Intense, Elixir, Absolu…) are linked to their originals.
+zara|Gracefully Me|edp||||||||||src=https://www.zara.com/us/en/gracefully-me-edp-100-ml--3-4-fl--oz---p20113036.html;verified=2026-12-07;conf=medium
+zara|Rose Petal Drops|edp||||||||||src=https://www.zara.com/us/en/rose-petal-drops-edp-100-ml--3-4-fl-oz---p20110481.html;verified=2026-12-07;conf=medium
+zara|Amber & fig Cashmere|edp||||||||||src=https://www.zara.com/us/en/amber---fig-cashmere-edp-100-ml--3-4-fl-oz---p20110482.html;verified=2026-12-07;conf=medium
+zara|Salty Ocean Bouquet|edp||||||||||src=https://www.zara.com/us/en/salty-ocean-bouquet-edp-100-ml--3-4-fl--oz--p20110498.html;verified=2026-12-07;conf=medium
+zara|Meaningful Memories|edp||||||||||src=https://www.zara.com/us/en/meaningful-memories-edp-100-ml--3-4-fl--oz---p20113031.html;verified=2026-12-07;conf=medium
+zara|Ebony Wood Elixir|parfum|||||||||zara-ebony-wood-edp|src=https://www.zara.com/us/en/ebony-wood-elixir-parfum-100ml--3-4-fl-oz---p20110823.html;verified=2026-12-07;conf=medium
+zara|Fashionably London Elixir|parfum|||||||||zara-fashionably-london-edp|src=https://www.zara.com/us/en/fashionably-london-elixir-parfum-15ml--0-25-fl--oz---p25110585.html;verified=2026-12-07;conf=medium
+zara|Cocoa & latte|edp||||||||||src=https://www.zara.com/us/en/cocoa---latte-edp-20ml--0-68-fl--oz---p20120296.html;verified=2026-12-07;conf=medium
+zara|Cocoa Sunset|edp||||||||||src=https://www.zara.com/us/en/cocoa-sunset-edp-20-ml--0-68-fl--oz---p20120295.html;verified=2026-12-07;conf=medium
+zara|Elegantly Tokyo|edp||||||||||src=https://www.zara.com/us/en/elegantly-tokyo-edp-15ml--0-25-fl--oz---p20110620.html;verified=2026-12-07;conf=medium
+zara|Fashionably London|edp||||||||||src=https://www.zara.com/us/en/fashionably-london-edp-15ml--0-25-fl--oz---p20110509.html;verified=2026-12-07;conf=medium
+zara|Red Temptation|edp||||||||||src=https://www.zara.com/us/en/red-zara-temptation-edp-80ml--2-71-fl--oz---p20110972.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Elixir|parfum|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation-elixir-parfum-80ml--2-71-fl--oz---p20110829.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Winter|edp|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation-winter-edp-80ml--2-71-fl--oz---p20110939.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Vanille|extrait|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation---vanille-extrait-de-parfum-50ml--1-7-fl--oz---p20110603.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Tobacco|extrait|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation-tobacco-extrait-de-parfum-50ml--1-7-fl--oz---p20110604.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Sandalwood|extrait|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation---sandalwood-extrait-de-parfum-50-ml--1-7-fl--oz---p20110606.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Éclat Mandarine|parfum|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation-eclat-mandarine-parfum-80ml--2-72-fl--oz---p20110530.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Délice Crème|parfum|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation-delice-creme-parfum-80ml--2-72-fl--oz---p20110508.html;verified=2026-12-07;conf=medium
+zara|Red Sweet Temptation|edp||||||||||src=https://www.zara.com/us/en/red-zara-sweet-temptation-edp-80-ml--2-71-fl--oz---p20110705.html;verified=2026-12-07;conf=medium
+zara|Red Floral Temptation|edp||||||||||src=https://www.zara.com/us/en/red-zara-floral-temptation-edp-80ml--2-72-fl--oz---p20110652.html;verified=2026-12-07;conf=medium
+zara|Red Temptation Summer|edp|||||||||zara-red-temptation-edp|src=https://www.zara.com/us/en/red-zara-temptation-summer-edp-80-ml-p20110359.html;verified=2026-12-07;conf=medium
+zara|Cocoa Bliss|edp||||||||||src=https://www.zara.com/us/en/cocoa-bliss-edp-100-ml--3-4-fl--oz---p20120919.html;verified=2026-12-07;conf=medium
+zara|Fields at Nightfall Intense|parfum||||||||||src=https://www.zara.com/us/en/fields-at-nightfall-intense-parfum-100ml--3-4-fl--oz---p20130165.html;verified=2026-12-07;conf=medium
+zara|Nude Bouquet Intense|parfum|||||||||zara-nude-bouquet-edp|src=https://www.zara.com/us/en/nude-bouquet-intense-parfum-100-ml--3-4-fl--oz---p20130163.html;verified=2026-12-07;conf=medium
+zara|Lightly Bloom|edp||||||||||src=https://www.zara.com/us/en/lightly-bloom-edp-100-ml--3-4-fl--oz--p20130307.html;verified=2026-12-07;conf=medium
+zara|Deep Garden|edp||||||||||src=https://www.zara.com/us/en/deep-garden-edp-100-ml--3-4-fl--oz---p20130309.html;verified=2026-12-07;conf=medium
+zara|Nude Bouquet|edp||||||||||src=https://www.zara.com/us/en/nude-bouquet-edp-100-ml--3-4-fl--oz---p20130300.html;verified=2026-12-07;conf=medium
+zara|Shamanilla Sense|edp|||||||||zara-shamanilla-edp|src=https://www.zara.com/us/en/shamanilla-sense-edp-100ml--3-4-fl--oz---p20120384.html;verified=2026-12-07;conf=medium
+zara|Hazel Hug|edp||||||||||src=https://www.zara.com/us/en/hazel-hug-edp-100-ml--3-4-fl--oz---p20120369.html;verified=2026-12-07;conf=medium
+zara|Fabulous Sweet|edp||||||||||src=https://www.zara.com/us/en/fabulous-sweet-edp-100ml--3-4-fl--oz---p20120390.html;verified=2026-12-07;conf=medium
+zara|Golden Decade|edp||||||||||src=https://www.zara.com/us/en/golden-decade-edp-80ml--2-71-fl--oz---p20110977.html;verified=2026-12-07;conf=medium
+zara|Golden Decade Elixir|parfum|||||||||zara-golden-decade-edp|src=https://www.zara.com/us/en/golden-decade-elixir-parfum-80ml--2-71-fl--oz--p20110763.html;verified=2026-12-07;conf=medium
+zara|Golden Decade Absolu|extrait|||||||||zara-golden-decade-edp|src=https://www.zara.com/us/en/golden-decade-extrait-absolu-parfum-50ml--1-7-fl--oz---p20110542.html;verified=2026-12-07;conf=medium
+zara|Golden Decade Winter|edp|||||||||zara-golden-decade-edp|src=https://www.zara.com/us/en/golden-decade-winter-edp-80ml--2-71-fl--oz---p20110933.html;verified=2026-12-07;conf=medium
+zara|Golden Sweet Decade|edp||||||||||src=https://www.zara.com/us/en/golden-sweet-decade-edp-80ml--2-71-fl--oz--p20110707.html;verified=2026-12-07;conf=medium
+zara|Golden Decade Éclat Vanille|parfum|||||||||zara-golden-decade-edp|src=https://www.zara.com/us/en/golden-decade-eclat-vanille-parfum-80ml--2-72-fl--oz---p20110531.html;verified=2026-12-07;conf=medium
+zara|Golden Decade Délice Fruits Rouges|parfum|||||||||zara-golden-decade-edp|src=https://www.zara.com/us/en/golden-decade-delice-fruits-rouges-parfum-80ml-p20110529.html;verified=2026-12-07;conf=medium
+zara|Rose Gourmand|edp||||||||||src=https://www.zara.com/us/en/rose-gourmand-edp-80ml--2-71-fl--oz--p20110243.html;verified=2026-12-07;conf=medium
+zara|Amber Fusion|edp||||||||||src=https://www.zara.com/us/en/amber-fusion-edp-80ml--2-71-fl--oz---p20110244.html;verified=2026-12-07;conf=medium
+zara|Sublime Époque|edp||||||||||src=https://www.zara.com/us/en/sublime-epoque-edp-80-ml--2-71-fl--oz--p20110785.html;verified=2026-12-07;conf=medium
+zara|Love Explosion|edp||||||||||src=https://www.zara.com/us/en/love-explosion-edp-80-ml--2-71-fl--oz---p20110759.html;verified=2026-12-07;conf=medium
+zara|Hypnotic Vanilla Bloom|edp|||||||||zara-hypnotic-vanilla-edp|src=https://www.zara.com/us/en/hypnotic-vanilla-bloom-edp-80ml--2-72-fl--oz---p20110641.html;verified=2026-12-07;conf=medium
+zara|Hypnotic Vanilla|edp||||||||||src=https://www.zara.com/us/en/hypnotic-vanilla-edp-80ml--2-72-fl--oz---p20110935.html;verified=2026-12-07;conf=medium
+zara|Hypnotic Vanilla Absolu|extrait|||||||||zara-hypnotic-vanilla-edp|src=https://www.zara.com/us/en/hypnotic-vanilla-extrait-absolu-parfum-50ml--1-7-fl--oz---p20110543.html;verified=2026-12-07;conf=medium
+zara|Hypnotic Vanilla Winter|edp|||||||||zara-hypnotic-vanilla-edp|src=https://www.zara.com/us/en/hypnotic-vanilla-winter-edp-80-ml-p20110544.html;verified=2026-12-07;conf=medium
+zara|Immortal Vanilla|edp||||||||||src=https://www.zara.com/us/en/immortal-vanilla-edp-80ml--2-72-fl--oz---p20110719.html;verified=2026-12-07;conf=medium
+zara|Immortal Vanilla Bloom|edp|||||||||zara-immortal-vanilla-edp|src=https://www.zara.com/us/en/immortal-vanilla-bloom-edp-80ml--2-71-fl--oz--p20110839.html;verified=2026-12-07;conf=medium
+zara|Immortal Vanilla Winter|edp|||||||||zara-immortal-vanilla-edp|src=https://www.zara.com/us/en/immortal-vanilla-winter-edp-80ml-p20110535.html;verified=2026-12-07;conf=medium
+zara|Dark Romance|edp||||||||||src=https://www.zara.com/us/en/dark-romance-edp-80-ml--2-71-fl--oz---p20110724.html;verified=2026-12-07;conf=medium
+zara|Daring Vanilla|edp||||||||||src=https://www.zara.com/us/en/daring-vanilla-edp-80-ml--2-7-fl--oz---p20110249.html;verified=2026-12-07;conf=medium
+zara|Indulgent Vanilla|edp||||||||||src=https://www.zara.com/us/en/indulgent-vanilla-edp-80-ml--2-72-fl--oz---p20110382.html;verified=2026-12-07;conf=medium
+zara|Blackberry Oud|parfum||||||||||src=https://www.zara.com/us/en/blackberry-oud-parfum-100ml--3-4-fl--oz---p20110882.html;verified=2026-12-07;conf=medium
+zara|Amber Affogato|parfum||||||||||src=https://www.zara.com/us/en/amber-affogato-parfum-100ml--3-4-fl--oz---p20110883.html;verified=2026-12-07;conf=medium
+zara|Musk au Lait|parfum||||||||||src=https://www.zara.com/us/en/musk-au-lait-parfum-100ml--3-4-fl--oz---p20110884.html;verified=2026-12-07;conf=medium
+zara|Wonder Rose|edt||||||||||src=https://www.zara.com/us/en/wonder-rose-edt-90-ml--3-04-fl--oz---p20120807.html;verified=2026-12-07;conf=medium
+zara|Wonder Rose Crush|edp|||||||||zara-wonder-rose-edt|src=https://www.zara.com/us/en/wonder-rose-crush-edp-90ml--3-04-fl--oz---p20120948.html;verified=2026-12-07;conf=medium
+zara|Applejuice|edt||||||||||src=https://www.zara.com/us/en/applejuice-edt-90-ml--3-04-fl--oz---p20120804.html;verified=2026-12-07;conf=medium
+zara|Applejuice Crush|edp|||||||||zara-applejuice-edt|src=https://www.zara.com/us/en/applejuice-crush-edp-90-ml--3-04-fl--oz---p20120947.html;verified=2026-12-07;conf=medium
+zara|Go Fruity|edt||||||||||src=https://www.zara.com/us/en/go-fruity-edt-90-ml--3-04-fl--oz---p20120692.html;verified=2026-12-07;conf=medium
+zara|Vibrant Caramel|edp||||||||||src=https://www.zara.com/us/en/vibrant-caramel-edp-90-ml--3-04-fl--oz--p20120612.html;verified=2026-12-07;conf=medium
+zara|Vibrant Caramel Winter|edp|||||||||zara-vibrant-caramel-edp|src=https://www.zara.com/us/en/vibrant-caramel-winter-edp-90-ml--3-04-fl--oz---p20120938.html;verified=2026-12-07;conf=medium
+zara|Violet Blossom|edp||||||||||src=https://www.zara.com/us/en/violet-blossom-edp-90-ml--3-04-fl--oz---p20120927.html;verified=2026-12-07;conf=medium
+zara|Violet Blossom Winter|edp|||||||||zara-violet-blossom-edp|src=https://www.zara.com/us/en/violet-blossom-winter-edp-90ml--3-04-fl--oz---p20120939.html;verified=2026-12-07;conf=medium
+zara|Femme|edt||||||||||src=https://www.zara.com/us/en/femme-edt-90-ml--3-04-fl--oz---p20120438.html;verified=2026-12-07;conf=medium
+zara|Red Vanilla|edt||||||||||src=https://www.zara.com/us/en/red-vanilla-edt-90ml--3-04-fl--oz---p20120840.html;verified=2026-12-07;conf=medium
+zara|Berry Nightfall|edp||||||||||src=https://www.zara.com/us/en/berry-nightfall-edp-90ml--3-04-fl--oz---p20120594.html;verified=2026-12-07;conf=medium
+zara|Vanilla Nights|edp||||||||||src=https://www.zara.com/us/en/vanilla-nights-edp-3-04-fl--oz--p20120216.html;verified=2026-12-07;conf=medium
+zara|Vanilla After Dark|edp||||||||||src=https://www.zara.com/us/en/vanilla-after-dark-edp-90-ml--3-04-fl--oz---p20120293.html;verified=2026-12-07;conf=medium
+zara|Leather Fever|parfum||||||||||src=https://www.zara.com/us/en/leather-fever-eau-de-parfum-90ml-p20120294.html;verified=2026-12-07;conf=medium
+zara|Cherry Smoothie|edp||||||||||src=https://www.zara.com/us/en/cherry-smoothie-edp-90ml--3-04-fl--oz---p20120931.html;verified=2026-12-07;conf=medium
+zara|Marshmallow Addiction|edt||||||||||src=https://www.zara.com/us/en/marshmallow-addiction-edt-90ml--3-04-fl--oz---p20120935.html;verified=2026-12-07;conf=medium
+zara|Zara Illusion Serenity|edp|||||||||zara-zara-illusion-edp|src=https://www.zara.com/us/en/zaraillusion-serenity-edp-80-ml--2-71-fl-oz--p20110955.html;verified=2026-12-07;conf=medium
+zara|Zara Illusion Radiance|parfum|||||||||zara-zara-illusion-edp|src=https://www.zara.com/us/en/zara-illusion-radiance-eau-de-parfum-80-ml--2-71-fl-oz--p20110961.html;verified=2026-12-07;conf=medium
+zara|Energetically New York|edp||||||||||src=https://www.zara.com/us/en/energetically-new-york-edp-100-ml--3-4-fl--oz---p20110945.html;verified=2026-12-07;conf=medium
+zara|Energetically New York Elixir|parfum|||||||||zara-energetically-new-york-edp|src=https://www.zara.com/us/en/energetically-new-york-elixir-parfum-100ml--3-4-fl-oz---p20110822.html;verified=2026-12-07;conf=medium
+zara|Elegantly Tokyo Elixir|parfum|||||||||zara-elegantly-tokyo-edp|src=https://www.zara.com/us/en/elegantly-tokyo-elixir-parfum-100ml-p20110952.html;verified=2026-12-07;conf=medium
+zara|Dolce Nostalgia Vanilla & Incense|parfum||||||||||src=https://www.zara.com/us/en/dolce-nostalgia-vanilla---incense-parfum-100ml--3-4-fl--oz---p20110407.html;verified=2026-12-07;conf=medium
+zara|Firenze per Due Violet & Mocha|parfum||||||||||src=https://www.zara.com/us/en/firenze-per-due-violet---mocha-parfum-100ml--3-4-fl-oz--p20110376.html;verified=2026-12-07;conf=medium
+zara|Luce di Toscana Italian Fig & Wood|parfum||||||||||src=https://www.zara.com/us/en/luce-di-toscana-italian-fig---wood-parfum-100ml-p20110375.html;verified=2026-12-07;conf=medium
+zara|Sera a Taormina Mango & Oud|parfum||||||||||src=https://www.zara.com/us/en/sera-a-taormina-mango---oud-parfum-100ml--3-4-fl-oz---p20110374.html;verified=2026-12-07;conf=medium
+zara|Striped Chemise|edp||||||||||src=https://www.zara.com/us/en/striped-chemise-edp-100ml--3-4-fl-oz---p20120970.html;verified=2026-12-07;conf=medium
+zara|Tailored Blazer|edp||||||||||src=https://www.zara.com/us/en/tailored-blazer-edp-100ml--3-4-fl-oz---p20120971.html;verified=2026-12-07;conf=medium
+zara|Bright Sandalwood|edp||||||||||src=https://www.zara.com/us/en/bright-sandalwood-edp-50-ml-p20110352.html;verified=2026-12-07;conf=medium
+zara|Suede Petals|edp||||||||||src=https://www.zara.com/us/en/suede-petals-edp-50ml-p20110397.html;verified=2026-12-07;conf=medium
+zara|Dark Sandalwood|edp||||||||||src=https://www.zara.com/us/en/dark-sandalwood-edp-50ml--1-7-fl--oz---p20110396.html;verified=2026-12-07;conf=medium
+zara|Salted Tonka|edp||||||||||src=https://www.zara.com/us/en/salted-tonka-edp-50ml--1-7-fl--oz---p20110380.html;verified=2026-12-07;conf=medium
+zara|Caramel Brûlé|edp||||||||||src=https://www.zara.com/us/en/caramel-brule-edp-50-ml--1-7-fl--oz---p20110381.html;verified=2026-12-07;conf=medium
+zara|Pecan Praline|edp||||||||||src=https://www.zara.com/us/en/pecan-praline-edp-50ml--1-7-fl--oz---p20110398.html;verified=2026-12-07;conf=medium
+zara|Coconut Jasmine Sugar|edp||||||||||src=https://www.zara.com/us/en/coconut-jasmine-sugar-edp-50ml--1-7-fl--oz---p20110914.html;verified=2026-12-07;conf=medium
+zara|Coconut Tropic Tides|edp||||||||||src=https://www.zara.com/us/en/coconut-tropic-tides-edp-50ml--1-7-fl--oz--p20110915.html;verified=2026-12-07;conf=medium
+zara|Provocative Vanilla|edp||||||||||src=https://www.zara.com/us/en/provocative-vanilla-edp-50-ml--1-7-fl--oz---p20110408.html;verified=2026-12-07;conf=medium
+zara|Lush Vanilla|edp||||||||||src=https://www.zara.com/us/en/lush-vanilla-edp-50-ml--1-7-fl--oz---p20110792.html;verified=2026-12-07;conf=medium
+zara|Delicious Crush|edp||||||||||src=https://www.zara.com/us/en/delicious-crush-edp-50-ml--1-7-fl--oz---p20110777.html;verified=2026-12-07;conf=medium
+zara|Bohemian Oud|edp||||||||||src=https://www.zara.com/us/en/bohemian-oud-edp-80-ml--2-72-fl--oz---p20110384.html;verified=2026-12-07;conf=medium
+zara|Sultry Pear|edp||||||||||src=https://www.zara.com/us/en/sultry-pear-edp-80-ml--2-72-fl--oz---p20110391.html;verified=2026-12-07;conf=medium
+zara|Peach Glow|edp||||||||||src=https://www.zara.com/us/en/peach-glow-edp-80-ml--2-72-fl--oz---p20110392.html;verified=2026-12-07;conf=medium
+zara|Amber Fever|edp||||||||||src=https://www.zara.com/us/en/amber-fever-edp-80-ml--2-72-fl--oz---p20110395.html;verified=2026-12-07;conf=medium
+zara|Hipster Oud|edp||||||||||src=https://www.zara.com/us/en/hipster-oud-edp-80-ml--2-72-fl--oz---p20110385.html;verified=2026-12-07;conf=medium
+zara|Tuberose Winter|edt|||||||||zara-tuberose-edt|src=https://www.zara.com/us/en/tuberose-winter-edt-90-ml--3-04-fl--oz---p20120233.html;verified=2026-12-07;conf=medium
+zara|Twilight Mauve Winter|edt|||||||||zara-twilight-mauve-edt|src=https://www.zara.com/us/en/twilight-mauve-winter-edt-90-ml--3-04-fl--oz---p20120234.html;verified=2026-12-07;conf=medium
+zara|Pink Flambé Winter|edt|||||||||zara-pink-flambe-edt|src=https://www.zara.com/us/en/pink-flambe-winter-edt-90-ml--3-04-fl--oz---p20120235.html;verified=2026-12-07;conf=medium
+zara|Twilight Mauve|edt||||||||||src=https://www.zara.com/us/en/twilight-mauve-edt-90-ml--3-04-fl--oz---p20120874.html;verified=2026-12-07;conf=medium
+zara|Pink Flambé|edt||||||||||src=https://www.zara.com/us/en/pink-flambe-edt-90ml--3-04-fl--oz---p20120881.html;verified=2026-12-07;conf=medium
+zara|Tuberose|edt||||||||||src=https://www.zara.com/us/en/tuberose-edt-90ml--3-04-fl--oz--p20120289.html;verified=2026-12-07;conf=medium
+zara|Cherry Temptation|edp||||||||||src=https://www.zara.com/us/en/cherry-temptation-edp-90-ml--3-04-fl--oz---p20120652.html;verified=2026-12-07;conf=medium
+zara|Strawberry Dress|edt||||||||||src=https://www.zara.com/us/en/strawberry-dress-edt-90ml--3-04-fl--oz---p20120983.html;verified=2026-12-07;conf=medium
+zara|Gardenia|edp||||||||||src=https://www.zara.com/us/en/gardenia-edp-180-ml--6-08-fl--oz---p20120489.html;verified=2026-12-07;conf=medium
+zara|Peony|edp||||||||||src=https://www.zara.com/us/en/peony-edp-90ml--3-04-fl--oz--p20120831.html;verified=2026-12-07;conf=medium
+zara|Jasmine|edp||||||||||src=https://www.zara.com/us/en/jasmine-edp-90-ml--3-04-fl--oz---p20120209.html;verified=2026-12-07;conf=medium
+zara|Vanilla Melt|edp||||||||||src=https://www.zara.com/us/en/vanilla-melt-edp-90-ml--3-04-fl--oz---p20120976.html;verified=2026-12-07;conf=medium
+zara|Hibiscus|edp||||||||||src=https://www.zara.com/us/en/hibiscus-edp-90ml--3-0-fl--oz---p20120830.html;verified=2026-12-07;conf=medium
+zara|Cocoa Sunset Cozy Blanket|parfum|||||||||zara-cocoa-sunset-edp|src=https://www.zara.com/us/en/cocoa-sunset-cozy-blanket-eau-de-parfum-100-ml--3-4-fl-oz--p20120278.html;verified=2026-12-07;conf=medium
+zara|Cocoa Sunset Après-Ski|parfum|||||||||zara-cocoa-sunset-edp|src=https://www.zara.com/us/en/cocoa-sunset-apres-ski-eau-de-parfum-100-ml--3-4-fl-oz--p20120276.html;verified=2026-12-07;conf=medium
+zara|Cocoa Sunset Alpine Village|edp|||||||||zara-cocoa-sunset-edp|src=https://www.zara.com/us/en/cocoa-sunset-alpine-village-edp-100-ml--3-4-fl-oz--p20120277.html;verified=2026-12-07;conf=medium
+zara|Chaotic Berries|edp||||||||||src=https://www.zara.com/us/en/chaotic-berries-edp-100ml--3-4-fl-oz---p20120366.html;verified=2026-12-07;conf=medium
+zara|Sassy Cranberry|edp||||||||||src=https://www.zara.com/us/en/sassy-cranberry-edp-100ml--3-4-fl-oz---p20120368.html;verified=2026-12-07;conf=medium
+zara|Bold Raspberry|edp||||||||||src=https://www.zara.com/us/en/bold-raspberry-edp-3-4-fl--oz--p20120273.html;verified=2026-12-07;conf=medium
+zara|Watch Me Dance|edp||||||||||src=https://www.zara.com/us/en/watch-me-dance-edp-100ml--3-4-fl--oz---p20120311.html;verified=2026-12-07;conf=medium
+zara|Radical Vibe|edp||||||||||src=https://www.zara.com/us/en/radical-vibe-edp-100-ml--3-4-fl--oz---p20120239.html;verified=2026-12-07;conf=medium
+zara|Almost Pink|edp||||||||||src=https://www.zara.com/us/en/almost-pink-edp-80ml--2-72-fl--oz---p20120887.html;verified=2026-12-07;conf=medium
+zara|Ubbe Latte|edp||||||||||src=https://www.zara.com/us/en/ubbe-latte-edp-30ml--1-01-fl--oz---p20120955.html;verified=2026-12-07;conf=medium
+zara|Cloud Sorbet|edp||||||||||src=https://www.zara.com/us/en/cloud-sorbet-edp-30ml--1-01-fl--oz---p20120956.html;verified=2026-12-07;conf=medium
+zara|Ebony Wood|edp||||||||||src=https://www.zara.com/us/en/ebony-wood-edp-100ml--3-4-fl--oz---p20110991.html;verified=2026-12-07;conf=medium
+zara|Vetiver Pamplemousse|edp||||||||||src=https://www.zara.com/us/en/vetiver-pamplemousse-edp-100-ml--3-4-fl-oz--p20110929.html;verified=2026-12-07;conf=medium
+zara|Tubéreuse Noir|edp||||||||||src=https://www.zara.com/us/en/tubereuse-noir-edp-100-ml--3-4-fl--oz---p20110928.html;verified=2026-12-07;conf=medium
+zara|Fleur de Patchouli|edp||||||||||src=https://www.zara.com/us/en/fleur-de-patchouli-edp-100ml--3-4-fl-oz--p20110943.html;verified=2026-12-07;conf=medium
+zara|Fleur d'Oranger|edp||||||||||src=https://www.zara.com/us/en/fleur-d-oranger-edp-3-4-fl--oz--p20110993.html;verified=2026-12-07;conf=medium
+zara|Leather Jardin|edp||||||||||src=https://www.zara.com/us/en/leather-jardin-edp-100-ml-p20110966.html;verified=2026-12-07;conf=medium
+zara|Waterlily Tea Dress|edp||||||||||src=https://www.zara.com/us/en/waterlily-tea-dress-edp-100ml--3-4-fl-oz---p20110944.html;verified=2026-12-07;conf=medium
+zara|True Cocoa|edp||||||||||src=https://www.zara.com/us/en/true-cocoa-edp-100-ml--3-4-fl--oz---p20120244.html;verified=2026-12-07;conf=medium
+zara|Baked Croissant|edp||||||||||src=https://www.zara.com/us/en/baked-croissant-edp-100ml--3-4-fl--oz---p20120245.html;verified=2026-12-07;conf=medium
+zara|Cozy Pumpkin Latte|edp||||||||||src=https://www.zara.com/us/en/cozy-pumpkin-latte-edp-3-4-fl--oz--p20120246.html;verified=2026-12-07;conf=medium
+zara|Éclat Bohème|parfum||||||||||src=https://www.zara.com/us/en/eclat-boheme-eau-de-parfum-75ml--2-53-fl-oz--p20120951.html;verified=2026-12-07;conf=medium
+zara|Cœur Nocturne|parfum||||||||||src=https://www.zara.com/us/en/coeur-nocturne-eau-de-parfum-75ml--2-53-fl-oz---p20120952.html;verified=2026-12-07;conf=medium
+zara|Suede & waterlily|edp||||||||||src=https://www.zara.com/us/en/suede---waterlily-edp-80ml--2-71-fl--oz---p20110377.html;verified=2026-12-07;conf=medium
+zara|Suede & dark Roses|edp||||||||||src=https://www.zara.com/us/en/suede---dark-roses-edp-80ml--2-71-fl--oz---p20110378.html;verified=2026-12-07;conf=medium
+zara|Suede & berries|edp||||||||||src=https://www.zara.com/us/en/suede---berries-edp-80ml--2-71-fl--oz---p20110379.html;verified=2026-12-07;conf=medium
+zara|Woman in White|parfum||||||||||src=https://www.zara.com/us/en/woman-in-white-parfum-80-ml--2-72-fl--oz---p20110153.html;verified=2026-12-07;conf=medium
+zara|Heavenly Blanc|parfum||||||||||src=https://www.zara.com/us/en/heavenly-blanc-parfum-80ml--2-72-fl--oz---p20110958.html;verified=2026-12-07;conf=medium
+zara|Feminine Spell|parfum||||||||||src=https://www.zara.com/us/en/feminine-spell-parfum-80ml--2-72-fl--oz---p20110959.html;verified=2026-12-07;conf=medium
+zara|Zara Seasons Sweet Resin & Saffron|parfum||||||||||src=https://www.zara.com/us/en/zara-seasons-sweet-resin---saffron-parfum-100ml--3-4-fl--oz---p20110484.html;verified=2026-12-07;conf=medium
+zara|Brise Minérale|edt||||||||||src=https://www.zara.com/us/en/brise-minerale-edt-100ml--3-4-fl--oz---p20120623.html;verified=2026-12-07;conf=medium
+zara|Cocoa Sunset in Miami|edp||||||||||src=https://www.zara.com/us/en/cocoa-sunset-in-miami-edp-100ml--3-4-fl--oz---p20120317.html;verified=2026-12-07;conf=medium
+zara|Cocoa Sunset in Bali|edp||||||||||src=https://www.zara.com/us/en/cocoa-sunset-in-bali-edp-100ml--3-4-fl--oz--p20120318.html;verified=2026-12-07;conf=medium
+zara|Zara Illusion|edp||||||||||src=https://www.zara.com/us/en/zara-illusion-edp-30-ml--1-01-fl--oz---p20110954.html;verified=2026-12-07;conf=medium
+zara|Sublime Époque Nectar|parfum|||||||||zara-sublime-epoque-edp|src=https://www.zara.com/us/en/sublime-epoque-nectar-parfum-30ml--1-01-fl--oz--p20110971.html;verified=2026-12-07;conf=medium
+zara|Aaron Levine|edp||||||||||src=https://www.zara.com/us/en/aaron-levine-edp-100ml--3-38-fl--oz--p20210464.html;verified=2026-12-07;conf=medium
+zara|Aaron Levine|parfum||||||||||src=https://www.zara.com/us/en/aaron-levine-parfum-50ml--1-69-fl--oz--p20210815.html;verified=2026-12-07;conf=medium
+zara|Vibrant Leather|edp||||||||||src=https://www.zara.com/us/en/vibrant-leather-edp-100ml--3-38-fl--oz--p20210840.html;verified=2026-12-07;conf=medium
+zara|Sunrise on the Red Sand Dunes|edp||||||||||src=https://www.zara.com/us/en/sunrise-on-the-red-sand-dunes-edp-100ml--3-38-fl--oz--p20220370.html;verified=2026-12-07;conf=medium
+zara|Sunrise on the Red Sand Dunes Intense|edp|||||||||zara-sunrise-on-the-red-sand-dunes-edp|src=https://www.zara.com/us/en/sunrise-on-the-red-sand-dunes-intense-edp-100ml--3-38-fl--oz--p20220319.html;verified=2026-12-07;conf=medium
+zara|Man 800 Black|edt||||||||||src=https://www.zara.com/us/en/man-800-black-edt-100ml--3-38-fl--oz--p20210921.html;verified=2026-12-07;conf=medium
+zara|Saffron & orange Flowers|edp||||||||||src=https://www.zara.com/us/en/saffron---orange-flowers-edp-3-38-fl--oz--p20210437.html;verified=2026-12-07;conf=medium
+zara|Oud Vibrant Leather|edp||||||||||src=https://www.zara.com/us/en/oud-vibrant-leather-edp-60ml---2-03-fl-oz---p25210004.html;verified=2026-12-07;conf=medium
+zara|Man Blue Spirit Winter|edp|||||||||zara-man-blue-spirit-edt|src=https://www.zara.com/us/en/man-blue-spirit-winter-edp-100ml--3-38-fl--oz--p20210107.html;verified=2026-12-07;conf=medium
+zara|Sand Desert at Sunset Intense|edp||||||||||src=https://www.zara.com/us/en/sand-desert-at-sunset-intense-edp-100ml--3-38-fl--oz--p20220320.html;verified=2026-12-07;conf=medium
+zara|Absolutely Dark|edp||||||||||src=https://www.zara.com/us/en/absolutely-dark-edp-100ml--3-38-fl--oz--p20220369.html;verified=2026-12-07;conf=medium
+zara|Navy Black|edt||||||||||src=https://www.zara.com/us/en/navy-black-edt-100ml--3-38-fl--oz--p20210928.html;verified=2026-12-07;conf=medium
+zara|Seoul|edt||||||||||src=https://www.zara.com/us/en/seoul-532-8-sinsa-dong-gangnam-gu-edt-100ml--3-38-fl--oz--p20210922.html;verified=2026-12-07;conf=medium
+zara|Vanilla 02 Cold Caramel|edp|||||||||zara-vanilla-02-edp|src=https://www.zara.com/us/en/vanilla-02-cold-caramel-edp-100ml--3-38-fl--oz--p20213036.html;verified=2026-12-07;conf=medium
+zara|For Him|edt||||||||||src=https://www.zara.com/us/en/for-him-edt-90ml--3-04-fl--oz--p20210918.html;verified=2026-12-07;conf=medium
+zara|Vanilla 02|edp||||||||||src=https://www.zara.com/us/en/vanilla-02-edp-100ml--3-38-fl--oz--p20213042.html;verified=2026-12-07;conf=medium
+zara|Amber Melt|edt||||||||||src=https://www.zara.com/us/en/amber-melt-edt-100ml--3-38-fl--oz--p20210380.html;verified=2026-12-07;conf=medium
+zara|Tender Amber|edp||||||||||src=https://www.zara.com/us/en/tender-amber-edp-100ml--3-38-fl--oz--p20220368.html;verified=2026-12-07;conf=medium
+zara|Man Green Savage Winter|edt||||||||||src=https://www.zara.com/us/en/man-green-savage-winter-edt-100ml--3-38-fl--oz--p20210108.html;verified=2026-12-07;conf=medium
+zara|Lisboa|edt||||||||||src=https://www.zara.com/us/en/lisboa-colombo-avenida-do-colegio-militar-edt-100ml--3-38-fl--oz--p20210731.html;verified=2026-12-07;conf=medium
+zara|Man Blue Spirit|edt||||||||||src=https://www.zara.com/us/en/man-blue-spirit-edt-100ml--3-38-fl--oz--p20210925.html;verified=2026-12-07;conf=medium
+zara|Red Eclipse|edp||||||||||src=https://www.zara.com/us/en/red-eclipse-edp-100ml--3-38-fl--oz--p20220329.html;verified=2026-12-07;conf=medium
+zara|Tender Amber Intense|parfum|||||||||zara-tender-amber-edp|src=https://www.zara.com/us/en/tender-amber-intense-parfum-100ml--3-38-fl--oz--p20220342.html;verified=2026-12-07;conf=medium
+zara|Vanilla 01|edp||||||||||src=https://www.zara.com/us/en/vanilla-01-edp-100ml--3-38-fl--oz--p20213037.html;verified=2026-12-07;conf=medium
+zara|Night Pour Homme II|edp||||||||||src=https://www.zara.com/us/en/night-pour-homme-ii-edp-100ml--3-38-fl--oz--p20210929.html;verified=2026-12-07;conf=medium
+zara|Man Silver|edt||||||||||src=https://www.zara.com/us/en/man-silver-edt-100ml--3-38-fl--oz--p20210186.html;verified=2026-12-07;conf=medium
+zara|Blue Zenith|edp||||||||||src=https://www.zara.com/us/en/blue-zenith-edp-100ml--3-38-fl--oz--p20220330.html;verified=2026-12-07;conf=medium
+zara|Tonka Temptation|edp||||||||||src=https://www.zara.com/us/en/tonka-temptation-edp-100ml--3-38-fl--oz--p20220361.html;verified=2026-12-07;conf=medium
+zara|Tobacco 2 Infinite|parfum||||||||||src=https://www.zara.com/us/en/tobacco-2-infinite-parfum-100ml--3-38-fl--oz--p20210185.html;verified=2026-12-07;conf=medium
+zara|Blue Temptation|edp||||||||||src=https://www.zara.com/us/en/blue-temptation-edp-120ml--4-05-fl--oz--p20220789.html;verified=2026-12-07;conf=medium
+zara|Cherry Stain 01|edp||||||||||src=https://www.zara.com/us/en/cherry-stain-01-edp-100ml--3-38-fl--oz--p20213066.html;verified=2026-12-07;conf=medium
+zara|For Him Blue|edp||||||||||src=https://www.zara.com/us/en/for-him-blue-edp-90ml--3-04-fl--oz--p20210356.html;verified=2026-12-07;conf=medium
+zara|Seoul Winter|edt|||||||||zara-seoul-edt|src=https://www.zara.com/us/en/seoul-532-8-sinsa-dong-gangnam-gu-winter-edt-100ml--3-38-fl--oz--p20210049.html;verified=2026-12-07;conf=medium
+zara|Bogoss Vibrant Leather|edp||||||||||src=https://www.zara.com/us/en/bogoss-vibrant-leather-edp-100ml--3-4-fl--oz--p20210556.html;verified=2026-12-07;conf=medium
+zara|Night Pour Homme I|edp||||||||||src=https://www.zara.com/us/en/night-pour-homme-i-edp-100ml--3-38-fl--oz--p20210332.html;verified=2026-12-07;conf=medium
+zara|Cherry Stain 02|edp||||||||||src=https://www.zara.com/us/en/cherry-stain-02-edp-100ml--3-38-fl--oz--p20213067.html;verified=2026-12-07;conf=medium
+zara|Velvet Tempo|edp||||||||||src=https://www.zara.com/us/en/velvet-tempo-edp-100ml--3-38-fl--oz--p20210911.html;verified=2026-12-07;conf=medium
+zara|Sacred Hinoki|edp||||||||||src=https://www.zara.com/us/en/sacred-hinoki-edp-100ml--3-38-fl--oz--p20210471.html;verified=2026-12-07;conf=medium
+zara|Man Uomo Winter|edp||||||||||src=https://www.zara.com/us/en/man-uomo-winter-edp-100ml--3-38-fl--oz--p20210110.html;verified=2026-12-07;conf=medium
+zara|Dark Desert Nightfall Intense|edp||||||||||src=https://www.zara.com/us/en/dark-desert-nightfall-intense-edp-100ml--3-38-fl--oz--p20220380.html;verified=2026-12-07;conf=medium
+zara|Bogoss Vibrant Leather Winter|parfum|||||||||zara-bogoss-vibrant-leather-edp|src=https://www.zara.com/us/en/bogoss-vibrant-leather-winter-parfum-100ml--3-38-fl--oz--p20210773.html;verified=2026-12-07;conf=medium
+zara|Vibrant Leather Winter|edp|||||||||zara-vibrant-leather-edp|src=https://www.zara.com/us/en/vibrant-leather-winter-edp-100ml--3-38-fl--oz--p20210801.html;verified=2026-12-07;conf=medium
+zara|Prima Parte Lychee & Oud|edp||||||||||src=https://www.zara.com/us/en/prima-parte-lychee---oud-edp-100ml--3-38-fl--oz--p20210986.html;verified=2026-12-07;conf=medium
+zara|Oro di Roma|parfum||||||||||src=https://www.zara.com/us/en/roma-collection-oro-di-roma-parfum-100ml--3-38-fl--oz--p20210901.html;verified=2026-12-07;conf=medium
+zara|Blue Temptation Bold|edp|||||||||zara-blue-temptation-edp|src=https://www.zara.com/us/en/blue-temptation-bold-edp-120ml--4-05-fl-oz---p20220351.html;verified=2026-12-07;conf=medium
+zara|Deep Temptation|edp||||||||||src=https://www.zara.com/us/en/deep-temptation-edp-100ml--3-38-fl--oz--p20220360.html;verified=2026-12-07;conf=medium
+zara|Gourmand Leather|edp||||||||||src=https://www.zara.com/us/en/gourmand-leather-edp-100ml--3-38-fl--oz--p20220285.html;verified=2026-12-07;conf=medium
+zara|Night Pour Homme II Dark Spiced|edp|||||||||zara-night-pour-homme-ii-edp|src=https://www.zara.com/us/en/night-pour-homme-ii-dark-spiced-edp-100ml--3-38-fl--oz--p20210334.html;verified=2026-12-07;conf=medium
+zara|Tropical Smoke|edt||||||||||src=https://www.zara.com/us/en/tropical-smoke-edt-100ml--3-38-fl--oz--p20210381.html;verified=2026-12-07;conf=medium
+zara|Acqua della Fontana|parfum||||||||||src=https://www.zara.com/us/en/roma-collection-acqua-della-fontana-parfum-100ml--3-38-fl--oz--p20210903.html;verified=2026-12-07;conf=medium
+zara|Blue Temptation Fresh|edp|||||||||zara-blue-temptation-edp|src=https://www.zara.com/us/en/blue-temptation-fresh-edp-120ml--4-05-fl--oz--p20220325.html;verified=2026-12-07;conf=medium
+zara|Bogoss Blue Temptation|edp||||||||||src=https://www.zara.com/us/en/bogoss-blue-temptation-edp-120ml---4-05-fl-oz---p20220384.html;verified=2026-12-07;conf=medium
+zara|Santal Halo|edp||||||||||src=https://www.zara.com/us/en/santal-halo-edp-100ml--3-38-fl--oz--p20213049.html;verified=2026-12-07;conf=medium
+zara|Bogoss Coco Suede|edp||||||||||src=https://www.zara.com/us/en/vibrant-leather-bogoss-coco-suede-edp-100ml--3-4-fl-oz--p20210262.html;verified=2026-12-07;conf=medium
+zara|Night Pour Homme II Infinite|edp|||||||||zara-night-pour-homme-ii-edp|src=https://www.zara.com/us/en/night-pour-homme-ii-infinite-edp-100ml--3-38-fl--oz--p20210366.html;verified=2026-12-07;conf=medium
+zara|Caramel 01|edp||||||||||src=https://www.zara.com/us/en/caramel-01-edp-100ml--3-38-fl--oz--p20213045.html;verified=2026-12-07;conf=medium
+zara|Caramel 02|edp||||||||||src=https://www.zara.com/us/en/caramel-02-edp-100ml--3-38-fl--oz--p20213046.html;verified=2026-12-07;conf=medium
+zara|Blue Spirit|edt||||||||||src=https://www.zara.com/us/en/blue-spirit-edt-30-ml--1-01-fl--oz--p20210961.html;verified=2026-12-07;conf=medium
+zara|Terra Profonda Black Fig & Basil|edp||||||||||src=https://www.zara.com/us/en/terra-profonda-black-fig---basil-edp-100ml--3-38-fl--oz--p20210987.html;verified=2026-12-07;conf=medium
+zara|Fifth Paradise NY|parfum||||||||||src=https://www.zara.com/us/en/fifth-paradise--ny-parfum-100ml--3-38-fl--oz--p20210389.html;verified=2026-12-07;conf=medium
+zara|Southern Arc|parfum||||||||||src=https://www.zara.com/us/en/southern-arc-parfum-100ml--3-38-fl--oz--p20210390.html;verified=2026-12-07;conf=medium
+zara|Smoked Reverb|edp||||||||||src=https://www.zara.com/us/en/smoked-reverb-edp-100ml--3-38-fl--oz--p20210910.html;verified=2026-12-07;conf=medium
+zara|Colosso|parfum||||||||||src=https://www.zara.com/us/en/roma-collection-colosso-parfum-100ml--3-38-fl--oz--p20210902.html;verified=2026-12-07;conf=medium
+zara|Deep Canopy|edp||||||||||src=https://www.zara.com/us/en/deep-canopy-edp-100ml--3-38-fl--oz--p20210542.html;verified=2026-12-07;conf=medium
+zara|Volcanic Amber|edp||||||||||src=https://www.zara.com/us/en/volcanic-amber-edp-100ml--3-38-fl--oz--p20210499.html;verified=2026-12-07;conf=medium
+zara|Mineral Saffron|edp||||||||||src=https://www.zara.com/us/en/mineral-saffron-edp-100ml--3-38-fl--oz--p20213047.html;verified=2026-12-07;conf=medium
+zara|Bianco d'Arancio|edp||||||||||src=https://www.zara.com/us/en/bianco-darancio-edp-100ml--3-38-fl--oz--p20213026.html;verified=2026-12-07;conf=medium
+zara|Tobacco Temptation|edp||||||||||src=https://www.zara.com/us/en/tobacco-temptation-edp-100ml--3-38-fl--oz--p20220387.html;verified=2026-12-07;conf=medium
+zara|Dusk Temptation|edp||||||||||src=https://www.zara.com/us/en/dusk-temptation-edp-100ml--3-38-fl--oz--p20220386.html;verified=2026-12-07;conf=medium
+zara|Raw Temptation|edp||||||||||src=https://www.zara.com/us/en/raw-temptation-edp-100ml--3-38-fl--oz--p20220357.html;verified=2026-12-07;conf=medium
+zara|Vibrant Leather Explosion|edp|||||||||zara-vibrant-leather-edp|src=https://www.zara.com/us/en/vibrant-leather-explosion-edp-100ml--3-38-fl--oz--p20210821.html;verified=2026-12-07;conf=medium
+zara|Vanilla 02 Infinite|parfum|||||||||zara-vanilla-02-edp|src=https://www.zara.com/us/en/vanilla-02-infinite-parfum-100ml--3-38-fl--oz--p20213064.html;verified=2026-12-07;conf=medium
+zara|Vanilla 02 Infinite|edp|||||||||zara-vanilla-02-edp|src=https://www.zara.com/us/en/vanilla-02-infinite-edp-100ml---3-4-fl-oz---p20213044.html;verified=2026-12-07;conf=medium
+zara|Caramel 03|edp||||||||||src=https://www.zara.com/us/en/caramel-03-edp-100ml--3-38-fl--oz--p20213050.html;verified=2026-12-07;conf=medium
+zara|Burnt Vanilla 02|edp||||||||||src=https://www.zara.com/us/en/burnt-vanilla-02-edp-100ml--3-38-fl--oz--p20213040.html;verified=2026-12-07;conf=medium
+zara|Vanilla Ember|edp||||||||||src=https://www.zara.com/us/en/vanilla-ember-edp-100ml--3-38-fl--oz--p20213048.html;verified=2026-12-07;conf=medium
+zara|Oud Temptation|edp||||||||||src=https://www.zara.com/us/en/oud-temptation-edp-100ml--3-38-fl--oz--p20220385.html;verified=2026-12-07;conf=medium
+zara|Solar Bossa|parfum||||||||||src=https://www.zara.com/us/en/solar-bossa-parfum-100ml--3-38-fl--oz--p20210913.html;verified=2026-12-07;conf=medium
+zara|Vento di Vetiver|edp||||||||||src=https://www.zara.com/us/en/vento-di-vetiver-edp-100ml--3-38-fl--oz--p20213025.html;verified=2026-12-07;conf=medium
+zara|Moonrise on the Horizon Intense|edp||||||||||src=https://www.zara.com/us/en/moonrise-on-the-horizon-intense-edp-100ml--3-38-fl--oz--p20220381.html;verified=2026-12-07;conf=medium
+zara|Man Blue Spirit Summer|edt|||||||||zara-man-blue-spirit-edt|src=https://www.zara.com/us/en/man-blue-spirit-summer-edt-100ml--3-38-fl--oz--p20210295.html;verified=2026-12-07;conf=medium
+zara|Red Evening|parfum||||||||||src=https://www.zara.com/us/en/red-evening-eau-de-parfum--100-ml--p01550681.html;verified=2026-12-07;conf=medium
+zara|Black Evening|parfum||||||||||src=https://www.zara.com/us/en/black-evening-eau-de-parfum--100-ml--p01550682.html;verified=2026-12-07;conf=medium

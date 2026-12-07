@@ -46,3 +46,5 @@ orto-parisi|https://ortoparisi.com
 sniff-london|https://sniff-london.com
 snif|https://snif.co
 the-different-company|https://www.thedifferentcompany.com
+penhaligons|https://www.penhaligons.com
+sospiro|https://sospirointernational.com

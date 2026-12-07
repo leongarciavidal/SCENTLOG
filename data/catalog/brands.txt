@@ -114,3 +114,6 @@ mizensir|Mizensir|CH|niche||
 snif|Snif|US|mass||
 the-different-company|The Different Company|FR|niche||tdc
 sniff-london|Sniff London|GB|niche||sniff
+# --- Added 2026-12-07 (Penhaligon's: founding year and country from its official site, "Established 1870") ---
+penhaligons|Penhaligon's|GB|niche|1870|
+sospiro|Sospiro||niche||

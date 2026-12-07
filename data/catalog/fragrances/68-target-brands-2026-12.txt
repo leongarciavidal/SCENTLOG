@@ -1,0 +1,51 @@
+# Target brands expansion (2026-12-07).
+# Sospiro: OFFICIAL store sospirointernational.com (public Shopify /products.json; the site is the one listed
+#  on Sospiro International's Pitti Immagine Fragranze exhibitor page). No concentration stated (other).
+#  15 ml travel sizes, discovery, travel and miniature sets excluded.
+# Valentino: the house's own sites block automated access; names, years and gender below come from
+#  Wikipedia's Valentino article (secondary source, conf=low). Concentration not stated there (other).
+# Xerjoff: Scent of Dark (2021, with Tony Iommi), from Wikipedia's Xerjoff article (conf=low).
+sospiro|Anniversary 55|other||||||||||src=https://sospirointernational.com/products/anniversary-55;verified=2026-12-07;conf=medium
+sospiro|Bianco Canto|other||||||||||src=https://sospirointernational.com/products/bianco-canto;verified=2026-12-07;conf=medium
+sospiro|Bosco|other||||||||||src=https://sospirointernational.com/products/bosco;verified=2026-12-07;conf=medium
+sospiro|Accento Viola|other||||||||||src=https://sospirointernational.com/products/accento-viola-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Mezzo|other||||||||||src=https://sospirointernational.com/products/mezzo;verified=2026-12-07;conf=medium
+sospiro|Basso|other||||||||||src=https://sospirointernational.com/products/basso-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Dolce Sonata|other||||||||||src=https://sospirointernational.com/products/dolce-sonata-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Il Padrino|other||||||||||src=https://sospirointernational.com/products/il-padrino-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Vibrato|other||||||||||src=https://sospirointernational.com/products/vibrato-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Erba Pura Magica|other||||||||||src=https://sospirointernational.com/products/erba-pura-magica-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Dolce Melodia|other||||||||||src=https://sospirointernational.com/products/dolce-melodia-15ml;verified=2026-12-07;conf=medium;sizes=15
+sospiro|Vibranna|other||||||||||src=https://sospirointernational.com/products/vibranna;verified=2026-12-07;conf=medium
+sospiro|Cavatina|other||||||||||src=https://sospirointernational.com/products/cavatina;verified=2026-12-07;conf=medium
+sospiro|Farsa|other||||||||||src=https://sospirointernational.com/products/farsa;verified=2026-12-07;conf=medium
+sospiro|Diva|other||||||||||src=https://sospirointernational.com/products/diva;verified=2026-12-07;conf=medium
+sospiro|Aira|other||||||||||src=https://sospirointernational.com/products/aira;verified=2026-12-07;conf=medium
+sospiro|Viola|other||||||||||src=https://sospirointernational.com/products/viola;verified=2026-12-07;conf=medium
+sospiro|Traviata|other||||||||||src=https://sospirointernational.com/products/traviata;verified=2026-12-07;conf=medium
+sospiro|Maraschino|other||||||||||src=https://sospirointernational.com/products/maraschino;verified=2026-12-07;conf=medium
+sospiro|Deep Ocean Amber|other||||||||||src=https://sospirointernational.com/products/deep-ocean-amber;verified=2026-12-07;conf=medium
+sospiro|Erba Leather|other||||||||||src=https://sospirointernational.com/products/erba-leather;verified=2026-12-07;conf=medium
+sospiro|Afgano Puro|other||||||||||src=https://sospirointernational.com/products/afgano;verified=2026-12-07;conf=medium
+sospiro|Bel Canto|other||||||||||src=https://sospirointernational.com/products/bel-canto;verified=2026-12-07;conf=medium
+sospiro|Contralto|other||||||||||src=https://sospirointernational.com/products/contralto;verified=2026-12-07;conf=medium
+sospiro|Opera Grande|other||||||||||src=https://sospirointernational.com/products/opera-grande;verified=2026-12-07;conf=medium
+sospiro|Liberto|other||||||||||src=https://sospirointernational.com/products/liberto;verified=2026-12-07;conf=medium
+sospiro|Prima Donna|other||||||||||src=https://sospirointernational.com/products/prima-donna;verified=2026-12-07;conf=medium
+sospiro|Pasticcio|other||||||||||src=https://sospirointernational.com/products/pasticcio;verified=2026-12-07;conf=medium
+sospiro|Tenore|other||||||||||src=https://sospirointernational.com/products/tenore;verified=2026-12-07;conf=medium
+sospiro|Erba Oud|other||||||||||src=https://sospirointernational.com/products/erba-oud;verified=2026-12-07;conf=medium
+valentino|Valentino Classique|other|1978||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Vendetta|other|1991||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Very Valentino|other|1998||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Very Valentino for Men|other|1999||m|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Valentino Gold|other|2002||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|V|other|2005||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|V Absolu|other|2006||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|V Été|other|2006||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Rock'n'Rose|other|2006||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|V pour Homme|other|2006||m|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Rock'n'Rose Couture|other|2007||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Valentina|other|2011||f|||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+valentino|Voce Viva|other|2020|||||||||src=https://en.wikipedia.org/wiki/Valentino_(fashion_house);verified=2026-12-07;conf=low
+xerjoff|Scent of Dark|other|2021|||||||||src=https://en.wikipedia.org/wiki/Xerjoff;verified=2026-12-07;conf=low
