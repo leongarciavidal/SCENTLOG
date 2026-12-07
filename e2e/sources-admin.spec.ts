@@ -3,9 +3,7 @@ import { expect, test } from "@playwright/test";
 import { makeAdmin, signUpAndConfirm } from "./helpers";
 
 // Internal panel for official sources: hidden from regular users, usable by admins.
-test("only admins reach the official sources panel and can queue a fragrance", async ({
-  page,
-}) => {
+test("only admins reach the official sources panel and can queue a fragrance", async ({ page }) => {
   test.setTimeout(120_000);
   const user = await signUpAndConfirm(page);
 
@@ -22,7 +20,9 @@ test("only admins reach the official sources panel and can queue a fragrance", a
     await page.goto(`/en/admin/sources?filter=${filter}&q=terre%20d%20hermes`);
     if ((await page.getByRole("link", { name: /Terre d'Hermès/ }).count()) > 0) break;
   }
-  const row = page.locator("li", { has: page.getByRole("link", { name: /Terre d'Hermès/ }) }).first();
+  const row = page
+    .locator("li", { has: page.getByRole("link", { name: /Terre d'Hermès/ }) })
+    .first();
   await row.getByRole("button", { name: "Search again" }).click();
   await expect(row.getByRole("status")).toHaveText("Saved.");
 });

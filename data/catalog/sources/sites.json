@@ -374,12 +374,12 @@
  },
  "ajmal": {
   "slug": "ajmal",
-  "site": "https://www.ajmalperfume.com",
+  "site": "https://www.ajmal.com",
   "checked": "2026-12-07",
-  "homeStatus": 403,
-  "final": "https://www.ajmalperfume.com/",
-  "title": "DNS points to prohibited IP | www.ajmalperfume.com | Cloudflare",
-  "origin": "https://www.ajmalperfume.com",
+  "homeStatus": 200,
+  "final": "https://www.ajmal.com/",
+  "title": "Ajmal",
+  "origin": "https://www.ajmal.com",
   "robots": null,
   "shopify": false
  },
@@ -12383,14 +12383,280 @@
  },
  "lattafa": {
   "slug": "lattafa",
-  "site": "https://lattafa.com",
+  "site": "https://www.lattafa-usa.com",
   "checked": "2026-12-07",
-  "homeStatus": 403,
-  "final": "https://lattafa.com/",
-  "title": "Just a moment...",
-  "origin": "https://lattafa.com",
-  "robots": null,
-  "shopify": false
+  "homeStatus": 200,
+  "final": "https://www.lattafa-usa.com/",
+  "title": "Experience the Essence of Lattafa Perfumes – A Touch of Arabian Luxury",
+  "origin": "https://www.lattafa-usa.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": true,
+     "path": "/"
+    },
+    {
+     "allow": true,
+     "path": "/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*checkout"
+    },
+    {
+     "allow": false,
+     "path": "/admin"
+    },
+    {
+     "allow": false,
+     "path": "/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/buy/"
+    },
+    {
+     "allow": false,
+     "path": "/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/orders"
+    },
+    {
+     "allow": false,
+     "path": "/*/orders"
+    },
+    {
+     "allow": true,
+     "path": "/account/login"
+    },
+    {
+     "allow": true,
+     "path": "/*/account/login"
+    },
+    {
+     "allow": false,
+     "path": "/account"
+    },
+    {
+     "allow": false,
+     "path": "/*/account"
+    },
+    {
+     "allow": false,
+     "path": "/75449368799"
+    },
+    {
+     "allow": false,
+     "path": "/cdn/wpm/*.js"
+    },
+    {
+     "allow": false,
+     "path": "/services"
+    },
+    {
+     "allow": false,
+     "path": "/sf_*"
+    },
+    {
+     "allow": false,
+     "path": "/.well-known/shopify/monorail"
+    },
+    {
+     "allow": false,
+     "path": "/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/*/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls=*&ls=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls%3*ls%3*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*oseid=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_theme_id=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_script_id=*"
+    }
+   ],
+   "sitemaps": [
+    "https://www.lattafa-usa.com/sitemap.xml"
+   ]
+  },
+  "shopify": true
  },
  "le-labo": {
   "slug": "le-labo",
@@ -12439,13 +12705,255 @@
  },
  "loewe": {
   "slug": "loewe",
-  "site": "https://www.perfumesloewe.com",
+  "site": "https://www.loewe.com",
   "checked": "2026-12-07",
-  "homeStatus": 403,
-  "final": "https://www.perfumesloewe.com/",
-  "title": "Access Denied",
-  "origin": "https://www.perfumesloewe.com",
-  "robots": null,
+  "homeStatus": 200,
+  "final": "https://www.loewe.com/usa/en/home",
+  "title": "Loewe | Designer Bags, Clothing, Accessories for Women &amp; Men - LOEWE USA Official Website",
+  "origin": "https://www.loewe.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": false,
+     "path": "/*account*"
+    },
+    {
+     "allow": true,
+     "path": "/*account-modal.js*"
+    },
+    {
+     "allow": false,
+     "path": "/*client-hub*"
+    },
+    {
+     "allow": false,
+     "path": "/*customer*"
+    },
+    {
+     "allow": false,
+     "path": "/*adresses*"
+    },
+    {
+     "allow": false,
+     "path": "/*history*"
+    },
+    {
+     "allow": false,
+     "path": "/cart*"
+    },
+    {
+     "allow": true,
+     "path": "/*/cartera*"
+    },
+    {
+     "allow": true,
+     "path": "/*/shipping-returns.html"
+    },
+    {
+     "allow": false,
+     "path": "/*shipping*"
+    },
+    {
+     "allow": false,
+     "path": "/*billing*"
+    },
+    {
+     "allow": false,
+     "path": "/*payment*"
+    },
+    {
+     "allow": false,
+     "path": "/*paymentmethod*"
+    },
+    {
+     "allow": false,
+     "path": "/*employ*"
+    },
+    {
+     "allow": false,
+     "path": "/*ddc*"
+    },
+    {
+     "allow": false,
+     "path": "/*orderconfirmation*"
+    },
+    {
+     "allow": false,
+     "path": "/*wishlist*"
+    },
+    {
+     "allow": false,
+     "path": "/*Wishlist-Add*"
+    },
+    {
+     "allow": false,
+     "path": "/*login?*"
+    },
+    {
+     "allow": false,
+     "path": "/*SendToFriend*"
+    },
+    {
+     "allow": false,
+     "path": "/*search*"
+    },
+    {
+     "allow": false,
+     "path": "/*error*"
+    },
+    {
+     "allow": false,
+     "path": "/*prefv1*"
+    },
+    {
+     "allow": false,
+     "path": "/*prefn1*"
+    },
+    {
+     "allow": false,
+     "path": "/*prefn*"
+    },
+    {
+     "allow": false,
+     "path": "/*prefv*"
+    },
+    {
+     "allow": false,
+     "path": "/*srule*"
+    },
+    {
+     "allow": false,
+     "path": "/*pid*"
+    },
+    {
+     "allow": false,
+     "path": "/*dwcont*"
+    },
+    {
+     "allow": false,
+     "path": "/*dwvar*"
+    },
+    {
+     "allow": false,
+     "path": "/*private-sale*"
+    },
+    {
+     "allow": false,
+     "path": "/*busqueda*"
+    },
+    {
+     "allow": false,
+     "path": "/*prefn*"
+    },
+    {
+     "allow": false,
+     "path": "/*isSaUser*"
+    },
+    {
+     "allow": false,
+     "path": "/*Wishlist-Add*"
+    },
+    {
+     "allow": false,
+     "path": "/*variation*"
+    },
+    {
+     "allow": false,
+     "path": "/on/demandware.store/*"
+    },
+    {
+     "allow": true,
+     "path": "/*/variation?*"
+    },
+    {
+     "allow": true,
+     "path": "/*/variacion?*"
+    },
+    {
+     "allow": true,
+     "path": "/*searchResult.css"
+    },
+    {
+     "allow": true,
+     "path": "/*search.js"
+    },
+    {
+     "allow": true,
+     "path": "/on/demandware.store/*/GeoJSON-Store*"
+    },
+    {
+     "allow": true,
+     "path": "*/images/search-magnifier-interface-symbol.svg"
+    },
+    {
+     "allow": false,
+     "path": "/*jpn/en/"
+    },
+    {
+     "allow": false,
+     "path": "/*ct/"
+    },
+    {
+     "allow": false,
+     "path": "/*?c_refine="
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/player?"
+    },
+    {
+     "allow": false,
+     "path": "/v/media/"
+    },
+    {
+     "allow": false,
+     "path": "/content/stream/"
+    },
+    {
+     "allow": false,
+     "path": "/public/video/"
+    },
+    {
+     "allow": false,
+     "path": "/static/uploads/"
+    },
+    {
+     "allow": false,
+     "path": "/resource/video_files/"
+    },
+    {
+     "allow": false,
+     "path": "/media/mp4/"
+    },
+    {
+     "allow": false,
+     "path": "/assets/video/"
+    },
+    {
+     "allow": false,
+     "path": "/assets/mp4/"
+    },
+    {
+     "allow": false,
+     "path": "/assets/content/v/"
+    },
+    {
+     "allow": false,
+     "path": "/*/undefined"
+    }
+   ],
+   "sitemaps": [
+    "https://www.loewe.com/eur/en/sitemap_index.xml",
+    "https://www.loewe.com/usa/en/sitemap_index.xml",
+    "https://www.loewe.com/jpn/ja/sitemap_index.xml",
+    "https://www.loewe.com/int/en/sitemap_index.xml",
+    "https://www.loewe.com/apc/en/sitemap_index.xml"
+   ]
+  },
   "shopify": false
  },
  "maison-alhambra": {
@@ -13732,14 +14240,5887 @@
  },
  "mancera": {
   "slug": "mancera",
-  "site": "https://www.mancera-parfums.com",
+  "site": "https://www.manceraparfums.com",
   "checked": "2026-12-07",
-  "homeStatus": 0,
-  "final": "https://www.mancera-parfums.com",
-  "title": "",
-  "error": "0",
-  "origin": "https://www.mancera-parfums.com",
-  "robots": null,
+  "homeStatus": 200,
+  "final": "https://www.manceraparfums.com/en/",
+  "title": "Mancera: Niche Perfumes | Official Boutique",
+  "origin": "https://www.manceraparfums.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": true,
+     "path": "*/modules/*.css"
+    },
+    {
+     "allow": true,
+     "path": "*/modules/*.js"
+    },
+    {
+     "allow": true,
+     "path": "*/modules/*.png"
+    },
+    {
+     "allow": true,
+     "path": "*/modules/*.jpg"
+    },
+    {
+     "allow": true,
+     "path": "*/modules/*.gif"
+    },
+    {
+     "allow": true,
+     "path": "*/modules/*.svg"
+    },
+    {
+     "allow": true,
+     "path": "*/modules/*.webp"
+    },
+    {
+     "allow": true,
+     "path": "/js/jquery/*"
+    },
+    {
+     "allow": false,
+     "path": "/*?order="
+    },
+    {
+     "allow": false,
+     "path": "/*?tag="
+    },
+    {
+     "allow": false,
+     "path": "/*?id_currency="
+    },
+    {
+     "allow": false,
+     "path": "/*?search_query="
+    },
+    {
+     "allow": false,
+     "path": "/*?back="
+    },
+    {
+     "allow": false,
+     "path": "/*?n="
+    },
+    {
+     "allow": false,
+     "path": "/*&order="
+    },
+    {
+     "allow": false,
+     "path": "/*&tag="
+    },
+    {
+     "allow": false,
+     "path": "/*&id_currency="
+    },
+    {
+     "allow": false,
+     "path": "/*&search_query="
+    },
+    {
+     "allow": false,
+     "path": "/*&back="
+    },
+    {
+     "allow": false,
+     "path": "/*&n="
+    },
+    {
+     "allow": false,
+     "path": "/*controller=addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=address"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=cart"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=discount"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=footer"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=get-file"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=header"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=history"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=identity"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=images.inc"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=init"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=order"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=order-slip"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=order-detail"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=order-follow"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=order-return"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=pagination"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=password"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=pdf-invoice"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=pdf-order-return"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=pdf-order-slip"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=product-sort"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=registration"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=search"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=statistics"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=attachment"
+    },
+    {
+     "allow": false,
+     "path": "/*controller=guest-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/app/"
+    },
+    {
+     "allow": false,
+     "path": "/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/config/"
+    },
+    {
+     "allow": false,
+     "path": "/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/download/"
+    },
+    {
+     "allow": false,
+     "path": "/js/"
+    },
+    {
+     "allow": false,
+     "path": "/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/log/"
+    },
+    {
+     "allow": false,
+     "path": "/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/override/"
+    },
+    {
+     "allow": false,
+     "path": "/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/src/"
+    },
+    {
+     "allow": false,
+     "path": "/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/var/"
+    },
+    {
+     "allow": false,
+     "path": "/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/en/app/"
+    },
+    {
+     "allow": false,
+     "path": "/en/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/en/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/en/config/"
+    },
+    {
+     "allow": false,
+     "path": "/en/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/en/download/"
+    },
+    {
+     "allow": false,
+     "path": "/en/js/"
+    },
+    {
+     "allow": false,
+     "path": "/en/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/en/log/"
+    },
+    {
+     "allow": false,
+     "path": "/en/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/en/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/en/override/"
+    },
+    {
+     "allow": false,
+     "path": "/en/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/en/src/"
+    },
+    {
+     "allow": false,
+     "path": "/en/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/en/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/en/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/en/var/"
+    },
+    {
+     "allow": false,
+     "path": "/en/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/en/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/app/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/config/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/download/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/js/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/log/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/override/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/src/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/var/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/it/app/"
+    },
+    {
+     "allow": false,
+     "path": "/it/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/it/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/it/config/"
+    },
+    {
+     "allow": false,
+     "path": "/it/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/it/download/"
+    },
+    {
+     "allow": false,
+     "path": "/it/js/"
+    },
+    {
+     "allow": false,
+     "path": "/it/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/it/log/"
+    },
+    {
+     "allow": false,
+     "path": "/it/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/it/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/it/override/"
+    },
+    {
+     "allow": false,
+     "path": "/it/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/it/src/"
+    },
+    {
+     "allow": false,
+     "path": "/it/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/it/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/it/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/it/var/"
+    },
+    {
+     "allow": false,
+     "path": "/it/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/it/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/es/app/"
+    },
+    {
+     "allow": false,
+     "path": "/es/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/es/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/es/config/"
+    },
+    {
+     "allow": false,
+     "path": "/es/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/es/download/"
+    },
+    {
+     "allow": false,
+     "path": "/es/js/"
+    },
+    {
+     "allow": false,
+     "path": "/es/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/es/log/"
+    },
+    {
+     "allow": false,
+     "path": "/es/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/es/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/es/override/"
+    },
+    {
+     "allow": false,
+     "path": "/es/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/es/src/"
+    },
+    {
+     "allow": false,
+     "path": "/es/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/es/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/es/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/es/var/"
+    },
+    {
+     "allow": false,
+     "path": "/es/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/es/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/de/app/"
+    },
+    {
+     "allow": false,
+     "path": "/de/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/de/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/de/config/"
+    },
+    {
+     "allow": false,
+     "path": "/de/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/de/download/"
+    },
+    {
+     "allow": false,
+     "path": "/de/js/"
+    },
+    {
+     "allow": false,
+     "path": "/de/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/de/log/"
+    },
+    {
+     "allow": false,
+     "path": "/de/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/de/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/de/override/"
+    },
+    {
+     "allow": false,
+     "path": "/de/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/de/src/"
+    },
+    {
+     "allow": false,
+     "path": "/de/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/de/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/de/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/de/var/"
+    },
+    {
+     "allow": false,
+     "path": "/de/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/de/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/app/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/config/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/download/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/js/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/log/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/override/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/src/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/var/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adres"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/authenticatie"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/winkelmandje"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/kortingsbonnen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling-volgen-als-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/besteloverzicht"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/identiteit"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/mijn-account"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/order-bevestiging"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelgegevens"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/retourneren"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestel-bon"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/wachtwoord-vergeten"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/zoeken"
+    },
+    {
+     "allow": false,
+     "path": "/*de/strasse"
+    },
+    {
+     "allow": false,
+     "path": "/*de/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/authentifizierung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/warenkorb"
+    },
+    {
+     "allow": false,
+     "path": "/*de/rabattgutscheine"
+    },
+    {
+     "allow": false,
+     "path": "/*de/auftragsverfolgung-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellungsverlauf"
+    },
+    {
+     "allow": false,
+     "path": "/*de/profil"
+    },
+    {
+     "allow": false,
+     "path": "/*de/mein-konto"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellbestaetigung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestelldetails"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellruecksendungen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellschein"
+    },
+    {
+     "allow": false,
+     "path": "/*de/passwort-vergessen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/suche"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direccion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direcciones"
+    },
+    {
+     "allow": false,
+     "path": "/*es/autenticacion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/carrito"
+    },
+    {
+     "allow": false,
+     "path": "/*es/cupones-descuento"
+    },
+    {
+     "allow": false,
+     "path": "/*es/seguimiento-pedido-invitado"
+    },
+    {
+     "allow": false,
+     "path": "/*es/historial-compra"
+    },
+    {
+     "allow": false,
+     "path": "/*es/datos-personales"
+    },
+    {
+     "allow": false,
+     "path": "/*es/mi-cuenta"
+    },
+    {
+     "allow": false,
+     "path": "/*es/pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/confirmacion-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/detalles-del-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/devoluciones-de-pedidos"
+    },
+    {
+     "allow": false,
+     "path": "/*es/facturas-abono"
+    },
+    {
+     "allow": false,
+     "path": "/*es/contrasena-olvidada"
+    },
+    {
+     "allow": false,
+     "path": "/*es/busqueda"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzo"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzi"
+    },
+    {
+     "allow": false,
+     "path": "/*it/autenticazione"
+    },
+    {
+     "allow": false,
+     "path": "/*it/carrello"
+    },
+    {
+     "allow": false,
+     "path": "/*it/buoni-sconto"
+    },
+    {
+     "allow": false,
+     "path": "/*it/monitoraggio-ordine-ospite"
+    },
+    {
+     "allow": false,
+     "path": "/*it/storico-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/identita"
+    },
+    {
+     "allow": false,
+     "path": "/*it/il-mio-account"
+    },
+    {
+     "allow": false,
+     "path": "/*it/ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/conferma-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/dettagli-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/resi-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/note-di-credito"
+    },
+    {
+     "allow": false,
+     "path": "/*it/password-dimenticata"
+    },
+    {
+     "allow": false,
+     "path": "/*it/cerca"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresse"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresses"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/authentification"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/panier"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/bons-de-reduction"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/suivi-commande-invite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/historique-des-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/identite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mon-compte"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/confirmation-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/details-de-la-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/retours-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/avoirs"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mot-de-passe-oublie"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/recherche"
+    },
+    {
+     "allow": false,
+     "path": "/*en/address"
+    },
+    {
+     "allow": false,
+     "path": "/*en/addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*en/authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*en/cart"
+    },
+    {
+     "allow": false,
+     "path": "/*en/discount-vouchers"
+    },
+    {
+     "allow": false,
+     "path": "/*en/guest-order-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-history"
+    },
+    {
+     "allow": false,
+     "path": "/*en/identity"
+    },
+    {
+     "allow": false,
+     "path": "/*en/my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-details"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-returns"
+    },
+    {
+     "allow": false,
+     "path": "/*en/credit-slips"
+    },
+    {
+     "allow": false,
+     "path": "/*en/forgot-password"
+    },
+    {
+     "allow": false,
+     "path": "/*en/search"
+    },
+    {
+     "allow": false,
+     "path": "/app/"
+    },
+    {
+     "allow": false,
+     "path": "/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/config/"
+    },
+    {
+     "allow": false,
+     "path": "/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/download/"
+    },
+    {
+     "allow": false,
+     "path": "/js/"
+    },
+    {
+     "allow": false,
+     "path": "/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/log/"
+    },
+    {
+     "allow": false,
+     "path": "/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/override/"
+    },
+    {
+     "allow": false,
+     "path": "/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/src/"
+    },
+    {
+     "allow": false,
+     "path": "/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/var/"
+    },
+    {
+     "allow": false,
+     "path": "/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/en/app/"
+    },
+    {
+     "allow": false,
+     "path": "/en/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/en/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/en/config/"
+    },
+    {
+     "allow": false,
+     "path": "/en/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/en/download/"
+    },
+    {
+     "allow": false,
+     "path": "/en/js/"
+    },
+    {
+     "allow": false,
+     "path": "/en/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/en/log/"
+    },
+    {
+     "allow": false,
+     "path": "/en/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/en/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/en/override/"
+    },
+    {
+     "allow": false,
+     "path": "/en/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/en/src/"
+    },
+    {
+     "allow": false,
+     "path": "/en/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/en/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/en/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/en/var/"
+    },
+    {
+     "allow": false,
+     "path": "/en/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/en/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/app/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/config/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/download/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/js/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/log/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/override/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/src/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/var/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/it/app/"
+    },
+    {
+     "allow": false,
+     "path": "/it/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/it/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/it/config/"
+    },
+    {
+     "allow": false,
+     "path": "/it/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/it/download/"
+    },
+    {
+     "allow": false,
+     "path": "/it/js/"
+    },
+    {
+     "allow": false,
+     "path": "/it/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/it/log/"
+    },
+    {
+     "allow": false,
+     "path": "/it/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/it/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/it/override/"
+    },
+    {
+     "allow": false,
+     "path": "/it/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/it/src/"
+    },
+    {
+     "allow": false,
+     "path": "/it/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/it/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/it/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/it/var/"
+    },
+    {
+     "allow": false,
+     "path": "/it/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/it/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/es/app/"
+    },
+    {
+     "allow": false,
+     "path": "/es/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/es/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/es/config/"
+    },
+    {
+     "allow": false,
+     "path": "/es/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/es/download/"
+    },
+    {
+     "allow": false,
+     "path": "/es/js/"
+    },
+    {
+     "allow": false,
+     "path": "/es/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/es/log/"
+    },
+    {
+     "allow": false,
+     "path": "/es/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/es/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/es/override/"
+    },
+    {
+     "allow": false,
+     "path": "/es/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/es/src/"
+    },
+    {
+     "allow": false,
+     "path": "/es/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/es/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/es/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/es/var/"
+    },
+    {
+     "allow": false,
+     "path": "/es/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/es/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/de/app/"
+    },
+    {
+     "allow": false,
+     "path": "/de/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/de/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/de/config/"
+    },
+    {
+     "allow": false,
+     "path": "/de/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/de/download/"
+    },
+    {
+     "allow": false,
+     "path": "/de/js/"
+    },
+    {
+     "allow": false,
+     "path": "/de/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/de/log/"
+    },
+    {
+     "allow": false,
+     "path": "/de/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/de/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/de/override/"
+    },
+    {
+     "allow": false,
+     "path": "/de/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/de/src/"
+    },
+    {
+     "allow": false,
+     "path": "/de/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/de/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/de/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/de/var/"
+    },
+    {
+     "allow": false,
+     "path": "/de/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/de/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/app/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/config/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/download/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/js/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/log/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/override/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/src/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/var/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adres"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/authenticatie"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/winkelmandje"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/kortingsbonnen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling-volgen-als-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/besteloverzicht"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/identiteit"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/mijn-account"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/order-bevestiging"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelgegevens"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/retourneren"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestel-bon"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/wachtwoord-vergeten"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/zoeken"
+    },
+    {
+     "allow": false,
+     "path": "/*de/strasse"
+    },
+    {
+     "allow": false,
+     "path": "/*de/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/authentifizierung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/warenkorb"
+    },
+    {
+     "allow": false,
+     "path": "/*de/rabattgutscheine"
+    },
+    {
+     "allow": false,
+     "path": "/*de/auftragsverfolgung-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellungsverlauf"
+    },
+    {
+     "allow": false,
+     "path": "/*de/profil"
+    },
+    {
+     "allow": false,
+     "path": "/*de/mein-konto"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellbestaetigung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestelldetails"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellruecksendungen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellschein"
+    },
+    {
+     "allow": false,
+     "path": "/*de/passwort-vergessen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/suche"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direccion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direcciones"
+    },
+    {
+     "allow": false,
+     "path": "/*es/autenticacion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/carrito"
+    },
+    {
+     "allow": false,
+     "path": "/*es/cupones-descuento"
+    },
+    {
+     "allow": false,
+     "path": "/*es/seguimiento-pedido-invitado"
+    },
+    {
+     "allow": false,
+     "path": "/*es/historial-compra"
+    },
+    {
+     "allow": false,
+     "path": "/*es/datos-personales"
+    },
+    {
+     "allow": false,
+     "path": "/*es/mi-cuenta"
+    },
+    {
+     "allow": false,
+     "path": "/*es/pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/confirmacion-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/detalles-del-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/devoluciones-de-pedidos"
+    },
+    {
+     "allow": false,
+     "path": "/*es/facturas-abono"
+    },
+    {
+     "allow": false,
+     "path": "/*es/contrasena-olvidada"
+    },
+    {
+     "allow": false,
+     "path": "/*es/busqueda"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzo"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzi"
+    },
+    {
+     "allow": false,
+     "path": "/*it/autenticazione"
+    },
+    {
+     "allow": false,
+     "path": "/*it/carrello"
+    },
+    {
+     "allow": false,
+     "path": "/*it/buoni-sconto"
+    },
+    {
+     "allow": false,
+     "path": "/*it/monitoraggio-ordine-ospite"
+    },
+    {
+     "allow": false,
+     "path": "/*it/storico-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/identita"
+    },
+    {
+     "allow": false,
+     "path": "/*it/il-mio-account"
+    },
+    {
+     "allow": false,
+     "path": "/*it/ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/conferma-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/dettagli-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/resi-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/note-di-credito"
+    },
+    {
+     "allow": false,
+     "path": "/*it/password-dimenticata"
+    },
+    {
+     "allow": false,
+     "path": "/*it/cerca"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresse"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresses"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/authentification"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/panier"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/bons-de-reduction"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/suivi-commande-invite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/historique-des-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/identite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mon-compte"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/confirmation-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/details-de-la-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/retours-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/avoirs"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mot-de-passe-oublie"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/recherche"
+    },
+    {
+     "allow": false,
+     "path": "/*en/address"
+    },
+    {
+     "allow": false,
+     "path": "/*en/addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*en/authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*en/cart"
+    },
+    {
+     "allow": false,
+     "path": "/*en/discount-vouchers"
+    },
+    {
+     "allow": false,
+     "path": "/*en/guest-order-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-history"
+    },
+    {
+     "allow": false,
+     "path": "/*en/identity"
+    },
+    {
+     "allow": false,
+     "path": "/*en/my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-details"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-returns"
+    },
+    {
+     "allow": false,
+     "path": "/*en/credit-slips"
+    },
+    {
+     "allow": false,
+     "path": "/*en/forgot-password"
+    },
+    {
+     "allow": false,
+     "path": "/*en/search"
+    },
+    {
+     "allow": false,
+     "path": "/app/"
+    },
+    {
+     "allow": false,
+     "path": "/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/config/"
+    },
+    {
+     "allow": false,
+     "path": "/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/download/"
+    },
+    {
+     "allow": false,
+     "path": "/js/"
+    },
+    {
+     "allow": false,
+     "path": "/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/log/"
+    },
+    {
+     "allow": false,
+     "path": "/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/override/"
+    },
+    {
+     "allow": false,
+     "path": "/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/src/"
+    },
+    {
+     "allow": false,
+     "path": "/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/var/"
+    },
+    {
+     "allow": false,
+     "path": "/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/en/app/"
+    },
+    {
+     "allow": false,
+     "path": "/en/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/en/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/en/config/"
+    },
+    {
+     "allow": false,
+     "path": "/en/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/en/download/"
+    },
+    {
+     "allow": false,
+     "path": "/en/js/"
+    },
+    {
+     "allow": false,
+     "path": "/en/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/en/log/"
+    },
+    {
+     "allow": false,
+     "path": "/en/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/en/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/en/override/"
+    },
+    {
+     "allow": false,
+     "path": "/en/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/en/src/"
+    },
+    {
+     "allow": false,
+     "path": "/en/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/en/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/en/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/en/var/"
+    },
+    {
+     "allow": false,
+     "path": "/en/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/en/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/app/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/config/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/download/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/js/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/log/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/override/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/src/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/var/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/it/app/"
+    },
+    {
+     "allow": false,
+     "path": "/it/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/it/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/it/config/"
+    },
+    {
+     "allow": false,
+     "path": "/it/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/it/download/"
+    },
+    {
+     "allow": false,
+     "path": "/it/js/"
+    },
+    {
+     "allow": false,
+     "path": "/it/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/it/log/"
+    },
+    {
+     "allow": false,
+     "path": "/it/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/it/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/it/override/"
+    },
+    {
+     "allow": false,
+     "path": "/it/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/it/src/"
+    },
+    {
+     "allow": false,
+     "path": "/it/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/it/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/it/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/it/var/"
+    },
+    {
+     "allow": false,
+     "path": "/it/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/it/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/es/app/"
+    },
+    {
+     "allow": false,
+     "path": "/es/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/es/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/es/config/"
+    },
+    {
+     "allow": false,
+     "path": "/es/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/es/download/"
+    },
+    {
+     "allow": false,
+     "path": "/es/js/"
+    },
+    {
+     "allow": false,
+     "path": "/es/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/es/log/"
+    },
+    {
+     "allow": false,
+     "path": "/es/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/es/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/es/override/"
+    },
+    {
+     "allow": false,
+     "path": "/es/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/es/src/"
+    },
+    {
+     "allow": false,
+     "path": "/es/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/es/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/es/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/es/var/"
+    },
+    {
+     "allow": false,
+     "path": "/es/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/es/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/de/app/"
+    },
+    {
+     "allow": false,
+     "path": "/de/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/de/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/de/config/"
+    },
+    {
+     "allow": false,
+     "path": "/de/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/de/download/"
+    },
+    {
+     "allow": false,
+     "path": "/de/js/"
+    },
+    {
+     "allow": false,
+     "path": "/de/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/de/log/"
+    },
+    {
+     "allow": false,
+     "path": "/de/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/de/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/de/override/"
+    },
+    {
+     "allow": false,
+     "path": "/de/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/de/src/"
+    },
+    {
+     "allow": false,
+     "path": "/de/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/de/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/de/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/de/var/"
+    },
+    {
+     "allow": false,
+     "path": "/de/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/de/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/app/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/config/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/download/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/js/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/log/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/override/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/src/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/var/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adres"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/authenticatie"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/winkelmandje"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/kortingsbonnen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling-volgen-als-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/besteloverzicht"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/identiteit"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/mijn-account"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/order-bevestiging"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelgegevens"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/retourneren"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestel-bon"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/wachtwoord-vergeten"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/zoeken"
+    },
+    {
+     "allow": false,
+     "path": "/*de/strasse"
+    },
+    {
+     "allow": false,
+     "path": "/*de/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/authentifizierung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/warenkorb"
+    },
+    {
+     "allow": false,
+     "path": "/*de/rabattgutscheine"
+    },
+    {
+     "allow": false,
+     "path": "/*de/auftragsverfolgung-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellungsverlauf"
+    },
+    {
+     "allow": false,
+     "path": "/*de/profil"
+    },
+    {
+     "allow": false,
+     "path": "/*de/mein-konto"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellbestaetigung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestelldetails"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellruecksendungen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellschein"
+    },
+    {
+     "allow": false,
+     "path": "/*de/passwort-vergessen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/suche"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direccion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direcciones"
+    },
+    {
+     "allow": false,
+     "path": "/*es/autenticacion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/carrito"
+    },
+    {
+     "allow": false,
+     "path": "/*es/cupones-descuento"
+    },
+    {
+     "allow": false,
+     "path": "/*es/seguimiento-pedido-invitado"
+    },
+    {
+     "allow": false,
+     "path": "/*es/historial-compra"
+    },
+    {
+     "allow": false,
+     "path": "/*es/datos-personales"
+    },
+    {
+     "allow": false,
+     "path": "/*es/mi-cuenta"
+    },
+    {
+     "allow": false,
+     "path": "/*es/pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/confirmacion-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/detalles-del-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/devoluciones-de-pedidos"
+    },
+    {
+     "allow": false,
+     "path": "/*es/facturas-abono"
+    },
+    {
+     "allow": false,
+     "path": "/*es/contrasena-olvidada"
+    },
+    {
+     "allow": false,
+     "path": "/*es/busqueda"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzo"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzi"
+    },
+    {
+     "allow": false,
+     "path": "/*it/autenticazione"
+    },
+    {
+     "allow": false,
+     "path": "/*it/carrello"
+    },
+    {
+     "allow": false,
+     "path": "/*it/buoni-sconto"
+    },
+    {
+     "allow": false,
+     "path": "/*it/monitoraggio-ordine-ospite"
+    },
+    {
+     "allow": false,
+     "path": "/*it/storico-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/identita"
+    },
+    {
+     "allow": false,
+     "path": "/*it/il-mio-account"
+    },
+    {
+     "allow": false,
+     "path": "/*it/ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/conferma-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/dettagli-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/resi-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/note-di-credito"
+    },
+    {
+     "allow": false,
+     "path": "/*it/password-dimenticata"
+    },
+    {
+     "allow": false,
+     "path": "/*it/cerca"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresse"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresses"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/authentification"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/panier"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/bons-de-reduction"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/suivi-commande-invite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/historique-des-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/identite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mon-compte"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/confirmation-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/details-de-la-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/retours-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/avoirs"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mot-de-passe-oublie"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/recherche"
+    },
+    {
+     "allow": false,
+     "path": "/*en/address"
+    },
+    {
+     "allow": false,
+     "path": "/*en/addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*en/authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*en/cart"
+    },
+    {
+     "allow": false,
+     "path": "/*en/discount-vouchers"
+    },
+    {
+     "allow": false,
+     "path": "/*en/guest-order-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-history"
+    },
+    {
+     "allow": false,
+     "path": "/*en/identity"
+    },
+    {
+     "allow": false,
+     "path": "/*en/my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-details"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-returns"
+    },
+    {
+     "allow": false,
+     "path": "/*en/credit-slips"
+    },
+    {
+     "allow": false,
+     "path": "/*en/forgot-password"
+    },
+    {
+     "allow": false,
+     "path": "/*en/search"
+    },
+    {
+     "allow": false,
+     "path": "/app/"
+    },
+    {
+     "allow": false,
+     "path": "/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/config/"
+    },
+    {
+     "allow": false,
+     "path": "/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/download/"
+    },
+    {
+     "allow": false,
+     "path": "/js/"
+    },
+    {
+     "allow": false,
+     "path": "/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/log/"
+    },
+    {
+     "allow": false,
+     "path": "/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/override/"
+    },
+    {
+     "allow": false,
+     "path": "/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/src/"
+    },
+    {
+     "allow": false,
+     "path": "/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/var/"
+    },
+    {
+     "allow": false,
+     "path": "/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/en/app/"
+    },
+    {
+     "allow": false,
+     "path": "/en/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/en/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/en/config/"
+    },
+    {
+     "allow": false,
+     "path": "/en/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/en/download/"
+    },
+    {
+     "allow": false,
+     "path": "/en/js/"
+    },
+    {
+     "allow": false,
+     "path": "/en/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/en/log/"
+    },
+    {
+     "allow": false,
+     "path": "/en/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/en/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/en/override/"
+    },
+    {
+     "allow": false,
+     "path": "/en/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/en/src/"
+    },
+    {
+     "allow": false,
+     "path": "/en/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/en/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/en/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/en/var/"
+    },
+    {
+     "allow": false,
+     "path": "/en/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/en/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/app/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/config/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/download/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/js/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/log/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/override/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/src/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/var/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/it/app/"
+    },
+    {
+     "allow": false,
+     "path": "/it/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/it/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/it/config/"
+    },
+    {
+     "allow": false,
+     "path": "/it/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/it/download/"
+    },
+    {
+     "allow": false,
+     "path": "/it/js/"
+    },
+    {
+     "allow": false,
+     "path": "/it/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/it/log/"
+    },
+    {
+     "allow": false,
+     "path": "/it/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/it/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/it/override/"
+    },
+    {
+     "allow": false,
+     "path": "/it/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/it/src/"
+    },
+    {
+     "allow": false,
+     "path": "/it/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/it/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/it/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/it/var/"
+    },
+    {
+     "allow": false,
+     "path": "/it/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/it/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/es/app/"
+    },
+    {
+     "allow": false,
+     "path": "/es/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/es/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/es/config/"
+    },
+    {
+     "allow": false,
+     "path": "/es/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/es/download/"
+    },
+    {
+     "allow": false,
+     "path": "/es/js/"
+    },
+    {
+     "allow": false,
+     "path": "/es/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/es/log/"
+    },
+    {
+     "allow": false,
+     "path": "/es/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/es/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/es/override/"
+    },
+    {
+     "allow": false,
+     "path": "/es/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/es/src/"
+    },
+    {
+     "allow": false,
+     "path": "/es/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/es/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/es/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/es/var/"
+    },
+    {
+     "allow": false,
+     "path": "/es/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/es/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/de/app/"
+    },
+    {
+     "allow": false,
+     "path": "/de/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/de/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/de/config/"
+    },
+    {
+     "allow": false,
+     "path": "/de/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/de/download/"
+    },
+    {
+     "allow": false,
+     "path": "/de/js/"
+    },
+    {
+     "allow": false,
+     "path": "/de/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/de/log/"
+    },
+    {
+     "allow": false,
+     "path": "/de/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/de/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/de/override/"
+    },
+    {
+     "allow": false,
+     "path": "/de/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/de/src/"
+    },
+    {
+     "allow": false,
+     "path": "/de/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/de/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/de/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/de/var/"
+    },
+    {
+     "allow": false,
+     "path": "/de/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/de/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/app/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/config/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/download/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/js/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/log/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/override/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/src/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/var/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adres"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/authenticatie"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/winkelmandje"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/kortingsbonnen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling-volgen-als-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/besteloverzicht"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/identiteit"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/mijn-account"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/order-bevestiging"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelgegevens"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/retourneren"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestel-bon"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/wachtwoord-vergeten"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/zoeken"
+    },
+    {
+     "allow": false,
+     "path": "/*de/strasse"
+    },
+    {
+     "allow": false,
+     "path": "/*de/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/authentifizierung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/warenkorb"
+    },
+    {
+     "allow": false,
+     "path": "/*de/rabattgutscheine"
+    },
+    {
+     "allow": false,
+     "path": "/*de/auftragsverfolgung-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellungsverlauf"
+    },
+    {
+     "allow": false,
+     "path": "/*de/profil"
+    },
+    {
+     "allow": false,
+     "path": "/*de/mein-konto"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellbestaetigung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestelldetails"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellruecksendungen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellschein"
+    },
+    {
+     "allow": false,
+     "path": "/*de/passwort-vergessen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/suche"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direccion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direcciones"
+    },
+    {
+     "allow": false,
+     "path": "/*es/autenticacion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/carrito"
+    },
+    {
+     "allow": false,
+     "path": "/*es/cupones-descuento"
+    },
+    {
+     "allow": false,
+     "path": "/*es/seguimiento-pedido-invitado"
+    },
+    {
+     "allow": false,
+     "path": "/*es/historial-compra"
+    },
+    {
+     "allow": false,
+     "path": "/*es/datos-personales"
+    },
+    {
+     "allow": false,
+     "path": "/*es/mi-cuenta"
+    },
+    {
+     "allow": false,
+     "path": "/*es/pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/confirmacion-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/detalles-del-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/devoluciones-de-pedidos"
+    },
+    {
+     "allow": false,
+     "path": "/*es/facturas-abono"
+    },
+    {
+     "allow": false,
+     "path": "/*es/contrasena-olvidada"
+    },
+    {
+     "allow": false,
+     "path": "/*es/busqueda"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzo"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzi"
+    },
+    {
+     "allow": false,
+     "path": "/*it/autenticazione"
+    },
+    {
+     "allow": false,
+     "path": "/*it/carrello"
+    },
+    {
+     "allow": false,
+     "path": "/*it/buoni-sconto"
+    },
+    {
+     "allow": false,
+     "path": "/*it/monitoraggio-ordine-ospite"
+    },
+    {
+     "allow": false,
+     "path": "/*it/storico-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/identita"
+    },
+    {
+     "allow": false,
+     "path": "/*it/il-mio-account"
+    },
+    {
+     "allow": false,
+     "path": "/*it/ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/conferma-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/dettagli-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/resi-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/note-di-credito"
+    },
+    {
+     "allow": false,
+     "path": "/*it/password-dimenticata"
+    },
+    {
+     "allow": false,
+     "path": "/*it/cerca"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresse"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresses"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/authentification"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/panier"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/bons-de-reduction"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/suivi-commande-invite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/historique-des-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/identite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mon-compte"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/confirmation-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/details-de-la-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/retours-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/avoirs"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mot-de-passe-oublie"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/recherche"
+    },
+    {
+     "allow": false,
+     "path": "/*en/address"
+    },
+    {
+     "allow": false,
+     "path": "/*en/addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*en/authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*en/cart"
+    },
+    {
+     "allow": false,
+     "path": "/*en/discount-vouchers"
+    },
+    {
+     "allow": false,
+     "path": "/*en/guest-order-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-history"
+    },
+    {
+     "allow": false,
+     "path": "/*en/identity"
+    },
+    {
+     "allow": false,
+     "path": "/*en/my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-details"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-returns"
+    },
+    {
+     "allow": false,
+     "path": "/*en/credit-slips"
+    },
+    {
+     "allow": false,
+     "path": "/*en/forgot-password"
+    },
+    {
+     "allow": false,
+     "path": "/*en/search"
+    },
+    {
+     "allow": false,
+     "path": "/app/"
+    },
+    {
+     "allow": false,
+     "path": "/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/config/"
+    },
+    {
+     "allow": false,
+     "path": "/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/download/"
+    },
+    {
+     "allow": false,
+     "path": "/js/"
+    },
+    {
+     "allow": false,
+     "path": "/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/log/"
+    },
+    {
+     "allow": false,
+     "path": "/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/override/"
+    },
+    {
+     "allow": false,
+     "path": "/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/src/"
+    },
+    {
+     "allow": false,
+     "path": "/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/var/"
+    },
+    {
+     "allow": false,
+     "path": "/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/en/app/"
+    },
+    {
+     "allow": false,
+     "path": "/en/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/en/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/en/config/"
+    },
+    {
+     "allow": false,
+     "path": "/en/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/en/download/"
+    },
+    {
+     "allow": false,
+     "path": "/en/js/"
+    },
+    {
+     "allow": false,
+     "path": "/en/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/en/log/"
+    },
+    {
+     "allow": false,
+     "path": "/en/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/en/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/en/override/"
+    },
+    {
+     "allow": false,
+     "path": "/en/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/en/src/"
+    },
+    {
+     "allow": false,
+     "path": "/en/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/en/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/en/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/en/var/"
+    },
+    {
+     "allow": false,
+     "path": "/en/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/en/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/app/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/config/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/download/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/js/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/log/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/override/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/src/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/var/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/it/app/"
+    },
+    {
+     "allow": false,
+     "path": "/it/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/it/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/it/config/"
+    },
+    {
+     "allow": false,
+     "path": "/it/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/it/download/"
+    },
+    {
+     "allow": false,
+     "path": "/it/js/"
+    },
+    {
+     "allow": false,
+     "path": "/it/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/it/log/"
+    },
+    {
+     "allow": false,
+     "path": "/it/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/it/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/it/override/"
+    },
+    {
+     "allow": false,
+     "path": "/it/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/it/src/"
+    },
+    {
+     "allow": false,
+     "path": "/it/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/it/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/it/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/it/var/"
+    },
+    {
+     "allow": false,
+     "path": "/it/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/it/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/es/app/"
+    },
+    {
+     "allow": false,
+     "path": "/es/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/es/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/es/config/"
+    },
+    {
+     "allow": false,
+     "path": "/es/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/es/download/"
+    },
+    {
+     "allow": false,
+     "path": "/es/js/"
+    },
+    {
+     "allow": false,
+     "path": "/es/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/es/log/"
+    },
+    {
+     "allow": false,
+     "path": "/es/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/es/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/es/override/"
+    },
+    {
+     "allow": false,
+     "path": "/es/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/es/src/"
+    },
+    {
+     "allow": false,
+     "path": "/es/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/es/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/es/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/es/var/"
+    },
+    {
+     "allow": false,
+     "path": "/es/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/es/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/de/app/"
+    },
+    {
+     "allow": false,
+     "path": "/de/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/de/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/de/config/"
+    },
+    {
+     "allow": false,
+     "path": "/de/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/de/download/"
+    },
+    {
+     "allow": false,
+     "path": "/de/js/"
+    },
+    {
+     "allow": false,
+     "path": "/de/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/de/log/"
+    },
+    {
+     "allow": false,
+     "path": "/de/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/de/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/de/override/"
+    },
+    {
+     "allow": false,
+     "path": "/de/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/de/src/"
+    },
+    {
+     "allow": false,
+     "path": "/de/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/de/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/de/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/de/var/"
+    },
+    {
+     "allow": false,
+     "path": "/de/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/de/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/app/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/config/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/download/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/js/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/log/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/override/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/src/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/var/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adres"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/authenticatie"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/winkelmandje"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/kortingsbonnen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling-volgen-als-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/besteloverzicht"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/identiteit"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/mijn-account"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/order-bevestiging"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelgegevens"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/retourneren"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestel-bon"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/wachtwoord-vergeten"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/zoeken"
+    },
+    {
+     "allow": false,
+     "path": "/*de/strasse"
+    },
+    {
+     "allow": false,
+     "path": "/*de/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/authentifizierung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/warenkorb"
+    },
+    {
+     "allow": false,
+     "path": "/*de/rabattgutscheine"
+    },
+    {
+     "allow": false,
+     "path": "/*de/auftragsverfolgung-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellungsverlauf"
+    },
+    {
+     "allow": false,
+     "path": "/*de/profil"
+    },
+    {
+     "allow": false,
+     "path": "/*de/mein-konto"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellbestaetigung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestelldetails"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellruecksendungen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellschein"
+    },
+    {
+     "allow": false,
+     "path": "/*de/passwort-vergessen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/suche"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direccion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direcciones"
+    },
+    {
+     "allow": false,
+     "path": "/*es/autenticacion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/carrito"
+    },
+    {
+     "allow": false,
+     "path": "/*es/cupones-descuento"
+    },
+    {
+     "allow": false,
+     "path": "/*es/seguimiento-pedido-invitado"
+    },
+    {
+     "allow": false,
+     "path": "/*es/historial-compra"
+    },
+    {
+     "allow": false,
+     "path": "/*es/datos-personales"
+    },
+    {
+     "allow": false,
+     "path": "/*es/mi-cuenta"
+    },
+    {
+     "allow": false,
+     "path": "/*es/pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/confirmacion-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/detalles-del-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/devoluciones-de-pedidos"
+    },
+    {
+     "allow": false,
+     "path": "/*es/facturas-abono"
+    },
+    {
+     "allow": false,
+     "path": "/*es/contrasena-olvidada"
+    },
+    {
+     "allow": false,
+     "path": "/*es/busqueda"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzo"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzi"
+    },
+    {
+     "allow": false,
+     "path": "/*it/autenticazione"
+    },
+    {
+     "allow": false,
+     "path": "/*it/carrello"
+    },
+    {
+     "allow": false,
+     "path": "/*it/buoni-sconto"
+    },
+    {
+     "allow": false,
+     "path": "/*it/monitoraggio-ordine-ospite"
+    },
+    {
+     "allow": false,
+     "path": "/*it/storico-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/identita"
+    },
+    {
+     "allow": false,
+     "path": "/*it/il-mio-account"
+    },
+    {
+     "allow": false,
+     "path": "/*it/ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/conferma-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/dettagli-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/resi-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/note-di-credito"
+    },
+    {
+     "allow": false,
+     "path": "/*it/password-dimenticata"
+    },
+    {
+     "allow": false,
+     "path": "/*it/cerca"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresse"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresses"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/authentification"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/panier"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/bons-de-reduction"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/suivi-commande-invite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/historique-des-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/identite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mon-compte"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/confirmation-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/details-de-la-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/retours-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/avoirs"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mot-de-passe-oublie"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/recherche"
+    },
+    {
+     "allow": false,
+     "path": "/*en/address"
+    },
+    {
+     "allow": false,
+     "path": "/*en/addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*en/authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*en/cart"
+    },
+    {
+     "allow": false,
+     "path": "/*en/discount-vouchers"
+    },
+    {
+     "allow": false,
+     "path": "/*en/guest-order-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-history"
+    },
+    {
+     "allow": false,
+     "path": "/*en/identity"
+    },
+    {
+     "allow": false,
+     "path": "/*en/my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-details"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-returns"
+    },
+    {
+     "allow": false,
+     "path": "/*en/credit-slips"
+    },
+    {
+     "allow": false,
+     "path": "/*en/forgot-password"
+    },
+    {
+     "allow": false,
+     "path": "/*en/search"
+    },
+    {
+     "allow": false,
+     "path": "/app/"
+    },
+    {
+     "allow": false,
+     "path": "/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/config/"
+    },
+    {
+     "allow": false,
+     "path": "/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/download/"
+    },
+    {
+     "allow": false,
+     "path": "/js/"
+    },
+    {
+     "allow": false,
+     "path": "/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/log/"
+    },
+    {
+     "allow": false,
+     "path": "/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/override/"
+    },
+    {
+     "allow": false,
+     "path": "/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/src/"
+    },
+    {
+     "allow": false,
+     "path": "/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/var/"
+    },
+    {
+     "allow": false,
+     "path": "/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/en/app/"
+    },
+    {
+     "allow": false,
+     "path": "/en/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/en/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/en/config/"
+    },
+    {
+     "allow": false,
+     "path": "/en/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/en/download/"
+    },
+    {
+     "allow": false,
+     "path": "/en/js/"
+    },
+    {
+     "allow": false,
+     "path": "/en/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/en/log/"
+    },
+    {
+     "allow": false,
+     "path": "/en/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/en/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/en/override/"
+    },
+    {
+     "allow": false,
+     "path": "/en/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/en/src/"
+    },
+    {
+     "allow": false,
+     "path": "/en/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/en/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/en/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/en/var/"
+    },
+    {
+     "allow": false,
+     "path": "/en/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/en/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/app/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/config/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/download/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/js/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/log/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/override/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/src/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/var/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/fr/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/it/app/"
+    },
+    {
+     "allow": false,
+     "path": "/it/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/it/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/it/config/"
+    },
+    {
+     "allow": false,
+     "path": "/it/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/it/download/"
+    },
+    {
+     "allow": false,
+     "path": "/it/js/"
+    },
+    {
+     "allow": false,
+     "path": "/it/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/it/log/"
+    },
+    {
+     "allow": false,
+     "path": "/it/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/it/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/it/override/"
+    },
+    {
+     "allow": false,
+     "path": "/it/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/it/src/"
+    },
+    {
+     "allow": false,
+     "path": "/it/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/it/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/it/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/it/var/"
+    },
+    {
+     "allow": false,
+     "path": "/it/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/it/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/es/app/"
+    },
+    {
+     "allow": false,
+     "path": "/es/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/es/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/es/config/"
+    },
+    {
+     "allow": false,
+     "path": "/es/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/es/download/"
+    },
+    {
+     "allow": false,
+     "path": "/es/js/"
+    },
+    {
+     "allow": false,
+     "path": "/es/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/es/log/"
+    },
+    {
+     "allow": false,
+     "path": "/es/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/es/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/es/override/"
+    },
+    {
+     "allow": false,
+     "path": "/es/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/es/src/"
+    },
+    {
+     "allow": false,
+     "path": "/es/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/es/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/es/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/es/var/"
+    },
+    {
+     "allow": false,
+     "path": "/es/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/es/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/de/app/"
+    },
+    {
+     "allow": false,
+     "path": "/de/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/de/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/de/config/"
+    },
+    {
+     "allow": false,
+     "path": "/de/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/de/download/"
+    },
+    {
+     "allow": false,
+     "path": "/de/js/"
+    },
+    {
+     "allow": false,
+     "path": "/de/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/de/log/"
+    },
+    {
+     "allow": false,
+     "path": "/de/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/de/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/de/override/"
+    },
+    {
+     "allow": false,
+     "path": "/de/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/de/src/"
+    },
+    {
+     "allow": false,
+     "path": "/de/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/de/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/de/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/de/var/"
+    },
+    {
+     "allow": false,
+     "path": "/de/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/de/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/app/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/cache/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/classes/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/config/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/controllers/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/download/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/js/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/localization/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/log/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/mails/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/modules/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/override/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/pdf/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/src/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/tools/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/translations/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/upload/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/var/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/vendor/"
+    },
+    {
+     "allow": false,
+     "path": "/nl/webservice/"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adres"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/authenticatie"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/winkelmandje"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/kortingsbonnen"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling-volgen-als-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/besteloverzicht"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/identiteit"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/mijn-account"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelling"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/order-bevestiging"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestelgegevens"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/retourneren"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/bestel-bon"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/wachtwoord-vergeten"
+    },
+    {
+     "allow": false,
+     "path": "/*nl/zoeken"
+    },
+    {
+     "allow": false,
+     "path": "/*de/strasse"
+    },
+    {
+     "allow": false,
+     "path": "/*de/adressen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/authentifizierung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/warenkorb"
+    },
+    {
+     "allow": false,
+     "path": "/*de/rabattgutscheine"
+    },
+    {
+     "allow": false,
+     "path": "/*de/auftragsverfolgung-gast"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellungsverlauf"
+    },
+    {
+     "allow": false,
+     "path": "/*de/profil"
+    },
+    {
+     "allow": false,
+     "path": "/*de/mein-konto"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellbestaetigung"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestelldetails"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellruecksendungen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/bestellschein"
+    },
+    {
+     "allow": false,
+     "path": "/*de/passwort-vergessen"
+    },
+    {
+     "allow": false,
+     "path": "/*de/suche"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direccion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/direcciones"
+    },
+    {
+     "allow": false,
+     "path": "/*es/autenticacion"
+    },
+    {
+     "allow": false,
+     "path": "/*es/carrito"
+    },
+    {
+     "allow": false,
+     "path": "/*es/cupones-descuento"
+    },
+    {
+     "allow": false,
+     "path": "/*es/seguimiento-pedido-invitado"
+    },
+    {
+     "allow": false,
+     "path": "/*es/historial-compra"
+    },
+    {
+     "allow": false,
+     "path": "/*es/datos-personales"
+    },
+    {
+     "allow": false,
+     "path": "/*es/mi-cuenta"
+    },
+    {
+     "allow": false,
+     "path": "/*es/pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/confirmacion-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/detalles-del-pedido"
+    },
+    {
+     "allow": false,
+     "path": "/*es/devoluciones-de-pedidos"
+    },
+    {
+     "allow": false,
+     "path": "/*es/facturas-abono"
+    },
+    {
+     "allow": false,
+     "path": "/*es/contrasena-olvidada"
+    },
+    {
+     "allow": false,
+     "path": "/*es/busqueda"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzo"
+    },
+    {
+     "allow": false,
+     "path": "/*it/indirizzi"
+    },
+    {
+     "allow": false,
+     "path": "/*it/autenticazione"
+    },
+    {
+     "allow": false,
+     "path": "/*it/carrello"
+    },
+    {
+     "allow": false,
+     "path": "/*it/buoni-sconto"
+    },
+    {
+     "allow": false,
+     "path": "/*it/monitoraggio-ordine-ospite"
+    },
+    {
+     "allow": false,
+     "path": "/*it/storico-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/identita"
+    },
+    {
+     "allow": false,
+     "path": "/*it/il-mio-account"
+    },
+    {
+     "allow": false,
+     "path": "/*it/ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/conferma-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/dettagli-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/resi-ordine"
+    },
+    {
+     "allow": false,
+     "path": "/*it/note-di-credito"
+    },
+    {
+     "allow": false,
+     "path": "/*it/password-dimenticata"
+    },
+    {
+     "allow": false,
+     "path": "/*it/cerca"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresse"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/adresses"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/authentification"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/panier"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/bons-de-reduction"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/suivi-commande-invite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/historique-des-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/identite"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mon-compte"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/confirmation-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/details-de-la-commande"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/retours-commandes"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/avoirs"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/mot-de-passe-oublie"
+    },
+    {
+     "allow": false,
+     "path": "/*fr/recherche"
+    },
+    {
+     "allow": false,
+     "path": "/*en/address"
+    },
+    {
+     "allow": false,
+     "path": "/*en/addresses"
+    },
+    {
+     "allow": false,
+     "path": "/*en/authentication"
+    },
+    {
+     "allow": false,
+     "path": "/*en/cart"
+    },
+    {
+     "allow": false,
+     "path": "/*en/discount-vouchers"
+    },
+    {
+     "allow": false,
+     "path": "/*en/guest-order-tracking"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-history"
+    },
+    {
+     "allow": false,
+     "path": "/*en/identity"
+    },
+    {
+     "allow": false,
+     "path": "/*en/my-account"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-confirmation"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-details"
+    },
+    {
+     "allow": false,
+     "path": "/*en/order-returns"
+    },
+    {
+     "allow": false,
+     "path": "/*en/credit-slips"
+    },
+    {
+     "allow": false,
+     "path": "/*en/forgot-password"
+    },
+    {
+     "allow": false,
+     "path": "/*en/search"
+    }
+   ],
+   "sitemaps": [
+    "https://www.manceraparfums.com/1_index_sitemap.xml",
+    "https://www.manceraparfums.com/ita/2_index_sitemap.xml",
+    "https://www.manceraparfums.com/esp/3_index_sitemap.xml",
+    "https://www.manceraparfums.com/civ/4_index_sitemap.xml",
+    "https://www.manceraparfums.com/nld/6_index_sitemap.xml"
+   ]
+  },
   "shopify": false
  },
  "marc-antoine-barrois": {

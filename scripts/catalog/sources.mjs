@@ -44,7 +44,8 @@ const opt = (name) => {
   return i === -1 ? undefined : (args[i + 1] ?? true);
 };
 
-const readJson = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : fallback);
+const readJson = (path, fallback) =>
+  existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : fallback;
 const writeJson = (path, value) => {
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, `${JSON.stringify(value, null, 1)}\n`);
@@ -86,16 +87,20 @@ const tokens = (s) => norm(s).split(" ").filter(Boolean);
 
 // Words that never distinguish one fragrance from another on a product page.
 const GENERIC = new Set(
-  "eau de du des la le the by spray vaporisateur vapo natural perfume perfumes fragrance fragrances ml oz fl official new"
-    .split(" "),
+  "eau de du des la le the by spray vaporisateur vapo natural perfume perfumes fragrance fragrances ml oz fl official new".split(
+    " ",
+  ),
 );
 // Concentration phrases are compared separately (detectConc), never as name
 // words. A lone "Cologne" stays a name word: "Aventus Cologne" is not "Aventus".
-const CONC_PHRASES = /\b(eau de parfum|eau de toilette|eau de cologne|extrait de parfum|edp|edt|edc|extrait|parfum)\b/g;
+const CONC_PHRASES =
+  /\b(eau de parfum|eau de toilette|eau de cologne|extrait de parfum|edp|edt|edc|extrait|parfum)\b/g;
 // Words that change the fragrance when they appear (and are not in the name).
 const NON_FRAGRANCE =
   /\b(sample|samples|discovery|coffret|gift|giftset|set|refill|recharge|travel|mini|miniature|decant|candle|bougie|body|lotion|cream|shower|gel|soap|deodorant|deo|hair|mist|balm|aftershave|after shave|oil|attar|bakhoor|bukhoor|diffuser|reed|incense|case|pouch|atomizer|atomiser|bundle|kit|duo|trio|box|wash|scrub|butter|lip|candles|card|engraving|tester)\b/;
-const GENDER = new Set("men man women woman him her homme femme unisex pour for male female".split(" "));
+const GENDER = new Set(
+  "men man women woman him her homme femme unisex pour for male female".split(" "),
+);
 
 /** Name words without size and concentration phrases (falls back to all words). */
 function core(name) {
@@ -159,7 +164,12 @@ function compareNames(fragrance, candidateName, brandName) {
     (t) => !nameSet.has(t) && !GENERIC.has(t) && !brandSet.has(t) && !/^\d{4,}$/.test(t),
   );
   const genderOnly = extra.length > 0 && extra.every((t) => GENDER.has(t));
-  return { exact: missing.length === 0 && extra.length === 0, genderOnly: missing.length === 0 && genderOnly, missing, extra };
+  return {
+    exact: missing.length === 0 && extra.length === 0,
+    genderOnly: missing.length === 0 && genderOnly,
+    missing,
+    extra,
+  };
 }
 
 // ---------------------------------------------------------------------- robots
@@ -195,7 +205,10 @@ function allowedByRobots(robots, url) {
   for (const r of robots.rules) {
     if (!r.path) continue;
     const re = new RegExp(
-      `^${r.path.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$")}`,
+      `^${r.path
+        .replace(/[.+?^${}()|[\]\\]/g, "\\$&")
+        .replace(/\*/g, ".*")
+        .replace(/\\\$$/, "$")}`,
     );
     if (re.test(path) && (!best || r.path.length > best.path.length)) best = r;
   }
@@ -220,7 +233,12 @@ async function politeFetch(url, { robots, accept = "text/html", method = "GET" }
       headers: { "user-agent": UA, accept, "accept-language": "en,es;q=0.8" },
     });
     const body = method === "HEAD" ? "" : await res.text();
-    return { status: res.status, url: res.url || url, body, type: res.headers.get("content-type") ?? "" };
+    return {
+      status: res.status,
+      url: res.url || url,
+      body,
+      type: res.headers.get("content-type") ?? "",
+    };
   } catch (error) {
     return { status: 0, url, error: String(error.cause?.code ?? error.message ?? error) };
   } finally {
@@ -246,10 +264,14 @@ async function probeSite(slug, conf) {
   const base = new URL(home.url || conf.site).origin;
   out.origin = base;
   const robotsRes = await politeFetch(`${base}/robots.txt`, { accept: "text/plain" });
-  const robots = robotsRes.status === 200 && !/<html/i.test(robotsRes.body) ? parseRobots(robotsRes.body) : null;
+  const robots =
+    robotsRes.status === 200 && !/<html/i.test(robotsRes.body) ? parseRobots(robotsRes.body) : null;
   out.robots = robots;
   // Shopify: public catalogue endpoint.
-  const pj = await politeFetch(`${base}/products.json?limit=1`, { robots, accept: "application/json" });
+  const pj = await politeFetch(`${base}/products.json?limit=1`, {
+    robots,
+    accept: "application/json",
+  });
   out.shopify = pj.status === 200 && /^\s*\{\s*"products"/.test(pj.body ?? "");
   if (pj.blocked) out.shopifyBlocked = true;
   return out;
@@ -280,8 +302,20 @@ async function shopifyProducts(site) {
         name: p.title,
         url: `${site.origin}/products/${p.handle}`,
         conc: detectConc(`${p.title} ${p.product_type}`) ?? detectConc(text),
-        concAll: [...new Set(text.match(/eau de parfum|eau de toilette|extrait|eau de cologne|\bparfum\b|\bedp\b|\bedt\b/gi)?.map((m) => detectConc(m)) ?? [])],
-        bodyConc: detectConc(String(p.body_html ?? "").replace(/<[^>]+>/g, " ").slice(0, 4000)),
+        concAll: [
+          ...new Set(
+            text
+              .match(
+                /eau de parfum|eau de toilette|extrait|eau de cologne|\bparfum\b|\bedp\b|\bedt\b/gi,
+              )
+              ?.map((m) => detectConc(m)) ?? [],
+          ),
+        ],
+        bodyConc: detectConc(
+          String(p.body_html ?? "")
+            .replace(/<[^>]+>/g, " ")
+            .slice(0, 4000),
+        ),
         nonFragrance: NON_FRAGRANCE.test(norm(`${p.title} ${p.product_type}`)),
       });
     }
@@ -308,12 +342,16 @@ async function sitemapUrls(site, maxFiles = 60) {
     seen.add(sm);
     const res = await politeFetch(sm, { robots: site.robots, accept: "application/xml,text/xml" });
     if (res.status !== 200 || !res.body) continue;
-    const locs = [...res.body.matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>/g)].map((m) =>
-      m[1].replace(/&amp;/g, "&").trim(),
-    );
+    const locs = [
+      ...res.body.matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+?)(?:\]\]>)?\s*<\/loc>/g),
+    ].map((m) => m[1].replace(/&amp;/g, "&").trim());
     if (/<sitemapindex/i.test(res.body)) {
       // Prefer product sitemaps and the site's main language.
-      locs.sort((a, b) => Number(/product|fragrance|parfum|perfume/i.test(b)) - Number(/product|fragrance|parfum|perfume/i.test(a)));
+      locs.sort(
+        (a, b) =>
+          Number(/product|fragrance|parfum|perfume/i.test(b)) -
+          Number(/product|fragrance|parfum|perfume/i.test(a)),
+      );
       queue.push(...locs.map(abs).filter(Boolean));
     } else for (const l of locs) urls.add(l);
   }
@@ -369,7 +407,8 @@ const smallSize = (text) => {
   return m ? Number(m[1].replace(",", ".")) < 30 : false;
 };
 /** Collection, category or range pages list several products. */
-const CATALOG_PATH = /\/(c|collections?|category|categories|range|ranges|family|families|line|lines|univers|universe)\//i;
+const CATALOG_PATH =
+  /\/(c|collections?|category|categories|range|ranges|family|families|line|lines|univers|universe)\//i;
 
 function pickCandidates(fragrance, brandName, products) {
   const matches = [];
@@ -386,7 +425,8 @@ function pickCandidates(fragrance, brandName, products) {
 
 function concVerdict(fragrance, cand, siblings) {
   const want = fragrance.concentration;
-  const got = cand.conc ?? (cand.concAll?.length === 1 ? cand.concAll[0] : null) ?? cand.bodyConc ?? null;
+  const got =
+    cand.conc ?? (cand.concAll?.length === 1 ? cand.concAll[0] : null) ?? cand.bodyConc ?? null;
   if (want === "other") return got ? { ok: true } : { ok: true };
   if (got && got !== want) {
     // "Parfum" in a store's product type often just means "perfume".
@@ -418,7 +458,9 @@ async function research() {
   let next = 0;
 
   async function runBrand(brandSlug) {
-    const list = byBrand.get(brandSlug).filter((f) => refresh || !state[f.slug] || state[f.slug].status === "error");
+    const list = byBrand
+      .get(brandSlug)
+      .filter((f) => refresh || !state[f.slug] || state[f.slug].status === "error");
     if (!list.length) return;
     const conf = sitesConf[brandSlug];
     const site = sites[brandSlug];
@@ -427,14 +469,29 @@ async function research() {
       const kind = entry.kind === "official_product" && conf?.kind ? conf.kind : entry.kind;
       state[f.slug] = { brand: brandSlug, checked: TODAY, ...entry, ...(kind ? { kind } : {}) };
     };
-    if (site?.homeStatus === 200 && site.robots && !allowedByRobots(site.robots, `${site.origin}/`) && !allowedByRobots(site.robots, `${site.origin}/products/x`)) {
-      for (const f of list) record(f, keepOrNotFound(f, "official site disallows automated access (robots.txt)", conf));
+    if (
+      site?.homeStatus === 200 &&
+      site.robots &&
+      !allowedByRobots(site.robots, `${site.origin}/`) &&
+      !allowedByRobots(site.robots, `${site.origin}/products/x`)
+    ) {
+      for (const f of list)
+        record(f, keepOrNotFound(f, "official site disallows automated access (robots.txt)", conf));
       console.log(`${brandSlug}: ${list.length} skipped (robots.txt disallows)`);
       return;
     }
     if (!conf?.site || !site || site.homeStatus !== 200) {
       for (const f of list)
-        record(f, keepOrNotFound(f, conf?.site ? `official site not reachable by automated check (${site?.homeStatus ?? "not probed"})` : "no official site identified", conf));
+        record(
+          f,
+          keepOrNotFound(
+            f,
+            conf?.site
+              ? `official site not reachable by automated check (${site?.homeStatus ?? "not probed"})`
+              : "no official site identified",
+            conf,
+          ),
+        );
       console.log(`${brandSlug}: ${list.length} without usable site`);
       return;
     }
@@ -447,11 +504,20 @@ async function research() {
         method = "shopify";
       } else if (!conf.noSitemap) {
         const urls = await sitemapUrls(site);
-        products = urls.map((u) => ({ url: u, name: safeDecode(new URL(u).pathname.split("/").filter(Boolean).pop() ?? "").replace(/\.html?$/, "").replace(/[-_]+/g, " ") }));
+        products = urls.map((u) => ({
+          url: u,
+          name: safeDecode(new URL(u).pathname.split("/").filter(Boolean).pop() ?? "")
+            .replace(/\.html?$/, "")
+            .replace(/[-_]+/g, " "),
+        }));
         method = "sitemap";
       }
     } catch (error) {
-      for (const f of list) record(f, { status: "error", note: `discovery failed: ${String(error.message).slice(0, 120)}` });
+      for (const f of list)
+        record(f, {
+          status: "error",
+          note: `discovery failed: ${String(error.message).slice(0, 120)}`,
+        });
       console.log(`${brandSlug}: discovery error ${error.message}`);
       return;
     }
@@ -468,7 +534,12 @@ async function research() {
           const current = await viaCurrentLink(f, conf, site, siblings);
           if (current && (current.status === "verified" || !entry)) entry = current;
         }
-        if (!entry) entry = keepOrNotFound(f, `no product page for this fragrance on ${new URL(site.origin).hostname}`, conf);
+        if (!entry)
+          entry = keepOrNotFound(
+            f,
+            `no product page for this fragrance on ${new URL(site.origin).hostname}`,
+            conf,
+          );
         if (entry.status === "verified") verified++;
         record(f, { method: entry.method ?? method, ...entry });
       } catch (error) {
@@ -497,11 +568,19 @@ function keepOrNotFound(f, note, conf) {
         const h = new URL(site).hostname.replace(/^www\./, "");
         return host === h || host.endsWith(`.${h}`) || h.endsWith(`.${host}`);
       });
-    const listing = /\/collections?\/[^/]+\/?$|\/collections\/all/.test(new URL(f.source_url).pathname);
+    const listing = /\/collections?\/[^/]+\/?$|\/collections\/all/.test(
+      new URL(f.source_url).pathname,
+    );
     // A product link on the brand's own domain that cannot be re-checked now
     // (site blocks automated access): keep it as a candidate for review.
     if (official && !listing)
-      return { status: "pending", kind: "official_product", url: null, candidate: f.source_url, note: `${note}; existing official product link not re-checked` };
+      return {
+        status: "pending",
+        kind: "official_product",
+        url: null,
+        candidate: f.source_url,
+        note: `${note}; existing official product link not re-checked`,
+      };
     return {
       status: "not_found",
       kind: official ? undefined : "third_party",
@@ -515,8 +594,14 @@ function keepOrNotFound(f, note, conf) {
 async function confirmUrl(url, site) {
   const res = await politeFetch(url, { robots: site.robots });
   if (res.blocked) return { ok: false, http: 0, note: "page disallowed by robots.txt" };
-  if (res.status !== 200) return { ok: false, http: res.status, note: `HTTP ${res.status || res.error}` };
-  if (!sameSite(res.url, site.origin)) return { ok: false, http: res.status, note: `redirects off-site to ${new URL(res.url).hostname}` };
+  if (res.status !== 200)
+    return { ok: false, http: res.status, note: `HTTP ${res.status || res.error}` };
+  if (!sameSite(res.url, site.origin))
+    return {
+      ok: false,
+      http: res.status,
+      note: `redirects off-site to ${new URL(res.url).hostname}`,
+    };
   return { ok: true, http: 200, final: res.url, page: readPage(res.body ?? "") };
 }
 
@@ -534,11 +619,29 @@ async function viaShopify(f, conf, site, products, siblings) {
   );
   const best = matches[0];
   const check = await confirmUrl(best.url, site);
-  if (!check.ok) return { status: "pending", url: null, candidate: best.url, http: check.http, note: `store lists "${best.name}" but ${check.note}` };
+  if (!check.ok)
+    return {
+      status: "pending",
+      url: null,
+      candidate: best.url,
+      http: check.http,
+      note: `store lists "${best.name}" but ${check.note}`,
+    };
   // Removed products redirect to the home page or a collection.
   if (!/\/products\//.test(new URL(check.final).pathname))
-    return { status: "not_found", url: null, http: 200, note: `"${best.name}" redirects away from a product page` };
-  const url = cleanUrl(check.page.canonical && sameSite(check.page.canonical, site.origin) && /\/products\//.test(check.page.canonical) ? check.page.canonical : check.final);
+    return {
+      status: "not_found",
+      url: null,
+      http: 200,
+      note: `"${best.name}" redirects away from a product page`,
+    };
+  const url = cleanUrl(
+    check.page.canonical &&
+      sameSite(check.page.canonical, site.origin) &&
+      /\/products\//.test(check.page.canonical)
+      ? check.page.canonical
+      : check.final,
+  );
   const sure = best.cmp.exact && !best.verdict.unsure;
   return {
     status: sure ? "verified" : "pending",
@@ -561,13 +664,17 @@ async function viaSitemap(f, conf, site, urls, siblings) {
   if (!nameTokens.length) return null;
   const cands = urls.filter((u) => {
     const slugTokens = new Set(tokens(u.name));
-    return nameTokens.every((t) => slugTokens.has(t)) && !(NON_FRAGRANCE.test(norm(u.name)) && !NON_FRAGRANCE.test(norm(f.name)));
+    return (
+      nameTokens.every((t) => slugTokens.has(t)) &&
+      !(NON_FRAGRANCE.test(norm(u.name)) && !NON_FRAGRANCE.test(norm(f.name)))
+    );
   });
   if (!cands.length) return null;
   // Closest slugs first; at most 4 pages read per fragrance.
   cands.sort(
     (a, b) =>
-      Number(CATALOG_PATH.test(new URL(a.url).pathname)) - Number(CATALOG_PATH.test(new URL(b.url).pathname)) ||
+      Number(CATALOG_PATH.test(new URL(a.url).pathname)) -
+        Number(CATALOG_PATH.test(new URL(b.url).pathname)) ||
       Number(smallSize(a.url)) - Number(smallSize(b.url)) ||
       tokens(a.name).length - tokens(b.name).length,
   );
@@ -575,13 +682,26 @@ async function viaSitemap(f, conf, site, urls, siblings) {
   for (const c of cands.slice(0, 4)) {
     const check = await confirmUrl(c.url, site);
     if (!check.ok) {
-      pending ??= { status: "pending", url: null, candidate: c.url, http: check.http, note: check.note };
+      pending ??= {
+        status: "pending",
+        url: null,
+        candidate: c.url,
+        http: check.http,
+        note: check.note,
+      };
       continue;
     }
     check.page = productNames(check.page, conf, f, site);
     const names = check.page.names;
     if (!names.length) {
-      pending ??= { status: "pending", kind: "official_product", url: null, candidate: cleanUrl(check.final), http: 200, note: "page does not state a product name readable without a browser" };
+      pending ??= {
+        status: "pending",
+        kind: "official_product",
+        url: null,
+        candidate: cleanUrl(check.final),
+        http: 200,
+        note: "page does not state a product name readable without a browser",
+      };
       continue;
     }
     const exact = names.some((n) => compareNames(f, n, houseWords(conf, f)).exact);
@@ -589,12 +709,25 @@ async function viaSitemap(f, conf, site, urls, siblings) {
     if (!exact && !gender) continue;
     const verdict = concVerdict(f, { conc: check.page.conc }, siblings);
     if (!verdict.ok) continue;
-    const url = cleanUrl(check.page.canonical && sameSite(check.page.canonical, site.origin) ? check.page.canonical : check.final);
+    const url = cleanUrl(
+      check.page.canonical && sameSite(check.page.canonical, site.origin)
+        ? check.page.canonical
+        : check.final,
+    );
     const catalogPage = CATALOG_PATH.test(new URL(url).pathname);
     const sure = exact && !verdict.unsure && !catalogPage;
-    if (sure) return { status: "verified", kind: "official_product", url, http: 200, matched: names[0] };
+    if (sure)
+      return { status: "verified", kind: "official_product", url, http: 200, matched: names[0] };
     if (catalogPage) {
-      pending ??= { status: "pending", kind: "official_catalog", url: null, candidate: url, http: 200, matched: names[0], note: "only a collection/range page names this fragrance" };
+      pending ??= {
+        status: "pending",
+        kind: "official_catalog",
+        url: null,
+        candidate: url,
+        http: 200,
+        matched: names[0],
+        note: "only a collection/range page names this fragrance",
+      };
       continue;
     }
     pending ??= {
@@ -604,7 +737,9 @@ async function viaSitemap(f, conf, site, urls, siblings) {
       candidate: url,
       http: 200,
       matched: names[0],
-      note: gender ? "name differs only by gender words" : "concentration not confirmed on the page",
+      note: gender
+        ? "name differs only by gender words"
+        : "concentration not confirmed on the page",
     };
   }
   return pending;
@@ -613,26 +748,83 @@ async function viaSitemap(f, conf, site, urls, siblings) {
 /** The link the fragrance already has, if it is a product page on the brand's own site. */
 async function viaCurrentLink(f, conf, site, siblings) {
   if (!f.source_url) return null;
-  if (!sameSite(f.source_url, site.origin) && !(conf.domains ?? []).some((d) => sameSite(f.source_url, `https://${d}`))) {
-    return { status: "not_found", kind: "third_party", url: null, method: "current", note: `current link is not the brand's site (${new URL(f.source_url).hostname}); kept, not shown` };
+  if (
+    !sameSite(f.source_url, site.origin) &&
+    !(conf.domains ?? []).some((d) => sameSite(f.source_url, `https://${d}`))
+  ) {
+    return {
+      status: "not_found",
+      kind: "third_party",
+      url: null,
+      method: "current",
+      note: `current link is not the brand's site (${new URL(f.source_url).hostname}); kept, not shown`,
+    };
   }
-  if (/\/collections?\/[^/]+\/?$|\/collections\/all/.test(new URL(f.source_url).pathname)) return null;
+  if (/\/collections?\/[^/]+\/?$|\/collections\/all/.test(new URL(f.source_url).pathname))
+    return null;
   const res = await politeFetch(f.source_url, { robots: site.robots });
-  if (res.blocked) return { status: "pending", kind: "official_product", url: null, candidate: f.source_url, method: "current", note: "page disallowed by robots.txt" };
+  if (res.blocked)
+    return {
+      status: "pending",
+      kind: "official_product",
+      url: null,
+      candidate: f.source_url,
+      method: "current",
+      note: "page disallowed by robots.txt",
+    };
   if (res.status !== 200)
-    return { status: res.status === 404 || res.status === 410 ? "not_found" : "pending", url: null, candidate: res.status === 404 || res.status === 410 ? undefined : f.source_url, method: "current", http: res.status, note: `current link answers HTTP ${res.status || res.error}` };
-  if (!sameSite(res.url, f.source_url)) return { status: "not_found", url: null, method: "current", http: 200, note: `current link redirects to ${new URL(res.url).hostname}` };
+    return {
+      status: res.status === 404 || res.status === 410 ? "not_found" : "pending",
+      url: null,
+      candidate: res.status === 404 || res.status === 410 ? undefined : f.source_url,
+      method: "current",
+      http: res.status,
+      note: `current link answers HTTP ${res.status || res.error}`,
+    };
+  if (!sameSite(res.url, f.source_url))
+    return {
+      status: "not_found",
+      url: null,
+      method: "current",
+      http: 200,
+      note: `current link redirects to ${new URL(res.url).hostname}`,
+    };
   const page = productNames(readPage(res.body ?? ""), conf, f, site);
   const exact = page.names.some((n) => compareNames(f, n, houseWords(conf, f)).exact);
   const gender = page.names.some((n) => compareNames(f, n, houseWords(conf, f)).genderOnly);
   const verdict = concVerdict(f, { conc: page.conc }, siblings);
-  const url = cleanUrl(page.canonical && sameSite(page.canonical, f.source_url) ? page.canonical : res.url);
+  const url = cleanUrl(
+    page.canonical && sameSite(page.canonical, f.source_url) ? page.canonical : res.url,
+  );
   if (CATALOG_PATH.test(new URL(url).pathname))
-    return { status: "pending", kind: "official_catalog", url: null, candidate: url, method: "current", http: 200, note: "current link is a collection/range page" };
+    return {
+      status: "pending",
+      kind: "official_catalog",
+      url: null,
+      candidate: url,
+      method: "current",
+      http: 200,
+      note: "current link is a collection/range page",
+    };
   if (exact && verdict.ok && !verdict.unsure)
-    return { status: "verified", kind: "official_product", url, method: "current", http: 200, matched: page.names[0] };
+    return {
+      status: "verified",
+      kind: "official_product",
+      url,
+      method: "current",
+      http: 200,
+      matched: page.names[0],
+    };
   if (!page.names.length)
-    return { status: "pending", kind: "official_product", url: null, candidate: url, method: "current", http: 200, note: "page does not state a product name readable without a browser" };
+    return {
+      status: "pending",
+      kind: "official_product",
+      url: null,
+      candidate: url,
+      method: "current",
+      http: 200,
+      note: "page does not state a product name readable without a browser",
+    };
   return {
     status: (exact || gender) && verdict.ok ? "pending" : "not_found",
     kind: "official_product",
@@ -641,13 +833,17 @@ async function viaCurrentLink(f, conf, site, siblings) {
     method: "current",
     http: 200,
     matched: page.names[0],
-    note: (exact || gender) && verdict.ok ? "name or concentration not fully confirmed" : `page is about "${page.names[0]?.slice(0, 60)}"`,
+    note:
+      (exact || gender) && verdict.ok
+        ? "name or concentration not fully confirmed"
+        : `page is about "${page.names[0]?.slice(0, 60)}"`,
   };
 }
 
 function cleanUrl(u) {
   const url = new URL(u);
-  for (const k of [...url.searchParams.keys()]) if (/^(utm_|variant$|_pos|_sid|_ss|ref$|srsltid)/.test(k)) url.searchParams.delete(k);
+  for (const k of [...url.searchParams.keys()])
+    if (/^(utm_|variant$|_pos|_sid|_ss|ref$|srsltid)/.test(k)) url.searchParams.delete(k);
   url.hash = "";
   return url.toString();
 }
@@ -657,7 +853,9 @@ async function probe() {
   const conf = readJson(SITES_CONFIG, {});
   const sites = readJson(SITES_STATE, {});
   const only = opt("brand") ? String(opt("brand")).split(",") : null;
-  const slugs = Object.keys(conf).filter((s) => conf[s].site && (!only || only.includes(s)) && (opt("refresh") || !sites[s]));
+  const slugs = Object.keys(conf).filter(
+    (s) => conf[s].site && (!only || only.includes(s)) && (opt("refresh") || !sites[s]),
+  );
   let i = 0;
   await Promise.all(
     Array.from({ length: 8 }, async () => {
@@ -669,7 +867,9 @@ async function probe() {
           sites[slug] = { slug, site: conf[slug].site, error: String(error.message) };
         }
         const s = sites[slug];
-        console.log(`${slug}: ${s.homeStatus} ${s.shopify ? "shopify" : ""} ${s.final ?? ""} «${s.title ?? s.error ?? ""}»`);
+        console.log(
+          `${slug}: ${s.homeStatus} ${s.shopify ? "shopify" : ""} ${s.final ?? ""} «${s.title ?? s.error ?? ""}»`,
+        );
       }
     }),
   );
@@ -685,7 +885,11 @@ async function migrate() {
   const rows = Object.entries(state).filter(([, e]) => e.status !== "error");
   const values = rows.map(([slug, e]) => {
     const status = e.status;
-    const kind = e.url ? (e.kind ?? "official_product") : (e.kind === "third_party" ? "third_party" : null);
+    const kind = e.url
+      ? (e.kind ?? "official_product")
+      : e.kind === "third_party"
+        ? "third_party"
+        : null;
     return `(${q(slug)}, ${q(e.url ?? null)}, ${q(status)}, ${q(kind)}, ${q(e.candidate ?? null)}, ${q(e.note ? e.note.slice(0, 300) : null)}, ${e.http ?? "null"}, ${q(e.checked)})`;
   });
   const sql = `-- Official sources: research results (generated by scripts/catalog/sources.mjs migrate).
@@ -729,20 +933,57 @@ async function report() {
   const state = readJson(STATE, {});
   const catalogue = await loadCatalogue();
   const sites = readJson(SITES_STATE, {});
+  // source_url of every fragrance before this research started (rebuilt from the
+  // catalogue migrations); falls back to the current value when missing.
+  const baseline = readJson(
+    new URL("../../data/catalog/sources/baseline.json", import.meta.url),
+    {},
+  );
+  const beforeUrl = (f) => (f.slug in baseline ? baseline[f.slug] : f.source_url);
+  // A link shared by several fragrances is a brand or collection page, not this fragrance's page.
+  const shared = new Map();
+  for (const f of catalogue) {
+    const u = beforeUrl(f);
+    if (u) shared.set(u, (shared.get(u) ?? 0) + 1);
+  }
   const conf = readJson(SITES_CONFIG, {});
   const byBrand = new Map();
-  const totals = { all: 0, before: 0, beforeProduct: 0, verified: 0, pending: 0, not_found: 0, error: 0, unresearched: 0, newSources: 0 };
+  const totals = {
+    all: 0,
+    before: 0,
+    beforeProduct: 0,
+    verified: 0,
+    pending: 0,
+    not_found: 0,
+    error: 0,
+    unresearched: 0,
+    newSources: 0,
+  };
   const collectionLike = (u) => /\/collections?\/[^/]+\/?$|\/collections\/all/.test(u ?? "");
-  const officialBefore = (f) => f.source_url && !/wikipedia|parfumo|fragrantica|notino|scento|fragrancenet|superdrug|fragplace|theperfumeshop|harrods|marie-claire|3djuegos|fashionbeans|fridaycharm|scentverdict/.test(f.source_url);
+  const officialBefore = (f) =>
+    f.source_url &&
+    !/wikipedia|parfumo|fragrantica|notino|scento|fragrancenet|superdrug|fragplace|theperfumeshop|harrods|marie-claire|3djuegos|fashionbeans|fridaycharm|scentverdict/.test(
+      f.source_url,
+    );
   for (const f of catalogue) {
     const e = state[f.slug];
     totals.all++;
-    if (f.source_url) totals.before++;
-    if (officialBefore(f) && !collectionLike(f.source_url)) totals.beforeProduct++;
+    const old = beforeUrl(f);
+    if (old) totals.before++;
+    if (officialBefore({ source_url: old }) && !collectionLike(old) && shared.get(old) === 1)
+      totals.beforeProduct++;
     const status = e?.status ?? "unresearched";
     totals[status] = (totals[status] ?? 0) + 1;
-    if (status === "verified" && (!f.source_url || f.source_url !== e.url)) totals.newSources++;
-    const b = byBrand.get(f.brand.slug) ?? { name: f.brand.name, all: 0, verified: 0, pending: 0, not_found: 0, error: 0, unresearched: 0 };
+    if (status === "verified" && (!old || old !== e.url)) totals.newSources++;
+    const b = byBrand.get(f.brand.slug) ?? {
+      name: f.brand.name,
+      all: 0,
+      verified: 0,
+      pending: 0,
+      not_found: 0,
+      error: 0,
+      unresearched: 0,
+    };
     b.all++;
     b[status] = (b[status] ?? 0) + 1;
     byBrand.set(f.brand.slug, b);
@@ -754,23 +995,47 @@ async function report() {
   lines.push(`| Métrica | Valor |`, `|---|---:|`);
   lines.push(`| Perfumes analizados | ${totals.all} |`);
   lines.push(`| Con algún enlace antes | ${totals.before} (${pct(totals.before)}) |`);
-  lines.push(`| Con enlace oficial a la página del perfume antes | ${totals.beforeProduct} (${pct(totals.beforeProduct)}) |`);
-  lines.push(`| **Verificados ahora** (página oficial del perfume exacto) | **${totals.verified} (${pct(totals.verified)})** |`);
+  lines.push(
+    `| Con enlace oficial propio del perfume antes (sin verificar) | ${totals.beforeProduct} (${pct(totals.beforeProduct)}) |`,
+  );
+  lines.push(
+    `| **Verificados ahora** (página oficial del perfume exacto) | **${totals.verified} (${pct(totals.verified)})** |`,
+  );
   lines.push(`| Fuentes oficiales nuevas o mejoradas | ${totals.newSources} |`);
   lines.push(`| Pendientes de revisión | ${totals.pending} |`);
   lines.push(`| No encontrados | ${totals.not_found} |`);
   lines.push(`| Errores | ${totals.error} |`);
   lines.push(`| Sin investigar | ${totals.unresearched} |`);
-  lines.push("", "| Marca | Perfumes | Verificados | % | Pendientes | No encontrados | Errores | Web | Método |", "|---|---:|---:|---:|---:|---:|---:|---|---|");
+  lines.push(
+    "",
+    "| Marca | Perfumes | Verificados | % | Pendientes | No encontrados | Errores | Web | Método |",
+    "|---|---:|---:|---:|---:|---:|---:|---|---|",
+  );
   for (const [slug, b] of rows) {
     const s = sites[slug];
-    const method = !conf[slug]?.site ? "sin web oficial identificada" : !s ? "sin sondear" : s.homeStatus !== 200 ? `web no accesible (${s.homeStatus || s.error || "?"})` : s.shopify ? "tienda Shopify" : "sitemap + página";
-    lines.push(`| ${b.name} | ${b.all} | ${b.verified} | ${pct(b.verified, b.all)} | ${b.pending} | ${b.not_found} | ${b.error} | ${conf[slug]?.site ? new URL(conf[slug].site).hostname.replace(/^www\./, "") : "—"} | ${method} |`);
+    const method = !conf[slug]?.site
+      ? "sin web oficial identificada"
+      : !s
+        ? "sin sondear"
+        : s.homeStatus !== 200
+          ? `web no accesible (${s.homeStatus || s.error || "?"})`
+          : s.shopify
+            ? "tienda Shopify"
+            : "sitemap + página";
+    lines.push(
+      `| ${b.name} | ${b.all} | ${b.verified} | ${pct(b.verified, b.all)} | ${b.pending} | ${b.not_found} | ${b.error} | ${conf[slug]?.site ? new URL(conf[slug].site).hostname.replace(/^www\./, "") : "—"} | ${method} |`,
+    );
   }
   const text = lines.join("\n");
   if (md && md !== true) {
     const file = readFileSync(md, "utf8");
-    writeFileSync(md, file.replace(/<!-- report:start -->[\s\S]*<!-- report:end -->/, `<!-- report:start -->\n${text}\n<!-- report:end -->`));
+    writeFileSync(
+      md,
+      file.replace(
+        /<!-- report:start -->[\s\S]*<!-- report:end -->/,
+        `<!-- report:start -->\n${text}\n<!-- report:end -->`,
+      ),
+    );
     console.log(`${md} updated`);
   } else console.log(text);
 }
