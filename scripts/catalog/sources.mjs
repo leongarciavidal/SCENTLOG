@@ -119,6 +119,25 @@ function detectConc(text) {
   return null;
 }
 
+const safeDecode = (s) => {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
+};
+
+/** Drop page "names" that only name the house or the site (JS-rendered shells keep the site title). */
+function productNames(page, conf, f, site) {
+  const house = new Set(tokens(houseWords(conf, f)));
+  const siteTitle = norm(String(site?.title ?? "").split(/\s[|–—]\s|\s-\s/)[0]);
+  const names = page.names.filter((n) => {
+    const t = core(n).filter((w) => !GENERIC.has(w) && !house.has(w));
+    return t.length > 0 && norm(n) !== siteTitle;
+  });
+  return { ...page, names };
+}
+
 /** House name plus store-specific words that never name a fragrance (brand-sites.json `ignore`). */
 const houseWords = (conf, f) => [conf?.name ?? f.brand.name, ...(conf?.ignore ?? [])].join(" ");
 
@@ -384,11 +403,11 @@ async function research() {
   const sites = readJson(SITES_STATE, {});
   const state = readJson(STATE, {});
   const catalogue = await loadCatalogue();
-  const onlyBrand = opt("brand");
+  const onlyBrand = opt("brand") ? String(opt("brand")).split(",") : null;
   const refresh = Boolean(opt("refresh"));
   const byBrand = new Map();
   for (const f of catalogue) {
-    if (onlyBrand && f.brand.slug !== onlyBrand) continue;
+    if (onlyBrand && !onlyBrand.includes(f.brand.slug)) continue;
     if (!byBrand.has(f.brand.slug)) byBrand.set(f.brand.slug, []);
     byBrand.get(f.brand.slug).push(f);
   }
@@ -428,7 +447,7 @@ async function research() {
         method = "shopify";
       } else if (!conf.noSitemap) {
         const urls = await sitemapUrls(site);
-        products = urls.map((u) => ({ url: u, name: decodeURIComponent(new URL(u).pathname.split("/").filter(Boolean).pop() ?? "").replace(/\.html?$/, "").replace(/[-_]+/g, " ") }));
+        products = urls.map((u) => ({ url: u, name: safeDecode(new URL(u).pathname.split("/").filter(Boolean).pop() ?? "").replace(/\.html?$/, "").replace(/[-_]+/g, " ") }));
         method = "sitemap";
       }
     } catch (error) {
@@ -559,7 +578,12 @@ async function viaSitemap(f, conf, site, urls, siblings) {
       pending ??= { status: "pending", url: null, candidate: c.url, http: check.http, note: check.note };
       continue;
     }
+    check.page = productNames(check.page, conf, f, site);
     const names = check.page.names;
+    if (!names.length) {
+      pending ??= { status: "pending", kind: "official_product", url: null, candidate: cleanUrl(check.final), http: 200, note: "page does not state a product name readable without a browser" };
+      continue;
+    }
     const exact = names.some((n) => compareNames(f, n, houseWords(conf, f)).exact);
     const gender = names.some((n) => compareNames(f, n, houseWords(conf, f)).genderOnly);
     if (!exact && !gender) continue;
@@ -598,7 +622,7 @@ async function viaCurrentLink(f, conf, site, siblings) {
   if (res.status !== 200)
     return { status: res.status === 404 || res.status === 410 ? "not_found" : "pending", url: null, candidate: res.status === 404 || res.status === 410 ? undefined : f.source_url, method: "current", http: res.status, note: `current link answers HTTP ${res.status || res.error}` };
   if (!sameSite(res.url, f.source_url)) return { status: "not_found", url: null, method: "current", http: 200, note: `current link redirects to ${new URL(res.url).hostname}` };
-  const page = readPage(res.body ?? "");
+  const page = productNames(readPage(res.body ?? ""), conf, f, site);
   const exact = page.names.some((n) => compareNames(f, n, houseWords(conf, f)).exact);
   const gender = page.names.some((n) => compareNames(f, n, houseWords(conf, f)).genderOnly);
   const verdict = concVerdict(f, { conc: page.conc }, siblings);
@@ -632,8 +656,8 @@ function cleanUrl(u) {
 async function probe() {
   const conf = readJson(SITES_CONFIG, {});
   const sites = readJson(SITES_STATE, {});
-  const only = opt("brand");
-  const slugs = Object.keys(conf).filter((s) => conf[s].site && (!only || s === only) && (opt("refresh") || !sites[s]));
+  const only = opt("brand") ? String(opt("brand")).split(",") : null;
+  const slugs = Object.keys(conf).filter((s) => conf[s].site && (!only || only.includes(s)) && (opt("refresh") || !sites[s]));
   let i = 0;
   await Promise.all(
     Array.from({ length: 8 }, async () => {
