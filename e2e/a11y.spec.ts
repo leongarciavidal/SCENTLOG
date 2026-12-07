@@ -1,10 +1,11 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 
-import { signUpAndConfirm } from "./helpers";
+import { signUpAndConfirm, settleAnimations } from "./helpers";
 
 /** Runs axe (WCAG 2.1 A + AA rules) and fails with a readable summary. */
 async function expectAccessible(page: Page, name: string) {
+  await settleAnimations(page);
   const results = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
     // The Next.js dev-tools badge is not part of the site.

@@ -10,6 +10,7 @@ import { hasPublishedJournal } from "@/features/journal/queries";
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/env";
 
+import { MotionRuntime } from "@/features/motion/MotionRuntime";
 import { THEME_SCRIPT } from "@/features/theme/theme";
 
 import "../globals.css";
@@ -105,6 +106,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             {children}
           </main>
           <SiteFooter showJournal={await hasPublishedJournal()} />
+          <MotionRuntime />
         </NextIntlClientProvider>
       </body>
     </html>

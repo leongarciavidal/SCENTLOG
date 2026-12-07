@@ -182,6 +182,7 @@ export default async function FragrancePage({ params }: Props) {
               familySlug={fragrance.family?.slug}
               size="large"
               priority
+              morph={`fragrance-${fragrance.slug}`}
             />
             {fragrance.image_url && fragrance.image_credit ? (
               <p className="folio">{t("imageCredit", { credit: fragrance.image_credit })}</p>
@@ -331,7 +332,7 @@ export default async function FragrancePage({ params }: Props) {
                     <li key={accord}>
                       <Link
                         href={`/fragrances?accord=${accord}`}
-                        className="inline-flex h-8 items-center rounded-full border border-line-strong px-3.5 text-secondary font-medium text-fg-muted hover:border-accent hover:text-fg"
+                        className="press inline-flex h-8 items-center rounded-full border border-line-strong px-3.5 text-secondary font-medium text-fg-muted hover:-translate-y-px hover:border-accent hover:text-fg"
                       >
                         {tr(`accords.${accord as Accord}`)}
                       </Link>
@@ -470,7 +471,7 @@ export default async function FragrancePage({ params }: Props) {
             </Link>
           }
         >
-          <FragranceGrid items={moreFromBrand} />
+          <FragranceGrid items={moreFromBrand} morph={false} />
         </Section>
       ) : null}
     </>

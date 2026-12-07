@@ -7,10 +7,13 @@ export function FragranceGrid({
   items,
   className,
   showReviews,
+  morph = true,
 }: {
   items: FragranceCardData[];
   className?: string;
   showReviews?: boolean;
+  /** See FragranceCard. Turn off when the same fragrance can repeat on the page. */
+  morph?: boolean;
 }) {
   return (
     <div
@@ -20,7 +23,12 @@ export function FragranceGrid({
       )}
     >
       {items.map((fragrance) => (
-        <FragranceCard key={fragrance.id} fragrance={fragrance} showReviews={showReviews} />
+        <FragranceCard
+          key={fragrance.id}
+          fragrance={fragrance}
+          showReviews={showReviews}
+          morph={morph}
+        />
       ))}
     </div>
   );

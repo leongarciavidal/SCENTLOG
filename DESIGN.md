@@ -52,4 +52,28 @@ Helpers: `.eyebrow` (small uppercase label), `.section-title`, `.rule-title` (he
 - Separators and spacing structure the page; panels only where they group a form or a menu.
 - Buttons: `primary` brass, `secondary` surface with a border, `ghost`.
 - Inputs: surface background, accent border and soft ring on focus.
-- Motion: colour/opacity transitions (160 ms) and a 3 % image scale on hover; disabled under `prefers-reduced-motion`.
+
+## Motion
+
+Motion makes the archive feel handled, like turning a bottle under a lamp. It never decorates. Everything lives in `src/app/globals.css` (tokens + classes) and one tiny client listener, `src/features/motion/MotionRuntime.tsx`. No animation library.
+
+| Token                | Value                            | Use                                   |
+| -------------------- | -------------------------------- | ------------------------------------- |
+| `--duration-instant` | 120 ms                           | button press                          |
+| `--duration-state`   | 220 ms                           | hover, colour, menus, status messages |
+| `--duration-enter`   | 560 ms                           | entrances, artwork tilt return        |
+| `--duration-ambient` | 900 ms                           | rating bars                           |
+| `--ease-out-soft`    | standard out curve               | state changes                         |
+| `--ease-glide`       | `cubic-bezier(0.16,1,0.3,1)`     | entrances, morphs                     |
+| `--ease-spring`      | `cubic-bezier(0.34,1.45,0.64,1)` | small "alive" moments (heart, icons)  |
+| `--rise` / `--lift`  | 14 px / 6 px                     | entrance distance / hover elevation   |
+
+Effects:
+
+- **Specimen** (`.specimen` + `data-tilt`, on every fragrance artwork except list thumbnails): on hover it lifts, tilts a few degrees towards the cursor, a soft light follows the pointer, the name drifts slightly against the frame (parallax) and a brass hairline draws under the house name. The homepage hero uses a stronger tilt.
+- **Morph**: the artwork of a card becomes the fragrance page's hero during navigation (React `<ViewTransition name>`). Only where each fragrance appears once on the page (`morph` prop); other page changes crossfade. The active profile tab's brass bar glides between tabs the same way.
+- **Vapour** (`data-glow` + `.vapour`): a brass halo drifts behind the homepage hero after the cursor.
+- **Entrances**: `.rise` (on load, staggered with `--i`) for the hero and profile counters; `.reveal` (scroll-driven, CSS `animation-timeline: view()`) for sections, cards, notes and reviews. Browsers without scroll-driven animations simply show the content.
+- **Feedback**: `.press` on all buttons, heart pop + ring and a counter tick on likes, menus drop in (`.menu-pop`), rating bars grow (`.grow-bar`), nav links grow an underline, status/error messages rise in, submit buttons show a spinner, the theme spreads from the switch in a circle, the profile banner scrolls slower than the page and the profile photo lifts on hover.
+
+Rules: only `transform`, `opacity` (plus one clip-path on the theme snapshot) are animated: no layout shift. Cursor effects run only with a fine pointer and hover; touch screens get no tilt, light or halo. `prefers-reduced-motion` switches every animation, transition, scroll effect and view transition off. Data shown in motion (counts, ratings) is always the real value.

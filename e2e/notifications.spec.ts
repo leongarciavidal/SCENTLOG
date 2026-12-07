@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-import { signUpAndConfirm } from "./helpers";
+import { signUpAndConfirm, settleAnimations } from "./helpers";
 
 test("follows, likes and comments arrive as notifications", async ({ browser }) => {
   const ana = await (await browser.newContext()).newPage();
@@ -53,6 +53,8 @@ test("follows, likes and comments arrive as notifications", async ({ browser }) 
   await expect(list.getByText(`Spot on, ${anaUser.username}.`)).toBeVisible();
   await expect(list.getByText("New", { exact: true })).toHaveCount(3);
   await expect(list.getByRole("link", { name: benUser.username }).first()).toBeVisible();
+
+  await settleAnimations(ana);
 
   const { violations } = await new AxeBuilder({ page: ana })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])

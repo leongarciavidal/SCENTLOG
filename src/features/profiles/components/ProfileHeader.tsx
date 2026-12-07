@@ -103,7 +103,7 @@ export async function ProfileHeader({
       <div className="flex flex-col gap-7 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
         <div className="flex min-w-0 flex-1 flex-col items-center gap-2 text-center sm:flex-row sm:gap-7 sm:text-left">
           {/* The photo overlaps the banner, framed in the header's own colour. */}
-          <div className="relative z-10 -mt-9 shrink-0 rounded-full bg-canvas sm:-mt-16">
+          <div className="avatar-lift relative z-10 -mt-9 shrink-0 rounded-full bg-canvas sm:-mt-16">
             <div className="rounded-full bg-canvas p-1">
               {profile.is_founder ? (
                 <span className="relative inline-flex shrink-0" title={t("founderTitle")}>
@@ -198,8 +198,12 @@ export async function ProfileHeader({
           </div>
         </div>
         <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-x-3 lg:gap-y-5 lg:pt-5">
-          {PROFILE_STATS.map(({ key, path }) => (
-            <div key={key} className="flex flex-col items-start border-t border-line pt-2 pr-3">
+          {PROFILE_STATS.map(({ key, path }, index) => (
+            <div
+              key={key}
+              className="rise group/stat flex flex-col items-start border-t border-line pt-2 pr-3 transition-colors duration-[var(--duration-state)] hover:border-accent"
+              style={{ "--i": index } as React.CSSProperties}
+            >
               <dt className="eyebrow order-2 text-[0.625rem] text-fg-faint">{ts(key)}</dt>
               <dd className="order-1">
                 <Link

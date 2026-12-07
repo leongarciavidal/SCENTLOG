@@ -9,7 +9,10 @@ const cards = (page: import("@playwright/test").Page) => page.locator("main arti
 // The catalogue grows with every import, so tests read the count shown on the
 // page instead of hard-coding it.
 async function resultCount(page: import("@playwright/test").Page) {
-  const text = await page.getByText(/^[\d,]+ fragrances?$/).first().textContent();
+  const text = await page
+    .getByText(/^[\d,]+ fragrances?$/)
+    .first()
+    .textContent();
   return Number((text ?? "").replace(/[^\d]/g, ""));
 }
 

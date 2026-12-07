@@ -56,7 +56,7 @@ export function ProfileOptions({
           <circle cx="13" cy="8" r="1.4" />
         </svg>
       </summary>
-      <div className="absolute right-0 z-30 mt-2 w-56 rounded-lg border border-line bg-surface p-1.5 shadow-lg shadow-black/20">
+      <div className="menu-pop absolute right-0 z-30 mt-2 w-56 rounded-lg border border-line bg-surface p-1.5 shadow-lg shadow-black/20">
         <button type="button" onClick={copyLink} className={ITEM}>
           <span aria-live="polite">{copied ? t("linkCopied") : t("copyLink")}</span>
         </button>

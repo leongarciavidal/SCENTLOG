@@ -1,27 +1,13 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useOptimistic, useTransition } from "react";
+import { useOptimistic, useState, useTransition } from "react";
 
 import { Link } from "@/i18n/navigation";
+import { AnimatedHeart } from "@/features/motion/AnimatedHeart";
 import { cn } from "@/lib/utils";
 
 import { setReviewLike } from "../actions";
-
-function Heart({ filled }: { filled: boolean }) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="size-4"
-      aria-hidden="true"
-      fill={filled ? "currentColor" : "none"}
-      stroke="currentColor"
-      strokeWidth="1.5"
-    >
-      <path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z" />
-    </svg>
-  );
-}
 
 /**
  * Like toggle with an optimistic update: the heart changes instantly and the
@@ -42,12 +28,13 @@ export function LikeButton({
   const t = useTranslations("Reviews");
   const [pending, startTransition] = useTransition();
   const [state, setOptimistic] = useOptimistic({ liked, count });
+  const [burst, setBurst] = useState(0);
   const label = t("likes", { count: state.count });
 
   if (mode !== "interactive") {
     const content = (
       <>
-        <Heart filled={false} />
+        <AnimatedHeart filled={false} />
         <span className="tabular-nums">{label}</span>
       </>
     );
@@ -69,20 +56,23 @@ export function LikeButton({
       aria-pressed={state.liked}
       aria-label={`${state.liked ? t("unlike") : t("like")} · ${label}`}
       disabled={pending}
-      onClick={() =>
+      onClick={() => {
+        const next = !state.liked;
+        if (next) setBurst((n) => n + 1);
         startTransition(async () => {
-          const next = !state.liked;
           setOptimistic({ liked: next, count: state.count + (next ? 1 : -1) });
           await setReviewLike(reviewId, next);
-        })
-      }
+        });
+      }}
       className={cn(
-        "relative z-10 inline-flex items-center gap-2 text-xs transition-colors",
+        "press relative z-10 inline-flex items-center gap-2 text-xs",
         state.liked ? "text-accent" : "text-fg-faint hover:text-fg",
       )}
     >
-      <Heart filled={state.liked} />
-      <span className="tabular-nums">{label}</span>
+      <AnimatedHeart filled={state.liked} burst={burst} />
+      <span key={state.count} className={cn("tabular-nums", burst > 0 && "tick")}>
+        {label}
+      </span>
     </button>
   );
 }

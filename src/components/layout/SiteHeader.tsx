@@ -51,7 +51,7 @@ export async function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-[0.8125rem] font-medium text-fg-muted hover:text-fg sm:text-sm",
+                  "grow-underline pb-0.5 text-[0.8125rem] font-medium text-fg-muted hover:text-fg sm:text-sm",
                   !item.mobile && "hidden lg:inline",
                 )}
               >

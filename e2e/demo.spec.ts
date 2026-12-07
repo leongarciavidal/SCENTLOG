@@ -1,4 +1,5 @@
 import AxeBuilder from "@axe-core/playwright";
+import { settleAnimations } from "./helpers";
 import { expect, test } from "@playwright/test";
 
 // Runs against a database with supabase/demo/seed-demo.sql loaded. Without it
@@ -61,6 +62,7 @@ test.describe("demo content", () => {
   ]) {
     test(`accessible with demo content: ${path}`, async ({ page }) => {
       await page.goto(path);
+      await settleAnimations(page);
       const { violations } = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
         .exclude("nextjs-portal")

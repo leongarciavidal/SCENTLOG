@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ViewTransition } from "react";
 
 import { familyTint } from "@/features/lists/tones";
 import { cn } from "@/lib/utils";
@@ -21,6 +22,13 @@ type Props = {
   size?: "default" | "large" | "compact" | "thumb";
   priority?: boolean;
   className?: string;
+  /**
+   * Shared-element name: the same artwork on two pages (card → fragrance
+   * page) morphs between them during navigation. Must be unique on a page.
+   */
+  morph?: string;
+  /** Tilt strength override (1 = normal); the homepage hero uses more. */
+  tilt?: number;
 };
 
 /**
@@ -38,37 +46,41 @@ export function FragranceArtwork({
   size = "default",
   priority,
   className,
+  morph,
+  tilt: tiltStrength,
 }: Props) {
-  if (imageUrl) {
-    return (
-      <div
-        className={cn(
-          "relative aspect-[4/5] overflow-hidden rounded-md bg-surface ring-1 ring-line ring-inset",
-          className,
-        )}
-      >
-        <Image
-          src={imageUrl}
-          alt={`${brand} ${name}`}
-          fill
-          preload={priority}
-          // Local Supabase (127.0.0.1) is blocked by Next's optimiser for
-          // security; those dev-only images are served as-is.
-          unoptimized={isLocalUrl(imageUrl)}
-          sizes={
-            size === "large" ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 25vw, 50vw"
-          }
-          className="fade-in object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none"
-        />
-      </div>
-    );
-  }
-
-  return (
+  // Small list thumbnails stay still; every other size reacts to the cursor.
+  const tilt = size === "thumb" ? undefined : String(tiltStrength ?? (size === "large" ? 0.6 : 1));
+  const visual = imageUrl ? (
+    <div
+      data-tilt={tilt}
+      className={cn(
+        "relative aspect-[4/5] overflow-hidden rounded-md bg-surface ring-1 ring-line ring-inset",
+        tilt && "specimen",
+        className,
+      )}
+    >
+      <Image
+        src={imageUrl}
+        alt={`${brand} ${name}`}
+        fill
+        preload={priority}
+        // Local Supabase (127.0.0.1) is blocked by Next's optimiser for
+        // security; those dev-only images are served as-is.
+        unoptimized={isLocalUrl(imageUrl)}
+        sizes={
+          size === "large" ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 25vw, 50vw"
+        }
+        className="fade-in object-cover transition-transform duration-700 ease-[var(--ease-glide)] group-hover:scale-[1.04] motion-reduce:transition-none"
+      />
+    </div>
+  ) : (
     <div
       aria-hidden="true"
+      data-tilt={tilt}
       className={cn(
         "relative aspect-[4/5] overflow-hidden rounded-md text-fg ring-1 ring-line transition-shadow duration-200 ring-inset group-hover:ring-line-strong",
+        tilt && "specimen",
         className,
       )}
       style={{ background: familyTint(familySlug) }}
@@ -95,11 +107,12 @@ export function FragranceArtwork({
           )}
         >
           {brand}
+          <span aria-hidden="true" className="specimen-rule mt-1.5 block h-px w-8 bg-accent" />
         </span>
 
         <span
           className={cn(
-            "leading-[1.1] font-semibold tracking-[-0.02em] text-balance text-fg",
+            "specimen-name leading-[1.1] font-semibold tracking-[-0.02em] text-balance text-fg",
             size === "large"
               ? "text-[1.75rem] sm:text-[2.25rem]"
               : size === "compact"
@@ -127,5 +140,13 @@ export function FragranceArtwork({
         </span>
       </div>
     </div>
+  );
+
+  return morph ? (
+    <ViewTransition name={morph} share="morph" default="none">
+      {visual}
+    </ViewTransition>
+  ) : (
+    visual
   );
 }

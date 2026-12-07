@@ -24,7 +24,7 @@ export async function NotesPyramid({ notes }: { notes: FragranceDetail["notes"] 
         return (
           <div
             key={layer}
-            className="grid grid-cols-[6rem_1fr] gap-4 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-[8rem_1fr]"
+            className="reveal grid grid-cols-[6rem_1fr] gap-4 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-[8rem_1fr]"
           >
             <dt className="eyebrow pt-0.5">{t(`layers.${layer}`)}</dt>
             <dd className="flex flex-wrap gap-x-4 gap-y-1.5">

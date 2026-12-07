@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { ViewTransition } from "react";
 
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -42,13 +43,20 @@ export function ProfileNav({ username }: { username: string }) {
                 href={`${base}${tab.path}`}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "inline-flex h-10 items-center border-b-2 text-sm font-medium sm:h-11",
-                  active
-                    ? "border-accent text-fg"
-                    : "border-transparent text-fg-muted hover:border-line-strong hover:text-fg",
+                  "relative inline-flex h-10 items-center border-b-2 border-transparent text-sm font-medium transition-colors duration-[var(--duration-state)] sm:h-11",
+                  active ? "text-fg" : "text-fg-muted hover:border-line-strong hover:text-fg",
                 )}
               >
                 {t(tab.key)}
+                {active ? (
+                  // The brass bar glides to the new tab when the page changes.
+                  <ViewTransition name="profile-tab-indicator" share="morph" default="none">
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-accent"
+                    />
+                  </ViewTransition>
+                ) : null}
               </Link>
             </li>
           );

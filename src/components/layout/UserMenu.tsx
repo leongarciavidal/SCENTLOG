@@ -43,7 +43,7 @@ export async function UserMenu({
           <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       </summary>
-      <div className="absolute right-0 z-50 mt-3 w-60 rounded-lg border border-line bg-surface p-1.5 shadow-lg shadow-black/20">
+      <div className="menu-pop absolute right-0 z-50 mt-3 w-60 rounded-lg border border-line bg-surface p-1.5 shadow-lg shadow-black/20">
         <Link href={`/${username}`} className={itemClass}>
           {t("profile")}
         </Link>

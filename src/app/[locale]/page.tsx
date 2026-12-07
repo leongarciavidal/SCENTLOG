@@ -54,16 +54,24 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
         </p>
       ) : null}
       {/* ------------------------------------------------------------- Masthead */}
-      <section className="border-b border-line">
+      <section data-glow className="relative isolate overflow-hidden border-b border-line">
+        {/* A halo of brass "vapour" that drifts after the cursor (desktop only). */}
+        <div aria-hidden="true" className="vapour -z-10" />
         <Container className="grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-12 lg:gap-0 lg:py-20">
           <div className="flex flex-col gap-8 lg:col-span-7 lg:pr-12">
-            <p className="eyebrow text-accent">{t("heroEyebrow")}</p>
-            <h1 className="-mt-4 max-w-2xl text-display text-balance">
+            <p className="rise eyebrow text-accent">{t("heroEyebrow")}</p>
+            <h1
+              className="rise -mt-4 max-w-2xl text-display text-balance"
+              style={{ "--i": 1 } as React.CSSProperties}
+            >
               {t.rich("heroTitle", {
                 em: (chunks) => <em className="text-accent not-italic">{chunks}</em>,
               })}
             </h1>
-            <div className="flex flex-col items-start gap-6">
+            <div
+              className="rise flex flex-col items-start gap-6"
+              style={{ "--i": 2 } as React.CSSProperties}
+            >
               <p className="max-w-lg text-[1.0625rem] leading-relaxed text-fg-muted">
                 {t("heroBody")}
               </p>
@@ -80,12 +88,15 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           </div>
 
           {lead ? (
-            <div className="mx-auto w-full max-w-xs lg:col-span-4 lg:col-start-9 lg:max-w-none">
+            <div
+              className="rise mx-auto w-full max-w-xs lg:col-span-4 lg:col-start-9 lg:max-w-none"
+              style={{ "--i": 3 } as React.CSSProperties}
+            >
               <p className="eyebrow mb-4 flex items-center gap-2">
                 <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
                 {t("leadLabel")}
               </p>
-              <FragranceCard fragrance={lead} size="large" priority />
+              <FragranceCard fragrance={lead} size="large" priority morph />
             </div>
           ) : null}
         </Container>
@@ -101,7 +112,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
             {PILLARS.map((key, index) => (
               <li
                 key={key}
-                className="flex flex-col gap-3 border-t border-line py-6 sm:pr-8 lg:border-t-0 lg:border-l lg:py-0 lg:pl-6 lg:first:border-l-0 lg:first:pl-0"
+                className="reveal flex flex-col gap-3 border-t border-line py-6 sm:pr-8 lg:border-t-0 lg:border-l lg:py-0 lg:pl-6 lg:first:border-l-0 lg:first:pl-0"
               >
                 <span className="numeral text-secondary text-accent">0{index + 1}</span>
                 <h3 className="text-h3">{t(`pillars.${key}.title`)}</h3>
@@ -137,7 +148,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           {rest.length > 0 ? (
             <div className="grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-7">
               {rest.map((fragrance) => (
-                <FragranceCard key={fragrance.id} fragrance={fragrance} />
+                <FragranceCard key={fragrance.id} fragrance={fragrance} morph className="reveal" />
               ))}
             </div>
           ) : null}
@@ -174,7 +185,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
               {reviews.data.map((review) => (
                 <li
                   key={review.id}
-                  className="flex flex-col gap-4 border-t border-line py-8 md:pr-8 lg:border-t-0 lg:border-l lg:py-0 lg:pl-8 lg:first:border-l-0 lg:first:pl-0"
+                  className="reveal flex flex-col gap-4 border-t border-line py-8 md:pr-8 lg:border-t-0 lg:border-l lg:py-0 lg:pl-8 lg:first:border-l-0 lg:first:pl-0"
                 >
                   <ReviewText
                     reviewId={review.id}
@@ -218,7 +229,7 @@ function SectionHeading({
   aside?: string;
 }) {
   return (
-    <div className="rule-title mb-8 items-end">
+    <div className="reveal rule-title mb-8 items-end">
       <div className="flex flex-col gap-2">
         <p className="eyebrow">{eyebrow}</p>
         <h2 id={id} className="text-h2">

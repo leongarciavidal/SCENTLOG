@@ -23,7 +23,7 @@ const SIZES: Record<Size, string> = {
 
 export function buttonClasses(variant: Variant = "primary", className?: string, size: Size = "md") {
   return cn(
-    "inline-flex shrink-0 items-center justify-center gap-2 rounded-md font-semibold whitespace-nowrap transition-colors duration-150 disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex shrink-0 items-center justify-center gap-2 rounded-md font-semibold whitespace-nowrap press disabled:pointer-events-none disabled:opacity-50",
     SIZES[size],
     VARIANTS[variant],
     className,

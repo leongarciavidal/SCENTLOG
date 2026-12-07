@@ -38,6 +38,39 @@ function applyTheme(theme: Theme, persist = true) {
   }
 }
 
+/**
+ * Switch theme with a circular reveal from the control that was clicked
+ * (View Transitions API). Falls back to an instant switch where the API is
+ * missing or with prefers-reduced-motion.
+ */
+function switchTheme(theme: Theme, from?: HTMLElement | null) {
+  const root = document.documentElement;
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!document.startViewTransition || reduced || !from) {
+    applyTheme(theme);
+    return;
+  }
+  const box = from.getBoundingClientRect();
+  const x = box.left + box.width / 2;
+  const y = box.top + box.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.setAttribute("data-theme-switching", "");
+  const transition = document.startViewTransition(() => applyTheme(theme));
+  transition.ready
+    .then(() =>
+      root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+        {
+          duration: 560,
+          easing: "cubic-bezier(0.16, 1, 0.3, 1)",
+          pseudoElement: "::view-transition-new(root)",
+        },
+      ),
+    )
+    .catch(() => {});
+  transition.finished.finally(() => root.removeAttribute("data-theme-switching"));
+}
+
 /** The current theme. During hydration it reports the server default (dark). */
 function useTheme(): Theme {
   return useSyncExternalStore(subscribe, readTheme, () => "dark");
@@ -86,18 +119,18 @@ export function ThemeToggleButton({ className }: { className?: string }) {
   return (
     <button
       type="button"
-      onClick={() => applyTheme(next)}
+      onClick={(event) => switchTheme(next, event.currentTarget)}
       aria-label={label}
       title={label}
       className={cn(
-        "flex size-9 items-center justify-center rounded-full text-fg-muted hover:bg-elevated hover:text-fg",
+        "press flex size-9 items-center justify-center rounded-full text-fg-muted hover:bg-elevated hover:text-fg",
         className,
       )}
     >
       {next === "light" ? (
-        <SunIcon className="size-[1.125rem]" />
+        <SunIcon key="sun" className="spin-in size-[1.125rem]" />
       ) : (
-        <MoonIcon className="size-[1.125rem]" />
+        <MoonIcon key="moon" className="spin-in size-[1.125rem]" />
       )}
     </button>
   );
@@ -126,9 +159,9 @@ export function ThemeSwitch({ className }: { className?: string }) {
             type="button"
             role="radio"
             aria-checked={active}
-            onClick={() => applyTheme(value)}
+            onClick={(event) => switchTheme(value, event.currentTarget)}
             className={cn(
-              "inline-flex h-8 items-center gap-2 rounded-sm px-3 text-secondary font-medium",
+              "press inline-flex h-8 items-center gap-2 rounded-sm px-3 text-secondary font-medium",
               active ? "bg-elevated text-fg" : "text-fg-muted hover:text-fg",
             )}
           >

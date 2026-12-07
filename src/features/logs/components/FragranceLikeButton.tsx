@@ -1,9 +1,10 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useOptimistic, useTransition } from "react";
+import { useOptimistic, useState, useTransition } from "react";
 
 import { buttonClasses } from "@/components/ui/Button";
+import { AnimatedHeart } from "@/features/motion/AnimatedHeart";
 import { cn } from "@/lib/utils";
 
 import { setFragranceLike } from "../actions";
@@ -35,26 +36,30 @@ export function FragranceLikeButton({
   const t = useTranslations("Logs");
   const [pending, startTransition] = useTransition();
   const [state, setOptimistic] = useOptimistic({ liked, count });
+  const [burst, setBurst] = useState(0);
   return (
     <button
       type="button"
       aria-pressed={state.liked}
       disabled={pending}
-      onClick={() =>
+      onClick={() => {
+        const next = !state.liked;
+        if (next) setBurst((n) => n + 1);
         startTransition(async () => {
-          const next = !state.liked;
           setOptimistic({ liked: next, count: state.count + (next ? 1 : -1) });
           await setFragranceLike(fragranceId, next);
-        })
-      }
+        });
+      }}
       className={cn(
         buttonClasses("secondary", undefined, "sm"),
         state.liked && "border-accent text-accent",
       )}
     >
-      <HeartIcon filled={state.liked} />
+      <AnimatedHeart filled={state.liked} burst={burst} />
       {state.liked ? t("liked") : t("like")}
-      <span className="text-fg-faint tabular-nums">{state.count}</span>
+      <span key={state.count} className={cn("text-fg-faint tabular-nums", burst > 0 && "tick")}>
+        {state.count}
+      </span>
     </button>
   );
 }

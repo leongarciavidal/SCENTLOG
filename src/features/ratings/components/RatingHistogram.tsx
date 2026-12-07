@@ -41,8 +41,13 @@ export async function RatingHistogram({
               )}
               <span className="h-1.5 overflow-hidden rounded-full bg-elevated">
                 <span
-                  className="block h-full rounded-full bg-accent/80"
-                  style={{ width: `${(n / max) * 100}%` }}
+                  className="grow-bar block h-full rounded-full bg-accent/80"
+                  style={
+                    {
+                      width: `${(n / max) * 100}%`,
+                      "--i": distribution.length - i,
+                    } as React.CSSProperties
+                  }
                 />
               </span>
               <span>

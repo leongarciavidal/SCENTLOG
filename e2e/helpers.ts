@@ -96,3 +96,22 @@ export async function rate(page: Page, label: string) {
   await expect(widget.getByRole("button", { name: "Remove" })).toBeVisible();
   await expect(widget).not.toHaveAttribute("aria-busy", "true");
 }
+
+/**
+ * Wait until time-based entrance animations (fade/rise) have finished, so
+ * checks such as axe's colour contrast see the final opacity instead of a
+ * frame halfway through. Infinite loaders and scroll-driven effects are skipped.
+ */
+export async function settleAnimations(page: Page) {
+  await page.evaluate(() =>
+    Promise.all(
+      document
+        .getAnimations()
+        .filter(
+          (a) =>
+            a.timeline === document.timeline && a.effect?.getComputedTiming().endTime !== Infinity,
+        )
+        .map((a) => a.finished.catch(() => undefined)),
+    ),
+  );
+}

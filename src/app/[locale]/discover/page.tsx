@@ -84,7 +84,11 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
         href="/rankings"
         viewAll={t("viewAll")}
       >
-        {topRated.length === 0 ? <Empty>{t("noRated")}</Empty> : <FragranceGrid items={topRated} />}
+        {topRated.length === 0 ? (
+          <Empty>{t("noRated")}</Empty>
+        ) : (
+          <FragranceGrid items={topRated} morph={false} />
+        )}
       </Section>
 
       <Section title={t("lists")} href="/lists" viewAll={t("viewAll")}>

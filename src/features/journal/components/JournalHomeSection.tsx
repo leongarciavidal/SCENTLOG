@@ -22,7 +22,7 @@ export async function JournalHomeSection({
   return (
     <section aria-labelledby="journal-title">
       <Container className="py-12 sm:py-16">
-        <div className="rule-title mb-10">
+        <div className="reveal rule-title mb-10">
           <div className="flex flex-col gap-2">
             <p className="eyebrow">{t("eyebrow")}</p>
             <h2 id="journal-title" className="text-h1">
@@ -35,13 +35,13 @@ export async function JournalHomeSection({
         </div>
 
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
+          <div className="reveal lg:col-span-7">
             <ArticleCard article={featured} locale={locale} variant="featured" />
           </div>
           {others.length > 0 ? (
             <ul className="flex flex-col gap-6 lg:col-span-5">
               {others.map((article) => (
-                <li key={article.id} className="border-b border-rule pb-6 last:border-0">
+                <li key={article.id} className="reveal border-b border-rule pb-6 last:border-0">
                   <ArticleCard article={article} locale={locale} variant="row" />
                 </li>
               ))}

@@ -15,6 +15,7 @@ export function FragranceCard({
   className,
   meta,
   showReviews = false,
+  morph = false,
 }: {
   fragrance: FragranceCardData;
   size?: "default" | "large";
@@ -24,6 +25,12 @@ export function FragranceCard({
   meta?: React.ReactNode;
   /** Adds the number of reviews to the rating line. */
   showReviews?: boolean;
+  /**
+   * Morph the artwork into the fragrance page's hero on navigation. Only
+   * where each fragrance appears once on the page (shared names must be
+   * unique).
+   */
+  morph?: boolean;
 }) {
   const t = useTranslations("Fragrance");
   const format = useFormatter();
@@ -40,9 +47,11 @@ export function FragranceCard({
         familySlug={fragrance.family?.slug}
         size={size}
         priority={priority}
+        morph={morph ? `fragrance-${fragrance.slug}` : undefined}
+        tilt={size === "large" ? 1.5 : undefined}
       />
 
-      <div className="mt-3 flex flex-col gap-0.5">
+      <div className="mt-3 flex flex-col gap-0.5 transition-transform duration-[var(--duration-state)] ease-[var(--ease-out-soft)] group-hover:-translate-y-0.5">
         <p className="eyebrow truncate">{fragrance.brand.name}</p>
         <h3
           className={cn(

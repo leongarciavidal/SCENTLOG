@@ -50,7 +50,7 @@ export async function ProfileBanner({
           preload
           // Local Supabase (127.0.0.1) is blocked by the optimiser; dev only.
           unoptimized={/^https?:\/\/(127\.0\.0\.1|localhost)(:|\/)/.test(url)}
-          className="object-cover"
+          className="banner-parallax object-cover"
           style={{ objectPosition: `${x}% ${y}%` }}
         />
       ) : null}
