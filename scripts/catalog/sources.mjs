@@ -119,6 +119,9 @@ function detectConc(text) {
   return null;
 }
 
+/** House name plus store-specific words that never name a fragrance (brand-sites.json `ignore`). */
+const houseWords = (conf, f) => [conf?.name ?? f.brand.name, ...(conf?.ignore ?? [])].join(" ");
+
 /** Compare a fragrance name with a product name read from a page. */
 function compareNames(fragrance, candidateName, brandName) {
   const nameSet = new Set(core(fragrance.name));
@@ -499,7 +502,7 @@ async function confirmUrl(url, site) {
 }
 
 async function viaShopify(f, conf, site, products, siblings) {
-  const matches = pickCandidates(f, conf.name ?? f.brand.name, products)
+  const matches = pickCandidates(f, houseWords(conf, f), products)
     .map((c) => ({ ...c, verdict: concVerdict(f, c, siblings) }))
     .filter((c) => c.verdict.ok);
   if (!matches.length) return null;
@@ -557,8 +560,8 @@ async function viaSitemap(f, conf, site, urls, siblings) {
       continue;
     }
     const names = check.page.names;
-    const exact = names.some((n) => compareNames(f, n, conf.name ?? f.brand.name).exact);
-    const gender = names.some((n) => compareNames(f, n, conf.name ?? f.brand.name).genderOnly);
+    const exact = names.some((n) => compareNames(f, n, houseWords(conf, f)).exact);
+    const gender = names.some((n) => compareNames(f, n, houseWords(conf, f)).genderOnly);
     if (!exact && !gender) continue;
     const verdict = concVerdict(f, { conc: check.page.conc }, siblings);
     if (!verdict.ok) continue;
@@ -596,8 +599,8 @@ async function viaCurrentLink(f, conf, site, siblings) {
     return { status: res.status === 404 || res.status === 410 ? "not_found" : "pending", url: null, candidate: res.status === 404 || res.status === 410 ? undefined : f.source_url, method: "current", http: res.status, note: `current link answers HTTP ${res.status || res.error}` };
   if (!sameSite(res.url, f.source_url)) return { status: "not_found", url: null, method: "current", http: 200, note: `current link redirects to ${new URL(res.url).hostname}` };
   const page = readPage(res.body ?? "");
-  const exact = page.names.some((n) => compareNames(f, n, conf.name ?? f.brand.name).exact);
-  const gender = page.names.some((n) => compareNames(f, n, conf.name ?? f.brand.name).genderOnly);
+  const exact = page.names.some((n) => compareNames(f, n, houseWords(conf, f)).exact);
+  const gender = page.names.some((n) => compareNames(f, n, houseWords(conf, f)).genderOnly);
   const verdict = concVerdict(f, { conc: page.conc }, siblings);
   const url = cleanUrl(page.canonical && sameSite(page.canonical, f.source_url) ? page.canonical : res.url);
   if (CATALOG_PATH.test(new URL(url).pathname))

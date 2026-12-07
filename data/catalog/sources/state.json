@@ -16815,6 +16815,685 @@
   "matched": "Penhaligon's",
   "note": "page is about \"Penhaligon's\""
  },
+ "penhaligons-changing-constance-intense-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-clandestine-clara-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/clandestine-clara-eau-de-parfum-75ml--000000000065173410",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-constantinople-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/constantinople-eau-de-parfum-100ml--000000000065164090",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-cornubia-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-cornubian-bouquet-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-daphne-bouquet-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-douro-edc": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-eau-de-cologne-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/endymion-eau-de-cologne-100ml--000000000065173493",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-eau-de-verveine-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-eau-sans-pareil-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-elisabethan-rose-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/elisabethan-rose-eau-de-parfum-30ml--000000000065174051",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-elixir-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-ellenisia-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-empressa-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-empressa-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-endymion-concentre-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/endymion-concentre-30ml--000000000065191702",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-endymion-edc": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/endymion-concentre-30ml--000000000065191702",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-english-fern-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-equinox-bloom-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-esprit-de-lavande-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-esprit-du-roi-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-extract-of-limes-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-fortuitous-finley-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-gardenia-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-halfeti-amber-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-halfeti-cedar-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/halfeti-cedar-5ml-5ml--000000000065171282",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-halfeti-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-halfeti-leather-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/halfeti-leather-eau-de-parfum-100ml--000000000065173487",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-hammam-bouquet-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-heartless-helen-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-highgrove-bouquet-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-iris-prima-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-jubilee-bouquet-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-juniper-sling-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/juniper-sling-eau-de-toilette-30ml--000000000065173469",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-kensington-amber-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-lavandula-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-levantium-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-lily-and-spice-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-lily-of-the-valley-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-liquid-love-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-lothair-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/lothair-eau-de-toilette-100ml--000000000065171348",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-lp-no-9-for-men-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-lp-no-9-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-luna-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/luna-soaps-3x100g--000000000065162085",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-malabah-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-marechal-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-marylebone-wood-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-monsieur-beauregard-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-much-ado-about-the-duke-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-neroli-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-night-scented-stock-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-ninevah-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-no-33-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-opus-1870-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-orange-blossom-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/ae/en/p/orange-blossom-eau-de-toilette-30ml--000000000065174038",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-ormolu-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-ostara-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-oud-de-nil-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-paithani-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-patrician-essence-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-peoneve-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-primrose-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-quercus-edc": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.penhaligons.com/de/de/p/quercus-korperlotion-30ml--000000000065176220",
+  "http": 404,
+  "note": "HTTP 404"
+ },
+ "penhaligons-racquets-edp": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-racquets-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
+ "penhaligons-racquets-formula-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-roaring-radcliff-other": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "penhaligons-sartorial-edt": {
+  "brand": "penhaligons",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "official_product",
+  "url": null,
+  "http": 200,
+  "matched": "Penhaligon's",
+  "note": "page is about \"Penhaligon's\""
+ },
  "police-to-be-edt": {
   "brand": "police",
   "checked": "2026-12-07",
@@ -19550,6 +20229,40 @@
   "http": 200,
   "matched": "Tuscan Leather Eau de Parfum"
  },
+ "tous-loveme-edp": {
+  "brand": "tous",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "not_found",
+  "url": null,
+  "note": "no product page for this fragrance on www.tous.com"
+ },
+ "tous-tous-edt": {
+  "brand": "tous",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.tous.com/fr-fr/casa-tous-valencia.html",
+  "http": 200,
+  "matched": "TOUS"
+ },
+ "tous-tous-man-edt": {
+  "brand": "tous",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "not_found",
+  "url": null,
+  "note": "no product page for this fragrance on www.tous.com"
+ },
+ "tous-tous-man-intense-edt": {
+  "brand": "tous",
+  "checked": "2026-12-07",
+  "method": "sitemap",
+  "status": "not_found",
+  "url": null,
+  "note": "no product page for this fragrance on www.tous.com"
+ },
  "valentino-donna-born-in-roma-edp": {
   "brand": "valentino",
   "checked": "2026-12-07",
@@ -19871,6 +20584,215 @@
   "http": 200,
   "matched": "DIRTY VELVET"
  },
+ "vilhelm-faces-of-francis-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/faces-of-francis",
+  "http": 200,
+  "matched": "FACES OF FRANCIS"
+ },
+ "vilhelm-flashpoint-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/flashpoint",
+  "http": 200,
+  "matched": "FLASHPOINT"
+ },
+ "vilhelm-fleur-burlesque-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/fleur-burlesque",
+  "http": 200,
+  "matched": "FLEUR BURLESQUE"
+ },
+ "vilhelm-great-lord-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/great-lord",
+  "http": 200,
+  "matched": "GREAT LORD"
+ },
+ "vilhelm-london-funk-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/london-funk-50ml",
+  "http": 200,
+  "matched": "LONDON FUNK"
+ },
+ "vilhelm-machiavelli-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/machiavelli",
+  "http": 200,
+  "matched": "MACHIAVELLI"
+ },
+ "vilhelm-mango-skin-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/mango-skin",
+  "http": 200,
+  "matched": "MANGO SKIN"
+ },
+ "vilhelm-modest-mimosa-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/modest-mimosa",
+  "http": 200,
+  "matched": "MODEST MIMOSA"
+ },
+ "vilhelm-moon-carnival-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/moon-carnival",
+  "http": 200,
+  "matched": "MOON CARNIVAL"
+ },
+ "vilhelm-morning-chess-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/morning-chess",
+  "http": 200,
+  "matched": "MORNING CHESS"
+ },
+ "vilhelm-oligarch-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "not_found",
+  "url": null,
+  "http": 200,
+  "note": "\"OLIGARCH\" redirects away from a product page"
+ },
+ "vilhelm-opus-kore-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/opus-kore",
+  "http": 200,
+  "matched": "OPUS KORE"
+ },
+ "vilhelm-peony-couture-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/peony-couture",
+  "http": 200,
+  "matched": "PEONY COUTURE"
+ },
+ "vilhelm-poets-of-berlin-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/poet-of-berlin",
+  "http": 200,
+  "matched": "POETS OF BERLIN"
+ },
+ "vilhelm-purple-fig-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/purple-fig",
+  "http": 200,
+  "matched": "PURPLE FIG"
+ },
+ "vilhelm-smoke-show-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/smoke-show",
+  "http": 200,
+  "matched": "SMOKE SHOW"
+ },
+ "vilhelm-sparkling-jo-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/sparkling-jo-50ml",
+  "http": 200,
+  "matched": "SPARKLING JO"
+ },
+ "vilhelm-stockholm-1978-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/stockholm-1978",
+  "http": 200,
+  "matched": "STOCKHOLM 1978"
+ },
+ "vilhelm-sun-cities-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/sun-cities",
+  "http": 200,
+  "matched": "SUN CITIES"
+ },
+ "vilhelm-the-oud-affair-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/the-oud-affair",
+  "http": 200,
+  "matched": "THE OUD AFFAIR"
+ },
+ "vilhelm-to-my-father-other": {
+  "brand": "vilhelm-parfumerie",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://vilhelmparfumerie.com/products/to-my-father-50-ml",
+  "http": 200,
+  "matched": "TO MY FATHER"
+ },
  "xerjoff-1888-edp": {
   "brand": "xerjoff",
   "checked": "2026-12-07",
@@ -19920,6 +20842,1412 @@
   "url": "https://www.xerjoff.com/en-us/products/400-eau-de-parfum",
   "http": 200,
   "matched": "400"
+ },
+ "xerjoff-accento-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/accento-eau-de-parfum",
+  "http": 200,
+  "matched": "Accento"
+ },
+ "xerjoff-accento-overdose-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/accento-overdose-eau-de-parfum",
+  "http": 200,
+  "matched": "Accento Overdose"
+ },
+ "xerjoff-al-khatt-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/al-khatt-parfum",
+  "http": 200,
+  "matched": "Al-Khatt"
+ },
+ "xerjoff-alexandria-ii-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/alexandria-ll-parfum",
+  "http": 200,
+  "matched": "Alexandria II"
+ },
+ "xerjoff-alexandria-iii-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/alexandria-lll-parfum",
+  "http": 200,
+  "matched": "Alexandria III"
+ },
+ "xerjoff-alexandria-orientale-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/alexandria-orientale-parfum",
+  "http": 200,
+  "matched": "Alexandria Orientale"
+ },
+ "xerjoff-allende-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/allende-parfum",
+  "http": 200,
+  "matched": "Allende"
+ },
+ "xerjoff-amabile-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/amabile-eau-de-parfum",
+  "http": 200,
+  "matched": "Amabile"
+ },
+ "xerjoff-amber-gold-and-rose-gold-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/amber-gold-rose-gold-parfum",
+  "http": 200,
+  "matched": "Amber Gold & Rose Gold"
+ },
+ "xerjoff-amber-star-and-star-musk-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/amber-star-musk-parfum",
+  "http": 200,
+  "matched": "Amber Star & Star Musk"
+ },
+ "xerjoff-apollonia-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/apollonia-parfum",
+  "http": 200,
+  "matched": "Apollonia"
+ },
+ "xerjoff-aqua-regia-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/aqua-regia-parfum",
+  "http": 200,
+  "matched": "Aqua Regia"
+ },
+ "xerjoff-aridal-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/aridal-parfum",
+  "http": 200,
+  "matched": "Aridal"
+ },
+ "xerjoff-ascot-moon-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ascot-moon-eau-de-parfum",
+  "http": 200,
+  "matched": "Ascot Moon"
+ },
+ "xerjoff-astaral-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/astaral-parfum",
+  "http": 200,
+  "matched": "Astaral"
+ },
+ "xerjoff-aurum-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/aurum-parfum",
+  "http": 200,
+  "matched": "Aurum"
+ },
+ "xerjoff-avanguardia-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/avanguardia-eau-de-parfum",
+  "http": 200,
+  "matched": "Avanguardia"
+ },
+ "xerjoff-begum-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/begum-parfum",
+  "http": 200,
+  "matched": "Begum"
+ },
+ "xerjoff-birdie-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/birdie-eau-de-parfum",
+  "http": 200,
+  "matched": "Birdie"
+ },
+ "xerjoff-blue-hope-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/blue-hope-parfum",
+  "http": 200,
+  "matched": "Blue Hope"
+ },
+ "xerjoff-bouquet-ideale-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/bouquet-ideale-eau-de-parfum",
+  "http": 200,
+  "matched": "Bouquet Ideale"
+ },
+ "xerjoff-casafutura-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/casafutura-eau-de-parfum",
+  "http": 200,
+  "matched": "Casafutura"
+ },
+ "xerjoff-ceylon-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ceylon-parfum",
+  "http": 200,
+  "matched": "Ceylon"
+ },
+ "xerjoff-coexistence-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/coexistence-eau-de-parfum",
+  "http": 200,
+  "matched": "Coexistence"
+ },
+ "xerjoff-comandante-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/comandante-eau-de-parfum",
+  "http": 200,
+  "matched": "Comandante!"
+ },
+ "xerjoff-coro-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/coro-eau-de-parfum",
+  "http": 200,
+  "matched": "Coro"
+ },
+ "xerjoff-cruz-del-sur-i-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/cruz-del-sur-l-parfum",
+  "http": 200,
+  "matched": "Cruz Del Sur I"
+ },
+ "xerjoff-cruz-del-sur-ii-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/cruz-del-sur-ll-parfum",
+  "http": 200,
+  "matched": "Cruz Del Sur II"
+ },
+ "xerjoff-dama-bianca-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/dama-bianca-eau-de-parfum",
+  "http": 200,
+  "matched": "Dama Bianca"
+ },
+ "xerjoff-damarose-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/damarose-parfum",
+  "http": 200,
+  "matched": "Damarose"
+ },
+ "xerjoff-decas-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/decas-eau-de-parfum",
+  "http": 200,
+  "matched": "Decas"
+ },
+ "xerjoff-dolce-amalfi-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/dolce-amalfi-eau-de-parfum",
+  "http": 200,
+  "matched": "Dolce Amalfi"
+ },
+ "xerjoff-don-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/don-eau-de-parfum",
+  "http": 200,
+  "matched": "Don"
+ },
+ "xerjoff-duran-duran-black-moonlight-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/duran-duran-black-moonlight-parfum",
+  "http": 200,
+  "matched": "Duran Duran Black Moonlight"
+ },
+ "xerjoff-duran-duran-neorio-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "not_found",
+  "url": null,
+  "note": "no product page for this fragrance on www.xerjoff.com; previous link kept, not shown"
+ },
+ "xerjoff-elle-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/elle-parfum",
+  "http": 200,
+  "matched": "Elle"
+ },
+ "xerjoff-emerald-star-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/emery-parfum-harrods",
+  "http": 200,
+  "matched": "Emerald Star"
+ },
+ "xerjoff-emery-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/emery-eau-de-parfum-15ml",
+  "http": 200,
+  "matched": "Emery"
+ },
+ "xerjoff-empiryan-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/empiryan-parfum",
+  "http": 200,
+  "matched": "Empiryan"
+ },
+ "xerjoff-erba-gold-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/erba-gold-eau-de-parfum",
+  "http": 200,
+  "matched": "Erba Gold"
+ },
+ "xerjoff-erba-pura-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/erba-pura-eau-de-parfum",
+  "http": 200,
+  "matched": "Erba Pura"
+ },
+ "xerjoff-ether-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ether-parfum",
+  "http": 200,
+  "matched": "Ether"
+ },
+ "xerjoff-fars-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/fars-parfum",
+  "http": 200,
+  "matched": "Fars"
+ },
+ "xerjoff-fatal-charme-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/fatal-charme-eau-de-parfum",
+  "http": 200,
+  "matched": "Fatal Charme"
+ },
+ "xerjoff-fierezza-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/fierezza-eau-de-parfum",
+  "http": 200,
+  "matched": "Fierezza"
+ },
+ "xerjoff-fiero-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/fiero-eau-de-parfum",
+  "http": 200,
+  "matched": "Fiero"
+ },
+ "xerjoff-fiore-d-ulivo-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/fiore-dulivo-eau-de-parfum",
+  "http": 200,
+  "matched": "Fiore D’ulivo"
+ },
+ "xerjoff-five-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-five-dubai",
+  "http": 200,
+  "matched": "Five"
+ },
+ "xerjoff-four-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-four-dubai",
+  "http": 200,
+  "matched": "Four"
+ },
+ "xerjoff-gao-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/gao-parfum",
+  "http": 200,
+  "matched": "Gao"
+ },
+ "xerjoff-gibeon-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/gibeon-eau-de-parfum",
+  "http": 200,
+  "matched": "Gibeon"
+ },
+ "xerjoff-goetheplatz-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "not_found",
+  "url": null,
+  "http": 200,
+  "note": "\"Goetheplatz\" redirects away from a product page"
+ },
+ "xerjoff-golden-dallah-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/golden-dallah-parfum",
+  "http": 200,
+  "matched": "Golden Dallah"
+ },
+ "xerjoff-golden-green-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/golden-green-parfum",
+  "http": 200,
+  "matched": "Golden Green"
+ },
+ "xerjoff-golden-moka-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/golden-moka-parfum",
+  "http": 200,
+  "matched": "Golden Moka"
+ },
+ "xerjoff-gran-ballo-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/gran-ballo-eau-de-parfum",
+  "http": 200,
+  "matched": "Gran Ballo"
+ },
+ "xerjoff-groove-xcape-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/groove-xcape-parfum",
+  "http": 200,
+  "matched": "Groove Xcape"
+ },
+ "xerjoff-hayat-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/hayat-parfum",
+  "http": 200,
+  "matched": "Hayat"
+ },
+ "xerjoff-hermetic-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/hermetic-eau-de-parfum-harrods",
+  "http": 200,
+  "matched": "Hermetic"
+ },
+ "xerjoff-holysm-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/holysm-parfum",
+  "http": 200,
+  "matched": "Holysm"
+ },
+ "xerjoff-homme-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/homme-parfium",
+  "http": 200,
+  "matched": "Homme"
+ },
+ "xerjoff-ilm-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ilm-parfum",
+  "http": 200,
+  "matched": "'Ilm"
+ },
+ "xerjoff-irisss-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/irisss-parfum",
+  "http": 200,
+  "matched": "Irisss"
+ },
+ "xerjoff-italica-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/italica-au-de-parfum",
+  "http": 200,
+  "matched": "Italica"
+ },
+ "xerjoff-ivory-route-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ivory-route-eau-de-parfum",
+  "http": 200,
+  "matched": "Ivory Route"
+ },
+ "xerjoff-jabir-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/jabir-perfume-extract",
+  "http": 200,
+  "matched": "Jabir"
+ },
+ "xerjoff-k-bridge-club-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/k-bridge-club-eau-de-parfum",
+  "http": 200,
+  "matched": "K' Bridge Club"
+ },
+ "xerjoff-kemi-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/kemi-parfum",
+  "http": 200,
+  "matched": "Kemi"
+ },
+ "xerjoff-kobe-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/kobe-parfum",
+  "http": 200,
+  "matched": "Kobe"
+ },
+ "xerjoff-la-capitale-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/la-capitale-parfum",
+  "http": 200,
+  "matched": "La Capitale"
+ },
+ "xerjoff-la-tosca-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/la-tosca-eau-de-parfum",
+  "http": 200,
+  "matched": "La Tosca"
+ },
+ "xerjoff-layla-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.xerjoff.com/products/layla-parfum",
+  "http": 429,
+  "note": "store lists \"Layla\" but HTTP 429"
+ },
+ "xerjoff-laylati-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/laylati-eau-de-parfum",
+  "http": 200,
+  "matched": "Laylati"
+ },
+ "xerjoff-levar-del-sole-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/levar-del-sole-eau-de-parfum",
+  "http": 200,
+  "matched": "Levar Del Sole"
+ },
+ "xerjoff-lira-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/lira-eau-de-parfum",
+  "http": 200,
+  "matched": "Lira"
+ },
+ "xerjoff-louis-xv-1722-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/louis-xv-parfum",
+  "http": 200,
+  "matched": "Louis XV 1722"
+ },
+ "xerjoff-louis-xv-1722-rose-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/louis-xv-rose",
+  "http": 200,
+  "matched": "Louis XV 1722 Rosé"
+ },
+ "xerjoff-lua-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "pending",
+  "url": null,
+  "candidate": "https://www.xerjoff.com/products/lua-parfum",
+  "http": 429,
+  "note": "store lists \"Lua\" but HTTP 429"
+ },
+ "xerjoff-luna-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/luna-parfum",
+  "http": 200,
+  "matched": "Luna"
+ },
+ "xerjoff-lunosa-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/lunosa-parfum-harrods",
+  "http": 200,
+  "matched": "Lunosa"
+ },
+ "xerjoff-luxor-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/luxor-parfum",
+  "http": 200,
+  "matched": "Luxor"
+ },
+ "xerjoff-malesia-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/malesia-parfum",
+  "http": 200,
+  "matched": "Malesia"
+ },
+ "xerjoff-mamluk-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/mamluk-parfum",
+  "http": 200,
+  "matched": "Mamluk"
+ },
+ "xerjoff-mefisto-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/mefisto-eau-de-parfum",
+  "http": 200,
+  "matched": "Mefisto"
+ },
+ "xerjoff-mefisto-gentiluomo-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/mefistogentiluomo-eau-de-parfum",
+  "http": 200,
+  "matched": "Mefisto Gentiluomo"
+ },
+ "xerjoff-modoc-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/modoc",
+  "http": 200,
+  "matched": "Modoc"
+ },
+ "xerjoff-more-than-words-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/more-than-words-eau-de-parfum",
+  "http": 200,
+  "matched": "More Than Words"
+ },
+ "xerjoff-muse-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/muse-eau-de-parfum",
+  "http": 200,
+  "matched": "Muse"
+ },
+ "xerjoff-naxos-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/naxos-eau-de-parfum",
+  "http": 200,
+  "matched": "Naxos"
+ },
+ "xerjoff-nero70-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/nero70-eau-de-parfum",
+  "http": 200,
+  "matched": "Nero70"
+ },
+ "xerjoff-newcleus-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/newcleus-eau-de-parfum",
+  "http": 200,
+  "matched": "Newcleus"
+ },
+ "xerjoff-nio-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/nio-parfum",
+  "http": 200,
+  "matched": "Nio"
+ },
+ "xerjoff-oesel-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/oesel-parfum",
+  "http": 200,
+  "matched": "Oesel"
+ },
+ "xerjoff-olissipo-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/esclusiva-lisbona",
+  "http": 200,
+  "matched": "Olissipo"
+ },
+ "xerjoff-one-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-one-dubai",
+  "http": 200,
+  "matched": "One"
+ },
+ "xerjoff-opera-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/opera-eau-de-parfum",
+  "http": 200,
+  "matched": "Opera"
+ },
+ "xerjoff-ouverture-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ouverture-eau-de-parfum",
+  "http": 200,
+  "matched": "Ouverture"
+ },
+ "xerjoff-p-13-limited-edition-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/p13-parfum",
+  "http": 200,
+  "matched": "P.13 Limited Edition"
+ },
+ "xerjoff-p-18-limited-edition-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/p18-parfum",
+  "http": 200,
+  "matched": "P.18  Limited Edition"
+ },
+ "xerjoff-p-33-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/p33-parfum",
+  "http": 200,
+  "matched": "P.33"
+ },
+ "xerjoff-p-70-limited-edition-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/p70-parfum",
+  "http": 200,
+  "matched": "P.70 Limited Edition"
+ },
+ "xerjoff-perseveranza-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/perseveranza-eau-de-parfum",
+  "http": 200,
+  "matched": "Perseveranza"
+ },
+ "xerjoff-pikovaya-dama-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/pikovaya-dama-parfum",
+  "http": 200,
+  "matched": "Pikovaya Dama"
+ },
+ "xerjoff-purple-accento-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/purple-accento-eau-de-parfum",
+  "http": 200,
+  "matched": "Purple Accento"
+ },
+ "xerjoff-quattro-pizzi-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/quattro-pizzi-eau-de-parfum",
+  "http": 200,
+  "matched": "Quattro Pizzi"
+ },
+ "xerjoff-red-hoba-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/red-hoba-parfum",
+  "http": 200,
+  "matched": "Red Hoba"
+ },
+ "xerjoff-regio-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/regio-eau-de-parfum",
+  "http": 200,
+  "matched": "Regio"
+ },
+ "xerjoff-renaissance-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/renaissance-eau-de-parfum",
+  "http": 200,
+  "matched": "Renaissance"
+ },
+ "xerjoff-richwood-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/richwood-parfum",
+  "http": 200,
+  "matched": "Richwood"
+ },
+ "xerjoff-save-me-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/save-me-eau-de-parfum",
+  "http": 200,
+  "matched": "Save Me"
+ },
+ "xerjoff-scent-of-dark-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "current",
+  "status": "not_found",
+  "kind": "third_party",
+  "url": null,
+  "note": "current link is not the brand's site (en.wikipedia.org); kept, not shown"
+ },
+ "xerjoff-seven-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-seven-dubai",
+  "http": 200,
+  "matched": "Seven"
+ },
+ "xerjoff-shunkoin-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/shunkoin-eau-de-parfum",
+  "http": 200,
+  "matched": "Shunkoin"
+ },
+ "xerjoff-six-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-six-dubai",
+  "http": 200,
+  "matched": "Six"
+ },
+ "xerjoff-sixth-floor-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/6th-floor-eau-de-parfum-harrods",
+  "http": 200,
+  "matched": "Sixth Floor"
+ },
+ "xerjoff-soprano-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/soprano-eau-de-parfum",
+  "http": 200,
+  "matched": "Soprano"
+ },
+ "xerjoff-starlight-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/starlight-parfum",
+  "http": 200,
+  "matched": "Starlight"
+ },
+ "xerjoff-symphonium-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/symphonium-parfum",
+  "http": 200,
+  "matched": "Symphonium"
+ },
+ "xerjoff-tempest-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/tempest-parfum",
+  "http": 200,
+  "matched": "Tempest"
+ },
+ "xerjoff-tempio-d-acqua-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/tempio-acqua-eau-de-parfum",
+  "http": 200,
+  "matched": "Tempio d'Acqua"
+ },
+ "xerjoff-three-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-three-dubai",
+  "http": 200,
+  "matched": "Three"
+ },
+ "xerjoff-tony-iommi-deified-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/tony-iommi-deified-parfum",
+  "http": 200,
+  "matched": "Tony Iommi Deified"
+ },
+ "xerjoff-tony-iommi-monkey-special-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/tony-iommi-monkey-parfum",
+  "http": 200,
+  "matched": "Tony Iommi Monkey Special"
+ },
+ "xerjoff-torino-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/torino-parfum",
+  "http": 200,
+  "matched": "Torino"
+ },
+ "xerjoff-torino21-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/torino21-eau-de-parfum",
+  "http": 200,
+  "matched": "Torino21"
+ },
+ "xerjoff-torino22-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/torino22-eau-de-parfum",
+  "http": 200,
+  "matched": "Torino22"
+ },
+ "xerjoff-torino23-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/torino23-eau-de-parfum",
+  "http": 200,
+  "matched": "Torino23"
+ },
+ "xerjoff-torino24-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/torino24-eau-de-parfum",
+  "http": 200,
+  "matched": "Torino24"
+ },
+ "xerjoff-torino25-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/torino25-eau-de-parfum",
+  "http": 200,
+  "matched": "Torino25"
+ },
+ "xerjoff-two-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/exclusive-two-dubai",
+  "http": 200,
+  "matched": "Two"
+ },
+ "xerjoff-ubelia-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/ubelia-eau-de-parfum",
+  "http": 200,
+  "matched": "Ubelia"
+ },
+ "xerjoff-uden-overdose-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/uden-overdose-parfum",
+  "http": 200,
+  "matched": "Uden Overdose"
+ },
+ "xerjoff-uden-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/uden-parfum",
+  "http": 200,
+  "matched": "Uden"
+ },
+ "xerjoff-verde-accento-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/verde-accento-eau-de-parfum-harrods",
+  "http": 200,
+  "matched": "Verde Accento"
+ },
+ "xerjoff-via-cavour-1-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/via-cavour1-parfum",
+  "http": 200,
+  "matched": "Via Cavour 1"
+ },
+ "xerjoff-via-manzoni-20-other": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/via-manzoni-20",
+  "http": 200,
+  "matched": "Via Manzoni 20"
+ },
+ "xerjoff-wardasina-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/wardasina-eau-de-parfum",
+  "http": 200,
+  "matched": "Wardasina"
+ },
+ "xerjoff-white-on-white-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/white-on-white-parfum",
+  "http": 200,
+  "matched": "White On White"
+ },
+ "xerjoff-xxy-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/xxy-parfum",
+  "http": 200,
+  "matched": "XXY"
+ },
+ "xerjoff-zafar-parfum": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/zafar-parfum",
+  "http": 200,
+  "matched": "Zafar"
+ },
+ "xerjoff-zefiro-edp": {
+  "brand": "xerjoff",
+  "checked": "2026-12-07",
+  "method": "shopify",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.xerjoff.com/en-us/products/zefiro-eau-de-parfum",
+  "http": 200,
+  "matched": "Zefiro"
  },
  "ysl-black-opium-edp": {
   "brand": "yves-saint-laurent",

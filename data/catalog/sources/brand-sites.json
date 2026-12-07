@@ -344,6 +344,7 @@
   "note": "zimaya.com is not the brand site (parked domain)"
  },
  "zoologist": {
-  "site": "https://zoologistperfumes.com"
+  "site": "https://zoologistperfumes.com",
+  "ignore": ["deluxe", "bottle"]
  }
 }
