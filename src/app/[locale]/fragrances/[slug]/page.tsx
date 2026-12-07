@@ -351,7 +351,10 @@ export default async function FragrancePage({ params }: Props) {
 
             <div className="folio flex flex-col gap-1">
               <p>
-                {fragrance.data_source === "verified" && fragrance.source_url
+                {/* Only official sources checked against this exact fragrance are shown. */}
+                {fragrance.source_status === "verified" &&
+                fragrance.source_url &&
+                fragrance.source_kind !== "third_party"
                   ? t.rich("sourceVerified", {
                       source: () => (
                         <a

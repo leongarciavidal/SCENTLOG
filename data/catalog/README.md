@@ -74,3 +74,28 @@ for manual review; numbered siblings (Torino21 / Torino22) are not reported.
 
 Do not use the importer (or any script) on sites that block automated access
 or whose terms forbid reuse.
+
+## Official sources ("Fuente")
+
+Every fragrance can link to its page on the brand's own website. The research is
+done by `scripts/catalog/sources.mjs` and tracked in `CATALOG_SOURCES_PROGRESS.md`.
+
+```bash
+npm run catalog:sources -- probe                 # check each brand site (brand-sites.json)
+npm run catalog:sources -- research              # resumable; --brand <slug>, --refresh
+npm run catalog:sources -- migrate --out supabase/migrations/<ts>_fragrance_sources_<batch>.sql
+npm run catalog:sources -- report --md CATALOG_SOURCES_PROGRESS.md
+```
+
+- `sources/brand-sites.json`: the official site of each brand (only the brand's own
+  site; never resellers, Fragrantica, Parfumo, Wikipedia…).
+- `sources/sites.json`: last probe of each site (reachable, Shopify, robots.txt).
+- `sources/state.json`: one result per fragrance slug (status, URL, candidate, note).
+  Delete an entry (or use `--refresh`) to research it again.
+
+A source is **verified** only when the product name read from the official page (or
+the store's own product record) is the fragrance's exact name and the
+concentration does not contradict it. Collection pages, gender-only differences
+and unconfirmed concentrations are **pending**; nothing valid is **not found**.
+The database keeps verified sources safe from catalogue imports (trigger
+`fragrances_guard_source`), and admins review the rest at `/admin/sources`.

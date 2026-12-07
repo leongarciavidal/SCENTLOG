@@ -215,7 +215,7 @@ export const getFragranceBySlug = cache(async (slug: string) => {
       id, slug, name, concentration, release_year, image_url, image_credit,
       description_en, description_es, rating_avg, rating_count, rating_dist, review_count, diary_count,
       parent_id, brand_id, gender, accords, sizes_ml, discontinued,
-      data_source, source_url, verified_on, confidence,
+      data_source, source_url, source_status, source_kind, verified_on, confidence,
       brand:brands!inner ( slug, name, country, segment ),
       family:fragrance_families ( slug, name_en, name_es ),
       perfumers:fragrance_perfumers ( perfumer:perfumers ( slug, name ) ),

@@ -1152,5 +1152,60 @@
     "switchToDark": "Switch to dark mode",
     "settingsTitle": "Appearance",
     "settingsHint": "Dark is SCENTLOG's default. Your choice is saved on this device."
+  },
+  "SourcesAdmin": {
+    "eyebrow": "Admin",
+    "title": "Official sources",
+    "intro": "Official link for each fragrance. Only sources verified against the exact fragrance are shown on its page. Pending ones wait for review; not found ones stay without a link.",
+    "listTitle": "Fragrances",
+    "search": "Search fragrance or house",
+    "showing": "{count, plural, one {# fragrance} other {# fragrances}}",
+    "checked": "checked on {date}",
+    "candidate": "Alternative to review",
+    "brandsTitle": "Coverage by house",
+    "brand": "House",
+    "pages": "Pages",
+    "previous": "Previous",
+    "next": "Next",
+    "urlLabel": "Official URL",
+    "statusLabel": "Status",
+    "kindLabel": "Source type",
+    "save": "Save",
+    "recheck": "Check link",
+    "acceptCandidate": "Use the alternative",
+    "dismissCandidate": "Dismiss alternative",
+    "retry": "Search again",
+    "saved": "Saved.",
+    "stats": {
+      "total": "Fragrances",
+      "verified": "Verified",
+      "pending": "Pending",
+      "not_found": "Not found"
+    },
+    "filters": {
+      "pending": "Pending",
+      "not_found": "Not found",
+      "unresearched": "Not researched",
+      "broken": "Broken links",
+      "candidates": "Alternatives",
+      "verified": "Verified"
+    },
+    "statuses": {
+      "verified": "Verified",
+      "pending": "Pending review",
+      "not_found": "Not found",
+      "unresearched": "Not researched"
+    },
+    "kinds": {
+      "official_product": "Official product",
+      "official_catalog": "Official catalogue",
+      "authorized_retailer": "Authorised distributor",
+      "third_party": "Not official (not shown)"
+    },
+    "errors": {
+      "forbidden": "You are not allowed to do this.",
+      "invalid": "Invalid data.",
+      "url": "The URL must start with https:// and be public."
+    }
   }
 }

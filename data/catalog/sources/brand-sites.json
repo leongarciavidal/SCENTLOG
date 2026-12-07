@@ -1,0 +1,349 @@
+{
+ "acqua-di-parma": {
+  "site": "https://www.acquadiparma.com"
+ },
+ "adolfo-dominguez": {
+  "site": "https://www.adolfodominguez.com"
+ },
+ "afnan": {
+  "site": "https://afnan.com"
+ },
+ "ajmal": {
+  "site": "https://www.ajmal.com",
+  "note": "ajmalperfume.com blocks automated access; ajmal.com is the house store"
+ },
+ "al-haramain": {
+  "site": "https://www.alharamainperfumes.com"
+ },
+ "amouage": {
+  "site": "https://amouage.com"
+ },
+ "antonio-banderas": {
+  "site": "https://www.antoniobanderasperfumes.com"
+ },
+ "armaf": {
+  "site": "https://armaf.com"
+ },
+ "atelier-des-ors": {
+  "site": "https://atelierdesors.com"
+ },
+ "azzaro": {
+  "site": "https://www.azzaro.com"
+ },
+ "bdk-parfums": {
+  "site": "https://bdkparfums.com"
+ },
+ "burberry": {
+  "site": "https://www.burberry.com"
+ },
+ "bvlgari": {
+  "site": "https://www.bulgari.com"
+ },
+ "byredo": {
+  "site": "https://www.byredo.com"
+ },
+ "calvin-klein": {
+  "site": "https://www.calvinklein.us"
+ },
+ "carner-barcelona": {
+  "site": "https://www.carnerbarcelona.com"
+ },
+ "carolina-herrera": {
+  "site": "https://www.carolinaherrera.com"
+ },
+ "chanel": {
+  "site": "https://www.chanel.com"
+ },
+ "clean-beauty-collective": {
+  "site": "https://cleanbeauty.com"
+ },
+ "clive-christian": {
+  "site": "https://www.clivechristian.com"
+ },
+ "creed": {
+  "site": "https://www.creedboutique.com"
+ },
+ "davidoff": {
+  "site": "https://www.zinodavidoff.com"
+ },
+ "dior": {
+  "site": "https://www.dior.com"
+ },
+ "diptyque": {
+  "site": "https://www.diptyqueparis.com"
+ },
+ "dolce-gabbana": {
+  "site": "https://www.dolcegabbana.com"
+ },
+ "ds-durga": {
+  "site": "https://dsanddurga.com"
+ },
+ "ellis-brooklyn": {
+  "site": "https://ellisbrooklyn.com"
+ },
+ "essential-parfums": {
+  "site": "https://essentialparfums.com"
+ },
+ "etat-libre-d-orange": {
+  "site": "https://www.etatlibredorange.com"
+ },
+ "floraiku": {
+  "site": "https://floraiku.com"
+ },
+ "fragrance-world": {
+  "site": "https://fragranceworld.com"
+ },
+ "frederic-malle": {
+  "site": "https://www.fredericmalle.com"
+ },
+ "french-avenue": {
+  "site": "https://frenchavenue.com"
+ },
+ "giorgio-armani": {
+  "site": "https://www.armanibeauty.com"
+ },
+ "givenchy": {
+  "site": "https://www.givenchybeauty.com"
+ },
+ "goldfield-banks": {
+  "site": "https://goldfieldandbanks.com"
+ },
+ "gucci": {
+  "site": "https://www.gucci.com"
+ },
+ "guerlain": {
+  "site": "https://www.guerlain.com"
+ },
+ "guess": {
+  "site": "https://www.guess.com"
+ },
+ "halloween": {
+  "site": "https://www.halloweenperfume.com"
+ },
+ "henry-rose": {
+  "site": "https://henryrose.com"
+ },
+ "hermes": {
+  "site": "https://www.hermes.com"
+ },
+ "histoires-de-parfums": {
+  "site": "https://histoiresdeparfums.com"
+ },
+ "hugo-boss": {
+  "site": "https://www.hugoboss.com"
+ },
+ "imaginary-authors": {
+  "site": "https://imaginaryauthors.com"
+ },
+ "initio": {
+  "site": "https://www.initioparfums.com",
+  "name": "Initio Parfums Prives"
+ },
+ "issey-miyake": {
+  "site": "https://www.isseymiyakeparfums.com"
+ },
+ "jean-paul-gaultier": {
+  "site": "https://www.jeanpaulgaultier.com"
+ },
+ "jimmy-choo": {
+  "site": "https://www.jimmychoo.com"
+ },
+ "jo-malone-london": {
+  "site": "https://www.jomalone.com"
+ },
+ "juliette-has-a-gun": {
+  "site": "https://juliettehasagun.com"
+ },
+ "kayali": {
+  "site": "https://kayali.com"
+ },
+ "kenzo": {
+  "site": "https://www.kenzoparfums.com"
+ },
+ "khadlaj": {
+  "site": "https://khadlaj-perfumes.com"
+ },
+ "kilian-paris": {
+  "site": "https://www.bykilian.com"
+ },
+ "lacoste": {
+  "site": "https://www.lacoste.com"
+ },
+ "lancome": {
+  "site": "https://www.lancome.com"
+ },
+ "lattafa": {
+  "site": "https://www.lattafa-usa.com",
+  "kind": "authorized_retailer",
+  "domains": [
+   "lattafa.com"
+  ],
+  "note": "lattafa.com blocks automated access; Lattafa USA is the official store for North America"
+ },
+ "le-labo": {
+  "site": "https://www.lelabofragrances.com"
+ },
+ "loewe": {
+  "site": "https://www.loewe.com",
+  "domains": [
+   "perfumesloewe.com"
+  ]
+ },
+ "maison-alhambra": {
+  "site": null,
+  "note": "store behind a password page"
+ },
+ "maison-crivelli": {
+  "site": "https://maisoncrivelli.com"
+ },
+ "maison-francis-kurkdjian": {
+  "site": "https://www.franciskurkdjian.com"
+ },
+ "maison-louis-marie": {
+  "site": "https://maisonlouismarie.com"
+ },
+ "maison-margiela": {
+  "site": "https://www.maisonmargiela-fragrances.com"
+ },
+ "maison-matine": {
+  "site": "https://maisonmatine.com"
+ },
+ "mancera": {
+  "site": "https://www.manceraparfums.com"
+ },
+ "marc-antoine-barrois": {
+  "site": "https://marcantoinebarrois.com"
+ },
+ "marc-jacobs": {
+  "site": "https://www.marcjacobs.com"
+ },
+ "memo-paris": {
+  "site": "https://memoparis.com"
+ },
+ "mercadona": {
+  "site": "https://tienda.mercadona.es"
+ },
+ "mizensir": {
+  "site": "https://mizensir.com"
+ },
+ "montale": {
+  "site": "https://www.montaleparfums.com"
+ },
+ "montblanc": {
+  "site": "https://www.montblanc.com"
+ },
+ "mugler": {
+  "site": "https://www.mugler.com"
+ },
+ "narciso-rodriguez": {
+  "site": "https://www.narcisorodriguez.com"
+ },
+ "nasomatto": {
+  "site": "https://nasomatto.com"
+ },
+ "nautica": {
+  "site": "https://www.nautica.com"
+ },
+ "nishane": {
+  "site": "https://nishane.com"
+ },
+ "ormonde-jayne": {
+  "site": "https://ormondejayne.com"
+ },
+ "orto-parisi": {
+  "site": "https://ortoparisi.com"
+ },
+ "parfums-de-marly": {
+  "site": "https://parfums-de-marly.com",
+  "name": "Parfums de Marly"
+ },
+ "paris-corner": {
+  "site": "https://pariscornerperfumes.com"
+ },
+ "penhaligons": {
+  "site": "https://www.penhaligons.com"
+ },
+ "police": {
+  "site": "https://www.policelifestyle.com"
+ },
+ "prada": {
+  "site": "https://www.prada-beauty.com"
+ },
+ "rabanne": {
+  "site": "https://www.rabanne.com"
+ },
+ "ralph-lauren": {
+  "site": "https://www.ralphlaurenfragrances.com"
+ },
+ "rasasi": {
+  "site": "https://www.rasasi.com"
+ },
+ "rayhaan": {
+  "site": "https://rayhaanperfumes.me"
+ },
+ "riiffs": {
+  "site": "https://riiffs.com"
+ },
+ "rochas": {
+  "site": "https://www.rochas.com"
+ },
+ "roja-parfums": {
+  "site": "https://rojaparfums.com"
+ },
+ "snif": {
+  "site": "https://snif.co"
+ },
+ "sniff-london": {
+  "site": "https://sniff-london.com"
+ },
+ "sospiro": {
+  "site": "https://sospirointernational.com",
+  "name": "Sospiro"
+ },
+ "str8": {
+  "site": "https://www.str8fragrances.com"
+ },
+ "swiss-arabian": {
+  "site": "https://swissarabian.com"
+ },
+ "the-different-company": {
+  "site": "https://thedifferentcompany.com"
+ },
+ "tiziana-terenzi": {
+  "site": "https://tizianaterenzi.com"
+ },
+ "tom-ford": {
+  "site": "https://www.tomfordbeauty.com"
+ },
+ "tous": {
+  "site": "https://www.tous.com"
+ },
+ "valentino": {
+  "site": "https://www.valentino-beauty.com"
+ },
+ "versace": {
+  "site": "https://www.versace.com"
+ },
+ "viktor-rolf": {
+  "site": "https://www.viktor-rolf.com"
+ },
+ "vilhelm-parfumerie": {
+  "site": "https://vilhelmparfumerie.com"
+ },
+ "xerjoff": {
+  "site": "https://www.xerjoff.com"
+ },
+ "yves-saint-laurent": {
+  "site": "https://www.yslbeauty.com"
+ },
+ "zara": {
+  "site": "https://www.zara.com"
+ },
+ "zimaya": {
+  "site": null,
+  "note": "zimaya.com is not the brand site (parked domain)"
+ },
+ "zoologist": {
+  "site": "https://zoologistperfumes.com"
+ }
+}

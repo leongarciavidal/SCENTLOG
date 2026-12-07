@@ -1152,5 +1152,60 @@
     "switchToDark": "Cambiar a modo oscuro",
     "settingsTitle": "Apariencia",
     "settingsHint": "El modo oscuro es el predeterminado de SCENTLOG. Tu elección se guarda en este dispositivo."
+  },
+  "SourcesAdmin": {
+    "eyebrow": "Administración",
+    "title": "Fuentes oficiales",
+    "intro": "Enlace oficial de cada perfume. Solo se muestran en la ficha las fuentes verificadas contra el perfume exacto. Las pendientes esperan revisión; las no encontradas se quedan sin enlace.",
+    "listTitle": "Perfumes",
+    "search": "Buscar perfume o marca",
+    "showing": "{count, plural, one {# perfume} other {# perfumes}}",
+    "checked": "comprobado el {date}",
+    "candidate": "Alternativa por revisar",
+    "brandsTitle": "Cobertura por marca",
+    "brand": "Marca",
+    "pages": "Páginas",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "urlLabel": "URL oficial",
+    "statusLabel": "Estado",
+    "kindLabel": "Tipo de fuente",
+    "save": "Guardar",
+    "recheck": "Comprobar enlace",
+    "acceptCandidate": "Usar la alternativa",
+    "dismissCandidate": "Descartar alternativa",
+    "retry": "Volver a buscar",
+    "saved": "Guardado.",
+    "stats": {
+      "total": "Perfumes",
+      "verified": "Verificados",
+      "pending": "Pendientes",
+      "not_found": "No encontrados"
+    },
+    "filters": {
+      "pending": "Pendientes",
+      "not_found": "No encontrados",
+      "unresearched": "Sin investigar",
+      "broken": "Enlaces rotos",
+      "candidates": "Alternativas",
+      "verified": "Verificados"
+    },
+    "statuses": {
+      "verified": "Verificado",
+      "pending": "Pendiente de revisión",
+      "not_found": "No encontrado",
+      "unresearched": "Sin investigar"
+    },
+    "kinds": {
+      "official_product": "Producto oficial",
+      "official_catalog": "Catálogo oficial",
+      "authorized_retailer": "Distribuidor autorizado",
+      "third_party": "No oficial (no se muestra)"
+    },
+    "errors": {
+      "forbidden": "No tienes permiso.",
+      "invalid": "Datos no válidos.",
+      "url": "La URL debe empezar por https:// y ser pública."
+    }
   }
 }

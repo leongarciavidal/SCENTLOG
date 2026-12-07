@@ -32,6 +32,7 @@ const inter = Inter({
 const CLIENT_NAMESPACES = [
   "Account",
   "Admin",
+  "SourcesAdmin",
   "Auth",
   "Banner",
   "Catalogue",

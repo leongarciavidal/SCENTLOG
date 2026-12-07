@@ -21,7 +21,8 @@
     "catalog:build": "node scripts/catalog/build.mjs --out",
     "catalog:check": "node scripts/catalog/build.mjs",
     "collection:import": "node scripts/collection/import.mjs",
-    "catalog:shopify": "node scripts/catalog/import-shopify.mjs"
+    "catalog:shopify": "node scripts/catalog/import-shopify.mjs",
+    "catalog:sources": "NODE_USE_ENV_PROXY=1 node --env-file=.env.local scripts/catalog/sources.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
