@@ -33,7 +33,7 @@ export async function ListVideoLink({
     >
       <span className="flex min-w-0 flex-col gap-1">
         <span className="eyebrow text-accent">{t("videoOn", { platform: name })}</span>
-        <span className="truncate font-serif text-lg text-fg group-hover:text-accent">
+        <span className="truncate text-lg text-fg group-hover:text-accent">
           {title || t("videoOriginal")}
         </span>
         <span className="truncate text-xs text-fg-faint">{host}</span>

@@ -43,7 +43,7 @@ export default async function EditListPage({ params }: Props) {
         <header className="mb-8 flex flex-col gap-6 border-b border-rule pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="flex flex-col gap-4">
             <p className="eyebrow text-accent">{t("editTitle")}</p>
-            <h1 className="font-serif text-h1">{list.title}</h1>
+            <h1 className="text-h1">{list.title}</h1>
           </div>
           <Link href={`/lists/${list.id}`} className="link-underline text-sm text-fg-muted">
             {list.is_public ? t("openPublic") : t("viewList")} →

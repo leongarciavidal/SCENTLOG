@@ -273,7 +273,7 @@ export function BannerEditor({
             // The buttons announce the same state; this is the visual cue.
             <span
               aria-hidden="true"
-              className="absolute inset-0 flex items-center justify-center text-xs tracking-[0.15em] text-fg uppercase"
+              className="absolute inset-0 flex items-center justify-center text-xs tracking-[0.08em] text-fg uppercase"
             >
               {preparing ? t("preparing") : t("saving")}
             </span>
@@ -295,7 +295,7 @@ export function BannerEditor({
                   style={{ objectPosition: `${draft.x}% ${draft.y}%` }}
                 />
               </div>
-              <figcaption className="text-[0.625rem] tracking-[0.12em] text-fg-faint uppercase">
+              <figcaption className="text-[0.625rem] tracking-[0.08em] text-fg-faint uppercase">
                 {t("mobile")}
               </figcaption>
             </figure>

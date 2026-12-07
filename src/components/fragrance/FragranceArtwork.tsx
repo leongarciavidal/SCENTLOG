@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { listTone } from "@/features/lists/tones";
+import { familyTint } from "@/features/lists/tones";
 import { cn } from "@/lib/utils";
 
 function isLocalUrl(url: string) {
@@ -43,7 +43,7 @@ export function FragranceArtwork({
     return (
       <div
         className={cn(
-          "relative aspect-[4/5] overflow-hidden bg-surface outline outline-1 -outline-offset-1 outline-line",
+          "relative aspect-[4/5] overflow-hidden rounded-md bg-surface ring-1 ring-line ring-inset",
           className,
         )}
       >
@@ -67,15 +67,15 @@ export function FragranceArtwork({
   return (
     <div
       aria-hidden="true"
-      className={cn("relative aspect-[4/5] overflow-hidden text-ink", className)}
-      style={{ backgroundColor: listTone(familySlug) }}
+      className={cn(
+        "relative aspect-[4/5] overflow-hidden rounded-md text-fg ring-1 ring-line transition-shadow duration-200 ring-inset group-hover:ring-line-strong",
+        className,
+      )}
+      style={{ background: familyTint(familySlug) }}
     >
-      {/* Light falling across the paper */}
-      <div className="absolute inset-0 bg-[linear-gradient(160deg,rgba(255,255,255,0.35),transparent_55%)]" />
-
       <div
         className={cn(
-          "absolute flex flex-col justify-between border border-ink/70 transition-colors duration-300 group-hover:border-accent",
+          "absolute flex flex-col justify-between",
           size === "large"
             ? "inset-5 p-5 sm:inset-6 sm:p-6"
             : size === "compact"
@@ -87,11 +87,11 @@ export function FragranceArtwork({
       >
         <span
           className={cn(
-            "truncate font-semibold text-ink/70 uppercase [font-stretch:72%]",
+            "truncate font-semibold text-fg-muted uppercase",
             size === "thumb" && "hidden",
             size === "compact"
-              ? "text-[0.5rem] tracking-[0.06em] sm:text-[0.625rem] sm:tracking-[0.12em]"
-              : "text-[0.625rem] tracking-[0.12em]",
+              ? "text-[0.5rem] tracking-[0.06em] sm:text-[0.625rem] sm:tracking-[0.08em]"
+              : "text-[0.625rem] tracking-[0.08em]",
           )}
         >
           {brand}
@@ -99,14 +99,14 @@ export function FragranceArtwork({
 
         <span
           className={cn(
-            "font-serif leading-[1.02] text-balance text-ink italic",
+            "leading-[1.1] font-semibold tracking-[-0.02em] text-balance text-fg",
             size === "large"
-              ? "text-[2rem] sm:text-[2.5rem]"
+              ? "text-[1.75rem] sm:text-[2.25rem]"
               : size === "compact"
-                ? "line-clamp-3 text-[min(0.75rem,3.1vw)] break-words sm:text-xl"
+                ? "line-clamp-3 text-[min(0.75rem,3.1vw)] break-words sm:text-lg"
                 : size === "thumb"
                   ? "line-clamp-3 text-[0.625rem] break-words"
-                  : "text-lg sm:text-xl",
+                  : "text-base sm:text-lg",
           )}
         >
           {name}
@@ -114,11 +114,11 @@ export function FragranceArtwork({
 
         <span
           className={cn(
-            "items-end justify-between border-t border-ink/30 pt-1 text-ink/65 [font-stretch:72%]",
+            "items-end justify-between text-fg-muted",
             size === "compact" ? "hidden sm:flex" : size === "thumb" ? "hidden" : "flex",
           )}
         >
-          <span className="text-[0.625rem] font-semibold tracking-[0.12em] uppercase">
+          <span className="text-[0.625rem] font-semibold tracking-[0.08em] uppercase">
             {concentrationShort}
           </span>
           {year ? (

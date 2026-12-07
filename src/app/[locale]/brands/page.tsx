@@ -36,7 +36,7 @@ export default async function BrandsPage({ params }: PageProps<"/[locale]/brands
     <Container className="py-10 sm:py-12">
       <header className="mb-8 flex flex-col gap-4 border-b border-rule pb-6">
         <p className="eyebrow">{t("eyebrow")}</p>
-        <h1 className="font-serif text-display">{t("title")}</h1>
+        <h1 className="text-display">{t("title")}</h1>
       </header>
 
       <div className="flex flex-col">
@@ -45,12 +45,12 @@ export default async function BrandsPage({ params }: PageProps<"/[locale]/brands
             key={letter}
             className="grid gap-6 border-b border-line py-8 sm:grid-cols-[6rem_1fr]"
           >
-            <h2 className="font-serif text-h2 text-fg-faint">{letter}</h2>
+            <h2 className="text-h2 text-fg-faint">{letter}</h2>
             <ul className="grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
               {items.map((brand) => (
                 <li key={brand.slug}>
                   <Link href={`/brands/${brand.slug}`} className="group flex flex-col gap-1">
-                    <span className="font-serif text-h3 group-hover:text-accent">{brand.name}</span>
+                    <span className="text-h3 group-hover:text-accent">{brand.name}</span>
                     <span className="text-xs text-fg-faint">
                       {t("count", { count: brand.count })}
                       {brand.country ? ` · ${countryName(brand.country, locale)}` : null}

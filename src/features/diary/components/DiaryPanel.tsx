@@ -64,7 +64,7 @@ export function DiaryPanel({
       className="flex flex-col gap-6 border-t-2 border-rule bg-surface/70 p-5 sm:p-6"
     >
       <div className="flex items-center justify-between gap-4">
-        <h2 className="font-serif text-h2">{t("title")}</h2>
+        <h2 className="text-h2">{t("title")}</h2>
         {exists ? (
           <span className="rounded-sm bg-accent/15 px-2 py-0.5 text-meta font-semibold tracking-[0.08em] text-accent uppercase">
             {t("inDiary")}
@@ -114,7 +114,7 @@ export function DiaryPanel({
               inputMode="numeric"
               defaultValue={state.values?.quantity ?? entry?.quantity ?? 1}
               aria-invalid={state.fieldErrors?.quantity ? true : undefined}
-              className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg tabular-nums hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+              className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg tabular-nums hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
             />
             {state.fieldErrors?.quantity ? (
               <span className="text-sm text-danger">{te(state.fieldErrors.quantity)}</span>
@@ -133,7 +133,7 @@ export function DiaryPanel({
               }
               aria-invalid={state.fieldErrors?.bottle_sizes_ml ? true : undefined}
               aria-describedby="diary-sizes-hint"
-              className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+              className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
             />
             <span id="diary-sizes-hint" className="text-xs text-fg-faint">
               {t("sizesHint")}
@@ -155,7 +155,7 @@ export function DiaryPanel({
           defaultValue={state.values?.tags ?? visibleEntry?.tags.join(", ") ?? ""}
           aria-invalid={state.fieldErrors?.tags ? true : undefined}
           aria-describedby="diary-tags-hint"
-          className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+          className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
         />
         <span id="diary-tags-hint" className="text-xs text-fg-faint">
           {t("tagsHint")}
@@ -172,7 +172,7 @@ export function DiaryPanel({
           defaultValue={state.values?.notes ?? entry?.notes ?? ""}
           maxLength={2000}
           placeholder={t("notesPlaceholder")}
-          className="min-h-24 resize-y border border-line-strong bg-canvas/60 px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+          className="min-h-24 resize-y rounded-md border border-line-strong bg-surface px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
         />
         {state.fieldErrors?.notes ? (
           <span className="text-sm text-danger">{te(state.fieldErrors.notes)}</span>
@@ -187,7 +187,7 @@ export function DiaryPanel({
             name="added_on"
             max={today}
             defaultValue={state.values?.added_on ?? entry?.added_on ?? today}
-            className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg [color-scheme:light] hover:border-fg-faint focus:border-accent focus:outline-none"
+            className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg [color-scheme:light] hover:border-fg-faint focus:border-accent focus:outline-none"
           />
           {state.fieldErrors?.added_on ? (
             <span className="text-sm text-danger">{te(state.fieldErrors.added_on)}</span>

@@ -10,7 +10,7 @@ export default async function NewArticlePage({ params }: PageProps<"/[locale]/ad
   return (
     <div className="flex flex-col gap-6">
       <div className="flex flex-col gap-2">
-        <h2 className="font-serif text-h2">{t("newArticle")}</h2>
+        <h2 className="text-h2">{t("newArticle")}</h2>
         <p className="max-w-2xl text-sm text-fg-muted">{t("newArticleHint")}</p>
       </div>
       <ArticleEditor articleId={null} />

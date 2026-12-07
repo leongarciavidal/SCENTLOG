@@ -9,7 +9,7 @@ export default function NotFound() {
   return (
     <Container className="flex min-h-[60vh] flex-col items-start justify-center gap-6 py-24">
       <p className="eyebrow">404</p>
-      <h1 className="max-w-4xl font-serif text-display">{t("title")}</h1>
+      <h1 className="max-w-4xl text-display">{t("title")}</h1>
       <p className="max-w-md text-fg-muted">{t("body")}</p>
       <Link href="/" className="link-underline text-sm">
         {t("back")}

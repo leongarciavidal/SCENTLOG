@@ -13,7 +13,7 @@ export default async function LogsPage({ params }: PageProps<"/[locale]/admin/jo
   ]);
 
   if (logs.length === 0) {
-    return <p className="font-serif text-h3 text-fg-muted italic">{t("noLogs")}</p>;
+    return <p className="text-h3 text-fg-muted">{t("noLogs")}</p>;
   }
 
   return (

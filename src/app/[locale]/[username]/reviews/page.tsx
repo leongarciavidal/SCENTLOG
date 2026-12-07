@@ -43,7 +43,7 @@ export default async function UserReviewsPage({ params }: Props) {
           {t("userReviewsCount", { count: reviews.length })}
         </h2>
         {reviews.length === 0 ? (
-          <p className="py-6 font-serif text-h3 text-fg-muted italic">
+          <p className="py-6 text-h3 text-fg-muted">
             {isOwn ? t("userReviewsEmptyOwn") : t("userReviewsEmpty")}
           </p>
         ) : (

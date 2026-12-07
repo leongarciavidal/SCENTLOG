@@ -25,7 +25,7 @@ export async function JournalHomeSection({
         <div className="rule-title mb-10">
           <div className="flex flex-col gap-2">
             <p className="eyebrow">{t("eyebrow")}</p>
-            <h2 id="journal-title" className="font-serif text-h1">
+            <h2 id="journal-title" className="text-h1">
               {t("homeTitle")}
             </h2>
           </div>

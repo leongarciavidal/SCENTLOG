@@ -49,7 +49,7 @@ export default async function CataloguePage({
       <header className="mb-8 flex items-end justify-between gap-6">
         <div className="flex flex-col gap-3">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h1 className="font-serif text-display">{t("title")}</h1>
+          <h1 className="text-display">{t("title")}</h1>
         </div>
         {result.status === "ok" ? (
           <p className="folio shrink-0" aria-live="polite">
@@ -84,7 +84,7 @@ export default async function CataloguePage({
 
       {result.status === "ok" && result.data.items.length === 0 ? (
         <div className="flex flex-col gap-3 py-10">
-          <p className="font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
+          <p className="text-h3 text-fg-muted">{t("empty")}</p>
           <p className="text-sm text-fg-faint">{t("emptyHint")}</p>
         </div>
       ) : null}

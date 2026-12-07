@@ -65,9 +65,7 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
       <section className="border-b border-line">
         <Container className="flex flex-col gap-5 py-10 sm:py-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="max-w-5xl font-serif text-[clamp(2.75rem,6vw,5.5rem)] leading-[0.95] tracking-[-0.02em] text-balance">
-            {t("title")}
-          </h1>
+          <h1 className="max-w-3xl text-display text-balance">{t("title")}</h1>
         </Container>
       </section>
 
@@ -124,10 +122,7 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
         <ul className="flex flex-wrap gap-x-8 gap-y-4">
           {topBrands.map((brand) => (
             <li key={brand.slug}>
-              <Link
-                href={`/brands/${brand.slug}`}
-                className="font-serif text-h2 text-fg-muted hover:text-fg"
-              >
+              <Link href={`/brands/${brand.slug}`} className="text-h2 text-fg-muted hover:text-fg">
                 {brand.name}
               </Link>
             </li>
@@ -156,7 +151,7 @@ function Section({
       <Container className="py-10 sm:py-12">
         <div className="mb-6 flex items-end justify-between gap-6 border-b border-rule pb-4">
           <div className="flex flex-col gap-2">
-            <h2 className="font-serif text-h2">{title}</h2>
+            <h2 className="text-h2">{title}</h2>
             {hint ? <p className="text-xs text-fg-faint">{hint}</p> : null}
           </div>
           {href && viewAll ? (
@@ -172,5 +167,5 @@ function Section({
 }
 
 function Empty({ children }: { children: React.ReactNode }) {
-  return <p className="font-serif text-h3 text-fg-muted italic">{children}</p>;
+  return <p className="text-h3 text-fg-muted">{children}</p>;
 }

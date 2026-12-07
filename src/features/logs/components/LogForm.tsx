@@ -12,7 +12,7 @@ import { saveLog, type LogField } from "../actions";
 import { OCCASIONS } from "../schemas";
 
 const CONTROL =
-  "h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";
+  "h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";
 
 export type EditableLog = {
   id: string;
@@ -58,7 +58,7 @@ export function LogForm({
     >
       {compact ? null : (
         <div className="flex flex-col gap-1">
-          <h2 className="font-serif text-h2">{t("title")}</h2>
+          <h2 className="text-h2">{t("title")}</h2>
           <p className="text-xs text-fg-faint">{t("intro")}</p>
         </div>
       )}
@@ -106,7 +106,7 @@ export function LogForm({
           maxLength={2000}
           defaultValue={v?.note ?? log?.note ?? ""}
           placeholder={t("notePlaceholder")}
-          className="min-h-20 resize-y border border-line-strong bg-canvas/60 px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+          className="min-h-20 resize-y rounded-md border border-line-strong bg-surface px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
         />
         {state.fieldErrors?.note ? (
           <span className="text-sm text-danger">{te(state.fieldErrors.note)}</span>

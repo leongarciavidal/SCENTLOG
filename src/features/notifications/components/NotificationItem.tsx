@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 import type { Notification } from "../queries";
 
-const linkClass = "font-serif text-lg text-fg hover:text-accent";
+const linkClass = "text-lg text-fg hover:text-accent";
 
 /** "<avatar> Marta liked your review of Khamrah · 2 h", highlighted while new. */
 export async function NotificationItem({ item, isNew }: { item: Notification; isNew: boolean }) {

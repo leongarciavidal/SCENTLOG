@@ -1143,5 +1143,14 @@
     "discover": "Go to Discover",
     "bell": "Notifications",
     "bellNew": "Notifications ({count, plural, one {# new} other {# new}})"
+  },
+  "Theme": {
+    "label": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "settingsTitle": "Appearance",
+    "settingsHint": "Dark is SCENTLOG's default. Your choice is saved on this device."
   }
 }

@@ -22,7 +22,7 @@ export function DeleteAccountForm({ username }: { username: string }) {
       aria-label={t("deleteTitle")}
     >
       <div className="flex flex-col gap-2">
-        <h3 className="font-serif text-h3">{t("deleteTitle")}</h3>
+        <h3 className="text-h3">{t("deleteTitle")}</h3>
         <p className="text-sm leading-relaxed text-fg-muted">{t("deleteBody")}</p>
       </div>
       <FormAlert state={state} />

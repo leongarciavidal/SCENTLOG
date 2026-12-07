@@ -1,31 +1,49 @@
 /**
- * Paper tints per olfactive family (the "Le Cahier" palette). Placeholders,
- * list covers, banners and share images all print on these stocks with ink
- * text, so the same family always reads as the same paper.
+ * One hue per olfactive family. Placeholders, list covers and banners mix the
+ * hue into the active theme's surface (`familyTint`), so the same family reads
+ * the same in dark and light mode. Share images (OG) cannot read CSS
+ * variables and use the fixed dark mix from `listTone`.
  */
-const TONES: Record<string, string> = {
-  amber: "#e4d2b4",
-  gourmand: "#e6d0bd",
-  leather: "#dccab3",
-  floral: "#e9d6d1",
-  chypre: "#d9dbc3",
-  citrus: "#ebe0b8",
-  green: "#d4dcc5",
-  aromatic: "#d3dcd5",
-  woody: "#ddd3c2",
+const HUES: Record<string, string> = {
+  amber: "#c8893a",
+  gourmand: "#b86f4a",
+  leather: "#8f6a4a",
+  floral: "#c0707f",
+  chypre: "#7f8a4e",
+  citrus: "#c9b347",
+  green: "#5e9a6b",
+  aromatic: "#5b8f8c",
+  woody: "#8a7a63",
 };
-const DEFAULT_TONE = "#e2d9c8";
+const DEFAULT_HUE = "#8a8378";
 
-/** Paper tone for a fragrance family, used by placeholders, list covers and share images. */
-export function listTone(slug?: string | null) {
-  const key = Object.keys(TONES).find((prefix) => slug?.startsWith(prefix));
-  return key ? TONES[key] : DEFAULT_TONE;
+function hueFor(slug?: string | null) {
+  const key = Object.keys(HUES).find((prefix) => slug?.startsWith(prefix));
+  return key ? HUES[key] : DEFAULT_HUE;
 }
 
-/** Stable paper tone for any text (e.g. a username), from the same palette. */
-export function toneFor(seed: string) {
-  const tones = Object.values(TONES);
+/** CSS background for a family, adapted to the active theme. */
+export function familyTint(slug?: string | null, strength = 18) {
+  return `color-mix(in oklab, ${hueFor(slug)} ${strength}%, var(--color-surface))`;
+}
+
+/** Fixed dark tone for a family (share images), mixed with the dark surface. */
+export function listTone(slug?: string | null) {
+  const hex = hueFor(slug).slice(1);
+  const mix = (i: number) => {
+    const hue = parseInt(hex.slice(i, i + 2), 16);
+    const base = parseInt("1c1b19".slice(i, i + 2), 16);
+    return Math.round(base + (hue - base) * 0.3)
+      .toString(16)
+      .padStart(2, "0");
+  };
+  return `#${mix(0)}${mix(2)}${mix(4)}`;
+}
+
+/** Stable tint for any text (e.g. a username), from the same hues. */
+export function tintFor(seed: string) {
+  const keys = Object.keys(HUES);
   let hash = 0;
   for (const char of seed) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
-  return tones[hash % tones.length];
+  return familyTint(keys[hash % keys.length], 22);
 }

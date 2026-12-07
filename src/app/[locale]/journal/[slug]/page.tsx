@@ -118,10 +118,8 @@ export default async function ArticlePage({ params }: Props) {
                 </time>
               ) : null}
             </p>
-            <h1 className="font-serif text-h1 text-balance">{title}</h1>
-            {excerpt ? (
-              <p className="font-serif text-h3 leading-snug text-fg-muted">{excerpt}</p>
-            ) : null}
+            <h1 className="text-h1 text-balance">{title}</h1>
+            {excerpt ? <p className="text-h3 leading-snug text-fg-muted">{excerpt}</p> : null}
 
             <div className="flex flex-col gap-5 border-t border-line pt-6 text-base leading-relaxed text-fg/90">
               {paragraphs(body).map((p, i) => (

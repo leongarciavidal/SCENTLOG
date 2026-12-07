@@ -39,12 +39,12 @@ export async function CommunityRating({
           {t("communityRating")}
         </h2>
         {average === null || count === 0 ? (
-          <p className="font-serif text-h3 text-fg-muted italic">{t("notRatedYet")}</p>
+          <p className="text-h3 text-fg-muted">{t("notRatedYet")}</p>
         ) : (
           <>
             <p className="flex items-baseline gap-1.5">
-              <span className="numeral text-[4.5rem] leading-[0.85] text-fg">{fmt(average)}</span>
-              <span className="font-serif text-h3 text-fg-faint italic">/ 5</span>
+              <span className="numeral text-[3rem] leading-none text-fg">{fmt(average)}</span>
+              <span className="text-sm text-fg-faint">/ 5</span>
             </p>
             <RatingStars rating={average} label={t("averageLabel", { rating: fmt(average) })} />
             <p className="folio">{t("count", { count })}</p>

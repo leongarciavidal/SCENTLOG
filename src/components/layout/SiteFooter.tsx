@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { Link } from "@/i18n/navigation";
 
 import { LocaleSwitcher } from "./LocaleSwitcher";
+import { Wordmark } from "./Wordmark";
 
 /** `showJournal`: the Journal is listed only once it has published stories. */
 export function SiteFooter({ showJournal = false }: { showJournal?: boolean }) {
@@ -21,25 +22,18 @@ export function SiteFooter({ showJournal = false }: { showJournal?: boolean }) {
   ];
 
   return (
-    <footer className="inverse mt-24">
-      <Container className="grid gap-10 pt-14 pb-10 lg:grid-cols-12 lg:gap-8">
+    <footer className="band mt-20 border-t border-line">
+      <Container className="grid gap-10 pt-12 pb-10 lg:grid-cols-12 lg:gap-8">
         <div className="flex flex-col gap-3 lg:col-span-6">
-          <span className="font-serif text-[clamp(3rem,9vw,6.5rem)] leading-[0.85] tracking-[-0.02em]">
-            Scent<span className="italic">log</span>
-            <span aria-hidden="true" className="text-accent">
-              .
-            </span>
-          </span>
-          <span className="max-w-sm font-serif text-h3 text-fg-muted italic">
-            {tc("brandTagline")}
-          </span>
+          <Wordmark />
+          <span className="max-w-sm text-secondary text-fg-muted">{tc("brandTagline")}</span>
         </div>
         <nav aria-label={t("explore")} className="lg:col-span-3">
-          <p className="eyebrow mb-4 text-fg-faint">{t("explore")}</p>
+          <p className="eyebrow mb-3">{t("explore")}</p>
           <ul className="flex flex-col gap-2">
             {links.map(([href, label]) => (
               <li key={href}>
-                <Link href={href} className="font-serif text-h3 italic hover:text-accent">
+                <Link href={href} className="text-secondary text-fg-muted hover:text-fg">
                   {label}
                 </Link>
               </li>
@@ -57,10 +51,12 @@ export function SiteFooter({ showJournal = false }: { showJournal?: boolean }) {
           </nav>
         </div>
       </Container>
-      <Container className="border-t border-line py-5">
-        <p className="folio">
-          {t("rights", { year: new Date().getFullYear() })} — {t("note")}
-        </p>
+      <Container className="pb-6">
+        <div className="border-t border-line pt-5">
+          <p className="folio">
+            {t("rights", { year: new Date().getFullYear() })} — {t("note")}
+          </p>
+        </div>
       </Container>
     </footer>
   );

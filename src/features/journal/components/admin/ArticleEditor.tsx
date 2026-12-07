@@ -52,7 +52,7 @@ export function ArticleEditor({
 
   const language = (lang: "es" | "en") => (
     <fieldset className="flex flex-col gap-5 rounded-md border border-line p-4 sm:p-5">
-      <legend className="px-1 text-xs font-semibold tracking-[0.12em] text-fg-muted uppercase">
+      <legend className="px-1 text-xs font-semibold tracking-[0.08em] text-fg-muted uppercase">
         {t(lang === "es" ? "spanish" : "english")}
       </legend>
       <Field

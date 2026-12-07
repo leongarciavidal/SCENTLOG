@@ -29,7 +29,7 @@ export function AdminNav() {
               href={tab.href}
               aria-current={active(tab.href) ? "page" : undefined}
               className={cn(
-                "inline-block border-b-2 pb-3 text-xs font-semibold tracking-[0.12em] uppercase",
+                "inline-block border-b-2 pb-3 text-sm font-medium",
                 active(tab.href)
                   ? "border-accent text-fg"
                   : "border-transparent text-fg-faint hover:text-fg",

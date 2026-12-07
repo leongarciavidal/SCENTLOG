@@ -45,7 +45,7 @@ export default async function UserListsPage({ params }: Props) {
         ) : null}
       </div>
       {lists.length === 0 ? (
-        <p className="font-serif text-h3 text-fg-muted italic">
+        <p className="text-h3 text-fg-muted">
           {isOwn ? t("userListsEmptyOwn") : t("userListsEmpty")}
         </p>
       ) : (

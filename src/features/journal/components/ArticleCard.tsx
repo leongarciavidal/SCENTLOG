@@ -1,19 +1,20 @@
 import { getFormatter, getTranslations } from "next-intl/server";
 
+import { familyTint } from "@/features/lists/tones";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import type { NewsCategory } from "../categories";
 import type { ArticleCardData } from "../queries";
 
-/** Paper tints per category for the typographic covers (same stock as the specimen labels). */
-const CATEGORY_TONES: Record<NewsCategory, string> = {
-  new_releases: "#e4d2b4",
-  industry: "#d3dcd5",
-  trends: "#e9d6d1",
-  niche: "#d9dbc3",
-  ingredients: "#ebe0b8",
-  events: "#ddd3c2",
+/** Each category borrows a family hue, mixed into the active theme. */
+const CATEGORY_FAMILY: Record<NewsCategory, string> = {
+  new_releases: "amber",
+  industry: "aromatic",
+  trends: "floral",
+  niche: "chypre",
+  ingredients: "citrus",
+  events: "woody",
 };
 
 /** The text for the active language, falling back to the other one. */
@@ -48,28 +49,28 @@ export function JournalCover({
   return (
     <div
       aria-hidden="true"
-      style={{ backgroundColor: CATEGORY_TONES[category] }}
+      style={{ background: familyTint(CATEGORY_FAMILY[category], 20) }}
       className={cn(
-        "relative flex aspect-[16/10] flex-col justify-between overflow-hidden p-4 text-ink outline outline-1 -outline-offset-[6px] outline-ink/60 transition-[outline-color] duration-300 group-hover:outline-accent",
+        "relative flex aspect-[16/10] flex-col justify-between overflow-hidden rounded-md p-4 text-fg ring-1 ring-line transition-shadow duration-200 ring-inset group-hover:ring-line-strong",
         size === "large" && "sm:p-7",
         size === "small" && "aspect-square p-2.5",
         className,
       )}
     >
-      <span className="text-[0.625rem] font-semibold tracking-[0.18em] text-[#7a1d2a] uppercase [font-stretch:72%]">
+      <span className="text-[0.625rem] font-semibold tracking-[0.08em] text-accent uppercase">
         {categoryLabel}
       </span>
       {size === "small" ? null : (
         <span
           className={cn(
-            "line-clamp-4 font-serif leading-[1.05] text-ink italic",
+            "line-clamp-4 leading-[1.05] text-fg",
             size === "large" ? "text-h3 sm:text-h1" : "text-base sm:text-h3",
           )}
         >
           {title}
         </span>
       )}
-      <span className="text-[0.5625rem] font-semibold tracking-[0.22em] text-ink/70 uppercase [font-stretch:72%]">
+      <span className="text-[0.5625rem] font-semibold tracking-[0.08em] text-fg-muted uppercase">
         Scentlog Journal
       </span>
     </div>
@@ -78,7 +79,7 @@ export function JournalCover({
 
 export function DemoBadge() {
   return (
-    <span className="border border-danger px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-fg uppercase">
+    <span className="border border-danger px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.08em] text-fg uppercase">
       Demo
     </span>
   );
@@ -105,7 +106,7 @@ export async function ArticleCard({
   const meta = (
     <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-fg-faint">
       {article.is_demo ? <DemoBadge /> : null}
-      <span className="font-semibold tracking-[0.12em] text-accent uppercase">{categoryLabel}</span>
+      <span className="font-semibold tracking-[0.08em] text-accent uppercase">{categoryLabel}</span>
       {date ? <span>· {date}</span> : null}
       {article.source_name ? <span>· {article.source_name}</span> : null}
     </p>
@@ -123,7 +124,7 @@ export async function ArticleCard({
         />
         <div className="flex min-w-0 flex-col gap-1.5">
           {meta}
-          <h3 className="line-clamp-3 font-serif text-base leading-snug group-hover:text-accent sm:text-h3">
+          <h3 className="line-clamp-3 text-base leading-snug group-hover:text-accent sm:text-h3">
             {title}
           </h3>
         </div>
@@ -146,7 +147,7 @@ export async function ArticleCard({
         />
         <div className="flex flex-col gap-3 lg:col-span-5">
           {meta}
-          <h2 className="font-serif text-h2 leading-snug group-hover:text-accent">{title}</h2>
+          <h2 className="text-h2 leading-snug group-hover:text-accent">{title}</h2>
           {excerpt ? (
             <p className="line-clamp-5 text-sm leading-relaxed text-fg-muted">{excerpt}</p>
           ) : null}
@@ -165,12 +166,7 @@ export async function ArticleCard({
         size={featured ? "large" : "default"}
       />
       {meta}
-      <h3
-        className={cn(
-          "font-serif leading-snug group-hover:text-accent",
-          featured ? "text-h2" : "text-h3",
-        )}
-      >
+      <h3 className={cn("leading-snug group-hover:text-accent", featured ? "text-h2" : "text-h3")}>
         {title}
       </h3>
       {excerpt ? (

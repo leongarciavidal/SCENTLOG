@@ -7,6 +7,8 @@ import { hasPublishedJournal } from "@/features/journal/queries";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
+import { ThemeToggleButton } from "@/features/theme/ThemeToggle";
+
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { NotificationsBell } from "./NotificationsBell";
 import { UserMenu } from "./UserMenu";
@@ -37,10 +39,10 @@ export async function SiteHeader() {
   const [profile, journal] = await Promise.all([getCurrentProfile(), hasPublishedJournal()]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-rule bg-canvas/95 backdrop-blur-sm">
-      <Container className="flex h-14 items-center justify-between gap-3 sm:h-[4.25rem] sm:gap-6">
+    <header className="sticky top-0 z-40 border-b border-line bg-canvas/85 backdrop-blur-md">
+      <Container className="flex h-14 items-center justify-between gap-3 sm:h-16 sm:gap-6">
         <Wordmark />
-        <div className="flex items-center gap-3 sm:gap-6">
+        <div className="flex items-center gap-2 sm:gap-5">
           <nav aria-label={t("label")} className="flex items-center gap-3 sm:gap-4 lg:gap-6">
             {NAV.filter(
               (item) => (!item.auth || profile) && (item.label !== "journal" || journal),
@@ -49,7 +51,7 @@ export async function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "font-condensed text-[0.75rem] font-semibold tracking-[0.1em] text-fg-muted uppercase decoration-accent decoration-1 underline-offset-[6px] hover:text-fg hover:underline sm:text-[0.8125rem] sm:tracking-[0.14em]",
+                  "text-[0.8125rem] font-medium text-fg-muted hover:text-fg sm:text-sm",
                   !item.mobile && "hidden lg:inline",
                 )}
               >
@@ -58,6 +60,7 @@ export async function SiteHeader() {
             ))}
           </nav>
           <LocaleSwitcher className="hidden sm:flex" />
+          <ThemeToggleButton />
           {profile ? <NotificationsBell userId={profile.id} /> : null}
           {profile ? (
             <UserMenu
@@ -67,10 +70,10 @@ export async function SiteHeader() {
               isAdmin={profile.is_admin}
             />
           ) : (
-            <div className="flex items-center gap-4 border-l border-line-strong pl-3 sm:border-0 sm:pl-0">
+            <div className="flex items-center gap-4 border-l border-line pl-3 sm:border-0 sm:pl-0">
               <Link
                 href="/login"
-                className="font-condensed text-[0.75rem] font-semibold tracking-[0.1em] text-fg-muted uppercase decoration-accent decoration-1 underline-offset-[6px] hover:text-fg hover:underline sm:text-[0.8125rem] sm:tracking-[0.14em]"
+                className="text-[0.8125rem] font-medium text-fg-muted hover:text-fg sm:text-sm"
               >
                 {t("signIn")}
               </Link>

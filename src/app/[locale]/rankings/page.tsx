@@ -88,14 +88,14 @@ export default async function RankingsPage({ params, searchParams }: Props) {
     filters.brand || filters.family || filters.concentration || filters.gender,
   );
   const selectClass =
-    "h-9 border-0 border-b border-line-strong bg-transparent px-0 text-sm font-normal tracking-normal text-fg normal-case [font-stretch:100%] focus:border-accent focus:outline-none";
+    "h-9 border-0 border-b border-line-strong bg-transparent px-0 text-sm font-normal tracking-normal text-fg normal-case focus:border-accent focus:outline-none";
 
   return (
     <>
       <section className="border-b border-line">
         <Container className="flex flex-col gap-4 pt-10 sm:pt-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="font-serif text-display">{t("title")}</h1>
+          <h1 className="text-display">{t("title")}</h1>
           {demoNote ? <p className="text-xs text-fg-faint">{td("ratingsNote")}</p> : null}
           <nav aria-label={t("kindsLabel")} className="-mx-4 mt-4 overflow-x-auto px-4">
             <ul className="flex gap-6 whitespace-nowrap">
@@ -105,7 +105,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                     href={hrefFor({ kind })}
                     aria-current={kind === filters.kind ? "page" : undefined}
                     className={cn(
-                      "inline-block border-b-2 pb-3 text-xs font-semibold tracking-[0.12em] uppercase",
+                      "inline-block border-b-2 pb-3 text-sm font-medium",
                       kind === filters.kind
                         ? "border-accent text-fg"
                         : "border-transparent text-fg-faint hover:text-fg",
@@ -183,7 +183,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
           </label>
           <button
             type="submit"
-            className="font-condensed h-9 border border-fg px-4 text-[0.8125rem] font-semibold tracking-[0.08em] text-fg uppercase hover:bg-fg hover:text-canvas"
+            className="h-9 border border-fg px-4 text-[0.8125rem] font-semibold tracking-[0.08em] text-fg uppercase hover:bg-fg hover:text-canvas"
           >
             {t("apply")}
           </button>
@@ -198,7 +198,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
         </Form>
 
         {ranking.items.length === 0 ? (
-          <p className="max-w-lg font-serif text-h3 text-fg-muted italic">
+          <p className="max-w-lg text-h3 text-fg-muted">
             {hasFilters ? t("emptyFiltered") : t("empty")}
           </p>
         ) : (
@@ -209,9 +209,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                   href={`/fragrances/${fragrance.slug}`}
                   className="group grid grid-cols-[2rem_3.5rem_minmax(0,1fr)] items-center gap-3 py-3 sm:grid-cols-[2.5rem_4rem_minmax(0,1fr)_auto] sm:gap-5"
                 >
-                  <span className="numeral text-right text-[1.75rem] text-accent italic">
-                    {position}
-                  </span>
+                  <span className="numeral text-right text-h3 text-fg-faint">{position}</span>
                   <FragranceArtwork
                     name={fragrance.name}
                     brand={fragrance.brand.name}
@@ -223,7 +221,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                   />
                   <span className="flex min-w-0 flex-col gap-0.5">
                     <span className="eyebrow truncate">{fragrance.brand.name}</span>
-                    <span className="truncate font-serif text-[1.25rem] leading-tight text-fg group-hover:text-accent">
+                    <span className="truncate font-semibold text-fg group-hover:text-accent">
                       {fragrance.name}
                     </span>
                     <span className="text-xs text-fg-faint">
@@ -231,7 +229,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                       {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
                     </span>
                     <span className="mt-1 flex items-center gap-2 text-xs text-fg-muted sm:hidden">
-                      <span className="numeral text-[1.125rem] text-fg">{fmt(average)}</span>
+                      <span className="numeral text-fg">{fmt(average)}</span>
                       <RatingStars
                         rating={average}
                         label={tr("averageLabel", { rating: fmt(average) })}
@@ -245,7 +243,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
                         rating={average}
                         label={tr("averageLabel", { rating: fmt(average) })}
                       />
-                      <span className="numeral w-14 text-right text-[2rem] leading-none text-fg">
+                      <span className="numeral w-12 text-right text-h3 text-fg">
                         {fmt(average)}
                       </span>
                     </span>

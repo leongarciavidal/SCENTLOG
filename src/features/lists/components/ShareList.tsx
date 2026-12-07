@@ -6,7 +6,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { cn } from "@/lib/utils";
 
 const BUTTON =
-  "inline-flex h-10 items-center gap-2 rounded-sm border border-line-strong px-4 text-xs font-semibold tracking-[0.12em] text-fg-muted uppercase transition-colors hover:border-fg hover:text-fg";
+  "inline-flex h-10 items-center gap-2 rounded-sm border border-line-strong px-4 text-xs font-semibold tracking-[0.08em] text-fg-muted uppercase transition-colors hover:border-fg hover:text-fg";
 
 /**
  * "Copy link" and, where the device offers it, the native share sheet.

@@ -9,7 +9,7 @@ import { Link } from "@/i18n/navigation";
 
 import type { FeedEvent } from "../queries";
 
-const linkClass = "font-serif text-lg text-fg hover:text-accent";
+const linkClass = "text-lg text-fg hover:text-accent";
 
 /**
  * One line of activity: "<avatar> Léa added Shalimar to their collection
@@ -152,7 +152,7 @@ export async function FeedItem({
         {event.type === "review" && event.review ? (
           <Link
             href={`/reviews/${event.review.id}`}
-            className="line-clamp-3 border-l border-line-strong pl-4 font-serif text-lg leading-snug text-fg/80 italic hover:text-fg"
+            className="line-clamp-3 border-l border-line-strong pl-4 text-lg leading-snug text-fg/80 hover:text-fg"
           >
             <ReviewText
               reviewId={event.review.id}

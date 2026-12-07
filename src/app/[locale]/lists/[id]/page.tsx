@@ -109,7 +109,7 @@ export default async function ListPage({ params }: Props) {
             </Link>
             {list.author.is_demo ? <DemoBadge className="-mt-4 self-start" /> : null}
 
-            <h1 className="font-serif text-h1 text-balance">{list.title}</h1>
+            <h1 className="text-h1 text-balance">{list.title}</h1>
 
             {list.description ? (
               <p className="max-w-xl leading-relaxed whitespace-pre-line text-fg-muted">
@@ -145,7 +145,7 @@ export default async function ListPage({ params }: Props) {
                 </>
               ) : null}
               {!list.is_public ? (
-                <span className="border border-line-strong px-1.5 py-0.5 text-[0.625rem] tracking-[0.15em] uppercase">
+                <span className="border border-line-strong px-1.5 py-0.5 text-[0.625rem] tracking-[0.08em] uppercase">
                   {t("private")}
                 </span>
               ) : null}
@@ -187,9 +187,7 @@ export default async function ListPage({ params }: Props) {
 
       <Container className="py-10 sm:py-12">
         {items.length === 0 ? (
-          <p className="font-serif text-h3 text-fg-muted italic">
-            {isOwn ? t("emptyListOwn") : t("emptyList")}
-          </p>
+          <p className="text-h3 text-fg-muted">{isOwn ? t("emptyListOwn") : t("emptyList")}</p>
         ) : (
           <ol className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
             {items.map((item, index) => {
@@ -197,9 +195,7 @@ export default async function ListPage({ params }: Props) {
               return (
                 <li key={item.fragrance.id} className="flex flex-col gap-3">
                   {list.is_ranked ? (
-                    <span className="font-serif text-h3 text-fg-faint tabular-nums">
-                      {index + 1}
-                    </span>
+                    <span className="text-h3 text-fg-faint tabular-nums">{index + 1}</span>
                   ) : null}
                   <FragranceCard
                     fragrance={item.fragrance}

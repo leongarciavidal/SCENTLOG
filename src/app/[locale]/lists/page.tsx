@@ -37,7 +37,7 @@ export default async function ListsPage({ params }: PageProps<"/[locale]/lists">
       <header className="mb-8 flex flex-col gap-6 border-b border-rule pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div className="flex flex-col gap-4">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h1 className="font-serif text-display">{t("title")}</h1>
+          <h1 className="text-display">{t("title")}</h1>
         </div>
         {viewer ? (
           <Link href="/lists/new" className={buttonClasses("primary", "self-start sm:self-end")}>
@@ -47,7 +47,7 @@ export default async function ListsPage({ params }: PageProps<"/[locale]/lists">
       </header>
 
       {popular.length === 0 ? (
-        <p className="font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
+        <p className="text-h3 text-fg-muted">{t("empty")}</p>
       ) : (
         <div className="flex flex-col gap-12">
           <section aria-labelledby="popular-lists">

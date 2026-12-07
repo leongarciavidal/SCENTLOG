@@ -25,7 +25,7 @@ export default async function JournalAdminLayout({
     <Container className="flex flex-col gap-8 py-10 sm:py-12">
       <div className="flex flex-col gap-4 border-b border-line">
         <p className="eyebrow text-accent">{t("eyebrow")}</p>
-        <h1 className="font-serif text-h1">{t("title")}</h1>
+        <h1 className="text-h1">{t("title")}</h1>
         <AdminNav />
       </div>
       {children}

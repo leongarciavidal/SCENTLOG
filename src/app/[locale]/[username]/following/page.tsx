@@ -45,7 +45,7 @@ export default async function Page({ params }: Props) {
         <NetworkTabs username={profile.username} active="following" />
         <div>
           {people.length === 0 ? (
-            <p className="font-serif text-h3 text-fg-muted italic">{t("emptyFollowing")}</p>
+            <p className="text-h3 text-fg-muted">{t("emptyFollowing")}</p>
           ) : (
             <PeopleList people={people} viewerId={viewer?.id ?? null} followedIds={followedIds} />
           )}

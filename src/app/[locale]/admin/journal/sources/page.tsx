@@ -20,7 +20,7 @@ export default async function SourcesPage({
       <p className="max-w-2xl text-sm leading-relaxed text-fg-muted">{t("sourcesIntro")}</p>
 
       {sources.length === 0 ? (
-        <p className="font-serif text-h3 text-fg-muted italic">{t("noSources")}</p>
+        <p className="text-h3 text-fg-muted">{t("noSources")}</p>
       ) : (
         <ul className="flex flex-col gap-4">
           {sources.map((s) => (
@@ -31,8 +31,8 @@ export default async function SourcesPage({
                   <span
                     className={
                       s.is_active
-                        ? "rounded-sm bg-accent/15 px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.12em] text-accent uppercase"
-                        : "rounded-sm bg-elevated px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.12em] text-fg-faint uppercase"
+                        ? "rounded-sm bg-accent/15 px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.08em] text-accent uppercase"
+                        : "rounded-sm bg-elevated px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.08em] text-fg-faint uppercase"
                     }
                   >
                     {s.is_active ? t("active") : t("inactive")}

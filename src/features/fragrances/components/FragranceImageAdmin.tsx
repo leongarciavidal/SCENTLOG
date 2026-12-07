@@ -109,7 +109,7 @@ export function FragranceImageAdmin({
           defaultValue={credit ?? ""}
           maxLength={200}
           placeholder={t("creditPlaceholder")}
-          className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg focus:border-fg focus:outline-none"
+          className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg focus:border-fg focus:outline-none"
         />
       </label>
 

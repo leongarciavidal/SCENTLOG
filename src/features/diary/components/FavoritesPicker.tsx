@@ -84,19 +84,19 @@ export function FavoritesPicker({
                 !slot && "border-dashed",
               )}
             >
-              <span className="text-meta font-semibold tracking-[0.12em] text-fg-faint uppercase">
+              <span className="text-meta font-semibold tracking-[0.08em] text-fg-faint uppercase">
                 {t("slot", { position: index + 1 })}
               </span>
               {slot ? (
                 <span className="flex flex-col gap-1">
-                  <span className="truncate text-[0.625rem] font-semibold tracking-[0.12em] text-fg-faint uppercase">
+                  <span className="truncate text-[0.625rem] font-semibold tracking-[0.08em] text-fg-faint uppercase">
                     {slot.brand.name}
                   </span>
-                  <span className="font-serif text-lg leading-tight">{slot.name}</span>
+                  <span className="text-lg leading-tight">{slot.name}</span>
                   <span className="text-xs text-fg-faint">{slot.concentration.toUpperCase()}</span>
                 </span>
               ) : (
-                <span className="font-serif text-h3 text-fg-faint">{t("empty")}</span>
+                <span className="text-h3 text-fg-faint">{t("empty")}</span>
               )}
               <span className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
                 <button
@@ -154,7 +154,7 @@ export function FavoritesPicker({
             onChange={(event) => setQuery(event.target.value)}
             placeholder={t("searchPlaceholder")}
             autoComplete="off"
-            className="h-10 border border-line-strong bg-canvas/60 px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+            className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
           />
         </label>
         <p className="text-xs text-fg-faint" aria-live="polite">

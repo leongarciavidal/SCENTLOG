@@ -128,9 +128,7 @@ export async function ProfileHeader({
           </div>
           <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5 sm:items-start sm:gap-2 sm:pt-4">
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:justify-start">
-              <h1 className="font-serif text-h1 break-words sm:text-[clamp(2.75rem,5vw,4.25rem)] sm:leading-[0.95]">
-                {name}
-              </h1>
+              <h1 className="text-h2 break-words sm:text-h1">{name}</h1>
               <div className="flex items-center gap-2 max-sm:hidden">
                 {isOwn ? (
                   <Link
@@ -151,7 +149,7 @@ export async function ProfileHeader({
               {profile.is_founder ? (
                 <span
                   title={t("founderTitle")}
-                  className="inline-flex items-center gap-1 border border-accent px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.14em] text-accent uppercase"
+                  className="inline-flex items-center gap-1 border border-accent px-1.5 py-0.5 text-[0.625rem] font-semibold tracking-[0.08em] text-accent uppercase"
                 >
                   <svg
                     viewBox="0 0 24 24"
@@ -166,7 +164,7 @@ export async function ProfileHeader({
               ) : null}
             </p>
             {profile.bio ? (
-              <p className="max-w-2xl font-serif text-[1.1875rem] leading-snug whitespace-pre-line text-fg-muted italic max-sm:order-last">
+              <p className="max-w-2xl text-body leading-relaxed whitespace-pre-line text-fg-muted max-sm:order-last">
                 {profile.bio}
               </p>
             ) : null}
@@ -201,12 +199,12 @@ export async function ProfileHeader({
         </div>
         <dl className="hidden lg:grid lg:w-[30rem] lg:shrink-0 lg:grid-cols-4 lg:gap-x-3 lg:gap-y-5 lg:pt-5">
           {PROFILE_STATS.map(({ key, path }) => (
-            <div key={key} className="flex flex-col items-start border-t border-rule pt-2 pr-3">
+            <div key={key} className="flex flex-col items-start border-t border-line pt-2 pr-3">
               <dt className="eyebrow order-2 text-[0.625rem] text-fg-faint">{ts(key)}</dt>
               <dd className="order-1">
                 <Link
                   href={`/${profile.username}${path}`}
-                  className="numeral text-[2.25rem] leading-none text-fg hover:text-accent"
+                  className="numeral text-h2 leading-none text-fg hover:text-accent"
                 >
                   {format.number(stats[key])}
                 </Link>

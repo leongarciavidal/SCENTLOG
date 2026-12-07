@@ -37,13 +37,13 @@ export default async function FeedPage({ params, searchParams }: PageProps<"/[lo
       <div className="max-w-2xl">
         <header className="mb-6 flex flex-col gap-4 border-b border-rule pb-6">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="font-serif text-display">{t("title")}</h1>
+          <h1 className="text-display">{t("title")}</h1>
           <p className="text-fg-muted">{t("intro")}</p>
         </header>
 
         {events.length === 0 ? (
           <div className="flex flex-col items-start gap-5 py-6">
-            <p className="font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
+            <p className="text-h3 text-fg-muted">{t("empty")}</p>
             <p className="text-sm text-fg-faint">{t("emptyHint")}</p>
             <Link href="/fragrances" className={buttonClasses("secondary")}>
               {t("browse")}

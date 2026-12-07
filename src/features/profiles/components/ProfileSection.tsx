@@ -36,5 +36,5 @@ export function ProfileSection({
 
 /** Quiet empty state for a profile section. */
 export function ProfileEmpty({ children }: { children: React.ReactNode }) {
-  return <p className="py-4 font-serif text-h3 text-fg-muted italic">{children}</p>;
+  return <p className="py-4 text-h3 text-fg-muted">{children}</p>;
 }

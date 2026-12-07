@@ -25,8 +25,8 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
         flexDirection: "column",
         justifyContent: "space-between",
         padding: "72px 80px",
-        background: "#efe8da",
-        color: "#1b1712",
+        background: "#141312",
+        color: "#ecebe7",
       }}
     >
       <div style={{ display: "flex", fontSize: 28, letterSpacing: 16, fontWeight: 600 }}>
@@ -36,7 +36,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
         <div style={{ display: "flex", fontSize: 96, fontFamily: "serif", lineHeight: 1 }}>
           {tagline}
         </div>
-        <div style={{ display: "flex", width: 120, height: 2, background: "#7a1d2a" }} />
+        <div style={{ display: "flex", width: 120, height: 2, background: "#d2ab6c" }} />
       </div>
     </div>,
     size,

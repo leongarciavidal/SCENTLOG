@@ -35,7 +35,7 @@ export default async function PerfumerPage({ params }: Props) {
       <section className="border-b border-line">
         <Container className="flex flex-col gap-6 py-10 sm:py-12">
           <p className="eyebrow">{t("eyebrow")}</p>
-          <h1 className="font-serif text-h1">{perfumer.name}</h1>
+          <h1 className="text-h1">{perfumer.name}</h1>
           <p className="text-fg-muted">{t("fragrances", { count: fragrances.length })}</p>
         </Container>
       </section>

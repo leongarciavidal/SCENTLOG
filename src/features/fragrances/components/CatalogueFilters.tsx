@@ -35,7 +35,7 @@ export type BrandScope = {
 };
 
 const CONTROL =
-  "h-10 w-full border-0 border-b border-line-strong bg-transparent px-0 text-sm text-fg hover:border-fg focus:border-accent focus:outline-none";
+  "h-10 w-full rounded-md border border-line bg-surface px-3 text-sm text-fg hover:border-line-strong focus:border-accent focus:outline-none";
 
 /**
  * A plain GET form: every filter combination has its own shareable URL and the
@@ -84,7 +84,7 @@ export function CatalogueFilters({
     <Form ref={formRef} action={`/${locale}${path}`} role="search" className="flex flex-col gap-4">
       {params.note ? <input type="hidden" name="note" value={params.note} /> : null}
 
-      <div className="flex items-end gap-3 border-b border-rule pb-2 focus-within:border-accent">
+      <div className="flex items-center gap-2 rounded-lg border border-line-strong bg-surface p-1 pl-3 focus-within:border-accent">
         <label className="sr-only" htmlFor="catalogue-q">
           {t("searchLabel")}
         </label>
@@ -96,9 +96,9 @@ export function CatalogueFilters({
           placeholder={t("searchPlaceholder")}
           maxLength={100}
           autoComplete="off"
-          className="h-12 min-w-0 flex-1 bg-transparent font-serif text-[1.375rem] text-fg italic placeholder:text-fg-faint focus:outline-none sm:h-14 sm:text-h2"
+          className="h-11 min-w-0 flex-1 bg-transparent px-1 text-body text-fg placeholder:text-fg-faint focus:outline-none sm:text-[1.0625rem]"
         />
-        <button type="submit" className={buttonClasses("primary", "h-10")}>
+        <button type="submit" className={buttonClasses("primary", "h-9")}>
           {t("search")}
         </button>
       </div>

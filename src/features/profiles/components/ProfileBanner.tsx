@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
-import { toneFor } from "@/features/lists/tones";
+import { tintFor } from "@/features/lists/tones";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -31,7 +31,7 @@ export async function ProfileBanner({
   return (
     <div
       className={cn(
-        "relative -mx-4 overflow-hidden border-b border-rule sm:mx-0 sm:mt-6 sm:border",
+        "relative -mx-4 overflow-hidden sm:mx-0 sm:mt-6 sm:rounded-lg",
         url
           ? // Height follows the real width: 5:2 edge to edge on phones, 3:1 inside
             // the page margins from tablets up, never taller than 300px.
@@ -39,7 +39,7 @@ export async function ProfileBanner({
           : "h-24 sm:h-32",
       )}
       // The tone also shows while the photo loads.
-      style={{ backgroundColor: toneFor(username) }}
+      style={{ background: tintFor(username) }}
     >
       {url ? (
         <Image

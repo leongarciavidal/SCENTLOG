@@ -42,22 +42,22 @@ export function FragranceCard({
         priority={priority}
       />
 
-      <div className="mt-3 flex flex-col gap-1 border-t border-rule pt-2">
+      <div className="mt-3 flex flex-col gap-0.5">
         <p className="eyebrow truncate">{fragrance.brand.name}</p>
         <h3
           className={cn(
-            "font-serif leading-[1.15] text-fg",
-            size === "large" ? "text-h2" : "text-[1.0625rem]",
+            "leading-snug font-semibold text-fg",
+            size === "large" ? "text-h2" : "text-[0.9375rem]",
           )}
         >
           <Link
             href={`/fragrances/${fragrance.slug}`}
-            className="decoration-accent decoration-1 underline-offset-4 group-hover:text-accent group-hover:underline after:absolute after:inset-0"
+            className="group-hover:text-accent after:absolute after:inset-0"
           >
             {fragrance.name}
           </Link>
         </h3>
-        <p className="folio text-fg-muted">
+        <p className="text-xs text-fg-muted">
           {t(`concentration.${fragrance.concentration}`)}
           {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
         </p>

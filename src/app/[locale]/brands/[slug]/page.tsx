@@ -209,9 +209,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
                   <p className="eyebrow text-accent">
                     {isSegment(brand.segment) ? tf(`segments.${brand.segment}`) : t("eyebrow")}
                   </p>
-                  <h1 className="font-serif text-display leading-none text-balance">
-                    {brand.name}
-                  </h1>
+                  <h1 className="text-display leading-none text-balance">{brand.name}</h1>
                 </div>
               </div>
 
@@ -233,9 +231,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
               {years ? <p className="-mt-3 text-sm text-fg-faint">{years}</p> : null}
 
               {description ? (
-                <p className="max-w-2xl font-serif text-h3 leading-snug text-fg/90">
-                  {description}
-                </p>
+                <p className="max-w-2xl text-h3 leading-snug text-fg/90">{description}</p>
               ) : null}
 
               {brand.website_url ? (
@@ -255,7 +251,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
                 {stats.map((stat) => (
                   <div key={stat.label} className="flex flex-col gap-1 border-t border-line py-4">
                     <dt className="eyebrow order-2">{stat.label}</dt>
-                    <dd className="order-1 flex items-baseline gap-2 font-serif text-h2 tabular-nums">
+                    <dd className="order-1 flex items-baseline gap-2 text-h2 tabular-nums">
                       {stat.value}
                       {stat.stars && profile.rating_avg !== null ? (
                         <RatingStars
@@ -281,7 +277,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
                   <span className="eyebrow">{t("stats.mostPopular")}</span>
                   <Link
                     href={`/fragrances/${mostPopular.slug}`}
-                    className="font-serif text-h3 hover:text-accent"
+                    className="text-h3 hover:text-accent"
                   >
                     {mostPopular.name}
                     <span className="ml-2 align-middle text-xs text-fg-faint">
@@ -348,7 +344,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
       <section id="catalogue" aria-labelledby="catalogue-title" className="scroll-mt-16">
         <Container className="py-10 sm:py-12">
           <div className="mb-6 flex items-end justify-between gap-6 border-b border-rule pb-4">
-            <h2 id="catalogue-title" className="font-serif text-h2">
+            <h2 id="catalogue-title" className="text-h2">
               {t("allFragrances", { name: brand.name })}
             </h2>
             {result.status === "ok" ? (
@@ -381,7 +377,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
               {t("loadError")}
             </p>
           ) : result.data.items.length === 0 ? (
-            <p className="py-6 font-serif text-h3 text-fg-muted italic">
+            <p className="py-6 text-h3 text-fg-muted">
               {profile.fragrance_count === 0 ? t("empty") : t("noMatches")}
             </p>
           ) : (

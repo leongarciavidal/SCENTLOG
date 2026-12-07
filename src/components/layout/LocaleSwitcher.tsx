@@ -27,7 +27,7 @@ export function LocaleSwitcher({ className }: { className?: string }) {
             hrefLang={code}
             aria-current={code === locale ? "true" : undefined}
             className={cn(
-              "text-meta font-semibold tracking-[0.12em] uppercase",
+              "text-meta font-semibold tracking-[0.08em] uppercase",
               code === locale ? "text-fg" : "text-fg-faint hover:text-fg",
             )}
           >

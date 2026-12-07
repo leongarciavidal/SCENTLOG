@@ -2,6 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 
 import { Avatar } from "@/components/profile/Avatar";
 import { signOut } from "@/features/auth/actions";
+import { ThemeSwitch } from "@/features/theme/ThemeToggle";
 import { Link } from "@/i18n/navigation";
 
 import { DropdownDetails } from "./DropdownDetails";
@@ -23,7 +24,8 @@ export async function UserMenu({
 }) {
   const t = await getTranslations("Nav");
   const locale = await getLocale();
-  const itemClass = "block px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
+  const itemClass =
+    "block rounded-md px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
 
   return (
     <DropdownDetails className="group relative">
@@ -41,7 +43,7 @@ export async function UserMenu({
           <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
         </svg>
       </summary>
-      <div className="absolute right-0 z-50 mt-3 w-56 border border-rule bg-canvas p-1.5 shadow-[6px_6px_0_0_rgba(27,23,18,0.12)]">
+      <div className="absolute right-0 z-50 mt-3 w-60 rounded-lg border border-line bg-surface p-1.5 shadow-lg shadow-black/20">
         <Link href={`/${username}`} className={itemClass}>
           {t("profile")}
         </Link>
@@ -65,7 +67,11 @@ export async function UserMenu({
             {t("journalAdmin")}
           </Link>
         ) : null}
-        <div className="my-1.5 h-px bg-line-strong" />
+        <div className="my-1.5 h-px bg-line" />
+        <div className="px-3 py-2">
+          <ThemeSwitch className="w-full [&>button]:flex-1 [&>button]:justify-center" />
+        </div>
+        <div className="my-1.5 h-px bg-line" />
         <form action={signOut.bind(null, locale)}>
           <button type="submit" className={`${itemClass} w-full text-left`}>
             {t("signOut")}

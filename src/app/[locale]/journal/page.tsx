@@ -65,7 +65,7 @@ export default async function JournalPage({ params, searchParams }: Props) {
       <section className="border-b border-line">
         <Container className="flex flex-col gap-4 pt-10 sm:pt-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
-          <h1 className="font-serif text-display">{t("homeTitle")}</h1>
+          <h1 className="text-display">{t("homeTitle")}</h1>
           <nav aria-label={t("categoriesLabel")} className="-mx-4 mt-4 overflow-x-auto px-4">
             <ul className="flex gap-6 whitespace-nowrap">
               {tabs.map((tab) => {
@@ -76,7 +76,7 @@ export default async function JournalPage({ params, searchParams }: Props) {
                       href={hrefFor(tab.slug)}
                       aria-current={active ? "page" : undefined}
                       className={cn(
-                        "inline-block border-b-2 pb-3 text-xs font-semibold tracking-[0.12em] uppercase",
+                        "inline-block border-b-2 pb-3 text-sm font-medium",
                         active
                           ? "border-accent text-fg"
                           : "border-transparent text-fg-faint hover:text-fg",
@@ -100,7 +100,7 @@ export default async function JournalPage({ params, searchParams }: Props) {
         ) : null}
 
         {result.status === "ok" && items.length === 0 ? (
-          <p className="max-w-lg font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
+          <p className="max-w-lg text-h3 text-fg-muted">{t("empty")}</p>
         ) : null}
 
         {lead ? <ArticleCard article={lead} locale={locale} variant="lead" /> : null}

@@ -53,7 +53,7 @@ export default async function EditArticlePage({ params, searchParams }: Props) {
           ) : null}
           {article.ai_assisted ? <span>· {t("aiAssisted")}</span> : null}
         </p>
-        <h2 className="font-serif text-h2">{pick(article, "title", locale)}</h2>
+        <h2 className="text-h2">{pick(article, "title", locale)}</h2>
         <div className="flex flex-wrap items-start gap-2">
           <StatusActions articleId={article.id} status={article.status} />
           <Link

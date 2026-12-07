@@ -33,13 +33,13 @@ export default async function NotificationsPage({ params }: PageProps<"/[locale]
     <Container className="py-10 sm:py-12">
       <div className="max-w-2xl">
         <header className="mb-6 flex flex-col gap-4 border-b border-rule pb-6">
-          <h1 className="font-serif text-display">{t("title")}</h1>
+          <h1 className="text-display">{t("title")}</h1>
           <p className="text-fg-muted">{t("intro")}</p>
         </header>
 
         {items.length === 0 ? (
           <div className="flex flex-col items-start gap-5 py-6">
-            <p className="font-serif text-h3 text-fg-muted italic">{t("empty")}</p>
+            <p className="text-h3 text-fg-muted">{t("empty")}</p>
             <p className="text-sm text-fg-faint">{t("emptyHint")}</p>
             <Link href="/discover" className={buttonClasses("secondary")}>
               {t("discover")}

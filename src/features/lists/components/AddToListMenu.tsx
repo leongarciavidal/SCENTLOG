@@ -24,7 +24,7 @@ export function AddToListMenu({ fragranceId, lists }: { fragranceId: string; lis
         + {t("addToList")}
       </summary>
       <div
-        className="absolute left-0 z-30 mt-2 w-72 border border-rule bg-canvas p-1.5 shadow-[6px_6px_0_0_rgba(27,23,18,0.12)]"
+        className="absolute left-0 z-30 mt-2 w-72 rounded-lg border border-line bg-surface p-1.5 shadow-lg shadow-black/20"
         role="group"
         aria-label={t("addToListTitle")}
       >

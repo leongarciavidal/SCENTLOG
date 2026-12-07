@@ -1143,5 +1143,14 @@
     "discover": "Ir a Descubrir",
     "bell": "Notificaciones",
     "bellNew": "Notificaciones ({count, plural, one {# nueva} other {# nuevas}})"
+  },
+  "Theme": {
+    "label": "Tema",
+    "dark": "Oscuro",
+    "light": "Claro",
+    "switchToLight": "Cambiar a modo claro",
+    "switchToDark": "Cambiar a modo oscuro",
+    "settingsTitle": "Apariencia",
+    "settingsHint": "El modo oscuro es el predeterminado de SCENTLOG. Tu elección se guarda en este dispositivo."
   }
 }

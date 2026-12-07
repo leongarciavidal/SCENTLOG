@@ -25,7 +25,7 @@ export function CommentForm({ reviewId }: { reviewId: string }) {
           maxLength={2000}
           defaultValue={state.values?.body ?? ""}
           placeholder={t("commentPlaceholder")}
-          className="min-h-24 resize-y border border-line-strong bg-canvas/60 px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+          className="min-h-24 resize-y rounded-md border border-line-strong bg-surface px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
         />
         {state.fieldErrors?.body ? (
           <span className="text-sm text-danger">{te(state.fieldErrors.body)}</span>

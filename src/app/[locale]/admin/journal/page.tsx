@@ -69,7 +69,7 @@ export default async function JournalAdminPage({ params, searchParams }: Props) 
       </div>
 
       {articles.length === 0 ? (
-        <p className="py-6 font-serif text-h3 text-fg-muted italic">{t("emptyStatus")}</p>
+        <p className="py-6 text-h3 text-fg-muted">{t("emptyStatus")}</p>
       ) : (
         <ul className="divide-y divide-line border-y border-line">
           {articles.map((a) => (
@@ -80,7 +80,7 @@ export default async function JournalAdminPage({ params, searchParams }: Props) 
               <div className="flex min-w-0 flex-1 flex-col gap-1">
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-fg-faint">
                   {a.is_demo ? <DemoBadge /> : null}
-                  <span className="font-semibold tracking-[0.12em] text-accent uppercase">
+                  <span className="font-semibold tracking-[0.08em] text-accent uppercase">
                     {tj(`categories.${a.category}`)}
                   </span>
                   <span>· {tj(`statuses.${a.status}`)}</span>
@@ -90,7 +90,7 @@ export default async function JournalAdminPage({ params, searchParams }: Props) 
                 </p>
                 <Link
                   href={`/admin/journal/${a.id}`}
-                  className="truncate font-serif text-h3 hover:text-accent"
+                  className="truncate text-h3 hover:text-accent"
                 >
                   {pick(a, "title", locale)}
                 </Link>

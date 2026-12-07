@@ -29,7 +29,7 @@ export function DiaryEntryMeta({
       ) : null}
       <span className="text-fg-muted">{t(`statuses.${status}`)}</span>
       {isPrivate ? (
-        <span className="border border-line-strong px-1.5 py-0.5 text-[0.625rem] tracking-[0.15em] uppercase">
+        <span className="border border-line-strong px-1.5 py-0.5 text-[0.625rem] tracking-[0.08em] uppercase">
           {t("private_badge")}
         </span>
       ) : null}

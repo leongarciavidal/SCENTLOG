@@ -32,9 +32,9 @@ export function PosterCard({ fragrance, meta }: { fragrance: Poster; meta?: Reac
         familySlug={fragrance.family?.slug}
         size="compact"
       />
-      <span className="mt-2.5 hidden flex-col gap-1 border-t border-rule pt-2 sm:flex">
+      <span className="mt-2.5 hidden flex-col gap-0.5 sm:flex">
         <span className="eyebrow truncate">{fragrance.brand.name}</span>
-        <span className="font-serif text-[1.0625rem] leading-[1.15] text-fg group-hover:text-accent">
+        <span className="text-[0.9375rem] leading-snug font-semibold text-fg group-hover:text-accent">
           {fragrance.name}
         </span>
       </span>

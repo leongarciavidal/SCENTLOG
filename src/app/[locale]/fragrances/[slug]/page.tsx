@@ -169,7 +169,7 @@ export default async function FragrancePage({ params }: Props) {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <section className="border-b border-rule">
+      <section className="border-b border-line">
         <Container className="grid gap-10 py-8 sm:py-12 lg:grid-cols-12 lg:gap-16">
           {/* ---------------------------------------------------------- Visual */}
           <div className="mx-auto flex w-full max-w-[18rem] flex-col gap-3 sm:max-w-sm lg:sticky lg:top-24 lg:col-span-5 lg:max-w-none lg:self-start">
@@ -198,17 +198,17 @@ export default async function FragrancePage({ params }: Props) {
 
           {/* --------------------------------------------------------- Details */}
           <div className="flex flex-col gap-10 lg:col-span-7">
-            <header className="flex flex-col gap-4 border-b border-rule pb-8">
+            <header className="flex flex-col gap-3 border-b border-line pb-8">
               <Link
                 href={`/brands/${fragrance.brand.slug}`}
                 className="eyebrow relative z-10 self-start transition-colors hover:text-fg"
               >
                 {fragrance.brand.name}
               </Link>
-              <h1 className="font-serif text-[clamp(2.75rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.02em] text-balance">
+              <h1 className="text-[clamp(2.25rem,4.4vw,3.5rem)] leading-[1.05] font-semibold tracking-[-0.035em] text-balance">
                 {fragrance.name}
               </h1>
-              <p className="font-serif text-h3 text-fg-muted italic">
+              <p className="text-[1.0625rem] text-fg-muted">
                 {tc(fragrance.concentration)}
                 {fragrance.release_year ? ` · ${fragrance.release_year}` : null}
               </p>
@@ -264,9 +264,7 @@ export default async function FragrancePage({ params }: Props) {
             ) : null}
 
             {description ? (
-              <p className="max-w-2xl font-serif text-h3 leading-snug text-fg first-letter:float-left first-letter:mr-2 first-letter:text-[3.6rem] first-letter:leading-[0.8] first-letter:text-accent">
-                {description}
-              </p>
+              <p className="max-w-2xl text-h3 leading-snug text-fg">{description}</p>
             ) : null}
 
             <dl className="grid grid-cols-2 gap-x-6 sm:grid-cols-3">
@@ -333,7 +331,7 @@ export default async function FragrancePage({ params }: Props) {
                     <li key={accord}>
                       <Link
                         href={`/fragrances?accord=${accord}`}
-                        className="font-condensed inline-flex h-8 items-center border border-fg/70 px-3 text-[0.8125rem] font-semibold tracking-[0.08em] text-fg uppercase hover:border-accent hover:bg-accent hover:text-canvas"
+                        className="inline-flex h-8 items-center rounded-full border border-line-strong px-3.5 text-secondary font-medium text-fg-muted hover:border-accent hover:text-fg"
                       >
                         {tr(`accords.${accord as Accord}`)}
                       </Link>
@@ -400,7 +398,7 @@ export default async function FragrancePage({ params }: Props) {
               </div>
             ) : (
               <div className="flex flex-col items-start gap-4 border-y border-rule py-6">
-                <h2 className="font-serif text-h2">{td("title")}</h2>
+                <h2 className="text-h2">{td("title")}</h2>
                 <p className="text-fg-muted">{td("signInPrompt")}</p>
                 <div className="flex flex-wrap gap-3">
                   <Link
@@ -443,7 +441,7 @@ export default async function FragrancePage({ params }: Props) {
             </p>
           )}
           {reviews.length === 0 ? (
-            <p className="max-w-lg font-serif text-h3 text-fg-muted italic">{t("reviewsEmpty")}</p>
+            <p className="max-w-lg text-h3 text-fg-muted">{t("reviewsEmpty")}</p>
           ) : (
             <div className="flex flex-col divide-y divide-line">
               {reviews.map((review) => (
@@ -486,7 +484,7 @@ function Fact({ label, children }: { label: string; children: React.ReactNode })
   return (
     <div className="flex flex-col gap-1.5 border-t border-line py-4">
       <dt className="eyebrow">{label}</dt>
-      <dd className="font-serif text-[1.1875rem] leading-snug text-fg">{children}</dd>
+      <dd className="text-body leading-snug font-medium text-fg">{children}</dd>
     </div>
   );
 }
@@ -504,7 +502,7 @@ function Section({
     <section>
       <Container className="py-12 sm:py-16">
         <div className="rule-title mb-8 items-end">
-          <h2 className="font-serif text-h1">{title}</h2>
+          <h2 className="text-h2">{title}</h2>
           {aside}
         </div>
         {children}

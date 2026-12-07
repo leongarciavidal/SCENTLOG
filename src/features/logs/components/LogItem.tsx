@@ -33,7 +33,7 @@ export async function LogItem({
   return (
     <li className={compact ? "flex gap-3 py-3" : "flex gap-4 py-5 sm:gap-6"}>
       <div className={compact ? "w-9 shrink-0 text-center" : "w-12 shrink-0 text-center"}>
-        <span className="block text-meta font-semibold tracking-[0.12em] text-fg-faint uppercase">
+        <span className="block text-meta font-semibold tracking-[0.08em] text-fg-faint uppercase">
           {format.dateTime(date, { month: "short", timeZone: "UTC" })}
         </span>
         <span
@@ -71,7 +71,7 @@ export async function LogItem({
           className={
             compact
               ? "truncate text-sm font-semibold hover:text-accent"
-              : "font-serif text-h3 hover:text-accent"
+              : "text-h3 hover:text-accent"
           }
         >
           {f.name}

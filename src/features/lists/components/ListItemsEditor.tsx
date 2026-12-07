@@ -60,7 +60,7 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
           }}
           placeholder={t("searchPlaceholder")}
           aria-label={t("searchPlaceholder")}
-          className="h-12 border border-line-strong bg-canvas/60 px-4 text-fg placeholder:text-fg-faint focus:border-fg focus:outline-none"
+          className="h-12 rounded-md border border-line-strong bg-surface px-4 text-fg placeholder:text-fg-faint focus:border-fg focus:outline-none"
         />
         {results.length > 0 ? (
           <ul
@@ -71,7 +71,7 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
               <li key={result.id} className="flex items-center justify-between gap-4 px-4 py-3">
                 <span className="min-w-0">
                   <span className="eyebrow mr-2">{result.brand.name}</span>
-                  <span className="font-serif text-lg">{result.name}</span>
+                  <span className="text-lg">{result.name}</span>
                   <span className="ml-2 text-xs text-fg-faint">
                     {result.concentration.toUpperCase()}
                     {result.release_year ? ` · ${result.release_year}` : ""}
@@ -116,7 +116,7 @@ export function ListItemsEditor({ listId, items }: { listId: string; items: Item
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="eyebrow mr-2 block sm:inline">{item.brand}</span>
-                    <span className="font-serif text-lg">{item.name}</span>
+                    <span className="text-lg">{item.name}</span>
                     <span className="ml-2 text-xs text-fg-faint">
                       {item.concentration.toUpperCase()}
                     </span>
@@ -212,7 +212,7 @@ function ItemNote({ listId, item }: { listId: string; item: Item }) {
         autoFocus
         onChange={(e) => setValue(e.target.value)}
         aria-describedby={`${id}-hint`}
-        className="min-h-16 w-full resize-y border border-line-strong bg-canvas/60 px-3 py-2 text-sm leading-relaxed text-fg focus:border-accent focus:outline-none"
+        className="min-h-16 w-full resize-y rounded-md border border-line-strong bg-surface px-3 py-2 text-sm leading-relaxed text-fg focus:border-accent focus:outline-none"
       />
       <p id={`${id}-hint`} className="text-xs text-fg-faint">
         {failed ? <span className="text-danger">{t("noteError")} </span> : null}

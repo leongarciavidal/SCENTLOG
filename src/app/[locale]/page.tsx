@@ -48,28 +48,23 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
       {ta ? (
         <p
           role="status"
-          className="border-b border-rule bg-surface px-5 py-3 text-center text-sm text-fg-muted"
+          className="border-b border-line bg-surface px-5 py-3 text-center text-sm text-fg-muted"
         >
           {ta("deleted")}
         </p>
       ) : null}
       {/* ------------------------------------------------------------- Masthead */}
-      <section className="border-b border-rule">
-        <Container className="flex items-center justify-between gap-4 border-b border-line py-2.5">
-          <p className="eyebrow">{t("heroEyebrow")}</p>
-          <p className="folio hidden sm:block">
-            {format.dateTime(new Date(), { dateStyle: "long" })}
-          </p>
-        </Container>
-        <Container className="grid gap-10 pt-10 pb-12 sm:pt-14 lg:grid-cols-12 lg:gap-0 lg:pb-16">
-          <div className="flex flex-col justify-between gap-10 lg:col-span-8 lg:pr-12">
-            <h1 className="font-serif text-display text-balance">
+      <section className="border-b border-line">
+        <Container className="grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-12 lg:gap-0 lg:py-20">
+          <div className="flex flex-col gap-8 lg:col-span-7 lg:pr-12">
+            <p className="eyebrow text-accent">{t("heroEyebrow")}</p>
+            <h1 className="-mt-4 max-w-2xl text-display text-balance">
               {t.rich("heroTitle", {
-                em: (chunks) => <em className="text-accent">{chunks}</em>,
+                em: (chunks) => <em className="text-accent not-italic">{chunks}</em>,
               })}
             </h1>
-            <div className="grid gap-6 sm:grid-cols-[1fr_auto] sm:items-end">
-              <p className="max-w-md text-body leading-relaxed text-fg-muted first-letter:float-left first-letter:mr-2 first-letter:font-serif first-letter:text-[3.4rem] first-letter:leading-[0.8] first-letter:text-fg">
+            <div className="flex flex-col items-start gap-6">
+              <p className="max-w-lg text-[1.0625rem] leading-relaxed text-fg-muted">
                 {t("heroBody")}
               </p>
               <Link href="/fragrances" className={buttonClasses("primary", "group")}>
@@ -85,7 +80,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           </div>
 
           {lead ? (
-            <div className="mx-auto w-full max-w-xs lg:col-span-4 lg:max-w-none lg:border-l lg:border-rule lg:pl-10">
+            <div className="mx-auto w-full max-w-xs lg:col-span-4 lg:col-start-9 lg:max-w-none">
               <p className="eyebrow mb-4 flex items-center gap-2">
                 <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
                 {t("leadLabel")}
@@ -97,7 +92,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
       </section>
 
       {/* -------------------------------------------------------------- Pillars */}
-      <section aria-labelledby="pillars-title" className="border-b border-rule">
+      <section aria-labelledby="pillars-title" className="border-b border-line">
         <Container className="py-10 sm:py-14">
           <h2 id="pillars-title" className="section-title mb-8">
             {t("pillarsTitle")}
@@ -108,10 +103,8 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
                 key={key}
                 className="flex flex-col gap-3 border-t border-line py-6 sm:pr-8 lg:border-t-0 lg:border-l lg:py-0 lg:pl-6 lg:first:border-l-0 lg:first:pl-0"
               >
-                <span className="numeral text-[2.75rem] leading-none text-accent italic">
-                  {["i", "ii", "iii", "iv"][index]}.
-                </span>
-                <h3 className="font-serif text-h2">{t(`pillars.${key}.title`)}</h3>
+                <span className="numeral text-secondary text-accent">0{index + 1}</span>
+                <h3 className="text-h3">{t(`pillars.${key}.title`)}</h3>
                 <p className="max-w-xs text-secondary leading-relaxed text-fg-muted">
                   {t(`pillars.${key}.body`)}
                 </p>
@@ -152,7 +145,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
           {items.length > 0 ? (
             <Link
               href="/fragrances"
-              className="link-underline mt-10 inline-block font-serif text-h3 italic"
+              className="link-underline mt-10 inline-block text-sm font-medium text-fg-muted"
             >
               {t("viewAll")} →
             </Link>
@@ -164,7 +157,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
       <JournalHomeSection locale={locale} highlights={journal} />
 
       {/* -------------------------------------------------------------- Reviews */}
-      <section id="reviews" aria-labelledby="reviews-title" className="inverse scroll-mt-16">
+      <section id="reviews" aria-labelledby="reviews-title" className="band scroll-mt-16">
         <Container className="py-14 sm:py-20">
           <SectionHeading
             eyebrow={t("reviewsEyebrow")}
@@ -183,22 +176,16 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
                   key={review.id}
                   className="flex flex-col gap-4 border-t border-line py-8 md:pr-8 lg:border-t-0 lg:border-l lg:py-0 lg:pl-8 lg:first:border-l-0 lg:first:pl-0"
                 >
-                  <span
-                    aria-hidden="true"
-                    className="font-serif text-[4rem] leading-[0.5] text-accent"
-                  >
-                    &ldquo;
-                  </span>
                   <ReviewText
                     reviewId={review.id}
                     body={review.body}
                     language={review.language}
                     translations={review.translations}
-                    className="line-clamp-6 font-serif text-[1.1875rem] leading-[1.45] italic"
+                    className="line-clamp-6 text-body leading-relaxed text-fg"
                   />
                   <div className="mt-auto flex flex-col gap-1 border-t border-line pt-3">
                     <p className="eyebrow">{review.fragrance.brand.name}</p>
-                    <h3 className="font-serif text-h3">
+                    <h3 className="text-h3">
                       <Link href={`/reviews/${review.id}`} className="hover:text-accent">
                         {review.fragrance.name}
                       </Link>
@@ -231,10 +218,10 @@ function SectionHeading({
   aside?: string;
 }) {
   return (
-    <div className="rule-title mb-10 items-end">
+    <div className="rule-title mb-8 items-end">
       <div className="flex flex-col gap-2">
         <p className="eyebrow">{eyebrow}</p>
-        <h2 id={id} className="font-serif text-h1">
+        <h2 id={id} className="text-h2">
           {title}
         </h2>
       </div>
@@ -244,7 +231,7 @@ function SectionHeading({
 }
 
 function EmptyState({ children }: { children: React.ReactNode }) {
-  return <p className="max-w-lg font-serif text-h3 text-fg-muted italic">{children}</p>;
+  return <p className="max-w-lg text-h3 text-fg-muted">{children}</p>;
 }
 
 async function StatusNotice({ result }: { result: QueryResult<unknown> }) {

@@ -8,6 +8,7 @@ import { DeleteAccountForm } from "@/features/account/components/DeleteAccountFo
 import { AvatarUploader } from "@/features/profiles/components/AvatarUploader";
 import { BannerEditor } from "@/features/profiles/components/BannerEditor";
 import { ProfileForm } from "@/features/profiles/components/ProfileForm";
+import { ThemeSwitch } from "@/features/theme/ThemeToggle";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 
@@ -30,6 +31,7 @@ export default async function SettingsProfilePage({
 
   const t = await getTranslations("Settings");
   const ta = await getTranslations("Account");
+  const tt = await getTranslations("Theme");
 
   return (
     <Container className="py-10 sm:py-12">
@@ -37,7 +39,7 @@ export default async function SettingsProfilePage({
         <header className="mb-8 flex flex-col gap-6 border-b border-rule pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="flex flex-col gap-4">
             <p className="eyebrow text-accent">{t("eyebrow")}</p>
-            <h1 className="font-serif text-h1">{t("title")}</h1>
+            <h1 className="text-h1">{t("title")}</h1>
           </div>
           <Link href={`/${profile.username}`} className="link-underline text-sm text-fg-muted">
             {t("viewProfile")}
@@ -65,6 +67,17 @@ export default async function SettingsProfilePage({
               locale: profile.locale,
             }}
           />
+
+          <section
+            aria-labelledby="appearance-title"
+            className="flex flex-col gap-4 border-t border-line pt-10"
+          >
+            <h2 id="appearance-title" className="section-title">
+              {tt("settingsTitle")}
+            </h2>
+            <p className="text-sm text-fg-muted">{tt("settingsHint")}</p>
+            <ThemeSwitch className="self-start" />
+          </section>
 
           <section className="flex flex-col gap-5 border-t border-line pt-10">
             <h2 className="section-title">{t("topFour")}</h2>

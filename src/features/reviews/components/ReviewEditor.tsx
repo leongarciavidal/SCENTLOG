@@ -78,7 +78,7 @@ export function ReviewEditor({
       aria-label={existing ? t("edit") : t("write")}
       className="flex scroll-mt-24 flex-col gap-5 border-t-2 border-rule bg-surface/70 p-5 sm:p-6"
     >
-      <h2 className="font-serif text-h2">{existing ? t("edit") : t("write")}</h2>
+      <h2 className="text-h2">{existing ? t("edit") : t("write")}</h2>
       <FormAlert state={state} />
       <label className="flex flex-col gap-2">
         <span className="eyebrow">{t("bodyLabel")}</span>
@@ -89,7 +89,7 @@ export function ReviewEditor({
           defaultValue={state.values?.body ?? existing?.body ?? ""}
           placeholder={t("bodyPlaceholder")}
           aria-invalid={state.fieldErrors?.body ? true : undefined}
-          className="min-h-36 resize-y border border-line-strong bg-canvas/60 px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
+          className="min-h-36 resize-y rounded-md border border-line-strong bg-surface px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger"
         />
         {state.fieldErrors?.body ? (
           <span className="text-sm text-danger">{te(state.fieldErrors.body)}</span>

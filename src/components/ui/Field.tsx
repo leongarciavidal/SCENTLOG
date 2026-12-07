@@ -7,7 +7,7 @@ import type { ErrorCode } from "@/lib/forms";
 import { cn } from "@/lib/utils";
 
 const CONTROL =
-  "w-full border border-line-strong bg-canvas/60 px-3 text-body text-fg placeholder:text-fg-faint hover:border-fg focus:border-fg focus:bg-canvas focus:shadow-[inset_0_-2px_0_0_var(--color-accent)] focus:outline-none aria-invalid:border-danger sm:text-sm";
+  "w-full rounded-md border border-line-strong bg-surface px-3 text-body text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:ring-2 focus:ring-accent/25 focus:outline-none aria-invalid:border-danger sm:text-sm";
 
 type BaseProps = {
   label: string;
@@ -39,7 +39,7 @@ function FieldShell({
   const t = useTranslations("Forms.errors");
   return (
     <div className="flex flex-col gap-1.5">
-      <label htmlFor={id} className="eyebrow">
+      <label htmlFor={id} className="text-secondary font-medium text-fg-muted">
         {label}
       </label>
       {children}

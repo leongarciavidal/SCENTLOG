@@ -79,10 +79,7 @@ export default async function DiaryPage({ params, searchParams }: Props) {
           <div className="flex flex-col gap-10">
             {byMonth(logs.items).map((group) => (
               <section key={group.key} aria-labelledby={`month-${group.key}`}>
-                <h3
-                  id={`month-${group.key}`}
-                  className="font-serif text-h3 text-fg-muted first-letter:uppercase"
-                >
+                <h3 id={`month-${group.key}`} className="text-h3 text-fg-muted">
                   {format.dateTime(new Date(`${group.key}-01T00:00:00Z`), {
                     month: "long",
                     year: "numeric",

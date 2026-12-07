@@ -106,15 +106,13 @@ export default async function ProfileOverviewPage({ params }: Props) {
                       className="flex aspect-[4/5] flex-col items-center justify-center gap-1 rounded-md border border-dashed border-line-strong bg-surface/40 text-fg-faint hover:border-accent hover:text-accent sm:gap-2"
                     >
                       <span className="text-h3 leading-none sm:text-h2">+</span>
-                      <span className="text-[0.5rem] font-semibold tracking-[0.08em] uppercase sm:text-meta sm:tracking-[0.12em]">
+                      <span className="text-[0.5rem] font-semibold tracking-[0.08em] uppercase sm:text-meta sm:tracking-[0.08em]">
                         {t("addFavorite")}
                       </span>
                     </Link>
                   ) : (
                     <div className="flex aspect-[4/5] items-end rounded-md border border-dashed border-line-strong bg-surface/40 p-2 sm:p-3">
-                      <span className="font-serif text-base text-fg-faint sm:text-h3">
-                        {position}
-                      </span>
+                      <span className="text-base text-fg-faint sm:text-h3">{position}</span>
                     </div>
                   )}
                 </li>

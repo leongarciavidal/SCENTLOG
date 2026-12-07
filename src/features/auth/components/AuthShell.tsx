@@ -23,11 +23,8 @@ export async function AuthShell({
 
   return (
     <Container className="grid min-h-[calc(100dvh-4rem)] gap-16 py-16 lg:grid-cols-12 lg:gap-12 lg:py-0">
-      <aside className="relative hidden flex-col justify-between border-r border-rule lg:col-span-6 lg:flex lg:pt-20 lg:pr-12 lg:pb-20">
-        <span aria-hidden="true" className="font-serif text-[9rem] leading-[0.6] text-accent">
-          &ldquo;
-        </span>
-        <blockquote className="relative max-w-md font-serif text-[2.75rem] leading-[1.08] text-fg italic">
+      <aside className="relative hidden border-r border-line lg:col-span-6 lg:flex lg:items-end lg:pr-12 lg:pb-20">
+        <blockquote className="max-w-md border-l-2 border-accent pl-6 text-h1 text-fg-muted">
           {t("asideQuote")}
         </blockquote>
       </aside>
@@ -36,12 +33,12 @@ export async function AuthShell({
         <div className="mx-auto flex w-full max-w-md flex-col gap-10 lg:mx-0">
           <header className="flex flex-col gap-4">
             <p className="eyebrow text-accent">{eyebrow}</p>
-            <h1 className="font-serif text-h1">{title}</h1>
+            <h1 className="text-h1">{title}</h1>
             {intro ? <p className="leading-relaxed text-fg-muted">{intro}</p> : null}
           </header>
           {children}
           {footer ? (
-            <div className="border-t border-rule pt-6 text-sm text-fg-muted">{footer}</div>
+            <div className="border-t border-line pt-6 text-sm text-fg-muted">{footer}</div>
           ) : null}
         </div>
       </section>

@@ -6,24 +6,24 @@ type Variant = "primary" | "secondary" | "ghost";
 type Size = "sm" | "md";
 
 /**
- * primary   – the one main action of a view (solid ink, oxblood on hover)
- * secondary – every other action (ink outline that fills on hover)
+ * primary   – the one main action of a view (brass)
+ * secondary – every other action (surface with a hairline border)
  * ghost     – low-emphasis actions inside dense UI
  */
 const VARIANTS: Record<Variant, string> = {
-  primary: "bg-fg text-canvas hover:bg-accent",
-  secondary: "border border-fg text-fg hover:bg-fg hover:text-canvas",
+  primary: "bg-accent text-canvas hover:bg-accent-hover",
+  secondary: "border border-line-strong bg-surface text-fg hover:border-fg-faint hover:bg-elevated",
   ghost: "text-fg-muted hover:bg-elevated hover:text-fg",
 };
 
 const SIZES: Record<Size, string> = {
-  sm: "h-8 px-3.5 text-[0.8125rem]",
-  md: "h-10 px-5 text-sm",
+  sm: "h-8 px-3 text-[0.8125rem]",
+  md: "h-10 px-4 text-sm",
 };
 
 export function buttonClasses(variant: Variant = "primary", className?: string, size: Size = "md") {
   return cn(
-    "font-condensed inline-flex shrink-0 items-center justify-center gap-2 font-semibold tracking-[0.08em] whitespace-nowrap uppercase transition-colors duration-200 disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex shrink-0 items-center justify-center gap-2 rounded-md font-semibold whitespace-nowrap transition-colors duration-150 disabled:pointer-events-none disabled:opacity-50",
     SIZES[size],
     VARIANTS[variant],
     className,

@@ -64,7 +64,7 @@ export default async function ReviewPage({ params }: Props) {
         >
           ← {review.fragrance.brand.name} · {review.fragrance.name}
         </Link>
-        <h1 className="mt-4 font-serif text-h1">
+        <h1 className="mt-4 text-h1">
           {t("by", { name: review.author.display_name || review.author.username })}
         </h1>
 
@@ -80,7 +80,7 @@ export default async function ReviewPage({ params }: Props) {
           aria-labelledby="comments"
           className="mt-6 flex flex-col gap-8 border-t border-line pt-10"
         >
-          <h2 id="comments" className="font-serif text-h2">
+          <h2 id="comments" className="text-h2">
             {t("commentsTitle")}
           </h2>
           {comments.length === 0 ? (

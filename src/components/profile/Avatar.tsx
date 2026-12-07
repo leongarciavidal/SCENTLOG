@@ -72,7 +72,7 @@ export function Avatar({
     );
   }
   return (
-    <span aria-hidden="true" className={cn(base, "font-serif text-fg-muted uppercase")}>
+    <span aria-hidden="true" className={cn(base, "text-fg-muted uppercase")}>
       {name.charAt(0)}
     </span>
   );

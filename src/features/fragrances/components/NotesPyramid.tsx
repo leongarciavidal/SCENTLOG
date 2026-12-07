@@ -26,9 +26,7 @@ export async function NotesPyramid({ notes }: { notes: FragranceDetail["notes"] 
             key={layer}
             className="grid grid-cols-[6rem_1fr] gap-4 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-[8rem_1fr]"
           >
-            <dt className="font-serif text-[1.0625rem] text-accent italic">
-              {t(`layers.${layer}`)}
-            </dt>
+            <dt className="eyebrow pt-0.5">{t(`layers.${layer}`)}</dt>
             <dd className="flex flex-wrap gap-x-4 gap-y-1.5">
               {items.map(({ note }) => {
                 const name = localized(note, "name", locale) ?? note.slug;
@@ -37,7 +35,7 @@ export async function NotesPyramid({ notes }: { notes: FragranceDetail["notes"] 
                     key={note.slug}
                     href={`/fragrances?note=${note.slug}`}
                     title={t("noteLink", { note: name })}
-                    className="font-serif text-[1.375rem] leading-tight text-fg decoration-accent decoration-1 underline-offset-4 transition-colors hover:text-accent hover:underline"
+                    className="text-body font-medium text-fg decoration-accent underline-offset-4 hover:text-accent hover:underline"
                   >
                     {name}
                   </Link>

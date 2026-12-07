@@ -1,88 +1,104 @@
 @import "tailwindcss";
 
 /* =============================================================================
-   SCENTLOG — "Le Cahier" design system
+   SCENTLOG design system
    -----------------------------------------------------------------------------
-   The identity of a perfumer's notebook turned into an editorial archive:
-   bone paper, warm ink, a single oxblood accent (sealing wax), hairline rules,
-   square corners, no shadows. Typography carries the brand: Bodoni Moda for
-   everything editorial (titles, names, numbers, quotes) and Archivo — with its
-   width axis — for the interface, condensed for labels and metadata.
+   Two themes, one identity. Dark (warm charcoal) is the default; light (warm
+   off-white) is the alternative. Both are expressed through the same semantic
+   tokens, so components never know which theme is active:
 
-   Components use the semantic utilities (bg-canvas, text-fg-muted, border-line,
-   text-h2…) and never raw hex values. `.inverse` flips the palette for ink
-   sections (footer, feature bands) without touching component code.
-
-   Colour hierarchy
-     canvas    page (bone paper)        surface   a sheet laid on the page
+     canvas    page                     surface   panels, bands, menus
      elevated  inputs, hovered rows     line      hairline   line-strong  controls
-     rule      ink rules (editorial dividers)
-     fg        ink                      fg-muted  secondary  fg-faint  metadata (AA)
-     accent    oxblood: primary actions, active states, ratings, focus
-     moss      secondary mark colour (tags, small details only)
+     rule      section dividers
+     fg        primary text             fg-muted  secondary  fg-faint  metadata (AA)
+     accent    brass: primary actions, active states, ratings, focus
+     moss      secondary mark colour (small details only)
      danger    errors and destructive actions only
+
+   The active theme is `data-theme` on <html>: absent or "dark" = dark,
+   "light" = light. A tiny inline script in the root layout applies the saved
+   choice before the first paint (no flash). See DESIGN.md.
+
+   Type: Inter (SIL OFL), one variable family. Hierarchy comes from size,
+   weight and spacing; headings are semibold with slightly tight tracking.
    ============================================================================= */
 
 @theme {
-  /* Paper */
-  --color-canvas: #efe8da;
-  --color-surface: #e7dfcd;
-  --color-elevated: #ddd3be;
-
-  /* Lines */
-  --color-line: #d2c6ae;
-  --color-line-strong: #8f826b;
-  --color-rule: #1b1712;
-
-  /* Ink */
-  --color-fg: #1b1712;
-  --color-fg-muted: #4a4236;
-  --color-fg-faint: #625849; /* ≥ 4.6:1 on canvas, ≥ 4.5:1 on surface */
-
-  /* Marks */
-  --color-accent: #7a1d2a;
-  --color-accent-hover: #5c1520;
-  --color-moss: #4c5a2b;
-  --color-danger: #a3301e;
-
-  /* Fixed tones for inverse (ink) sections */
-  --color-ink: #1b1712;
-  --color-paper: #efe8da;
+  /* Dark theme (default) */
+  --color-canvas: #141312;
+  --color-surface: #1c1b19;
+  --color-elevated: #252421;
+  --color-line: #2f2d2a;
+  --color-line-strong: #4b4844;
+  --color-rule: #3a3834;
+  --color-fg: #ecebe7;
+  --color-fg-muted: #b8b4ad;
+  --color-fg-faint: #918c84; /* ≥ 5:1 on canvas, ≥ 4.5:1 on elevated */
+  --color-accent: #d2ab6c;
+  --color-accent-hover: #e2c18b;
+  --color-moss: #9db28a;
+  --color-danger: #e5806f;
 
   /* Type */
-  --font-sans: var(--font-archivo), "Helvetica Neue", Arial, ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-bodoni), "Didot", "Bodoni 72", Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  /* Type scale — large contrasts are part of the identity */
-  --text-display: clamp(3rem, 8.5vw, 7.75rem); /* homepage masthead */
-  --text-display--line-height: 0.9;
-  --text-display--letter-spacing: -0.025em;
-  --text-h1: clamp(2.25rem, 4.6vw, 3.75rem);
-  --text-h1--line-height: 1;
-  --text-h1--letter-spacing: -0.015em;
-  --text-h2: clamp(1.625rem, 2.6vw, 2.125rem);
-  --text-h2--line-height: 1.1;
-  --text-h3: 1.3125rem; /* 21px */
-  --text-h3--line-height: 1.25;
+  /* Type scale */
+  --text-display: clamp(2.5rem, 5.6vw, 4.5rem); /* homepage and index headlines */
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  --text-display--font-weight: 650;
+  --text-h1: clamp(2rem, 3.6vw, 2.875rem);
+  --text-h1--line-height: 1.08;
+  --text-h1--letter-spacing: -0.03em;
+  --text-h1--font-weight: 650;
+  --text-h2: clamp(1.375rem, 2vw, 1.75rem);
+  --text-h2--line-height: 1.2;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 600;
+  --text-h3: 1.125rem; /* 18px */
+  --text-h3--line-height: 1.35;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 600;
   --text-body: 1rem; /* 16px */
-  --text-body--line-height: 1.6;
+  --text-body--line-height: 1.65;
   --text-secondary: 0.875rem; /* 14px */
-  --text-secondary--line-height: 1.5;
+  --text-secondary--line-height: 1.55;
   --text-meta: 0.75rem; /* 12px */
-  --text-meta--line-height: 1.35;
+  --text-meta--line-height: 1.4;
 
-  /* Square corners everywhere; only avatars and dots stay round (rounded-full). */
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
-  --radius-xl: 0px;
-  --radius-2xl: 0px;
+  /* Soft, consistent corners */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
 
   --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+/* Light theme: same roles, tuned for a light background (not an inversion). */
+:root[data-theme="light"] {
+  --color-canvas: #f6f5f2;
+  --color-surface: #ffffff;
+  --color-elevated: #eeece7;
+  --color-line: #e4e1db;
+  --color-line-strong: #bdb8af;
+  --color-rule: #d9d5ce;
+  --color-fg: #1d1c1a;
+  --color-fg-muted: #4e4a44;
+  --color-fg-faint: #6a655d; /* ≥ 5:1 on canvas */
+  --color-accent: #8a621f;
+  --color-accent-hover: #6e4d16;
+  --color-moss: #4f6a3a;
+  --color-danger: #b23a2b;
+}
+
 @layer base {
   :root {
+    color-scheme: dark;
+  }
+  :root[data-theme="light"] {
     color-scheme: light;
   }
 
@@ -94,19 +110,12 @@
 
   body {
     @apply bg-canvas font-sans text-body text-fg;
+    font-feature-settings: "cv11", "ss01"; /* Inter: single-storey a, open digits */
     font-variant-numeric: lining-nums;
-    /* A barely-there paper grain (static SVG noise, 1 KB). */
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.05 0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
-  /* Editorial type is Bodoni at its optical size. */
-  .font-serif {
-    font-optical-sizing: auto;
-    font-weight: 400;
   }
 
   ::selection {
-    @apply bg-accent text-canvas;
+    @apply bg-accent/35 text-fg;
   }
 
   :focus-visible {
@@ -121,7 +130,7 @@
   select,
   textarea {
     transition-property: color, background-color, border-color, opacity, text-decoration-color;
-    transition-duration: 180ms;
+    transition-duration: 160ms;
     transition-timing-function: var(--ease-out-soft);
   }
 
@@ -131,21 +140,9 @@
 }
 
 @layer components {
-  /* Ink section: the same components, printed in reverse. */
-  .inverse {
-    --color-canvas: #1b1712;
-    --color-surface: #24201a;
-    --color-elevated: #2f2a22;
-    --color-line: #3d362c;
-    --color-line-strong: #7d7260;
-    --color-rule: #efe8da;
-    --color-fg: #efe8da;
-    --color-fg-muted: #c9bfac;
-    --color-fg-faint: #a89d89;
-    --color-accent: #d98a7c;
-    --color-accent-hover: #ebab9f;
-    background-color: var(--color-canvas);
-    color: var(--color-fg);
+  /* A section set slightly apart from the page (footer, community band). */
+  .band {
+    background-color: var(--color-surface);
   }
 
   /* Read-only star row (RatingStars): one masked element per row. */
@@ -160,38 +157,29 @@
       0 0 / 17px 14px repeat-x;
   }
 
-  /* Archive label: condensed grotesque, uppercase — houses, categories, metadata. */
+  /* Small label above titles: houses, categories, sections. */
   .eyebrow {
-    @apply font-sans text-meta font-semibold tracking-[0.14em] text-fg-muted uppercase;
-    font-stretch: 72%;
+    @apply font-sans text-meta font-semibold tracking-[0.08em] text-fg-faint uppercase;
   }
 
-  /* Condensed grotesque without the caps (nav, buttons, chips). */
-  .font-condensed {
-    font-stretch: 75%;
-  }
-
-  /* Section heading: an italic Bodoni line, like a chapter title in a catalogue. */
+  /* Section heading inside a page. */
   .section-title {
-    @apply font-serif text-h3 tracking-normal text-fg normal-case italic;
+    @apply text-h3 font-semibold tracking-[-0.01em] text-fg normal-case;
   }
 
-  /* Big editorial numerals (ratings, counts, folios). */
+  /* Prominent figures (ratings, counts). */
   .numeral {
-    @apply font-serif tabular-nums;
-    font-variant-numeric: lining-nums tabular-nums;
-    font-optical-sizing: auto;
+    @apply font-semibold tracking-[-0.02em] tabular-nums;
   }
 
-  /* Catalogue folio: "Nº 042". */
+  /* Quiet metadata line: dates, counts, sources. */
   .folio {
-    @apply font-sans text-meta font-medium tracking-[0.08em] text-fg-faint tabular-nums;
-    font-stretch: 72%;
+    @apply text-meta text-fg-faint tabular-nums;
   }
 
-  /* An ink rule with a title sitting on it — the house section divider. */
+  /* A section heading row: title on the left, link or count on the right. */
   .rule-title {
-    @apply flex items-baseline justify-between gap-4 border-t border-rule pt-3;
+    @apply flex items-baseline justify-between gap-4 border-t border-rule pt-4;
   }
 
   /* Underlined text link. */
@@ -201,7 +189,7 @@
 
   /* Gentle reveal for images once they load (opacity only: no layout shift). */
   .fade-in {
-    animation: scentlog-fade 420ms var(--ease-out-soft) both;
+    animation: scentlog-fade 360ms var(--ease-out-soft) both;
   }
 }
 

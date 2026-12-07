@@ -90,7 +90,7 @@ export async function ReviewCard({
             <span className="eyebrow">{review.fragrance.brand.name}</span>
             <Link
               href={`/fragrances/${review.fragrance.slug}`}
-              className="relative z-10 font-serif text-h2 hover:text-accent"
+              className="relative z-10 text-h2 hover:text-accent"
             >
               {review.fragrance.name}
             </Link>
@@ -104,7 +104,7 @@ export async function ReviewCard({
         language={review.language}
         translations={review.translations}
         className={cn(
-          "max-w-3xl font-serif text-[1.1875rem] leading-[1.55] whitespace-pre-line text-fg",
+          "max-w-3xl text-body leading-[1.7] whitespace-pre-line text-fg",
           !full && "line-clamp-6",
         )}
       />
@@ -121,8 +121,8 @@ export async function ReviewCard({
                     key={i}
                     aria-hidden="true"
                     className={cn(
-                      "h-[3px] w-3.5",
-                      i <= (review[key] ?? 0) ? "bg-fg" : "bg-line-strong/50",
+                      "h-1 w-3.5 rounded-full",
+                      i <= (review[key] ?? 0) ? "bg-accent" : "bg-line-strong",
                     )}
                   />
                 ))}

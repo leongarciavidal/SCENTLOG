@@ -120,7 +120,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   };
   const filtered = Boolean(query.q || query.family || query.year);
   const control =
-    "h-9 border border-line-strong bg-canvas/60 px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
+    "h-9 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
 
   return (
     <Container className="flex flex-col gap-8 py-10">

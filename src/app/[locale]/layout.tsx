@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Archivo, Bodoni_Moda } from "next/font/google";
+import { Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -10,22 +10,16 @@ import { hasPublishedJournal } from "@/features/journal/queries";
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/env";
 
+import { THEME_SCRIPT } from "@/features/theme/theme";
+
 import "../globals.css";
 
-// Editorial face: Bodoni Moda (SIL OFL), variable weight + optical size.
-const serif = Bodoni_Moda({
+// One family for everything (SIL OFL): variable weight and optical size, so
+// large headlines and small labels are each drawn at their own size.
+const inter = Inter({
   subsets: ["latin"],
-  style: ["normal", "italic"],
   axes: ["opsz"],
-  variable: "--font-bodoni",
-  display: "swap",
-});
-
-// Interface face: Archivo (SIL OFL), variable weight + width (condensed labels).
-const sans = Archivo({
-  subsets: ["latin"],
-  axes: ["wdth"],
-  variable: "--font-archivo",
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -58,6 +52,7 @@ const CLIENT_NAMESPACES = [
   "Reviews",
   "Settings",
   "Social",
+  "Theme",
   "Wishlist",
 ] as const;
 
@@ -91,7 +86,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   const [t, messages] = await Promise.all([getTranslations("Common"), getMessages()]);
 
   return (
-    <html lang={locale} className={`${serif.variable} ${sans.variable}`}>
+    // suppressHydrationWarning: the theme script below may set data-theme on
+    // <html> before React hydrates; only this element's attributes are exempt.
+    <html lang={locale} className={inter.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="flex min-h-dvh flex-col">
         <NextIntlClientProvider messages={pickMessages(messages, CLIENT_NAMESPACES)}>
           <a

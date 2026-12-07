@@ -23,7 +23,7 @@ export async function ListCard({
         <ListCover list={list} />
       </div>
       <div className="flex flex-col gap-1.5">
-        <h3 className="font-serif text-h3 leading-snug">
+        <h3 className="text-h3 leading-snug">
           <Link
             href={`/lists/${list.id}`}
             className="group-hover:text-accent after:absolute after:inset-0"
@@ -45,7 +45,7 @@ export async function ListCard({
             </>
           ) : null}
           {!list.is_public ? (
-            <span className="border border-line-strong px-1.5 py-0.5 text-[0.625rem] tracking-[0.15em] uppercase">
+            <span className="border border-line-strong px-1.5 py-0.5 text-[0.625rem] tracking-[0.08em] uppercase">
               {t("private")}
             </span>
           ) : null}
