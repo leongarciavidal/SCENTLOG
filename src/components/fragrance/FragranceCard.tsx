@@ -51,7 +51,9 @@ export function FragranceCard({
         tilt={size === "large" ? 1.5 : undefined}
       />
 
-      <div className="mt-3 flex flex-col gap-0.5 transition-transform duration-[var(--duration-state)] ease-[var(--ease-out-soft)] group-hover:-translate-y-0.5">
+      {/* No transform on this block: it would trap the link's full-card overlay
+          (after:inset-0) inside it and make only the text clickable. */}
+      <div className="mt-3 flex flex-col gap-0.5">
         <p className="eyebrow truncate">{fragrance.brand.name}</p>
         <h3
           className={cn(
@@ -61,7 +63,7 @@ export function FragranceCard({
         >
           <Link
             href={`/fragrances/${fragrance.slug}`}
-            className="group-hover:text-accent after:absolute after:inset-0"
+            className="group-hover:text-accent after:absolute after:inset-0 after:z-10"
           >
             {fragrance.name}
           </Link>
