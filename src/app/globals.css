@@ -551,6 +551,60 @@ html[data-theme-switching]::view-transition-new(root) {
   }
 }
 
+/* --- Quick Log dialog -------------------------------------------------------
+   Native <dialog>: top layer, focus trap and Escape for free. Enter/exit use
+   @starting-style + allow-discrete; older browsers simply show/hide. */
+.quicklog {
+  opacity: 0;
+  translate: 0 -8px;
+  scale: 0.98;
+  transition:
+    opacity 160ms var(--ease-out-soft),
+    translate 220ms var(--ease-glide),
+    scale 220ms var(--ease-glide),
+    overlay 220ms allow-discrete,
+    display 220ms allow-discrete;
+}
+.quicklog[open] {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+}
+@starting-style {
+  .quicklog[open] {
+    opacity: 0;
+    translate: 0 -8px;
+    scale: 0.98;
+  }
+}
+.quicklog::backdrop {
+  background: rgb(12 11 10 / 0.5);
+  opacity: 0;
+  backdrop-filter: blur(3px);
+  transition:
+    opacity 200ms var(--ease-out-soft),
+    overlay 220ms allow-discrete,
+    display 220ms allow-discrete;
+}
+.quicklog[open]::backdrop {
+  opacity: 1;
+}
+@starting-style {
+  .quicklog[open]::backdrop {
+    opacity: 0;
+  }
+}
+.quicklog-check path {
+  stroke-dasharray: 24;
+  stroke-dashoffset: 24;
+  animation: quicklog-draw 420ms var(--ease-glide) 80ms forwards;
+}
+@keyframes quicklog-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

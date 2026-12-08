@@ -1285,5 +1285,46 @@
     "copied": "Link copied",
     "notFound": "This layering does not exist or is private.",
     "loginToInteract": "Sign in to like or save"
+  },
+  "QuickLog": {
+    "title": "Quick log",
+    "log": "Log",
+    "logPerfume": "Log perfume",
+    "signInToLog": "Sign in to log fragrances",
+    "shortcutTitle": "Log a fragrance (L)",
+    "placeholder": "Search a fragrance to log...",
+    "results": "Results",
+    "hint": "Type a name or a brand. For example: “aventus” or “tom ford tobacco”.",
+    "noResults": "No fragrances for “{query}”.",
+    "logNowLabel": "Log {name} today",
+    "keys": {
+      "move": "move",
+      "details": "details",
+      "logNow": "log now",
+      "open": "open"
+    },
+    "formTitle": "Log fragrance",
+    "back": "Back to search",
+    "date": "Date",
+    "review": "Review",
+    "optional": "optional",
+    "reviewPlaceholder": "What did you think? (optional)",
+    "hasReview": "You already reviewed this fragrance.",
+    "editReview": "Edit it on its page",
+    "alreadyToday": "You already logged it today. Another log will be added.",
+    "optionalHint": "Rating and review are optional",
+    "save": "Log",
+    "done": "Logged",
+    "reviewSkipped": "You already had a review: it was not changed.",
+    "another": "Log another",
+    "viewFragrance": "View fragrance",
+    "undo": "Undo",
+    "errors": {
+      "sessionExpired": "Your session expired. Please sign in again.",
+      "rateLimited": "Too many logs in a row. Wait a moment.",
+      "invalid": "Check the date and the rating.",
+      "reviewTooLong": "The review is too long.",
+      "unknown": "Could not log it. Please try again."
+    }
   }
 }

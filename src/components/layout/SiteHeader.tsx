@@ -7,6 +7,8 @@ import { hasPublishedJournal } from "@/features/journal/queries";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
+import { QuickLogDialog } from "@/features/quicklog/components/QuickLog";
+import { QuickLogButton } from "@/features/quicklog/components/QuickLogButton";
 import { ThemeToggleButton } from "@/features/theme/ThemeToggle";
 
 import { LocaleSwitcher } from "./LocaleSwitcher";
@@ -58,14 +60,24 @@ export async function SiteHeader() {
                 className={cn(
                   "grow-underline pb-0.5 text-[0.8125rem] font-medium text-fg-muted hover:text-fg sm:text-sm",
                   !item.mobile && (item.wide ? "hidden xl:inline" : "hidden lg:inline"),
+                  // Signed-in phones need the room for "+ Log"; Discover stays in the footer.
+                  item.label === "discover" && profile && "hidden sm:inline",
                 )}
               >
                 {t(item.label)}
               </Link>
             ))}
           </nav>
+          {profile ? (
+            <QuickLogButton signedIn />
+          ) : (
+            <span className="hidden xl:inline-flex">
+              <QuickLogButton signedIn={false} />
+            </span>
+          )}
           <LocaleSwitcher className="hidden sm:flex" />
-          <ThemeToggleButton />
+          {/* Signed in, the theme switch is also in the account menu. */}
+          <ThemeToggleButton className={profile ? "max-[359px]:hidden" : undefined} />
           {profile ? <NotificationsBell userId={profile.id} /> : null}
           {profile ? (
             <UserMenu
@@ -91,6 +103,7 @@ export async function SiteHeader() {
           )}
         </div>
       </Container>
+      {profile ? <QuickLogDialog /> : null}
     </header>
   );
 }

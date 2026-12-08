@@ -4,7 +4,9 @@ import { getFormatter, getTranslations, setRequestLocale } from "next-intl/serve
 import { FragranceCard } from "@/components/fragrance/FragranceCard";
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+import { getCurrentProfile } from "@/features/auth/session";
 import { getFeaturedFragrances, getRandomFragrance } from "@/features/fragrances/queries";
+import { QuickLogButton } from "@/features/quicklog/components/QuickLogButton";
 import type { Metadata } from "next";
 
 import { JournalHomeSection } from "@/features/journal/components/JournalHomeSection";
@@ -26,7 +28,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
   const { locale } = await params;
   setRequestLocale(locale as "en" | "es");
 
-  const [t, format, fragrances, reviews, journal, randomLead] = await Promise.all([
+  const [t, format, fragrances, reviews, journal, randomLead, profile] = await Promise.all([
     getTranslations("Home"),
     getFormatter(),
     getFeaturedFragrances(11),
@@ -34,6 +36,7 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
     getJournalHighlights(4),
     // Hero: a different fragrance from the whole catalogue on every visit.
     getRandomFragrance(),
+    getCurrentProfile(),
   ]);
 
   const items = fragrances.status === "ok" ? fragrances.data.items : [];
@@ -75,15 +78,21 @@ export default async function HomePage({ params, searchParams }: PageProps<"/[lo
               <p className="max-w-lg text-[1.0625rem] leading-relaxed text-fg-muted">
                 {t("heroBody")}
               </p>
-              <Link href="/fragrances" className={buttonClasses("primary", "group")}>
-                {t("heroCta")}
-                <span
-                  aria-hidden="true"
-                  className="transition-transform duration-200 group-hover:translate-x-1"
+              <div className="flex flex-wrap items-center gap-3">
+                {profile ? <QuickLogButton signedIn variant="hero" /> : null}
+                <Link
+                  href="/fragrances"
+                  className={buttonClasses(profile ? "secondary" : "primary", "group h-11 px-5")}
                 >
-                  →
-                </span>
-              </Link>
+                  {t("heroCta")}
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform duration-200 group-hover:translate-x-1"
+                  >
+                    →
+                  </span>
+                </Link>
+              </div>
             </div>
           </div>
 

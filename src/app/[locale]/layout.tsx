@@ -49,6 +49,7 @@ const CLIENT_NAMESPACES = [
   "Logs",
   "Nav",
   "Profile",
+  "QuickLog",
   "ProfileNav",
   "Ratings",
   "ReviewTranslation",

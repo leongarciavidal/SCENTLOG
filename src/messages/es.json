@@ -1285,5 +1285,46 @@
     "copied": "Enlace copiado",
     "notFound": "Este layering no existe o es privado.",
     "loginToInteract": "Inicia sesión para dar me gusta o guardar"
+  },
+  "QuickLog": {
+    "title": "Registro rápido",
+    "log": "Log",
+    "logPerfume": "Log perfume",
+    "signInToLog": "Inicia sesión para registrar perfumes",
+    "shortcutTitle": "Registrar un perfume (L)",
+    "placeholder": "Busca un perfume para registrar...",
+    "results": "Resultados",
+    "hint": "Escribe el nombre o la marca. Por ejemplo: «aventus» o «tom ford tobacco».",
+    "noResults": "No hay perfumes para «{query}».",
+    "logNowLabel": "Registrar {name} hoy",
+    "keys": {
+      "move": "moverse",
+      "details": "detalles",
+      "logNow": "registrar ya",
+      "open": "abrir"
+    },
+    "formTitle": "Registrar perfume",
+    "back": "Volver a la búsqueda",
+    "date": "Fecha",
+    "review": "Reseña",
+    "optional": "opcional",
+    "reviewPlaceholder": "¿Qué te ha parecido? (opcional)",
+    "hasReview": "Ya tienes una reseña de este perfume.",
+    "editReview": "Editarla en su ficha",
+    "alreadyToday": "Ya lo registraste hoy. Se añadirá otro registro.",
+    "optionalHint": "Puntuación y reseña son opcionales",
+    "save": "Registrar",
+    "done": "Registrado",
+    "reviewSkipped": "Ya tenías una reseña: no se ha cambiado.",
+    "another": "Registrar otro",
+    "viewFragrance": "Ver ficha",
+    "undo": "Deshacer",
+    "errors": {
+      "sessionExpired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
+      "rateLimited": "Demasiados registros seguidos. Espera un momento.",
+      "invalid": "Revisa la fecha y la puntuación.",
+      "reviewTooLong": "La reseña es demasiado larga.",
+      "unknown": "No se ha podido registrar. Inténtalo de nuevo."
+    }
   }
 }

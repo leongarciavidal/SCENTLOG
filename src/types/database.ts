@@ -878,6 +878,11 @@ isOneToOne: false
 "normalize_search":
 { Args: { "value": string }; Returns: string
                            },
+"quick_search_fragrances":
+{ Args: { "p_limit"?: number,"p_query": string }; Returns: {
+              "brand_name": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"family_slug": string,"id": string,"image_url": string,"name": string,"release_year": number,"slug": string
+            }[]
+                           },
 "rate_fragrance":
 { Args: { "p_fragrance_id": string,"p_rating": number }; Returns: undefined
                            },

@@ -32,7 +32,7 @@ export async function UserMenu({
       <summary className="flex cursor-pointer list-none items-center gap-2.5 [&::-webkit-details-marker]:hidden">
         <span className="sr-only">{t("account")}:</span>
         <Avatar url={avatarUrl} name={displayName || username} size="sm" />
-        <span className="hidden text-secondary font-semibold text-fg-muted group-open:text-fg hover:text-fg md:inline">
+        <span className="hidden max-w-24 truncate text-secondary font-semibold text-fg-muted group-open:text-fg hover:text-fg md:inline xl:max-w-40">
           {username}
         </span>
         <svg
