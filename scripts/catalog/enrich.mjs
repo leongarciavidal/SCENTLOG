@@ -52,7 +52,12 @@ let changed = 0;
 for (const cand of readFileSync(process.argv[2], "utf8").split("\n")) {
   if (!cand.trim() || cand.startsWith("#")) continue;
   const n = cand.split("|");
-  const hit = index.get(`${n[0]}|${norm(n[1])}|${n[2]}`);
+  // Stores often append the brand ("Ari By Ariana Grande"); retry without it.
+  const bySuffix = `by${n[0].replace(/-/g, "")}`;
+  const bare = norm(n[1]).endsWith(bySuffix) ? norm(n[1]).slice(0, -bySuffix.length) : null;
+  const hit =
+    index.get(`${n[0]}|${norm(n[1])}|${n[2]}`) ??
+    (bare ? index.get(`${n[0]}|${bare}|${n[2]}`) : undefined);
   if (!hit) {
     console.log(`no existing line: ${n[0]} ${n[1]} ${n[2]}`);
     continue;
