@@ -1,0 +1,24 @@
+azzaro|chrome|parfum||||||||||src=https://www.azzaro.com/azzaro-chrome/azzaro-chrome-parfum;verified=2026-12-08;conf=high
+azzaro|forever wanted elixir|other||||||||||src=https://www.azzaro.com/azzaro-forever-wanted-elixir;verified=2026-12-08;conf=high
+azzaro|pour homme intense|other||||||||||src=https://www.azzaro.com/azzaro-pour-homme-intense;verified=2026-12-08;conf=high
+azzaro|pour homme l eau|other||||||||||src=https://www.azzaro.com/azzaro-pour-homme-l-eau;verified=2026-12-08;conf=high
+azzaro|the most wanted intense|edt||||||||||src=https://www.azzaro.com/azzaro-the-most-wanted-eau-de-toilette-intense;verified=2026-12-08;conf=high
+azzaro|cologne|edt||||||||||src=https://www.azzaro.com/pt/azzaro-pour-homme/cologne-eau-de-toilette;verified=2026-12-08;conf=high
+azzaro|eau belle|other||||||||||src=https://www.azzaro.com/eau-belle;verified=2026-12-08;conf=high
+azzaro|eau de parfum|edp||||||||||src=https://www.azzaro.com/azzaro-pour-homme-intense/eau-de-parfum;verified=2026-12-08;conf=high
+azzaro|by night|edp||||||||||src=https://www.azzaro.com/wanted-girl/eau-de-parfum-by-night;verified=2026-12-08;conf=high
+azzaro|intense|edp||||||||||src=https://www.azzaro.com/azzaro-the-most-wanted/eau-de-parfum-intense;verified=2026-12-08;conf=high
+azzaro|eau de toilette|edt||||||||||src=https://www.azzaro.com/azzaro-pour-homme/eau-de-toilette;verified=2026-12-08;conf=high
+azzaro|amber|edt||||||||||src=https://www.azzaro.com/azzaro-pour-homme-sensual-blends/eau-de-toilette-amber;verified=2026-12-08;conf=high
+azzaro|fun|edt||||||||||src=https://www.azzaro.com/time-to-shine-collection/eau-de-toilette-fun;verified=2026-12-08;conf=high
+azzaro|ginger|edt||||||||||src=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-ginger;verified=2026-12-08;conf=high
+azzaro|intense|edt||||||||||src=https://www.azzaro.com/azzaro-the-most-wanted/eau-de-toilette-intense;verified=2026-12-08;conf=high
+azzaro|leather int|edt||||||||||src=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-leather-int;verified=2026-12-08;conf=high
+azzaro|pepper int|edt||||||||||src=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-pepper-int;verified=2026-12-08;conf=high
+azzaro|sea|edt||||||||||src=https://www.azzaro.com/time-to-shine-collection/eau-de-toilette-sea;verified=2026-12-08;conf=high
+azzaro|shine|edt||||||||||src=https://www.azzaro.com/time-to-shine-collection/eau-de-toilette-shine;verified=2026-12-08;conf=high
+azzaro|wild|edt||||||||||src=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-wild;verified=2026-12-08;conf=high
+azzaro|mademoiselle eau tres belle|other||||||||||src=https://www.azzaro.com/en/mademoiselle-eau-tres-belle;verified=2026-12-08;conf=high
+azzaro|mademoiselle eau tres charmante|other||||||||||src=https://www.azzaro.com/en/mademoiselle-eau-tres-charmante;verified=2026-12-08;conf=high
+azzaro|mademoiselle eau tres florale|other||||||||||src=https://www.azzaro.com/en/mademoiselle-eau-tres-florale;verified=2026-12-08;conf=high
+azzaro|parfum|parfum||||||||||src=https://www.azzaro.com/azzaro-the-most-wanted/parfum;verified=2026-12-08;conf=high

@@ -1,0 +1,9 @@
+nishane|extrait de cologne|extrait||||||||||src=https://nishane.com/product-category/fragrances/shop-by-categories/extrait-de-cologne/;verified=2026-12-08;conf=high
+nishane|extrait de parfum|extrait||||||||||src=https://nishane.com/product-category/fragrances/shop-by-categories/extrait-de-parfum/;verified=2026-12-08;conf=high
+nishane|fragrance gifts|other||||||||||src=https://nishane.com/product-category/fragrance-gifts/;verified=2026-12-08;conf=high
+nishane|fragrance gifts for her|other||||||||||src=https://nishane.com/product-category/fragrance-gifts/fragrance-gifts-for-her/;verified=2026-12-08;conf=high
+nishane|fragrance gifts for him|other||||||||||src=https://nishane.com/product-category/fragrance-gifts/fragrance-gifts-for-him/;verified=2026-12-08;conf=high
+nishane|fragrance gifts for home|other||||||||||src=https://nishane.com/product-category/fragrance-gifts/fragrance-gifts-for-home/;verified=2026-12-08;conf=high
+nishane|little luxuries fragrance gifts|other||||||||||src=https://nishane.com/product-category/fragrance-gifts/little-luxuries-fragrance-gifts/;verified=2026-12-08;conf=high
+nishane|rich and intense|other||||||||||src=https://nishane.com/product-category/fragrances/shop-by-categories/rich-and-intense/;verified=2026-12-08;conf=high
+nishane|the extrait de cologne collection|extrait||||||||||src=https://nishane.com/product-category/all-collections/the-extrait-de-cologne-collection/;verified=2026-12-08;conf=high

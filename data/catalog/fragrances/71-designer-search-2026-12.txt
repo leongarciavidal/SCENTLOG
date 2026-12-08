@@ -255,3 +255,79 @@ tom-ford|Velvet Orchid|edp||||||||||src=https://www.tomfordbeauty.com/products/v
 tom-ford|White Suede|edp||||||||||src=https://www.tomfordbeauty.com/products/white-suede-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
 tom-ford|Ombré Leather Reserve|other||||||||||src=https://www.tomfordbeauty.com/products/ombre-leather-reserve;verified=2026-12-08;conf=high;line=tom-ford-signature
 tom-ford|Noir de Noir|edp||||||||||src=https://www.tomfordbeauty.com/products/noir-de-noir-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+#
+# Dolce & Gabbana — official sitemap of dolcegabbana.com (product paths name line and
+#  concentration). Velvet Collection = the house's exclusive line (private tier).
+dolce-gabbana|Devotion|edp|||f|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/devotion/devotion-eau-de-parfum---VT0063VT0009V000.html
+dolce-gabbana|Devotion Intense|edp|||f||||||dg-devotion-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/devotion/devotion-eau-de-parfum-intense/
+dolce-gabbana|My Devotion|edp|||f||||||dg-devotion-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/my-devotion-eau-de-parfum-intense---158058806851755.html
+dolce-gabbana|Devotion for Men|edp|||m|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/herrendufte/devotion-for-men/devotion-for-men-eau-de-parfum---VT00PCVT0009V000.html
+dolce-gabbana|Devotion for Men|parfum|||m||||||dg-devotion-for-men-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/herrendufte/devotion-for-men/devotion-for-men-parfum---VT02V5VT0009V000.html
+dolce-gabbana|Dolce|edp|||f|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/dolce/dolce-eau-de-parfum/
+dolce-gabbana|Dolce Blue Jasmine|edp|||f||||||dg-dolce-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/dolce/dolce-blue-jasmine-eau-de-parfum/
+dolce-gabbana|Dolce Garden|edp|||f||||||dg-dolce-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/dolce/dolce-garden-eau-de-parfum/
+dolce-gabbana|Dolce Magnolia|edp|||f||||||dg-dolce-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/dolce-magnolia-eau-de-parfum---158056669927389.html
+dolce-gabbana|Dolce Peony|edp|||f||||||dg-dolce-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/dolce/dolce-peony-eau-de-parfum/
+dolce-gabbana|Dolce Shine|edp|||f||||||dg-dolce-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/dolce/dolce-shine-eau-de-parfum/
+dolce-gabbana|Dolce & Gabbana|edt|||f|||||||conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-her/classic/dolceandgabbana-eau-de-toilette---VP1801VP1059V000.html
+dolce-gabbana|Pour Femme|edp|||f|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/classic/pour-femme-eau-de-parfum---VP2937VP2439V000.html
+dolce-gabbana|Intenso|edp|||m|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/herrendufte/classic/intenso-eau-de-parfum---VP2929VP2449V000.html
+dolce-gabbana|K by Dolce & Gabbana|edp|||m||||||dg-k-by-dolce-and-gabbana-edt|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-him/k-by-dolceandgabbana/k-by-dolceandgabbana-eau-de-parfum---VP001UVP0009V000.html
+dolce-gabbana|K by Dolce & Gabbana Intense|edp|||m||||||dg-k-by-dolce-and-gabbana-edt|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-him/k-by-dolceandgabbana/k-by-dolceandgabbana-eau-de-parfum-intense---VT00KBVT0009V000.html
+dolce-gabbana|K by Dolce & Gabbana Elixir|other|||m||||||dg-k-by-dolce-and-gabbana-edt|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-him/k-by-dolceandgabbana/k-by-dolceandgabbana-elixir---VT031MVT0009V000.html
+dolce-gabbana|K by Dolce & Gabbana|parfum|||m||||||dg-k-by-dolce-and-gabbana-edt|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-him/k-by-dolceandgabbana/k-by-dolceandgabbana-parfum---VT01MPVT0009V000.html
+dolce-gabbana|Q by Dolce & Gabbana|edp|||f|||||||conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-eau-de-parfum---VP003BVP0009V000.html
+dolce-gabbana|Q by Dolce & Gabbana Intense|edp|||f||||||dg-q-by-dolce-and-gabbana-edp|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-eau-de-parfum-intense---VT00KAVT0009V000.html
+dolce-gabbana|Q by Dolce & Gabbana Elixir|other|||f||||||dg-q-by-dolce-and-gabbana-edp|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-elixir---VT031JVT0009V000.html
+dolce-gabbana|Q by Dolce & Gabbana|parfum|||f||||||dg-q-by-dolce-and-gabbana-edp|conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-parfum---VT01MTVT0009V000.html
+dolce-gabbana|Light Blue|edp|||f||||||dg-light-blue-edt|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/light-blue-eau-de-parfum---158056669925774.html
+dolce-gabbana|Light Blue Summer Vibes|edt|||f||||||dg-light-blue-edt|conf=high;cand=https://www.dolcegabbana.com/en-il/beauty/perfumes-for-her/light-blue/light-blue-summer-vibes-eau-de-toilette---VT007KVT0009V000.html
+dolce-gabbana|Light Blue Capri in Love|edp|||f||||||dg-light-blue-edt|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/light-blue/light-blue-capri-in-love-eau-de-parfum---VT01JGVT0009V000.html
+dolce-gabbana|Light Blue Pour Homme|edp|||m||||||dg-light-blue-pour-homme-edt|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/light-blue-pour-homme-eau-de-parfum---158056669925699.html
+dolce-gabbana|Light Blue Summer Vibes Pour Homme|edt|||m||||||dg-light-blue-pour-homme-edt|conf=high;cand=https://www.dolcegabbana.com/en-il/beauty/perfumes-for-him/light-blue-pour-homme/light-blue-summer-vibes-pour-homme-eau-de-toilette---VT001NVT0009V000.html
+dolce-gabbana|Light Blue Capri in Love Pour Homme|edp|||m||||||dg-light-blue-pour-homme-edt|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/herrendufte/light-blue-pour-homme/light-blue-capri-in-love-pour-homme-eau-de-parfum---VT01HPVT0009V000.html
+dolce-gabbana|The One for Men Intense|edp|||m||||||dg-the-one-for-men-edt|conf=high;cand=https://www.dolcegabbana.com/en-il/beauty/perfumes-for-him/the-one-for-men/the-one-for-men-eau-de-parfum-intense---VP001LVP0009V000.html
+dolce-gabbana|The One for Men Gold|edp|||m||||||dg-the-one-for-men-edt|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/herrendufte/the-one-for-men/the-one-for-men-gold-eau-de-parfum-intense/
+dolce-gabbana|The One for Men|parfum|||m||||||dg-the-one-for-men-edt|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/herrendufte/the-one-for-men/the-one-for-men-parfum---VT0310VT0009V000.html
+dolce-gabbana|The One Intense|edp|||f||||||dg-the-one-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/the-one/the-one-eau-de-parfum-intense---VT031FVT0009V000.html
+dolce-gabbana|The One Gold|edp|||f||||||dg-the-one-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/the-one/the-one-gold-eau-de-parfum-intense/
+dolce-gabbana|The Only One|edp|||f|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/the-one/the-only-one-eau-de-parfum---VP000BVP0009V000.html
+dolce-gabbana|The Only One Intense|edp|||f||||||dg-the-only-one-edp|conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/damendufte/the-one/the-only-one-eau-de-parfum-intense/
+dolce-gabbana|Sicily|edp|||f|||||||conf=high;cand=https://www.dolcegabbana.com/en-il/beauty/perfumes-for-her/sicily/sicily-eau-de-parfum---VP000HVP0009V000.html
+dolce-gabbana|Masculine|edp|||m|||||||conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/re-edition-collection/masculine-re-edition-eau-de-parfum---VT01IJVT0009V000.html
+dolce-gabbana|Velvet Amber Skin|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-amber-skin-eau-de-parfum---VP0000VP2659V000.html
+dolce-gabbana|Velvet Amber Sun|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-amber-sun-eau-de-parfum---VP0000VP2699V000.html
+dolce-gabbana|Velvet Black Patchouli|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-black-patchouli-eau-de-parfum---VP002BVP0009V000.html
+dolce-gabbana|Velvet Blue Musk|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-blue-musk-eau-de-parfum---VP0014VP0009V000.html
+dolce-gabbana|Velvet Crystal Smoke|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-crystal-smoke-eau-de-parfum---VT034LVT0009V000.html
+dolce-gabbana|Velvet Desert Oud|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-desert-oud-eau-de-parfum---VP6974VP2439V000.html
+dolce-gabbana|Velvet Desire|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-desire--eau-de-parfum---VP5696VP2429V000.html
+dolce-gabbana|Velvet Exotic Leather|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-exotic-leather--eau-de-parfum---VP3342VP2459V000.html
+dolce-gabbana|Velvet Honey Santal|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-honey-santal-eau-de-parfum---VT02XVVT0009V000.html
+dolce-gabbana|Velvet Incenso|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/en-il/beauty/velvet-collection/velvet-incenso-eau-de-parfum---VP0007VP0009V000.html
+dolce-gabbana|Velvet Infusion|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-infusion-eau-de-parfum---VT00VPVT0009V000.html
+dolce-gabbana|Velvet Mughetto|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-mughetto-eau-de-parfum---VP001VVP0009V000.html
+dolce-gabbana|Velvet Passion Oud|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-passion-oud-eau-de-parfum---VT02Y1VT0009V000.html
+dolce-gabbana|Velvet Rose|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-rose-eau-de-parfum---VP2981VP2449V000.html
+dolce-gabbana|Velvet Tender Oud|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/de-at/beauty/velvet-collection/velvet-tender-oud-eau-de-parfum---VP6975VP2439V000.html
+dolce-gabbana|Velvet Vetiver|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/en-il/beauty/velvet-collection/velvet-vetiver--eau-de-parfum---VP5697VP2429V000.html
+dolce-gabbana|Velvet Zafferano|edp|||u|||||||line=dg-velvet-collection;conf=high;cand=https://www.dolcegabbana.com/en-ad/beauty/velvet-collection/velvet-zafferano-eau-de-parfum---VT00ULVT0009V000.html
+#
+# Rabanne — official sitemap of rabanne.com.
+rabanne|1 Million Elixir|other|||m||||||rabanne-1-million-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/1-million-elixir--000000000065177272
+rabanne|1 Million Night Elixir|other|||m||||||rabanne-1-million-edt|conf=high;cand=https://www.rabanne.com/be/fr/fragrance/p/1-million-night-elixir--000000000065228304
+rabanne|Million Gold Elixir|other|||m|||||||conf=high;cand=https://www.rabanne.com/be/fr/fragrance/p/million-gold-elixir--000000000065215777
+rabanne|Million Gold for Her|parfum|||f|||||||conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/million-gold-for-her-parfum--000000000065215864
+rabanne|Lady Million Empire|edp|||f||||||rabanne-lady-million-edp|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/lady-million-empire-eau-de-parfum-30-ml--000000000065144171
+rabanne|Black XS|edt|||m|||||||conf=high;cand=https://www.rabanne.com/uk/en_GB/fragrance/p/black-xs-eau-de-toilette-for-men--000000000065150134
+rabanne|Black XS for Her|edp|||f|||||||conf=high;cand=https://www.rabanne.com/uk/en_GB/fragrance/p/black-xs-for-her-eau-de-parfum-for-women--000000000065119652
+rabanne|Fame|parfum|||f|||||||conf=high;cand=https://www.rabanne.com/be/fr/fragrance/p/fame-parfum--000000000065188743
+rabanne|Fame Intense|other|||f||||||rabanne-fame-parfum|conf=high;cand=https://www.rabanne.com/us/en_US/fragrance/p/fame-intense--000000000065250039
+rabanne|Invictus Elixir|other|||m||||||rabanne-invictus-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/invictus-elixir--000000000065228348
+rabanne|Invictus|parfum|||m||||||rabanne-invictus-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/invictus-parfum--000000000065199569
+rabanne|Olympéa Elixir|other|||f||||||rabanne-olympea-edp|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/olympea-elixir--000000000065228778
+rabanne|Olympéa|parfum|||f||||||rabanne-olympea-edp|conf=high;cand=https://www.rabanne.com/be/fr/fragrance/p/olympea-parfum--000000000065199562
+rabanne|Phantom|parfum|||m||||||rabanne-phantom-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/phantom-parfum--000000000065188736
+rabanne|Phantom Elixir|other|||m||||||rabanne-phantom-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/phantom-elixir--000000000065215596
+rabanne|Phantom Intense|other|||m||||||rabanne-phantom-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/phantom-intense--000000000065200223
+rabanne|Oud Montaigne|extrait|||u|||||||conf=high;cand=https://www.rabanne.com/be/fr/fragrance/p/oud-montaigne-extrait--000000000065252295
