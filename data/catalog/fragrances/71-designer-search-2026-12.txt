@@ -569,3 +569,96 @@ guerlain|Néroli Plein Sud|edp|||u|||||||conf=medium;line=guerlain-l-art-et-la-m
 guerlain|Herbes Troublantes|edp|||u|||||||conf=medium;line=guerlain-l-art-et-la-matiere;cand=https://www.guerlain.com/us/en-us/c/lart-et-la-matiere-collection.html
 guerlain|Eau de Tulle|edp|||u|||||||conf=medium;line=guerlain-l-art-et-la-matiere;cand=https://www.guerlain.com/us/en-us/c/lart-et-la-matiere-collection.html
 guerlain|Tonka Sarrapia Extrait 75|extrait|||u|||||||conf=medium;line=guerlain-l-art-et-la-matiere
+
+# --- Versace, Gucci, BOSS, Ralph Lauren (official sites via search; sites block automated access) ---
+versace|Eros|parfum|||m||||||versace-eros-edt|conf=medium;cand=https://www.versace.com/us/en/fragrances/
+versace|Eros Energy|edp|||m||||||versace-eros-edt|conf=medium;cand=https://www.versace.com/us/en/fragrances/
+versace|Dylan Blue Pour Femme|edp|||f|||||||conf=medium;cand=https://www.versace.com/us/en/dylan-blue-pour-femme-edp-50-ml/R702030-R050MLS.html
+versace|Dylan Purple|edp|||f|||||||conf=medium;cand=https://www.versace.com/us/en/women/accessories/fragrances-body-care/dylan-collection-for-her/
+versace|Dylan Turquoise|edt|||f|||||||conf=medium;cand=https://www.versace.com/us/en/women/accessories/fragrances-body-care/dylan-turquoise/dylan-turquoise-edt-100-ml-blue/R702132-R100MLS_RNUL.html
+versace|Yellow Diamond|edt|||f|||||||conf=medium;cand=https://www.versace.com/us/en/fragrances/
+gucci|Flora Gorgeous Gardenia|edp|||f||||||gucci-flora-by-gucci-edt|conf=medium
+gucci|Flora Gorgeous Gardenia Intense|edp|||f||||||gucci-flora-gorgeous-gardenia-edp|conf=medium;cand=https://www.gucci.com/us/en/pr/beauty/beauty-makeup/gucci-flora-gorgeous-gardenia-intense-100ml-eau-de-parfum-p-827184999990099
+gucci|Guilty Elixir de Parfum Pour Femme|other|||f||||||gucci-guilty-pour-femme-edt|conf=medium
+gucci|Guilty Elixir de Parfum Pour Homme|other|||m||||||gucci-guilty-pour-homme-edt|conf=medium
+hugo-boss|Boss Bottled Elixir|other|||m||||||boss-boss-bottled-edt|conf=medium;cand=https://www.hugoboss.com/boss-bottled-elixir-eau-de-parfum-100ml/hbeu58129503_999.html
+hugo-boss|Boss Bottled Absolu|parfum|||m||||||boss-boss-bottled-edt|conf=medium;cand=https://www.hugoboss.com/boss-bottled-absolu-parfum-intense-100ml/hbeu58139181_999.html
+hugo-boss|Boss Bottled|edp|||m||||||boss-boss-bottled-edt|conf=medium
+hugo-boss|Boss Bottled|parfum|||m||||||boss-boss-bottled-edt|conf=medium
+hugo-boss|Boss The Scent Elixir|edp|||m||||||boss-boss-the-scent-edt|conf=medium;cand=https://www.hugoboss.com/us/boss-the-scent-elixir-eau-de-parfum-50-ml/hbna58132410_999.html
+hugo-boss|Boss The Scent Intense|edp|||m||||||boss-boss-the-scent-edt|conf=medium
+hugo-boss|Boss The Scent Le Parfum for Her|parfum|||f|||||||conf=medium
+hugo-boss|Boss Alive Intense|edp|||f||||||boss-boss-alive-edp|conf=medium
+hugo-boss|Boss Alive Absolu|parfum|||f||||||boss-boss-alive-edp|conf=medium
+ralph-lauren|Polo Red|edp|||m||||||rl-polo-red-edt|conf=medium;cand=https://www.ralphlaurenfragrances.com/en_US/men/polo-red/
+ralph-lauren|Polo Red|parfum|||m||||||rl-polo-red-edt|conf=medium;cand=https://www.ralphlaurenfragrances.com/en_US/men/polo-red/
+ralph-lauren|Polo Red Extreme|edp|||m||||||rl-polo-red-edt|conf=medium;cand=https://www.ralphlaurenfragrances.com/en_US/men/polo-red/
+ralph-lauren|Ralph's Club|parfum|||m||||||rl-ralph-s-club-edp|conf=medium;cand=https://www.ralphlaurenfragrances.com/en_US/men-ralphs-club/
+ralph-lauren|Polo 67|edt|||m|||||||conf=medium
+ralph-lauren|Polo 67|edp|||m||||||rl-polo-67-edt|conf=medium
+ralph-lauren|Polo 67 Extreme|edp|||m||||||rl-polo-67-edt|conf=medium
+gucci|Mandarino Assoluto|other|||u|||||||conf=medium;line=gucci-alchemists-garden;cand=https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances
+gucci|Ambrosia del Deserto|other|||u|||||||conf=medium;line=gucci-alchemists-garden;cand=https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances
+gucci|Vanilla Firenze|other|||u|||||||conf=medium;line=gucci-alchemists-garden;cand=https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances
+gucci|Rosa Sublime|other|||u|||||||conf=medium;line=gucci-alchemists-garden;cand=https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances
+gucci|Osmanthus Nectar|other|||u|||||||conf=medium;line=gucci-alchemists-garden;cand=https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances
+
+# --- Valentino, Bvlgari, Mugler, Montblanc (official sites via search) ---
+valentino|Uomo Born in Roma Coral Fantasy|edt|||m||||||valentino-uomo-born-in-roma-edt|conf=medium;cand=https://www.valentino-beauty.us/fragrances/fragrances-men/fragrances-men-born-in-roma-coral/born-in-roma-uomo-coral-fantasy-eau-de-toilette-MPL01750.html
+valentino|Uomo Born in Roma Green Stravaganza|edt|||m||||||valentino-uomo-born-in-roma-edt|conf=medium;cand=https://www.valentino-beauty.us/fragrances/fragrances-men/fragrances-men-green-stravaganza/born-in-roma-uomo-green-stravaganza-MPL02141.html
+valentino|Uomo Born in Roma Yellow Dream|edt|||m||||||valentino-uomo-born-in-roma-edt|conf=medium
+valentino|Uomo Born in Roma Extradose|other|||m||||||valentino-uomo-born-in-roma-edt|conf=medium;discontinued
+valentino|Donna Born in Roma Green Stravaganza|edp|||f||||||valentino-donna-born-in-roma-edp|conf=medium
+bvlgari|Man in Black|parfum|||m||||||bvlgari-man-in-black-edp|conf=medium;cand=https://www.bulgari.com/en-us/fragrances/bvlgari-man
+bvlgari|Man Wood Essence|parfum|||m||||||bvlgari-man-wood-essence-edp|conf=medium;cand=https://www.bulgari.com/en-us/fragrances/bvlgari-man
+bvlgari|Tygar|edp|||u|||||||conf=medium;line=bvlgari-le-gemme
+bvlgari|Tygar|extrait|||u||||||bvlgari-tygar-edp|conf=medium;line=bvlgari-le-gemme
+bvlgari|Kobraa|edp|||u|||||||conf=medium;line=bvlgari-le-gemme
+bvlgari|Orom|edp|||u|||||||conf=medium;line=bvlgari-le-gemme
+mugler|Angel Elixir|edp|||f||||||mugler-angel-edp|conf=medium
+mugler|Angel Nova|edp|||f||||||mugler-angel-edp|conf=medium
+mugler|Angel|edt|||f||||||mugler-angel-edp|conf=medium
+mugler|Alien Goddess|edp|||f||||||mugler-alien-edp|conf=medium
+mugler|Alien Goddess Intense|edp|||f||||||mugler-alien-goddess-edp|conf=medium
+mugler|A*Men Pure Malt|edt|||m||||||mugler-a-men-edt|conf=medium
+mugler|A*Men Pure Wood|edt|||m||||||mugler-a-men-edt|conf=medium
+montblanc|Legend Red|edp|||m||||||montblanc-legend-edt|conf=medium;cand=https://www.montblanc.com/en-us/fragrances/collection/legend
+montblanc|Legend Night|edp|||m||||||montblanc-legend-edt|conf=medium;cand=https://www.montblanc.com/en-us/fragrances/collection/legend
+montblanc|Legend Blue|edp|||m||||||montblanc-legend-edt|conf=medium
+montblanc|Explorer Platinum|edp|||m||||||montblanc-explorer-edp|conf=medium
+
+# --- Lancôme, Calvin Klein, Jimmy Choo, Kenzo (official sites via search) ---
+lancome|La Vie est Belle L'Elixir|other|||f||||||lancome-la-vie-est-belle-edp|conf=medium;cand=https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/
+lancome|La Vie est Belle Iris Absolu|edp|||f||||||lancome-la-vie-est-belle-edp|conf=medium;cand=https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/
+lancome|La Vie est Belle Vanille Nude|other|||f||||||lancome-la-vie-est-belle-edp|conf=medium
+lancome|La Vie est Belle Very Cherry|other|||f||||||lancome-la-vie-est-belle-edp|conf=medium
+lancome|Idôle Now|other|||f||||||lancome-idole-edp|conf=medium
+lancome|Idôle Power|edp|||f||||||lancome-idole-edp|conf=medium
+lancome|Idôle Peach 'N Roses|other|||f||||||lancome-idole-edp|conf=medium
+lancome|La Nuit Trésor|edp|||f||||||lancome-tresor-edp|conf=medium
+lancome|Trésor Midnight Rose|edp|||f||||||lancome-tresor-edp|conf=medium
+lancome|Magie Noire|other|||f|||||||conf=medium
+lancome|Poême|other|||f|||||||conf=medium
+lancome|Miracle|other|||f|||||||conf=medium
+lancome|Hypnôse|other|||f|||||||conf=medium
+calvin-klein|Eternity Aromatic Essence for Women|parfum|||f||||||ck-eternity-edp|conf=medium;cand=https://www.calvinklein.us/en/women/fragrance/fragrance/eternity-aromatic-essence-for-women/LX000727-000.html
+calvin-klein|Eternity Aromatic Essence for Men|parfum|||m||||||ck-eternity-for-men-edt|conf=medium;cand=https://www.calvinklein.co.uk/eternity-aromatic-essence-for-men-50ml-9350185151mul
+calvin-klein|CK One Essence|parfum|||u||||||ck-ck-one-edt|conf=medium;cand=https://www.calvinklein.us/en/men/fragrance/fragrance/ck-one-essence-parfum-intense/LX000330-000.html
+jimmy-choo|Man Intense|edt|||m||||||jimmy-choo-man-edt|conf=medium;cand=https://us.jimmychoo.com/en/men/fragrance/man-intense-100ml/jimmy-choo-man-intense-100ml-MINTENSE100MLFDBG101224.html
+jimmy-choo|Man Blue|other|||m||||||jimmy-choo-man-edt|conf=medium;cand=https://us.jimmychoo.com/en/men/fragrance/
+jimmy-choo|Man Ice|other|||m||||||jimmy-choo-man-edt|conf=medium;cand=https://us.jimmychoo.com/en/men/fragrance/
+jimmy-choo|Man|parfum|||m||||||jimmy-choo-man-edt|conf=medium
+jimmy-choo|Urban Hero|edp|||m|||||||conf=medium;cand=https://us.jimmychoo.com/en/urbanhero-fragrance.html
+jimmy-choo|I Want Choo|edp|||f|||||||conf=medium;cand=https://us.jimmychoo.com/en/i-want-choo-100ml/jimmy-choo-i-want-choo-eau-de-parfum-100ml-JCIWANTCHOO100MLFJCP061698.html
+jimmy-choo|I Want Choo Le Parfum|parfum|||f||||||jimmy-choo-i-want-choo-edp|conf=medium
+jimmy-choo|Rose Passion|other|||f|||||||conf=medium
+kenzo|Flower by Kenzo L'Absolue|edp|||f|Alberto Morillas|||||kenzo-flower-by-kenzo-edp|conf=medium
+kenzo|Flower by Kenzo|edt|||f||||||kenzo-flower-by-kenzo-edp|conf=medium
+kenzo|Flower by Kenzo Poppy Bouquet|edt|||f|Dora Baghriche|||||kenzo-flower-by-kenzo-edp|conf=medium
+kenzo|Flower by Kenzo Poppy Bouquet|edp|||f||||||kenzo-flower-by-kenzo-poppy-bouquet-edt|conf=medium
+kenzo|Kenzo World|edp|||f|||||||conf=medium;cand=https://kenzoparfums.com/us/en/kenzo-world
+kenzo|Kenzo World|edt|||f||||||kenzo-kenzo-world-edp|conf=medium
+kenzo|Kenzo World Intense|edp|||f||||||kenzo-kenzo-world-edp|conf=medium
+kenzo|Kenzo Homme Intense|edt|||m|Quentin Bisch|||||kenzo-kenzo-homme-edt|conf=medium;cand=https://www.kenzoparfums.com/fr/en/fragrance/homme/kenzo-homme/kenzo-homme-eau-de-toilette-intense/K10200032.html
+kenzo|Kenzo Homme|edp|||m||||||kenzo-kenzo-homme-edt|conf=medium
+kenzo|Kenzo Homme Marine|edt|||m||||||kenzo-kenzo-homme-edt|conf=medium

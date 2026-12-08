@@ -117,3 +117,12 @@ sniff-london|Sniff London|GB|niche||sniff
 # --- Added 2026-12-07 (Penhaligon's: founding year and country from its official site, "Established 1870") ---
 penhaligons|Penhaligon's|GB|niche|1870|
 sospiro|Sospiro||niche||
+# --- Added 2026-12-08 (catalogue expansion; founding year only where widely documented) ---
+moschino|Moschino|IT|designer|1983|
+ferragamo|Ferragamo|IT|designer|1927|
+coach|Coach|US|designer|1941|
+mercedes-benz|Mercedes-Benz|DE|designer||
+bentley|Bentley|GB|designer||
+abercrombie-fitch|Abercrombie & Fitch|US|designer|1892|
+electimuss|Electimuss|GB|niche||
+theodoros-kalotinis|Theodoros Kalotinis|GR|niche||

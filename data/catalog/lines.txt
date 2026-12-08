@@ -15,3 +15,5 @@ dior-la-collection-privee|dior|La Collection Privée Christian Dior|private
 ysl-le-vestiaire-des-parfums|yves-saint-laurent|Le Vestiaire des Parfums|private
 chanel-les-exclusifs|chanel|Les Exclusifs de Chanel|private
 guerlain-l-art-et-la-matiere|guerlain|L'Art & La Matière|private
+gucci-alchemists-garden|gucci|The Alchemist's Garden|private
+bvlgari-le-gemme|bvlgari|Le Gemme|private

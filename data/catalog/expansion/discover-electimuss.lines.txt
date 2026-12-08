@@ -1,0 +1,35 @@
+electimuss|Alkout|other||||||||||src=https://www.electimuss.com/products/alkout;verified=2026-12-08;conf=high
+electimuss|Amber Aquilaria|other||||||||||src=https://www.electimuss.com/products/amber-aquilaria;verified=2026-12-08;conf=high
+electimuss|Amber Bloom|other||||||||||src=https://www.electimuss.com/products/amber-bloom;verified=2026-12-08;conf=high
+electimuss|Aquila Absolute|other||||||||||src=https://www.electimuss.com/products/aquila-absolute;verified=2026-12-08;conf=high
+electimuss|Astrum Nova|other||||||||||src=https://www.electimuss.com/products/astrum-nova;verified=2026-12-08;conf=high
+electimuss|Aurora|other||||||||||src=https://www.electimuss.com/products/aurora;verified=2026-12-08;conf=high
+electimuss|Auster|other||||||||||src=https://www.electimuss.com/products/auster;verified=2026-12-08;conf=high
+electimuss|Black Caviar|other||||||||||src=https://www.electimuss.com/products/black-caviar;verified=2026-12-08;conf=high
+electimuss|Capua|other||||||||||src=https://www.electimuss.com/products/capua;verified=2026-12-08;conf=high
+electimuss|Caspian Cherry|other||||||||||src=https://www.electimuss.com/products/caspian-cherry;verified=2026-12-08;conf=high
+electimuss|Celestial|other||||||||||src=https://www.electimuss.com/products/celestial;verified=2026-12-08;conf=high
+electimuss|Cupid's Kiss|other||||||||||src=https://www.electimuss.com/products/cupids-kiss;verified=2026-12-08;conf=high
+electimuss|Fortuna|other||||||||||src=https://www.electimuss.com/products/fortuna;verified=2026-12-08;conf=high
+electimuss|Gladiator Oud|other||||||||||src=https://www.electimuss.com/products/gladiator-oud;verified=2026-12-08;conf=high
+electimuss|Imperium|other||||||||||src=https://www.electimuss.com/products/imperium;verified=2026-12-08;conf=high
+electimuss|Jupiter|other||||||||||src=https://www.electimuss.com/products/jupiter;verified=2026-12-08;conf=high
+electimuss|MCX|other||||||||||src=https://www.electimuss.com/products/mcx;verified=2026-12-08;conf=high
+electimuss|Mercurial Cashmere|other||||||||||src=https://www.electimuss.com/products/mercurial-cashmere;verified=2026-12-08;conf=high
+electimuss|Moroccan Medjool|other||||||||||src=https://www.electimuss.com/products/moroccan-medjool;verified=2026-12-08;conf=high
+electimuss|Octavian|other||||||||||src=https://www.electimuss.com/products/octavian;verified=2026-12-08;conf=high
+electimuss|Patchouli of the Underworld|other||||||||||src=https://www.electimuss.com/products/patchouli-of-the-underworld;verified=2026-12-08;conf=high
+electimuss|Persephone's Patchouli|other||||||||||src=https://www.electimuss.com/products/persephones-patchouli;verified=2026-12-08;conf=high
+electimuss|Pomona Vitalis|other||||||||||src=https://www.electimuss.com/products/pomona-vitalis;verified=2026-12-08;conf=high
+electimuss|Puritas|other||||||||||src=https://www.electimuss.com/products/puritas;verified=2026-12-08;conf=high
+electimuss|Reverie Haze|other||||||||||src=https://www.electimuss.com/products/reverie-haze;verified=2026-12-08;conf=high
+electimuss|Rhodanthe|other||||||||||src=https://www.electimuss.com/products/rhodanthe;verified=2026-12-08;conf=high
+electimuss|Silvanus|other||||||||||src=https://www.electimuss.com/products/silvanus;verified=2026-12-08;conf=high
+electimuss|Spice d'Arno|other||||||||||src=https://www.electimuss.com/products/spice-darno;verified=2026-12-08;conf=high
+electimuss|Summanus|other||||||||||src=https://www.electimuss.com/products/summanus;verified=2026-12-08;conf=high
+electimuss|Trajan|other||||||||||src=https://www.electimuss.com/products/trajan;verified=2026-12-08;conf=high
+electimuss|Trajan Noir|other||||||||||src=https://www.electimuss.com/products/trajan-noir;verified=2026-12-08;conf=high
+electimuss|Vanilla Edesia|other||||||||||src=https://www.electimuss.com/products/vanilla-edesia;verified=2026-12-08;conf=high
+electimuss|Vesper Reverie|other||||||||||src=https://www.electimuss.com/products/vesper-reverie;verified=2026-12-08;conf=high
+electimuss|Vici Leather|other||||||||||src=https://www.electimuss.com/products/vici-leather;verified=2026-12-08;conf=high
+electimuss|Vixere|other||||||||||src=https://www.electimuss.com/products/vixere;verified=2026-12-08;conf=high

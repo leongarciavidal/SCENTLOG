@@ -1,0 +1,140 @@
+# New brands added 2026-12-08. Shopify products.json (src=, verified) for Moschino and Electimuss;
+# official sitemap product URLs (cand=, pending review) for Theodoros Kalotinis. Years, notes and perfumers left blank.
+
+# --- Moschino (official Shopify store) ---
+moschino|Pink Fresh Couture|edt|||f|||||||src=https://www.moschino.com/products/pink-fresh-couture-50-ml1-7-o-z-eau-de-toilette-rosa-eur6tpink-fresh6t3050;verified=2026-12-08;conf=high
+moschino|Toy 2|edp|||f|||||||src=https://www.moschino.com/products/toy-2-100-ml-eau-de-parfum-oro-eur6vtoy-26v32100;verified=2026-12-08;conf=high
+moschino|Toy 2 Bubble Gum|edt|||f||||||moschino-toy-2-edp|src=https://www.moschino.com/products/toy-2-bubble-gum-50-ml-eau-de-toilette-fucsia-eur6x306xtoy2bubblegum500;verified=2026-12-08;conf=high
+moschino|Toy 2 Gummy|edp|||f||||||moschino-toy-2-edp|src=https://www.moschino.com/products/toy-2-gummy-30-ml-eau-de-parfum-multicolor-eur6003281000;verified=2026-12-08;conf=high
+moschino|Toy 2 Pearl|edp|||f||||||moschino-toy-2-edp|src=https://www.moschino.com/products/toy-2-pearl-100-ml-eau-de-parfum-multicolor-eur6y321000;verified=2026-12-08;conf=high
+moschino|Toy 2 Yummy|edp|||f||||||moschino-toy-2-edp|src=https://www.moschino.com/products/toy-2-yummy-30-ml-eau-de-parfum-multicolor-eur6002281000;verified=2026-12-08;conf=high
+moschino|Toy Boy|edp|||m|||||||src=https://www.moschino.com/products/toy-boy-50-ml-eau-de-parfum-nero-eur6wtoyboy6w0850;verified=2026-12-08;conf=high
+moschino|Toy Boy 2|edp|||m||||||moschino-toy-boy-edp|src=https://www.moschino.com/products/toy-boy-2-100-ml-eau-de-parfum-nero-eur6001101000;verified=2026-12-08;conf=high
+
+# --- Electimuss (official Shopify store) ---
+electimuss|Alkout|other|||u|||||||src=https://www.electimuss.com/products/alkout;verified=2026-12-08;conf=high
+electimuss|Amber Aquilaria|other|||u|||||||src=https://www.electimuss.com/products/amber-aquilaria;verified=2026-12-08;conf=high
+electimuss|Amber Bloom|other|||u|||||||src=https://www.electimuss.com/products/amber-bloom;verified=2026-12-08;conf=high
+electimuss|Aquila Absolute|other|||u|||||||src=https://www.electimuss.com/products/aquila-absolute;verified=2026-12-08;conf=high
+electimuss|Astrum Nova|other|||u|||||||src=https://www.electimuss.com/products/astrum-nova;verified=2026-12-08;conf=high
+electimuss|Aurora|other|||u|||||||src=https://www.electimuss.com/products/aurora;verified=2026-12-08;conf=high
+electimuss|Auster|other|||u|||||||src=https://www.electimuss.com/products/auster;verified=2026-12-08;conf=high
+electimuss|Black Caviar|other|||u|||||||src=https://www.electimuss.com/products/black-caviar;verified=2026-12-08;conf=high
+electimuss|Capua|other|||u|||||||src=https://www.electimuss.com/products/capua;verified=2026-12-08;conf=high
+electimuss|Caspian Cherry|other|||u|||||||src=https://www.electimuss.com/products/caspian-cherry;verified=2026-12-08;conf=high
+electimuss|Celestial|other|||u|||||||src=https://www.electimuss.com/products/celestial;verified=2026-12-08;conf=high
+electimuss|Cupid's Kiss|other|||u|||||||src=https://www.electimuss.com/products/cupids-kiss;verified=2026-12-08;conf=high
+electimuss|Fortuna|other|||u|||||||src=https://www.electimuss.com/products/fortuna;verified=2026-12-08;conf=high
+electimuss|Gladiator Oud|other|||u|||||||src=https://www.electimuss.com/products/gladiator-oud;verified=2026-12-08;conf=high
+electimuss|Imperium|other|||u|||||||src=https://www.electimuss.com/products/imperium;verified=2026-12-08;conf=high
+electimuss|Jupiter|other|||u|||||||src=https://www.electimuss.com/products/jupiter;verified=2026-12-08;conf=high
+electimuss|MCX|other|||u|||||||src=https://www.electimuss.com/products/mcx;verified=2026-12-08;conf=high
+electimuss|Mercurial Cashmere|other|||u|||||||src=https://www.electimuss.com/products/mercurial-cashmere;verified=2026-12-08;conf=high
+electimuss|Moroccan Medjool|other|||u|||||||src=https://www.electimuss.com/products/moroccan-medjool;verified=2026-12-08;conf=high
+electimuss|Octavian|other|||u|||||||src=https://www.electimuss.com/products/octavian;verified=2026-12-08;conf=high
+electimuss|Patchouli of the Underworld|other|||u|||||||src=https://www.electimuss.com/products/patchouli-of-the-underworld;verified=2026-12-08;conf=high
+electimuss|Persephone's Patchouli|other|||u|||||||src=https://www.electimuss.com/products/persephones-patchouli;verified=2026-12-08;conf=high
+electimuss|Pomona Vitalis|other|||u|||||||src=https://www.electimuss.com/products/pomona-vitalis;verified=2026-12-08;conf=high
+electimuss|Puritas|other|||u|||||||src=https://www.electimuss.com/products/puritas;verified=2026-12-08;conf=high
+electimuss|Reverie Haze|other|||u|||||||src=https://www.electimuss.com/products/reverie-haze;verified=2026-12-08;conf=high
+electimuss|Rhodanthe|other|||u|||||||src=https://www.electimuss.com/products/rhodanthe;verified=2026-12-08;conf=high
+electimuss|Silvanus|other|||u|||||||src=https://www.electimuss.com/products/silvanus;verified=2026-12-08;conf=high
+electimuss|Spice d'Arno|other|||u|||||||src=https://www.electimuss.com/products/spice-darno;verified=2026-12-08;conf=high
+electimuss|Summanus|other|||u|||||||src=https://www.electimuss.com/products/summanus;verified=2026-12-08;conf=high
+electimuss|Trajan|other|||u|||||||src=https://www.electimuss.com/products/trajan;verified=2026-12-08;conf=high
+electimuss|Trajan Noir|other|||u|||||||src=https://www.electimuss.com/products/trajan-noir;verified=2026-12-08;conf=high
+electimuss|Vanilla Edesia|other|||u|||||||src=https://www.electimuss.com/products/vanilla-edesia;verified=2026-12-08;conf=high
+electimuss|Vesper Reverie|other|||u|||||||src=https://www.electimuss.com/products/vesper-reverie;verified=2026-12-08;conf=high
+electimuss|Vici Leather|other|||u|||||||src=https://www.electimuss.com/products/vici-leather;verified=2026-12-08;conf=high
+electimuss|Vixere|other|||u|||||||src=https://www.electimuss.com/products/vixere;verified=2026-12-08;conf=high
+
+# --- Theodoros Kalotinis (official sitemap) ---
+theodoros-kalotinis|Aegean Salt Citrus|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/aegean-salt-citrus-eau-de-parfum/;conf=high
+theodoros-kalotinis|Alluring Fig|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/alluring-fig-eau-de-parfum/;conf=high
+theodoros-kalotinis|Apple Pie|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/apple-pie-eau-de-parfum/;conf=high
+theodoros-kalotinis|Banane de Coco|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/banane-de-coco-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Bubble Gum Factory|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/bubble-gum-factory-eau-de-parfum/;conf=high
+theodoros-kalotinis|Caramel Oud|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/caramel-oud-eau-de-parfum/;conf=high
+theodoros-kalotinis|Cherry Powder|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/cherry-powder-eau-de-parfum/;conf=high
+theodoros-kalotinis|Cinnamon Rolls|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/cinnamon-rolls-eau-de-parfum/;conf=high
+theodoros-kalotinis|Coffee Addict|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/coffee-addict-eau-de-parfum/;conf=high
+theodoros-kalotinis|Crème Brûlée|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/creme-brulee-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Gardenia|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/gardenia-eau-de-parfum/;conf=high
+theodoros-kalotinis|Gingerbread Dough|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/gingerbread-dough-eau-de-parfum/;conf=high
+theodoros-kalotinis|Granita Neroli|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/granita-neroli-eau-de-parfum/;conf=high
+theodoros-kalotinis|Hazelnut Praline|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/hazelnut-praline-eau-de-parfum/;conf=high
+theodoros-kalotinis|I Am Beautiful|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/i-am-beautiful-eau-de-parfum/;conf=high
+theodoros-kalotinis|Jasmine of Athens|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/jasmine-of-athens-eau-de-parfum/;conf=high
+theodoros-kalotinis|Lemon Tart|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/lemon-tart-eau-de-parfum/;conf=high
+theodoros-kalotinis|Lily|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/lily-eau-de-parfum/;conf=high
+theodoros-kalotinis|Mango Colada|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/mango-colada-eau-de-parfum/;conf=high
+theodoros-kalotinis|Marshmallow Cookies|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/marshmallow-cookies-eau-de-parfum/;conf=high
+theodoros-kalotinis|Marzipan Gourmand|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/marzipan-gourmand-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Peach Macaron|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/peach-macaron-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Pear Gelato|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/pear-gelato-eau-de-parfum/;conf=high
+theodoros-kalotinis|Pistachio Latte|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/pistachio-latte-eau-de-parfum/;conf=high
+theodoros-kalotinis|Royal Orchid|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/royal-orchid-eau-de-parfum/;conf=high
+theodoros-kalotinis|Santal Wood|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/santal-wood-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Sea God|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/sea-god-eau-de-parfum/;conf=high
+theodoros-kalotinis|Sexiest Fougere|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/sexiest-fougere-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Sugar Cloud|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/sugar-cloud-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Symposium|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/symposium-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Tiramisu|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/tiramisu-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Tobacco Maniac|extrait|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/tobacco-maniac-extrait-de-parfum/;conf=high
+theodoros-kalotinis|Vanilla|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/vanilla-eau-de-parfum/;conf=high
+theodoros-kalotinis|Velvet Chocolate|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/velvet-chocolate-eau-de-parfum/;conf=high
+theodoros-kalotinis|Yuzu Cheesecake|edp|||u|||||||cand=https://www.theodoroskalotinis.com/en/products/yuzu-cheesecake-eau-de-parfum/;conf=high
+
+# --- Nishane (official sitemap nishane.com /product/; room sprays excluded; concentration left open) ---
+nishane|Ani X|other|||u|||||||cand=https://nishane.com/product/ani-x/;conf=high
+nishane|B-612|other|||u|||||||cand=https://nishane.com/product/b-612/;conf=high
+nishane|Colognise|other|||u|||||||cand=https://nishane.com/product/colognise/;conf=high
+nishane|Deziro|other|||u|||||||cand=https://nishane.com/product/deziro/;conf=high
+nishane|Ege Αιγαίο|other|||u|||||||cand=https://nishane.com/product/ege-%ce%b1%ce%b9%ce%b3%ce%b1%ce%b9%ce%bf/;conf=high
+nishane|Fan Your Flames X|other|||u|||||||cand=https://nishane.com/product/fan-your-flames-x/;conf=high
+nishane|Favonius|other|||u|||||||cand=https://nishane.com/product/favonius/;conf=high
+nishane|Greek Fig|other|||u|||||||cand=https://nishane.com/product/greek-fig/;conf=high
+nishane|Hacivat Oud|other|||u|||||||cand=https://nishane.com/product/hacivat-oud/;conf=high
+nishane|Hacivat X|other|||u|||||||cand=https://nishane.com/product/hacivat-x/;conf=high
+nishane|Hesperide Colognise|other|||u|||||||cand=https://nishane.com/product/hesperide-colognise/;conf=high
+nishane|Hold Me Closer|other|||u|||||||cand=https://nishane.com/product/hold-me-closer/;conf=high
+nishane|Hundred Silent Ways|other|||u|||||||cand=https://nishane.com/product/hundred-silent-ways/;conf=high
+nishane|Hundred Silent Ways X|other|||u|||||||cand=https://nishane.com/product/hundred-silent-ways-x/;conf=high
+nishane|Karagöz|other|||u|||||||cand=https://nishane.com/product/karagoz/;conf=high
+nishane|Mana|other|||u|||||||cand=https://nishane.com/product/mana/;conf=high
+nishane|Meant to Be Seen|other|||u|||||||cand=https://nishane.com/product/meant-to-be-seen/;conf=high
+nishane|Nefs|other|||u|||||||cand=https://nishane.com/product/nefs/;conf=high
+nishane|Papilefiko|other|||u|||||||cand=https://nishane.com/product/papilefiko/;conf=high
+nishane|Safran Colognise|other|||u|||||||cand=https://nishane.com/product/safran-colognise/;conf=high
+nishane|Shem|other|||u|||||||cand=https://nishane.com/product/shem/;conf=high
+nishane|Shinanay|other|||u|||||||cand=https://nishane.com/product/shinanay/;conf=high
+nishane|Tero|other|||u|||||||cand=https://nishane.com/product/tero/;conf=high
+nishane|Thorns Become Roses|other|||u|||||||cand=https://nishane.com/product/thorns-become-roses/;conf=high
+nishane|Tuberoza|other|||u|||||||cand=https://nishane.com/product/tuberoza/;conf=high
+nishane|Tuberoza X|other|||u|||||||cand=https://nishane.com/product/tuberoza-x/;conf=high
+nishane|Unutamam|other|||u|||||||cand=https://nishane.com/product/unutamam/;conf=high
+nishane|Vain Naive|other|||u|||||||cand=https://nishane.com/product/vain-naive/;conf=high
+nishane|Wulong Cha X|other|||u|||||||cand=https://nishane.com/product/wulong-cha-x/;conf=high
+nishane|Zenne|other|||u|||||||cand=https://nishane.com/product/zenne/;conf=high
+
+# --- Clive Christian (official sitemap clivechristian.com /products/; gift sets and existing masculine editions skipped) ---
+clive-christian|1872 Feminine|parfum|||f|||||||cand=https://www.clivechristian.com/products/1872-feminine;conf=high
+clive-christian|Art Deco Amberwood|parfum|||u|||||||cand=https://www.clivechristian.com/products/art-deco-amberwood;conf=high
+clive-christian|Art Deco Blonde Amber|parfum|||u|||||||cand=https://www.clivechristian.com/products/art-deco-blonde-amber-1;conf=high
+clive-christian|C Woody Leather|parfum|||u|||||||cand=https://www.clivechristian.com/products/c-woody-leather;conf=high
+clive-christian|Crab Apple Blossom|parfum|||u|||||||cand=https://www.clivechristian.com/products/crab-apple-blossom;conf=high
+clive-christian|E Cashmere Musk|parfum|||u|||||||cand=https://www.clivechristian.com/products/e-cashmere-musk;conf=high
+clive-christian|I Woody Floral|parfum|||u|||||||cand=https://www.clivechristian.com/products/i-woody-floral;conf=high
+clive-christian|Inox|parfum|||u|||||||cand=https://www.clivechristian.com/products/inox;conf=high
+clive-christian|Jump Up and Kiss Me Ecstatic|parfum|||u|||||||cand=https://www.clivechristian.com/products/jump-up-and-kiss-me-ecstatic;conf=high
+clive-christian|Jump Up and Kiss Me Hedonistic|parfum|||u|||||||cand=https://www.clivechristian.com/products/jump-up-and-kiss-me-hedonistic;conf=high
+clive-christian|Kinam|parfum|||u|||||||cand=https://www.clivechristian.com/products/kinam;conf=high
+clive-christian|L Red Tea Vetiver|parfum|||u|||||||cand=https://www.clivechristian.com/products/l-red-tea-vetiver;conf=high
+clive-christian|Matsukita|parfum|||u|||||||cand=https://www.clivechristian.com/products/matsukita;conf=high
+clive-christian|No. 1 Feminine|parfum|||f|||||||cand=https://www.clivechristian.com/products/no1-feminine;conf=high
+clive-christian|Queen Anne Cosmos Flower|parfum|||u|||||||cand=https://www.clivechristian.com/products/queen-anne-cosmos-flower;conf=high
+clive-christian|Queen Anne Rock Rose|parfum|||u|||||||cand=https://www.clivechristian.com/products/queen-anne-rock-rose-1;conf=high
+clive-christian|Rococo Immortelle|parfum|||u|||||||cand=https://www.clivechristian.com/products/rococo-immortelle;conf=high
+clive-christian|Rococo Magnolia|parfum|||u|||||||cand=https://www.clivechristian.com/products/rococo-magnolia;conf=high
+clive-christian|V Amber Fougère|parfum|||u|||||||cand=https://www.clivechristian.com/products/v-amber-fougere;conf=high
+clive-christian|X Feminine|parfum|||f|||||||cand=https://www.clivechristian.com/products/x-feminine-1;conf=high

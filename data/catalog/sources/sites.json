@@ -1,4 +1,485 @@
 {
+ "abercrombie-fitch": {
+  "slug": "abercrombie-fitch",
+  "site": "https://www.abercrombie.com",
+  "checked": "2026-12-08",
+  "homeStatus": 501,
+  "final": "https://www.abercrombie.com/shop/us-es",
+  "title": "Error&nbsp;|&nbsp;Abercrombie.com",
+  "origin": "https://www.abercrombie.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": false,
+     "path": "/shop/*/search"
+    },
+    {
+     "allow": false,
+     "path": "/sos"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ShoppingBagDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFCheckOrderItems"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFCheckPromoCodes"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderItemAdd"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderCalculate"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderItemDelete"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderConfirmationDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFEstimatedShippingDate"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderPrepare"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ShoppingBag"
+    },
+    {
+     "allow": false,
+     "path": "/shop/Checkout"
+    },
+    {
+     "allow": false,
+     "path": "/shop/InventoryRepudiationCheck"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProcessPayPalReturnAndOrderExpressCheckout"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ForwardToPayPalExpress"
+    },
+    {
+     "allow": false,
+     "path": "/shop/TrackDetail"
+    },
+    {
+     "allow": false,
+     "path": "/shop/TrackHistory"
+    },
+    {
+     "allow": false,
+     "path": "/shop/GetCartJSON"
+    },
+    {
+     "allow": false,
+     "path": "/shop/PointsHistoryDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFShippingInfoUpdate"
+    },
+    {
+     "allow": false,
+     "path": "/shop/GetOrderTotalJSON"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderItemDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/UserAccountDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/LogonForm"
+    },
+    {
+     "allow": false,
+     "path": "/shop/GCLookupSubmit"
+    },
+    {
+     "allow": false,
+     "path": "/shop/RewardsCenterDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/PayPalOrderProcess"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProcessPayPalReturnAndOrderCheckout"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFSubmitShipping"
+    },
+    {
+     "allow": false,
+     "path": "/shop/Logon"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFProcessWorldPaySuccess"
+    },
+    {
+     "allow": false,
+     "path": "/shop/Logoff"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderTrackingDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/UserAccountView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/PostPurchaseReview"
+    },
+    {
+     "allow": false,
+     "path": "/shop/EGifterOrderItemAdd"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderProcess"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFProcessWorldPayPending"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AddressFieldsDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ForwardToPayPal"
+    },
+    {
+     "allow": false,
+     "path": "/shop/SubscribeDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderItemDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderItemUpdate"
+    },
+    {
+     "allow": false,
+     "path": "/shop/GCLookupStatus"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AjaxNavAPIResponseJSON"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AjaxSearchAPIResponseJSON"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ResetPassword"
+    },
+    {
+     "allow": false,
+     "path": "/shop/actionUrlmapping"
+    },
+    {
+     "allow": false,
+     "path": "/shop/viewUrlmapping"
+    },
+    {
+     "allow": false,
+     "path": "/shop/anfCategoryDisplayBrowsingController"
+    },
+    {
+     "allow": false,
+     "path": "/shop/anfAjaxBrowsingController"
+    },
+    {
+     "allow": false,
+     "path": "/shop/anfSubscribeBrowsingController"
+    },
+    {
+     "allow": false,
+     "path": "/shop/anfUnSubscribeBrowsingController"
+    },
+    {
+     "allow": false,
+     "path": "/shop/searchDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/shoppingBag"
+    },
+    {
+     "allow": false,
+     "path": "/shop/anfOrderItemDelete"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFAjaxOrderItemAdd"
+    },
+    {
+     "allow": false,
+     "path": "/shop/eGifterOrderItemAdd"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProcessPayPalExpress"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProcessPayPalCheckout"
+    },
+    {
+     "allow": false,
+     "path": "/shop/PayPalCancel"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ApmCancel"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ApmCheckout"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ApmPending"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ApmFailure"
+    },
+    {
+     "allow": false,
+     "path": "/shop/langCurrChange"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFSizeGuideCSVToJSONCmd"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ANFAutoAppliedPromo"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProductDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ConstantsJSBase"
+    },
+    {
+     "allow": false,
+     "path": "/shop/MarketingCSS"
+    },
+    {
+     "allow": false,
+     "path": "/shop/MarketingJS"
+    },
+    {
+     "allow": false,
+     "path": "/shop/SearchDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/CategoryDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/*/CategoryDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/SubscribeView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/Unsubscribe"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProductLayoutView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProductQuickView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/QuickView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AccountRouterView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/NativeAppCustomerServiceView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/NativeAppPrivacyView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/LogonErrorView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/LoginTimeoutErrorView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/UserAccountCreationDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/FastEnrollView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AddressBookForm"
+    },
+    {
+     "allow": false,
+     "path": "/shop/PaymentTypesDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/LegalTerms"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ShopRestrict"
+    },
+    {
+     "allow": false,
+     "path": "/shop/MergedBagDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/StoreLocationInfo"
+    },
+    {
+     "allow": false,
+     "path": "/shop/OrderDetailDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/UserOrderHistoryDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ResetPasswordFormDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/SubscribeAJAX"
+    },
+    {
+     "allow": false,
+     "path": "/shop/RememberMeLogonFormView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/GeoTransferDisplay"
+    },
+    {
+     "allow": false,
+     "path": "/shop/DivisionDisplayView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ChangePassword"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AjaxSuccessView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/FileNotFoundError"
+    },
+    {
+     "allow": false,
+     "path": "/shop/ProhibitedCharacterErrorView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/SizeGuideCSVUploadView"
+    },
+    {
+     "allow": false,
+     "path": "/shop/AjaxShippingAndHandling"
+    },
+    {
+     "allow": false,
+     "path": "/shop/BankRefund"
+    },
+    {
+     "allow": false,
+     "path": "/shop/*/curbside"
+    },
+    {
+     "allow": false,
+     "path": "/hol*"
+    },
+    {
+     "allow": false,
+     "path": "/gh*"
+    },
+    {
+     "allow": false,
+     "path": "/gil*"
+    },
+    {
+     "allow": false,
+     "path": "/api/*"
+    },
+    {
+     "allow": false,
+     "path": "/webapp/wcs/stores/servlet/*"
+    },
+    {
+     "allow": false,
+     "path": "/*bvstate=pg:*"
+    },
+    {
+     "allow": true,
+     "path": "/api/ecomm/util/sitemap/*"
+    }
+   ],
+   "sitemaps": [
+    "https://www.abercrombie.com/api/ecomm/util/sitemap/index/anf"
+   ]
+  },
+  "shopify": false
+ },
  "acqua-di-parma": {
   "slug": "acqua-di-parma",
   "site": "https://www.acquadiparma.com",
@@ -1542,6 +2023,18 @@
   },
   "shopify": true
  },
+ "bentley": {
+  "slug": "bentley",
+  "site": "https://www.bentleyfragrances.com",
+  "checked": "2026-12-08",
+  "homeStatus": 0,
+  "final": "https://www.bentleyfragrances.com",
+  "title": "",
+  "error": "ECONNRESET",
+  "origin": "https://www.bentleyfragrances.com",
+  "robots": null,
+  "shopify": false
+ },
  "burberry": {
   "slug": "burberry",
   "site": "https://www.burberry.com",
@@ -2312,6 +2805,112 @@
    ],
    "sitemaps": [
     "https://www.clivechristian.com/sitemap.xml"
+   ]
+  },
+  "shopify": false
+ },
+ "coach": {
+  "slug": "coach",
+  "site": "https://www.coach.com",
+  "checked": "2026-12-08",
+  "homeStatus": 403,
+  "final": "https://www.coach.com/",
+  "title": "Access Denied",
+  "origin": "https://www.coach.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": false,
+     "path": "*/search*"
+    },
+    {
+     "allow": false,
+     "path": "*/wishlist*"
+    },
+    {
+     "allow": false,
+     "path": "*/account*"
+    },
+    {
+     "allow": false,
+     "path": "*/order*"
+    },
+    {
+     "allow": false,
+     "path": "*/address-book*"
+    },
+    {
+     "allow": false,
+     "path": "*/account-profile*"
+    },
+    {
+     "allow": false,
+     "path": "*/account-edit-password*"
+    },
+    {
+     "allow": false,
+     "path": "*/reset-password*"
+    },
+    {
+     "allow": false,
+     "path": "*/account-communication-preferences*"
+    },
+    {
+     "allow": false,
+     "path": "*/shopping-bag*"
+    },
+    {
+     "allow": false,
+     "path": "*/checkout*"
+    },
+    {
+     "allow": false,
+     "path": "*/checkout-begin*"
+    },
+    {
+     "allow": false,
+     "path": "*/order-confirmation*"
+    },
+    {
+     "allow": false,
+     "path": "/review-a-product"
+    },
+    {
+     "allow": false,
+     "path": "/*index=0"
+    },
+    {
+     "allow": false,
+     "path": "/Search-UpdateGrid"
+    },
+    {
+     "allow": false,
+     "path": "*/shop/employee*"
+    },
+    {
+     "allow": false,
+     "path": "*/employee-brandclosetpage*"
+    },
+    {
+     "allow": false,
+     "path": "*/shop/hidden*"
+    },
+    {
+     "allow": true,
+     "path": "/api/inventory"
+    },
+    {
+     "allow": false,
+     "path": "*/api/*"
+    },
+    {
+     "allow": false,
+     "path": "*/shop/coach-as-seen-on-screen*"
+    }
+   ],
+   "sitemaps": [
+    "https://www.coach.com/sitemap_index.xml",
+    "https://www.coach.com/stores/sitemap.xml"
    ]
   },
   "shopify": false
@@ -7191,6 +7790,283 @@
   },
   "shopify": true
  },
+ "electimuss": {
+  "slug": "electimuss",
+  "site": "https://www.electimuss.com",
+  "checked": "2026-12-08",
+  "homeStatus": 200,
+  "final": "https://www.electimuss.com/",
+  "title": "Electimuss London: Luxury Niche Pure Parfums",
+  "origin": "https://www.electimuss.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": true,
+     "path": "/"
+    },
+    {
+     "allow": true,
+     "path": "/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*checkout"
+    },
+    {
+     "allow": false,
+     "path": "/admin"
+    },
+    {
+     "allow": false,
+     "path": "/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/buy/"
+    },
+    {
+     "allow": false,
+     "path": "/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/orders"
+    },
+    {
+     "allow": false,
+     "path": "/*/orders"
+    },
+    {
+     "allow": true,
+     "path": "/account/login"
+    },
+    {
+     "allow": true,
+     "path": "/*/account/login"
+    },
+    {
+     "allow": false,
+     "path": "/account"
+    },
+    {
+     "allow": false,
+     "path": "/*/account"
+    },
+    {
+     "allow": false,
+     "path": "/81279287636"
+    },
+    {
+     "allow": false,
+     "path": "/cdn/wpm/*.js"
+    },
+    {
+     "allow": false,
+     "path": "/services"
+    },
+    {
+     "allow": false,
+     "path": "/sf_*"
+    },
+    {
+     "allow": false,
+     "path": "/.well-known/shopify/monorail"
+    },
+    {
+     "allow": false,
+     "path": "/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/*/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls=*&ls=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls%3*ls%3*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*oseid=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_theme_id=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_script_id=*"
+    }
+   ],
+   "sitemaps": [
+    "https://www.electimuss.com/sitemap.xml"
+   ]
+  },
+  "shopify": true
+ },
  "ellis-brooklyn": {
   "slug": "ellis-brooklyn",
   "site": "https://ellisbrooklyn.com",
@@ -8021,6 +8897,17 @@
    ]
   },
   "shopify": true
+ },
+ "ferragamo": {
+  "slug": "ferragamo",
+  "site": "https://www.ferragamo.com",
+  "checked": "2026-12-08",
+  "homeStatus": 403,
+  "final": "https://www.ferragamo.com/",
+  "title": "Access Denied",
+  "origin": "https://www.ferragamo.com",
+  "robots": null,
+  "shopify": false
  },
  "floraiku": {
   "slug": "floraiku",
@@ -20547,6 +21434,18 @@
   },
   "shopify": false
  },
+ "mercedes-benz": {
+  "slug": "mercedes-benz",
+  "site": "https://www.mercedes-benz-fragrances.com",
+  "checked": "2026-12-08",
+  "homeStatus": 0,
+  "final": "https://www.mercedes-benz-fragrances.com",
+  "title": "",
+  "error": "0",
+  "origin": "https://www.mercedes-benz-fragrances.com",
+  "robots": null,
+  "shopify": false
+ },
  "mizensir": {
   "slug": "mizensir",
   "site": "https://mizensir.com",
@@ -26476,6 +27375,175 @@
   },
   "shopify": false
  },
+ "moschino": {
+  "slug": "moschino",
+  "site": "https://www.moschino.com",
+  "checked": "2026-12-08",
+  "homeStatus": 200,
+  "final": "https://www.moschino.com/",
+  "title": "Moschino | Boutique Online: Abbigliamento e Accessori di Lusso",
+  "origin": "https://www.moschino.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": false,
+     "path": "/a/downloads/-/*"
+    },
+    {
+     "allow": false,
+     "path": "/admin"
+    },
+    {
+     "allow": false,
+     "path": "/cart"
+    },
+    {
+     "allow": false,
+     "path": "/orders"
+    },
+    {
+     "allow": false,
+     "path": "/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/87465558303/checkouts"
+    },
+    {
+     "allow": false,
+     "path": "/87465558303/orders"
+    },
+    {
+     "allow": false,
+     "path": "/carts"
+    },
+    {
+     "allow": false,
+     "path": "/account"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "*/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*oseid=*"
+    },
+    {
+     "allow": false,
+     "path": "/*preview_theme_id*"
+    },
+    {
+     "allow": false,
+     "path": "/*preview_script_id*"
+    },
+    {
+     "allow": false,
+     "path": "/*/*?*ls=*&ls=*"
+    },
+    {
+     "allow": false,
+     "path": "/*/*?*ls%3D*%3Fls%3D*"
+    },
+    {
+     "allow": false,
+     "path": "/*/*?*ls%3d*%3fls%3d*"
+    },
+    {
+     "allow": false,
+     "path": "/search"
+    },
+    {
+     "allow": false,
+     "path": "/apple-app-site-association"
+    },
+    {
+     "allow": false,
+     "path": "/.well-known/shopify/monorail"
+    },
+    {
+     "allow": false,
+     "path": "/cdn/wpm/*.js"
+    },
+    {
+     "allow": false,
+     "path": "/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/*/recommendations/products"
+    }
+   ],
+   "sitemaps": [
+    "https://www.moschino.com/sitemap.xml"
+   ]
+  },
+  "shopify": true
+ },
  "mugler": {
   "slug": "mugler",
   "site": "https://www.mugler.com",
@@ -30563,6 +31631,51 @@
    ]
   },
   "shopify": true
+ },
+ "theodoros-kalotinis": {
+  "slug": "theodoros-kalotinis",
+  "site": "https://www.theodoroskalotinis.com",
+  "checked": "2026-12-08",
+  "homeStatus": 200,
+  "final": "https://www.theodoroskalotinis.com/en/",
+  "title": "THEODOROS KALOTINIS PERFUMER - Official Website",
+  "origin": "https://www.theodoroskalotinis.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": false,
+     "path": "/wp-content/uploads/wc-logs/"
+    },
+    {
+     "allow": false,
+     "path": "/wp-content/uploads/woocommerce_transient_files/"
+    },
+    {
+     "allow": false,
+     "path": "/wp-content/uploads/woocommerce_uploads/"
+    },
+    {
+     "allow": false,
+     "path": "/*?add-to-cart="
+    },
+    {
+     "allow": false,
+     "path": "/*?*add-to-cart="
+    },
+    {
+     "allow": false,
+     "path": "/wp-admin/"
+    },
+    {
+     "allow": true,
+     "path": "/wp-admin/admin-ajax.php"
+    }
+   ],
+   "sitemaps": [
+    "https://www.theodoroskalotinis.com/sitemap_index.xml"
+   ]
+  },
+  "shopify": false
  },
  "tiziana-terenzi": {
   "slug": "tiziana-terenzi",
