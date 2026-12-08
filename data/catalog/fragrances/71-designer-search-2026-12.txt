@@ -662,3 +662,20 @@ kenzo|Kenzo World Intense|edp|||f||||||kenzo-kenzo-world-edp|conf=medium
 kenzo|Kenzo Homme Intense|edt|||m|Quentin Bisch|||||kenzo-kenzo-homme-edt|conf=medium;cand=https://www.kenzoparfums.com/fr/en/fragrance/homme/kenzo-homme/kenzo-homme-eau-de-toilette-intense/K10200032.html
 kenzo|Kenzo Homme|edp|||m||||||kenzo-kenzo-homme-edt|conf=medium
 kenzo|Kenzo Homme Marine|edt|||m||||||kenzo-kenzo-homme-edt|conf=medium
+
+# --- Historic flankers (secondary sources: brand press coverage, Wikipedia, perfume databases — facts only; pending verification) ---
+giorgio-armani|Stronger With You Leather|other|2020||m||||||armani-stronger-with-you-edt|conf=low
+giorgio-armani|Stronger With You Freeze|other|2020||m||||||armani-stronger-with-you-edt|conf=low
+giorgio-armani|Stronger With You Only|other|2022||m||||||armani-stronger-with-you-edt|conf=low
+giorgio-armani|Stronger With You Tobacco|other|||m||||||armani-stronger-with-you-edt|conf=low
+giorgio-armani|Stronger With You Sandalwood|other|||m||||||armani-stronger-with-you-edt|conf=low
+giorgio-armani|Stronger With You Oud|other|||m||||||armani-stronger-with-you-edt|conf=low
+viktor-rolf|Spicebomb Eau Fraîche|other|2014||m||||||viktor-rolf-spicebomb-edt|conf=low;discontinued
+givenchy|Gentlemen Only|other|2013||m|||||||conf=low
+givenchy|Gentlemen Only Intense|other|2014||m||||||givenchy-gentlemen-only-other|conf=low
+givenchy|Gentlemen Only Casual Chic|other|2015||m||||||givenchy-gentlemen-only-other|conf=low;discontinued
+givenchy|Gentlemen Only Absolute|edp|2016||m||||||givenchy-gentlemen-only-other|conf=low
+jean-paul-gaultier|Le Male Terrible|other|2010||m||||||jpg-le-male-edt|conf=low;discontinued
+jean-paul-gaultier|Le Male Essence de Parfum|other|2016||m||||||jpg-le-male-edt|conf=low
+jean-paul-gaultier|Le Male Pride|other|2020||m||||||jpg-le-male-edt|conf=low
+jean-paul-gaultier|Le Male Lover|other|||m||||||jpg-le-male-edt|conf=low

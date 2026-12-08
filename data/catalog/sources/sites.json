@@ -483,7 +483,7 @@
  "acqua-di-parma": {
   "slug": "acqua-di-parma",
   "site": "https://www.acquadiparma.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.acquadiparma.com/",
   "title": "Access Denied",
@@ -494,7 +494,7 @@
  "adolfo-dominguez": {
   "slug": "adolfo-dominguez",
   "site": "https://www.adolfodominguez.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.adolfodominguez.com/site-selector",
   "title": "Sites-SiteSelector-Site",
@@ -579,7 +579,7 @@
  "afnan": {
   "slug": "afnan",
   "site": "https://afnan.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://afnan.com/",
   "title": "Afnan Perfumes",
@@ -856,7 +856,7 @@
  "ajmal": {
   "slug": "ajmal",
   "site": "https://www.ajmal.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.ajmal.com/",
   "title": "Ajmal",
@@ -867,7 +867,7 @@
  "al-haramain": {
   "slug": "al-haramain",
   "site": "https://www.alharamainperfumes.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://ahp.alharamainperfumes.com/",
   "title": "Buy Perfume &amp; Fragrance in UAE | Al Haramain Perfumes 2024",
@@ -888,7 +888,7 @@
  "amouage": {
   "slug": "amouage",
   "site": "https://amouage.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://amouage.com/",
   "title": "The House of Amouage",
@@ -1165,7 +1165,7 @@
  "antonio-banderas": {
   "slug": "antonio-banderas",
   "site": "https://www.antoniobanderasperfumes.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.antoniobanderasperfumes.com/",
   "title": "Access denied | www.antoniobanderasperfumes.com used Cloudflare to restrict access | www.antoniobanderasperfumes.com | C",
@@ -1176,7 +1176,7 @@
  "armaf": {
   "slug": "armaf",
   "site": "https://armaf.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://armaf.com/",
   "title": "Armaf Official US | Club de Nuit | Odyssey",
@@ -1453,7 +1453,7 @@
  "atelier-des-ors": {
   "slug": "atelier-des-ors",
   "site": "https://atelierdesors.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://atelierdesors.com/en-intl",
   "title": "Atelier Des Ors | The Art of Living the Perfume",
@@ -1730,7 +1730,7 @@
  "azzaro": {
   "slug": "azzaro",
   "site": "https://www.azzaro.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.azzaro.com/",
   "title": "Azzaro Fragrances: fragrances for men and women",
@@ -1749,7 +1749,7 @@
  "bdk-parfums": {
   "slug": "bdk-parfums",
   "site": "https://bdkparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://bdkparfums.com/",
   "title": "BDK Parfums | Haute Parfumerie | Créateur de Parfum",
@@ -2025,20 +2025,285 @@
  },
  "bentley": {
   "slug": "bentley",
-  "site": "https://www.bentleyfragrances.com",
+  "site": "https://shop.bentleymotors.com",
   "checked": "2026-12-08",
-  "homeStatus": 0,
-  "final": "https://www.bentleyfragrances.com",
-  "title": "",
-  "error": "ECONNRESET",
-  "origin": "https://www.bentleyfragrances.com",
-  "robots": null,
-  "shopify": false
+  "homeStatus": 200,
+  "final": "https://shop.bentleymotors.com/",
+  "title": "The Bentley Collection: Shop the Luxurious, Unique Range",
+  "origin": "https://shop.bentleymotors.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": true,
+     "path": "/"
+    },
+    {
+     "allow": true,
+     "path": "/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*checkout"
+    },
+    {
+     "allow": false,
+     "path": "/admin"
+    },
+    {
+     "allow": false,
+     "path": "/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/buy/"
+    },
+    {
+     "allow": false,
+     "path": "/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/orders"
+    },
+    {
+     "allow": false,
+     "path": "/*/orders"
+    },
+    {
+     "allow": true,
+     "path": "/account/login"
+    },
+    {
+     "allow": true,
+     "path": "/*/account/login"
+    },
+    {
+     "allow": false,
+     "path": "/account"
+    },
+    {
+     "allow": false,
+     "path": "/*/account"
+    },
+    {
+     "allow": false,
+     "path": "/26109472"
+    },
+    {
+     "allow": false,
+     "path": "/cdn/wpm/*.js"
+    },
+    {
+     "allow": false,
+     "path": "/services"
+    },
+    {
+     "allow": false,
+     "path": "/sf_*"
+    },
+    {
+     "allow": false,
+     "path": "/.well-known/shopify/monorail"
+    },
+    {
+     "allow": false,
+     "path": "/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/*/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls=*&ls=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls%3*ls%3*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*oseid=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_theme_id=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_script_id=*"
+    }
+   ],
+   "sitemaps": [
+    "https://shop.bentleymotors.com/sitemap.xml"
+   ]
+  },
+  "shopify": true
  },
  "burberry": {
   "slug": "burberry",
   "site": "https://www.burberry.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.burberry.com/",
   "title": "",
@@ -2115,7 +2380,7 @@
  "bvlgari": {
   "slug": "bvlgari",
   "site": "https://www.bulgari.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.bulgari.com/",
   "title": "Access Denied",
@@ -2126,7 +2391,7 @@
  "byredo": {
   "slug": "byredo",
   "site": "https://www.byredo.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.byredo.com/us_en",
   "title": "BYREDO Official Website | Perfumes, Candles &amp; Body Care",
@@ -2146,7 +2411,7 @@
  "calvin-klein": {
   "slug": "calvin-klein",
   "site": "https://www.calvinklein.us",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.calvinklein.us/",
   "title": "Calvin Klein&reg; | Error",
@@ -2157,7 +2422,7 @@
  "carner-barcelona": {
   "slug": "carner-barcelona",
   "site": "https://www.carnerbarcelona.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://carnerbarcelona.com/en-us",
   "title": "Carner Barcelona | Online luxury fragrances | Signature perfumes",
@@ -2434,7 +2699,7 @@
  "carolina-herrera": {
   "slug": "carolina-herrera",
   "site": "https://www.carolinaherrera.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.carolinaherrera.com/us/en",
   "title": "Carolina Herrera | Fashion, Perfumes, Makeup | Official Website | Carolina Herrera",
@@ -2483,7 +2748,7 @@
  "chanel": {
   "slug": "chanel",
   "site": "https://www.chanel.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.chanel.com/",
   "title": "Access Denied",
@@ -2494,7 +2759,7 @@
  "clean-beauty-collective": {
   "slug": "clean-beauty-collective",
   "site": "https://cleanbeauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.cleanbeauty.com/",
   "title": "Buy Clean Beauty Products | Clean Beauty Collective\n &ndash; CLEAN Beauty Collective",
@@ -2771,7 +3036,7 @@
  "clive-christian": {
   "slug": "clive-christian",
   "site": "https://www.clivechristian.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.clivechristian.com/",
   "title": "Luxury Perfume House Since 1872 | Clive Christian®",
@@ -2918,7 +3183,7 @@
  "creed": {
   "slug": "creed",
   "site": "https://www.creedboutique.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://creedboutique.com/",
   "title": "Creed Boutique US | Official Creed Perfume &amp; Fragrance Store",
@@ -3195,7 +3460,7 @@
  "davidoff": {
   "slug": "davidoff",
   "site": "https://www.zinodavidoff.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.zinodavidoff.com/",
   "title": "DAVIDOFF Official | Men&#x27;s Accessories, Perfumes &amp; More",
@@ -3220,7 +3485,7 @@
  "dior": {
   "slug": "dior",
   "site": "https://www.dior.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.dior.com/",
   "title": "Page unavailable",
@@ -3231,7 +3496,7 @@
  "diptyque": {
   "slug": "diptyque",
   "site": "https://www.diptyqueparis.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://diptyqueparis.com/fr-fr",
   "title": "Diptyque Paris | Site Officiel | Parfums, bougies parfumées, soins du corps",
@@ -3584,7 +3849,7 @@
  "dolce-gabbana": {
   "slug": "dolce-gabbana",
   "site": "https://www.dolcegabbana.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.dolcegabbana.com/en-us/",
   "title": "Dolce&amp;Gabbana® Clothing, Beauty, Casa and Food &amp; Beverage",
@@ -7516,7 +7781,7 @@
  "ds-durga": {
   "slug": "ds-durga",
   "site": "https://dsanddurga.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.dsanddurga.com/",
   "title": "D.S. &amp; DURGA",
@@ -8070,7 +8335,7 @@
  "ellis-brooklyn": {
   "slug": "ellis-brooklyn",
   "site": "https://ellisbrooklyn.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.ellisbrooklyn.com/",
   "title": "Ellis Brooklyn",
@@ -8347,7 +8612,7 @@
  "essential-parfums": {
   "slug": "essential-parfums",
   "site": "https://essentialparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.essentialparfums.com/en",
   "title": "Essential Parfums",
@@ -8624,7 +8889,7 @@
  "etat-libre-d-orange": {
   "slug": "etat-libre-d-orange",
   "site": "https://www.etatlibredorange.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.etatlibredorange.com/",
   "title": "Etat Libre d&#39;Orange | Maison de parfums",
@@ -8912,7 +9177,7 @@
  "floraiku": {
   "slug": "floraiku",
   "site": "https://floraiku.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.floraiku.com/",
   "title": "Floraïku Paris® | Perfume as a Poem | Official",
@@ -9201,7 +9466,7 @@
  "fragrance-world": {
   "slug": "fragrance-world",
   "site": "https://fragranceworld.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 0,
   "final": "https://fragranceworld.com",
   "title": "",
@@ -9213,7 +9478,7 @@
  "frederic-malle": {
   "slug": "frederic-malle",
   "site": "https://www.fredericmalle.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.fredericmalle.com/",
   "title": "Access Denied",
@@ -9224,7 +9489,7 @@
  "french-avenue": {
   "slug": "french-avenue",
   "site": "https://frenchavenue.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://frenchavenue.com/",
   "title": "Exclusive Perfume Store In Dubai, UAE | Buy Perfumes Online\n &ndash; French Avenue",
@@ -9501,7 +9766,7 @@
  "giorgio-armani": {
   "slug": "giorgio-armani",
   "site": "https://www.armanibeauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.armanibeauty.com/",
   "title": "Just a moment...",
@@ -9850,7 +10115,7 @@
  "givenchy": {
   "slug": "givenchy",
   "site": "https://www.givenchybeauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.givenchybeauty.com/",
   "title": "Access Denied",
@@ -9861,7 +10126,7 @@
  "goldfield-banks": {
   "slug": "goldfield-banks",
   "site": "https://goldfieldandbanks.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.goldfieldandbanks.com/",
   "title": "Goldfield &amp; Banks Official Site | Australian Luxury Fragrance House",
@@ -10138,7 +10403,7 @@
  "gucci": {
   "slug": "gucci",
   "site": "https://www.gucci.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 0,
   "final": "https://www.gucci.com",
   "title": "",
@@ -10150,7 +10415,7 @@
  "guerlain": {
   "slug": "guerlain",
   "site": "https://www.guerlain.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.guerlain.com/",
   "title": "Access Denied",
@@ -10161,7 +10426,7 @@
  "guess": {
   "slug": "guess",
   "site": "https://www.guess.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.guess.com/",
   "title": "Just a moment...",
@@ -10172,7 +10437,7 @@
  "halloween": {
   "slug": "halloween",
   "site": "https://www.halloweenperfume.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 0,
   "final": "https://www.halloweenperfume.com",
   "title": "",
@@ -10184,7 +10449,7 @@
  "henry-rose": {
   "slug": "henry-rose",
   "site": "https://henryrose.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://henryrose.com/",
   "title": "Henry Rose: 100% Transparent Fine Fragrances",
@@ -10461,7 +10726,7 @@
  "hermes": {
   "slug": "hermes",
   "site": "https://www.hermes.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.hermes.com/",
   "title": "hermes.com",
@@ -11242,7 +11507,7 @@
  "histoires-de-parfums": {
   "slug": "histoires-de-parfums",
   "site": "https://histoiresdeparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.histoiresdeparfums.com/",
   "title": "Histoires de Parfums - Stories to be read on your skin",
@@ -11519,7 +11784,7 @@
  "hugo-boss": {
   "slug": "hugo-boss",
   "site": "https://www.hugoboss.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.hugoboss.com/",
   "title": "Access Denied",
@@ -11530,7 +11795,7 @@
  "imaginary-authors": {
   "slug": "imaginary-authors",
   "site": "https://imaginaryauthors.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://imaginaryauthors.com/",
   "title": "Imaginary Authors - Wildly Inventive Fragrances",
@@ -11807,7 +12072,7 @@
  "initio": {
   "slug": "initio",
   "site": "https://www.initioparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://initioparfums.com/",
   "title": "Initio Parfums Privés | Site officiel\n\n        &ndash; INITIO Parfums Privés",
@@ -12084,7 +12349,7 @@
  "issey-miyake": {
   "slug": "issey-miyake",
   "site": "https://www.isseymiyakeparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.isseymiyakeparfums.com/en",
   "title": "Issey Miyake Parfums",
@@ -12105,7 +12370,7 @@
  "jean-paul-gaultier": {
   "slug": "jean-paul-gaultier",
   "site": "https://www.jeanpaulgaultier.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.jeanpaulgaultier.com/us/en_US",
   "title": "Jean Paul Gaultier",
@@ -12188,7 +12453,7 @@
  "jimmy-choo": {
   "slug": "jimmy-choo",
   "site": "https://www.jimmychoo.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.jimmychoo.com/",
   "title": "Access Denied",
@@ -12199,7 +12464,7 @@
  "jo-malone-london": {
   "slug": "jo-malone-london",
   "site": "https://www.jomalone.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.jomalone.com/",
   "title": "Access Denied",
@@ -12210,7 +12475,7 @@
  "juliette-has-a-gun": {
   "slug": "juliette-has-a-gun",
   "site": "https://juliettehasagun.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.juliettehasagun.com/",
   "title": "Juliette has a gun | Boutique officielle",
@@ -12487,7 +12752,7 @@
  "kayali": {
   "slug": "kayali",
   "site": "https://kayali.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://kayali.com/en-ae",
   "title": "KAYALI Official Site",
@@ -12612,7 +12877,7 @@
  "kenzo": {
   "slug": "kenzo",
   "site": "https://www.kenzoparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.kenzoparfums.com/",
   "title": "Access Denied",
@@ -12623,7 +12888,7 @@
  "khadlaj": {
   "slug": "khadlaj",
   "site": "https://khadlaj-perfumes.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://khadlaj-perfumes.com/",
   "title": "Perfume Online Shopping | Best Fragrances | Khadlaj Perfumes",
@@ -12900,7 +13165,7 @@
  "kilian-paris": {
   "slug": "kilian-paris",
   "site": "https://www.bykilian.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.bykilian.com/",
   "title": "Access Denied",
@@ -12911,7 +13176,7 @@
  "lacoste": {
   "slug": "lacoste",
   "site": "https://www.lacoste.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.lacoste.com/",
   "title": "Access Denied",
@@ -12922,7 +13187,7 @@
  "lancome": {
   "slug": "lancome",
   "site": "https://www.lancome.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.lancome.com/",
   "title": "Just a moment...",
@@ -13271,7 +13536,7 @@
  "lattafa": {
   "slug": "lattafa",
   "site": "https://www.lattafa-usa.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.lattafa-usa.com/",
   "title": "Experience the Essence of Lattafa Perfumes – A Touch of Arabian Luxury",
@@ -13548,7 +13813,7 @@
  "le-labo": {
   "slug": "le-labo",
   "site": "https://www.lelabofragrances.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.lelabofragrances.com/",
   "title": "Le Labo Fragrances | Niche Perfumes and Candles",
@@ -13593,7 +13858,7 @@
  "loewe": {
   "slug": "loewe",
   "site": "https://www.loewe.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.loewe.com/usa/en/home",
   "title": "Loewe | Designer Bags, Clothing, Accessories for Women &amp; Men - LOEWE USA Official Website",
@@ -14121,7 +14386,7 @@
  "maison-crivelli": {
   "slug": "maison-crivelli",
   "site": "https://maisoncrivelli.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://maisoncrivelli.com/fr-fr",
   "title": "Maison Crivelli",
@@ -14398,7 +14663,7 @@
  "maison-francis-kurkdjian": {
   "slug": "maison-francis-kurkdjian",
   "site": "https://www.franciskurkdjian.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.franciskurkdjian.com/",
   "title": "Access Denied",
@@ -14409,7 +14674,7 @@
  "maison-louis-marie": {
   "slug": "maison-louis-marie",
   "site": "https://maisonlouismarie.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://maisonlouismarie.com/",
   "title": "Luxury Clean Fragrance, Home, &amp; Body Care | Maison Louis Marie\n&ndash; Maison Louis Marie® Official Site - Fragrance",
@@ -14686,7 +14951,7 @@
  "maison-margiela": {
   "slug": "maison-margiela",
   "site": "https://www.maisonmargiela-fragrances.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.maisonmargiela-fragrances.us/",
   "title": "Just a moment...",
@@ -14851,7 +15116,7 @@
  "maison-matine": {
   "slug": "maison-matine",
   "site": "https://maisonmatine.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://maisonmatine.com/en",
   "title": "Maison Matine - Perfumes\n &ndash; Maison Matine - Site Europe",
@@ -15128,7 +15393,7 @@
  "mancera": {
   "slug": "mancera",
   "site": "https://www.manceraparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.manceraparfums.com/en/",
   "title": "Mancera: Niche Perfumes | Official Boutique",
@@ -21013,7 +21278,7 @@
  "marc-antoine-barrois": {
   "slug": "marc-antoine-barrois",
   "site": "https://marcantoinebarrois.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://marcantoinebarrois.com/",
   "title": "Maison MARC-ANTOINE BARROIS",
@@ -21029,7 +21294,7 @@
  "marc-jacobs": {
   "slug": "marc-jacobs",
   "site": "https://www.marcjacobs.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.marcjacobs.com/",
   "title": "Access Denied",
@@ -21103,7 +21368,7 @@
  "memo-paris": {
   "slug": "memo-paris",
   "site": "https://memoparis.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.memoparis.com/",
   "title": "Memo Paris® Official | Parisian perfume house",
@@ -21392,7 +21657,7 @@
  "mercadona": {
   "slug": "mercadona",
   "site": "https://tienda.mercadona.es",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://tienda.mercadona.es/",
   "title": "Mercadona compra online",
@@ -21436,20 +21701,301 @@
  },
  "mercedes-benz": {
   "slug": "mercedes-benz",
-  "site": "https://www.mercedes-benz-fragrances.com",
+  "site": "https://parfums.mercedes-benz.com",
   "checked": "2026-12-08",
-  "homeStatus": 0,
-  "final": "https://www.mercedes-benz-fragrances.com",
-  "title": "",
-  "error": "0",
-  "origin": "https://www.mercedes-benz-fragrances.com",
-  "robots": null,
-  "shopify": false
+  "homeStatus": 200,
+  "final": "https://parfums.mercedes-benz.com/",
+  "title": "Parfums Mercedes-Benz – Boutique Officielle",
+  "origin": "https://parfums.mercedes-benz.com",
+  "robots": {
+   "rules": [
+    {
+     "allow": true,
+     "path": "/"
+    },
+    {
+     "allow": true,
+     "path": "/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/products/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/account"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/collections/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/pages/checkout"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/blogs/*checkout"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*account"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*orders"
+    },
+    {
+     "allow": true,
+     "path": "/*/blogs/*checkout"
+    },
+    {
+     "allow": false,
+     "path": "/admin"
+    },
+    {
+     "allow": false,
+     "path": "/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart/"
+    },
+    {
+     "allow": false,
+     "path": "/buy/"
+    },
+    {
+     "allow": false,
+     "path": "/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkout"
+    },
+    {
+     "allow": false,
+     "path": "/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/*/checkouts/"
+    },
+    {
+     "allow": false,
+     "path": "/orders"
+    },
+    {
+     "allow": false,
+     "path": "/*/orders"
+    },
+    {
+     "allow": true,
+     "path": "/account/login"
+    },
+    {
+     "allow": true,
+     "path": "/*/account/login"
+    },
+    {
+     "allow": false,
+     "path": "/account"
+    },
+    {
+     "allow": false,
+     "path": "/*/account"
+    },
+    {
+     "allow": false,
+     "path": "/68844355867"
+    },
+    {
+     "allow": false,
+     "path": "/cdn/wpm/*.js"
+    },
+    {
+     "allow": false,
+     "path": "/services"
+    },
+    {
+     "allow": false,
+     "path": "/sf_*"
+    },
+    {
+     "allow": false,
+     "path": "/.well-known/shopify/monorail"
+    },
+    {
+     "allow": false,
+     "path": "/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/*/cart.js"
+    },
+    {
+     "allow": false,
+     "path": "/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/*/recommendations/products"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*sort_by*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/*/collections/*filter*&*filter*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*+*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2B*"
+    },
+    {
+     "allow": false,
+     "path": "/*/blogs/*%2b*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls=*&ls=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*ls%3*ls%3*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*oseid=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_theme_id=*"
+    },
+    {
+     "allow": false,
+     "path": "/*?*preview_script_id=*"
+    },
+    {
+     "allow": false,
+     "path": "*currency=*"
+    },
+    {
+     "allow": false,
+     "path": "/en/account"
+    },
+    {
+     "allow": false,
+     "path": "/en/search"
+    },
+    {
+     "allow": false,
+     "path": "/en/cart"
+    }
+   ],
+   "sitemaps": [
+    "https://parfums.mercedes-benz.com/sitemap.xml"
+   ]
+  },
+  "shopify": true
  },
  "mizensir": {
   "slug": "mizensir",
   "site": "https://mizensir.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.mizensir.com/en",
   "title": "Mizensir Genève | Niche Perfumes by Alberto Morillas",
@@ -21617,7 +22163,7 @@
  "montale": {
   "slug": "montale",
   "site": "https://www.montaleparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.montaleparfums.com/en/",
   "title": "Montale: Niche Oud Perfumes and Oriental Creations",
@@ -27071,7 +27617,7 @@
  "montblanc": {
   "slug": "montblanc",
   "site": "https://www.montblanc.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 0,
   "final": "https://www.montblanc.com",
   "title": "",
@@ -27547,7 +28093,7 @@
  "mugler": {
   "slug": "mugler",
   "site": "https://www.mugler.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.mugler.com/",
   "title": "Just a moment...",
@@ -27648,7 +28194,7 @@
  "narciso-rodriguez": {
   "slug": "narciso-rodriguez",
   "site": "https://www.narcisorodriguez.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.narcisorodriguez.com/",
   "title": "Narciso Rodriguez",
@@ -27777,7 +28323,7 @@
  "nasomatto": {
   "slug": "nasomatto",
   "site": "https://nasomatto.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://nasomatto.com/",
   "title": "NASOMATTO OFFICIAL STORE\n\n        &ndash;\n        Nasomatto",
@@ -28054,7 +28600,7 @@
  "nautica": {
   "slug": "nautica",
   "site": "https://www.nautica.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.nautica.com/",
   "title": "Nautica - The Official Site For Apparel, Accessories, Home & More.",
@@ -28227,7 +28773,7 @@
  "nishane": {
   "slug": "nishane",
   "site": "https://nishane.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://nishane.com/",
   "title": "Home - NISHANE",
@@ -28272,7 +28818,7 @@
  "ormonde-jayne": {
   "slug": "ormonde-jayne",
   "site": "https://ormondejayne.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://ormondejayne.com/en-us",
   "title": "Innovative. Inclusive. Inspiring.\r | Ormonde Jayne",
@@ -28549,7 +29095,7 @@
  "orto-parisi": {
   "slug": "orto-parisi",
   "site": "https://ortoparisi.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://ortoparisi.com/",
   "title": "ORTO PARISI OFFICIAL STORE",
@@ -28826,7 +29372,7 @@
  "parfums-de-marly": {
   "slug": "parfums-de-marly",
   "site": "https://parfums-de-marly.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://parfums-de-marly.com/",
   "title": "Parfums de Marly | Official Online Boutique",
@@ -29103,7 +29649,7 @@
  "paris-corner": {
   "slug": "paris-corner",
   "site": "https://pariscornerperfumes.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.pariscornerperfumes.com/",
   "title": "Paris Corner\n &ndash; PARIS CORNER",
@@ -29380,7 +29926,7 @@
  "penhaligons": {
   "slug": "penhaligons",
   "site": "https://www.penhaligons.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.penhaligons.com/",
   "title": "Penhaligon's | British Perfumers Established 1870",
@@ -29467,7 +30013,7 @@
  "police": {
   "slug": "police",
   "site": "https://www.policelifestyle.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 429,
   "final": "https://www.policelifestyle.com/",
   "title": "Vercel Security Checkpoint",
@@ -29478,7 +30024,7 @@
  "prada": {
   "slug": "prada",
   "site": "https://www.prada-beauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.prada-beauty.com/",
   "title": "Just a moment...",
@@ -29635,7 +30181,7 @@
  "rabanne": {
   "slug": "rabanne",
   "site": "https://www.rabanne.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.rabanne.com/",
   "title": "Rabanne",
@@ -29720,7 +30266,7 @@
  "ralph-lauren": {
   "slug": "ralph-lauren",
   "site": "https://www.ralphlaurenfragrances.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.ralphlaurenfragrances.com/",
   "title": "Just a moment...",
@@ -29877,7 +30423,7 @@
  "rasasi": {
   "slug": "rasasi",
   "site": "https://www.rasasi.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.rasasi.com/",
   "title": "Rasasi",
@@ -29896,7 +30442,7 @@
  "rayhaan": {
   "slug": "rayhaan",
   "site": "https://rayhaanperfumes.me",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://rayhaanperfumes.me/",
   "title": "Rayhaan Perfumes | Buy Perfume Online in UAE &ndash; Rayhaan Perfumes - GCC",
@@ -30173,7 +30719,7 @@
  "riiffs": {
   "slug": "riiffs",
   "site": "https://riiffs.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://riiffs.com/",
   "title": "",
@@ -30194,7 +30740,7 @@
  "rochas": {
   "slug": "rochas",
   "site": "https://www.rochas.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.rochas.com/",
   "title": "Homepage - Rochas Site Officiel",
@@ -30215,7 +30761,7 @@
  "roja-parfums": {
   "slug": "roja-parfums",
   "site": "https://rojaparfums.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://rojalondon.com/",
   "title": "ROJA London | Modern Haute Perfumery | British Luxury Perfumes",
@@ -30492,7 +31038,7 @@
  "snif": {
   "slug": "snif",
   "site": "https://snif.co",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://snif.co/",
   "title": "Fine Fragrances &amp; Scented Candles | Snif",
@@ -30769,7 +31315,7 @@
  "sniff-london": {
   "slug": "sniff-london",
   "site": "https://sniff-london.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://sniff-london.com/",
   "title": "sniff London\n &ndash; Sniff London",
@@ -31046,7 +31592,7 @@
  "sospiro": {
   "slug": "sospiro",
   "site": "https://sospirointernational.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://sospirointernational.com/",
   "title": "Sospiro International | Italian Niche Perfume House",
@@ -31323,7 +31869,7 @@
  "str8": {
   "slug": "str8",
   "site": "https://www.str8fragrances.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://str8fragrances.com/",
   "title": "LIFE IS BETTER WHEN LIVED STR8 | STR8 Fragrances",
@@ -31344,7 +31890,7 @@
  "swiss-arabian": {
   "slug": "swiss-arabian",
   "site": "https://swissarabian.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://swissarabian.com/",
   "title": "Luxury Online Perfume Store for Arabian Scents\n    \n    \n    \n      &ndash; Swiss Arabian Global",
@@ -31358,7 +31904,7 @@
  "the-different-company": {
   "slug": "the-different-company",
   "site": "https://thedifferentcompany.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.thedifferentcompany.com/en-en",
   "title": "THE DIFFERENT COMPANY&ndash; The Different Company",
@@ -31680,7 +32226,7 @@
  "tiziana-terenzi": {
   "slug": "tiziana-terenzi",
   "site": "https://tizianaterenzi.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://tizianaterenzi.com/",
   "title": "Tiziana Terenzi - Profumi",
@@ -31701,7 +32247,7 @@
  "tom-ford": {
   "slug": "tom-ford",
   "site": "https://www.tomfordbeauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.tomfordbeauty.com/",
   "title": "Fragrance, Makeup and Skincare | TOM FORD BEAUTY",
@@ -31982,7 +32528,7 @@
  "tous": {
   "slug": "tous",
   "site": "https://www.tous.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.tous.com/us-en/",
   "title": "TOUS United States | Jewelry, Handbags and Fashion Accessories - Official Site",
@@ -32170,7 +32716,7 @@
  "valentino": {
   "slug": "valentino",
   "site": "https://www.valentino-beauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.valentino-beauty.com/",
   "title": "Just a moment...",
@@ -32247,7 +32793,7 @@
  "versace": {
   "slug": "versace",
   "site": "https://www.versace.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.versace.com/",
   "title": "Access Denied",
@@ -32258,7 +32804,7 @@
  "viktor-rolf": {
   "slug": "viktor-rolf",
   "site": "https://www.viktor-rolf.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.viktor-rolf.com/en-us",
   "title": "Viktor&amp;Rolf | Avant-Garde Luxury Fashion House | Designer Clothing",
@@ -32539,7 +33085,7 @@
  "vilhelm-parfumerie": {
   "slug": "vilhelm-parfumerie",
   "site": "https://vilhelmparfumerie.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://vilhelmparfumerie.com/",
   "title": "Vilhelm Parfumerie - Official Website",
@@ -32816,7 +33362,7 @@
  "xerjoff": {
   "slug": "xerjoff",
   "site": "https://www.xerjoff.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.xerjoff.com/en-us",
   "title": "Xerjoff: Italian luxury perfume online | Xerjoff",
@@ -33093,7 +33639,7 @@
  "yves-saint-laurent": {
   "slug": "yves-saint-laurent",
   "site": "https://www.yslbeauty.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.yslbeautyus.com/",
   "title": "Just a moment...",
@@ -33330,7 +33876,7 @@
  "zara": {
   "slug": "zara",
   "site": "https://www.zara.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 403,
   "final": "https://www.zara.com/",
   "title": "Access Denied",
@@ -33360,7 +33906,7 @@
  "zoologist": {
   "slug": "zoologist",
   "site": "https://zoologistperfumes.com",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "homeStatus": 200,
   "final": "https://www.zoologistperfumes.com/",
   "title": "Zoologist Perfumes",

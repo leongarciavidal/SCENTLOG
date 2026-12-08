@@ -17,3 +17,4 @@ chanel-les-exclusifs|chanel|Les Exclusifs de Chanel|private
 guerlain-l-art-et-la-matiere|guerlain|L'Art & La Matière|private
 gucci-alchemists-garden|gucci|The Alchemist's Garden|private
 bvlgari-le-gemme|bvlgari|Le Gemme|private
+bentley-beyond-the-collection|bentley|Beyond the Collection|private

@@ -1,0 +1,32 @@
+mercedes-benz|AMG Black Thrill|edp||||||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-amg-black;verified=2026-12-08;conf=high
+mercedes-benz|AMG Red Thrill|edp||||||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-amg-red;verified=2026-12-08;conf=high
+mercedes-benz|AMG Silver Thrill|edp||||||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-amg-silver;verified=2026-12-08;conf=high
+mercedes-benz|Collection Maybach|edp||||||||||src=https://parfums.mercedes-benz.com/products/collection-maybach;verified=2026-12-08;conf=high
+mercedes-benz|AIR|edp||||||||||src=https://parfums.mercedes-benz.com/products/air;verified=2026-12-08;conf=high
+mercedes-benz|Club|edt||||||||||src=https://parfums.mercedes-benz.com/products/club;verified=2026-12-08;conf=high
+mercedes-benz|Club Black|edp||||||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-club-black-eau-de-parfum;verified=2026-12-08;conf=high
+mercedes-benz|Club Black|edt||||||||||src=https://parfums.mercedes-benz.com/products/club-black;verified=2026-12-08;conf=high
+mercedes-benz|For Men|edt||||||||||src=https://parfums.mercedes-benz.com/products/for-men;verified=2026-12-08;conf=high
+mercedes-benz|For Men Intense|edt||||||||||src=https://parfums.mercedes-benz.com/products/for-men-intense;verified=2026-12-08;conf=high
+mercedes-benz|For Men Le|edp||||||||||src=https://parfums.mercedes-benz.com/products/for-men-le-parfum;verified=2026-12-08;conf=high
+mercedes-benz|For Men Ultimate|edt||||||||||src=https://parfums.mercedes-benz.com/products/for-men-ultimate;verified=2026-12-08;conf=high
+mercedes-benz|For Women Fanciful Edition|edt||||||||||src=https://parfums.mercedes-benz.com/products/for-women-fanciful-edition;verified=2026-12-08;conf=high
+mercedes-benz|For Women Floral Fantasy Edition|edt||||||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-for-women-floral-fantasy-edition;verified=2026-12-08;conf=high
+mercedes-benz|LAND|edp||||||||||src=https://parfums.mercedes-benz.com/products/land;verified=2026-12-08;conf=high
+mercedes-benz|Man|edt||||||||||src=https://parfums.mercedes-benz.com/products/man;verified=2026-12-08;conf=high
+mercedes-benz|Man Fresh|edt||||||||||src=https://parfums.mercedes-benz.com/products/man-fresh;verified=2026-12-08;conf=high
+mercedes-benz|Man Intense|edt||||||||||src=https://parfums.mercedes-benz.com/products/man-intense;verified=2026-12-08;conf=high
+mercedes-benz|Man Private|edp||||||||||src=https://parfums.mercedes-benz.com/products/man-private;verified=2026-12-08;conf=high
+mercedes-benz|SEA|edp||||||||||src=https://parfums.mercedes-benz.com/products/sea;verified=2026-12-08;conf=high
+mercedes-benz|Select|edt||||||||||src=https://parfums.mercedes-benz.com/products/select;verified=2026-12-08;conf=high
+mercedes-benz|Select Night|edt||||||||||src=https://parfums.mercedes-benz.com/products/select-night;verified=2026-12-08;conf=high
+mercedes-benz|SIGN|edp||||||||||src=https://parfums.mercedes-benz.com/products/sign;verified=2026-12-08;conf=high
+mercedes-benz|SIGN Your Attitude|edt||||||||||src=https://parfums.mercedes-benz.com/products/sign-your-attitude;verified=2026-12-08;conf=high
+mercedes-benz|SIGN Your Power|edp||||||||||src=https://parfums.mercedes-benz.com/products/sign-your-power;verified=2026-12-08;conf=high
+mercedes-benz|THE MOVE|edt||||||||||src=https://parfums.mercedes-benz.com/products/the-move;verified=2026-12-08;conf=high
+mercedes-benz|THE MOVE Express Yourself|edt||||||||||src=https://parfums.mercedes-benz.com/products/the-move-express-yourself;verified=2026-12-08;conf=high
+mercedes-benz|THE MOVE Live The Moment|edp||||||||||src=https://parfums.mercedes-benz.com/products/the-move-live-the-moment;verified=2026-12-08;conf=high
+mercedes-benz|Woman|edt||||||||||src=https://parfums.mercedes-benz.com/products/woman-edt;verified=2026-12-08;conf=high
+mercedes-benz|Woman|edp||||||||||src=https://parfums.mercedes-benz.com/products/woman-edp;verified=2026-12-08;conf=high
+mercedes-benz|Woman In Red|edp||||||||||src=https://parfums.mercedes-benz.com/products/woman-in-red;verified=2026-12-08;conf=high
+mercedes-benz|Trilogie Mercedes-Benz LAND·SEA·AIR|edp||||||||||src=https://parfums.mercedes-benz.com/products/trilogie-lsa;verified=2026-12-08;conf=high

@@ -138,3 +138,92 @@ clive-christian|Rococo Immortelle|parfum|||u|||||||cand=https://www.clivechristi
 clive-christian|Rococo Magnolia|parfum|||u|||||||cand=https://www.clivechristian.com/products/rococo-magnolia;conf=high
 clive-christian|V Amber Fougère|parfum|||u|||||||cand=https://www.clivechristian.com/products/v-amber-fougere;conf=high
 clive-christian|X Feminine|parfum|||f|||||||cand=https://www.clivechristian.com/products/x-feminine-1;conf=high
+
+# --- Mercedes-Benz (official Shopify store parfums.mercedes-benz.com; sets skipped) ---
+mercedes-benz|AMG Black Thrill|edp|||m|||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-amg-black;verified=2026-12-08;conf=high
+mercedes-benz|AMG Red Thrill|edp|||m|||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-amg-red;verified=2026-12-08;conf=high
+mercedes-benz|AMG Silver Thrill|edp|||m|||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-amg-silver;verified=2026-12-08;conf=high
+mercedes-benz|Air|edp||||||||||src=https://parfums.mercedes-benz.com/products/air;verified=2026-12-08;conf=high
+mercedes-benz|Club|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/club;verified=2026-12-08;conf=high
+mercedes-benz|Club Black|edp|||m|||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-club-black-eau-de-parfum;verified=2026-12-08;conf=high
+mercedes-benz|Club Black|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/club-black;verified=2026-12-08;conf=high
+mercedes-benz|For Men|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/for-men;verified=2026-12-08;conf=high
+mercedes-benz|For Men Intense|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/for-men-intense;verified=2026-12-08;conf=high
+mercedes-benz|For Men Le Parfum|edp|||m|||||||src=https://parfums.mercedes-benz.com/products/for-men-le-parfum;verified=2026-12-08;conf=high
+mercedes-benz|For Men Ultimate|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/for-men-ultimate;verified=2026-12-08;conf=high
+mercedes-benz|For Women Fanciful Edition|edt|||f|||||||src=https://parfums.mercedes-benz.com/products/for-women-fanciful-edition;verified=2026-12-08;conf=high
+mercedes-benz|For Women Floral Fantasy Edition|edt|||f|||||||src=https://parfums.mercedes-benz.com/products/mercedes-benz-for-women-floral-fantasy-edition;verified=2026-12-08;conf=high
+mercedes-benz|Land|edp||||||||||src=https://parfums.mercedes-benz.com/products/land;verified=2026-12-08;conf=high
+mercedes-benz|Man|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/man;verified=2026-12-08;conf=high
+mercedes-benz|Man Fresh|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/man-fresh;verified=2026-12-08;conf=high
+mercedes-benz|Man Intense|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/man-intense;verified=2026-12-08;conf=high
+mercedes-benz|Man Private|edp|||m|||||||src=https://parfums.mercedes-benz.com/products/man-private;verified=2026-12-08;conf=high
+mercedes-benz|Sea|edp||||||||||src=https://parfums.mercedes-benz.com/products/sea;verified=2026-12-08;conf=high
+mercedes-benz|Select|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/select;verified=2026-12-08;conf=high
+mercedes-benz|Select Night|edt|||m|||||||src=https://parfums.mercedes-benz.com/products/select-night;verified=2026-12-08;conf=high
+mercedes-benz|Sign|edp||||||||||src=https://parfums.mercedes-benz.com/products/sign;verified=2026-12-08;conf=high
+mercedes-benz|Sign Your Attitude|edt||||||||||src=https://parfums.mercedes-benz.com/products/sign-your-attitude;verified=2026-12-08;conf=high
+mercedes-benz|Sign Your Power|edp||||||||||src=https://parfums.mercedes-benz.com/products/sign-your-power;verified=2026-12-08;conf=high
+mercedes-benz|The Move|edt||||||||||src=https://parfums.mercedes-benz.com/products/the-move;verified=2026-12-08;conf=high
+mercedes-benz|The Move Express Yourself|edt||||||||||src=https://parfums.mercedes-benz.com/products/the-move-express-yourself;verified=2026-12-08;conf=high
+mercedes-benz|The Move Live the Moment|edp||||||||||src=https://parfums.mercedes-benz.com/products/the-move-live-the-moment;verified=2026-12-08;conf=high
+mercedes-benz|Woman|edt|||f|||||||src=https://parfums.mercedes-benz.com/products/woman-edt;verified=2026-12-08;conf=high
+mercedes-benz|Woman|edp|||f|||||||src=https://parfums.mercedes-benz.com/products/woman-edp;verified=2026-12-08;conf=high
+mercedes-benz|Woman In Red|edp|||f|||||||src=https://parfums.mercedes-benz.com/products/woman-in-red;verified=2026-12-08;conf=high
+
+# --- Bentley (official Shopify store shop.bentleymotors.com; Beyond the Collection = private line) ---
+bentley|For Men Black Edition|edt|||m|||||||src=https://shop.bentleymotors.com/products/bentley-for-men-black-edition-eau-de-parfum;verified=2026-12-08;conf=high
+bentley|For Men Silverlake|edt|||m|||||||src=https://shop.bentleymotors.com/products/bentley-for-men-silverlake-eau-de-parfum;verified=2026-12-08;conf=high
+bentley|Momentum Intense|edp|||m|||||||src=https://shop.bentleymotors.com/products/bentley-momentum-intense;verified=2026-12-08;conf=high
+bentley|Mellow Heliotrope|parfum|||u|||||||src=https://shop.bentleymotors.com/products/beyond-the-collection-mellow-heliotrope;verified=2026-12-08;conf=high;line=bentley-beyond-the-collection
+bentley|Radiant Osmanthus|parfum|||u|||||||src=https://shop.bentleymotors.com/products/beyond-the-collection-radiant-osmanthus;verified=2026-12-08;conf=high;line=bentley-beyond-the-collection
+bentley|Vibrant Hibiscus|parfum|||u|||||||src=https://shop.bentleymotors.com/products/beyond-the-collection-vibrant-hibiscus;verified=2026-12-08;conf=high;line=bentley-beyond-the-collection
+bentley|For Men Absolute|edp|||m|||||||conf=medium;cand=https://shop.bentleymotors.com/products/bentley-for-men-absolute-eau-de-parfum
+bentley|Momentum|other|||m|||||||conf=medium
+bentley|Momentum Unbreakable|other|||m|||||||conf=medium
+bentley|For Men Azure|other|||m|||||||conf=medium
+bentley|Majestic Cashmere|other|||u|||||||conf=medium;cand=https://shop.bentleymotors.com/products/beyond-the-collection-majestic-cashmere;line=bentley-beyond-the-collection
+bentley|Exotic Musk|other|||u|||||||conf=medium;cand=https://shop.bentleymotors.com/products/beyond-the-collection-exotic-musk;line=bentley-beyond-the-collection
+
+# --- Ferragamo, Coach, Abercrombie & Fitch, Tiziana Terenzi (official sites via search; sites block automated access) ---
+ferragamo|Uomo Salvatore Ferragamo|other|||m|||||||conf=medium
+ferragamo|Uomo Salvatore Ferragamo Signature|edp|||m||||||ferragamo-uomo-salvatore-ferragamo-other|conf=medium;cand=https://www.ferragamo.com/shop/us/en/men/fragrances-men-usa/uomo-signature-709174
+ferragamo|Uomo Salvatore Ferragamo Casual Life|other|||m||||||ferragamo-uomo-salvatore-ferragamo-other|conf=medium
+ferragamo|Amo Ferragamo|edp|||f|||||||conf=medium;cand=https://www.ferragamo.com/shop/us/en/women/fragrances-w/amo-ferrag-786156
+ferragamo|Amo Ferragamo per Lei|edp|||f||||||ferragamo-amo-ferragamo-edp|conf=medium;cand=https://www.ferragamo.com/shop/us/en/women/fragrances-w/amo-per-lei-786157
+coach|Coach for Men|edt|||m|||||||conf=medium
+coach|Coach for Men|edp|||m||||||coach-coach-for-men-edt|conf=medium
+coach|Coach Blue|edt|||m||||||coach-coach-for-men-edt|conf=medium
+coach|Coach Green|edt|||m||||||coach-coach-for-men-edt|conf=medium
+coach|Coach Platinum|parfum|||m||||||coach-coach-for-men-edt|conf=medium
+coach|Coach Dreams|edp|||f|||||||conf=medium;cand=https://www.coach.com/products/eau-de-parfum-dreams/B1083.html
+coach|Coach Dreams Sunset|edp|||f||||||coach-coach-dreams-edp|conf=medium
+coach|Coach Floral|edp|||f|||||||conf=medium
+abercrombie-fitch|Fierce|other|||m|||||||conf=medium;cand=https://www.abercrombie.com/shop/us/p/fierce-cologne-43949819
+abercrombie-fitch|Fierce Night|other|||m||||||abercrombie-fitch-fierce-other|conf=medium
+abercrombie-fitch|Fierce Confidence|other|||m||||||abercrombie-fitch-fierce-other|conf=medium
+abercrombie-fitch|Fierce Reserve|other|||m||||||abercrombie-fitch-fierce-other|conf=medium
+abercrombie-fitch|Fierce Perfume|other|||f||||||abercrombie-fitch-fierce-other|conf=medium
+abercrombie-fitch|Fierce Getaway|other|||m||||||abercrombie-fitch-fierce-other|conf=medium;cand=https://www.abercrombie.com/shop/us/p/fierce-getaway-49802819
+tiziana-terenzi|Kirke Overdose|extrait|||u||||||tiziana-terenzi-kirke-extrait|conf=medium
+tiziana-terenzi|Delox|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Arethusa|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Borea|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Lillipur|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Tyrenum|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|White Fire|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Gold Rose Oudh|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Torpé|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Ilba|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/classic-gold/
+tiziana-terenzi|Cassiopea|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/luna/
+tiziana-terenzi|Vele|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/luna/
+tiziana-terenzi|Draco|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/luna/
+tiziana-terenzi|Kaff|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/perfumes/luna-stars/
+tiziana-terenzi|Saiph|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/perfumes/luna-stars/
+tiziana-terenzi|Tabit|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/perfumes/luna-stars/
+tiziana-terenzi|Cas|extrait|||u|||||||conf=medium;cand=https://tizianaterenzi.com/perfumes/luna-stars/
+tiziana-terenzi|Atlantide|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/sea-stars/
+tiziana-terenzi|Cubia|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/sea-stars/
+tiziana-terenzi|Poggia|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/sea-stars/
+tiziana-terenzi|Telea|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/sea-stars/
+tiziana-terenzi|Orza|other|||u|||||||conf=medium;cand=https://tizianaterenzi.com/en/sea-stars/
