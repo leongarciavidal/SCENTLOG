@@ -57,3 +57,201 @@ giorgio-armani|Musc Shamal|other|||u|||||||line=armani-prive;conf=medium
 giorgio-armani|Rose d'Arabie|other|||u|||||||line=armani-prive;conf=medium;cand=https://armanibeauty.com/int/armani-prive/les-mille-et-une-nuits/armani-prive-rose-d-arabie/ww-00167-arm.html
 giorgio-armani|Ambre Eccentrico|edp|||u|||||||line=armani-prive;conf=medium;cand=https://www.armanibeauty.com/int/armani-prive/la-collection/armani-prive-ambre-eccentrico/ww-00396-arm.html
 giorgio-armani|Iris Céladon|other|||u|||||||line=armani-prive;conf=medium
+#
+# Prada — prada-beauty.com, prada.com. Olfactories is Prada's "Exclusive Collections" line
+#  (private tier); its perfumer, Daniela Andrier, is named on Prada's collection page. Cargo de
+#  Nuit, Pink Flamingos and Purple Rain were renamed Compulsion, Pink Flamboyance and Tainted
+#  Violet (same compositions, per Prada), so only the current names are listed.
+prada|Paradigme|edp|||m|||||||conf=medium;cand=https://www.prada-beauty.com/fragrance/paradigme/paradigme-eau-de-parfum/MPL01826.html
+prada|Paradigme Le Parfum|parfum|||m||||||prada-paradigme-edp|conf=medium
+prada|Luna Rossa Carbon|edp|||m||||||prada-luna-rossa-carbon-edt|conf=medium
+prada|Luna Rossa Ocean|edp|||m||||||prada-luna-rossa-ocean-edt|conf=medium
+prada|Luna Rossa Ocean Le Parfum|parfum|||m||||||prada-luna-rossa-ocean-edt|conf=medium
+prada|Luna Rossa Sport|edt|||m||||||prada-luna-rossa-edt|conf=medium
+prada|L'Homme L'Eau|edt|||m||||||prada-l-homme-edt|conf=medium
+prada|L'Homme Intense|edp|||m||||||prada-l-homme-edt|conf=medium
+prada|Paradoxe Intense|edp|||f||||||prada-paradoxe-edp|conf=medium
+prada|Paradoxe Virtual Flower|edp|||f||||||prada-paradoxe-edp|conf=medium
+prada|Paradoxe Radical Essence|other|||f||||||prada-paradoxe-edp|conf=medium
+prada|La Femme Intense|edp|||f|||||||conf=medium
+prada|Infusion de Santal Chai|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion de Rhubarbe|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion de Fleur d'Oranger|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion de Gingembre|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion d'Ylang|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion d'Amande|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion de Cèdre|other||||||||||line=prada-les-infusions;conf=medium
+prada|Infusion de Rose|other||||||||||line=prada-les-infusions;conf=medium
+prada|Compulsion|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Nylon Noir|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Trembled Blossoms|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Pink Flamboyance|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Tainted Violet|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Day For Night|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Marienbad|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Un Chant d'Amour|edp|||u|Daniela Andrier||||||line=prada-olfactories;conf=medium
+prada|Miracle of the Rose|other|||u|||||||line=prada-olfactories;conf=medium
+prada|Soleil au Zenith|other|||u|||||||line=prada-olfactories;conf=medium
+prada|Dark Light|other|||u|||||||line=prada-olfactories;conf=medium
+prada|Some Velvet Morning|other|||u|||||||line=prada-olfactories;conf=medium
+prada|Troubled Midnight|other|||u|||||||line=prada-olfactories;conf=medium
+prada|Malombra|other|||u|||||||line=prada-olfactories;conf=medium
+prada|Babylon|other|||u|||||||line=prada-olfactories;conf=medium;discontinued
+prada|Heat Wave|other|||u|||||||line=prada-olfactories;conf=medium;discontinued
+prada|Double Dare|other|||u|||||||line=prada-olfactories;conf=medium;discontinued
+prada|Nue au Soleil|other|||u|||||||line=prada-olfactories;conf=medium;discontinued
+#
+# Jean Paul Gaultier — official sitemap of jeanpaulgaultier.com (product URLs name the line and
+#  concentration). conf=high: official catalogue; URLs stored as candidates until the page is read.
+#  Limited bottle editions (Pride, Collector, Xmas) of an existing juice are not separate records.
+jean-paul-gaultier|Le Male Elixir Absolu|parfum|||m||||||jpg-le-male-edt|conf=high;cand=https://www.jeanpaulgaultier.com/us/en_US/p/range-le-male-elixir-absolu/le-male-elixir-absolu-parfum-intense-000000000065242279
+jean-paul-gaultier|Le Male In Blue|edp|||m||||||jpg-le-male-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-le-male-in-blue/le-male-in-blue-eau-de-parfum-000000000065227872
+jean-paul-gaultier|Le Très Grand Male|edt|||m||||||jpg-le-male-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-le-tres-grand-male/le-tres-grand-male-eau-de-toilette-000000000065228004
+jean-paul-gaultier|Fleur du Male|edt|||m||||||jpg-le-male-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-le-male/fleur-du-male-eau-de-toilette-000000000065228018
+jean-paul-gaultier|Le Beau Narcisse|edp|||m||||||jpg-le-beau-edt|conf=high;cand=https://www.jeanpaulgaultier.com/us/en_US/p/range-le-beau/le-beau-narcisse-eau-de-parfum-000000000065243566
+jean-paul-gaultier|Le Beau Paradise Garden|edp|||m||||||jpg-le-beau-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-le-beau/le-beau-paradise-garden-eau-de-parfum-000000000065199801
+jean-paul-gaultier|Le Beau Flower Edition|edp|||m||||||jpg-le-beau-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/duefte-le-beau/le-beau-flower-edition-eau-de-parfum-000000000065214916
+jean-paul-gaultier|Scandal Absolu|parfum|||f||||||jpg-scandal-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal/scandal-absolu-parfum-concentre-000000000065189841
+jean-paul-gaultier|Scandal Elixir|parfum|||f||||||jpg-scandal-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal/scandal-elixir-parfum-000000000065227814
+jean-paul-gaultier|Scandal Intense|edp|||f||||||jpg-scandal-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal/scandal-intense-eau-de-parfum-intense-000000000065214931
+jean-paul-gaultier|Scandal Le Parfum|edp|||f||||||jpg-scandal-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal/scandal-le-parfum-eau-de-parfum-intense-000000000065168247
+jean-paul-gaultier|So Scandal!|edp|||f||||||jpg-scandal-edp|conf=high;cand=https://www.jeanpaulgaultier.com/ww/en/p/range-scandal/so-scandal--eau-de-parfum-000000000065175801
+jean-paul-gaultier|Scandal Pour Homme Absolu|parfum|||m||||||jpg-scandal-pour-homme-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal-pour-homme/scandal-pour-homme-absolu-parfum-concentre-000000000065189838
+jean-paul-gaultier|Scandal Pour Homme Elixir|parfum|||m||||||jpg-scandal-pour-homme-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal-pour-homme/scandal-pour-homme-elixir-parfum-000000000065227818
+jean-paul-gaultier|Scandal Pour Homme Intense|edp|||m||||||jpg-scandal-pour-homme-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal-pour-homme/scandal-pour-homme-intense-eau-de-parfum-intense-000000000065214934
+jean-paul-gaultier|Scandal Pour Homme Le Parfum|edp|||m||||||jpg-scandal-pour-homme-edt|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-scandal-pour-homme/scandal-pour-homme-le-parfum-eau-de-parfum-intense-000000000065182477
+jean-paul-gaultier|La Belle Le Parfum|edp|||f||||||jpg-la-belle-edp|conf=high;cand=https://www.jeanpaulgaultier.com/br/pt/p/linha-la-belle/la-belle-le-parfum-eau-de-parfum-intense-000000000065167889
+jean-paul-gaultier|La Belle Fleur Terrible|edp|||f||||||jpg-la-belle-edp|conf=high;cand=https://www.jeanpaulgaultier.com/us/en_US/p/range-la-belle/la-belle-fleur-terrible-eau-de-parfum-legere-000000000065199806
+jean-paul-gaultier|La Belle Paradise Garden|edp|||f||||||jpg-la-belle-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-la-belle/la-belle-paradise-garden-eau-de-parfum-000000000065199791
+jean-paul-gaultier|La Belle Flower Edition|edp|||f||||||jpg-la-belle-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/duefte-la-belle/la-belle-flower-edition-eau-de-parfum-000000000065214911
+jean-paul-gaultier|La Belle Roséa|edp|||f||||||jpg-la-belle-edp|conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-la-belle-rosea/la-belle-rosea-eau-de-parfum-000000000065227993
+jean-paul-gaultier|Gaultier Divine|edp|||f|||||||conf=high;cand=https://www.jeanpaulgaultier.com/ww/en/p/range-gaultier-divine/gaultier-divine-eau-de-parfum-000000000065190872
+jean-paul-gaultier|Gaultier Divine Le Parfum|edp|||f||||||jpg-gaultier-divine-edp|conf=high;cand=https://www.jeanpaulgaultier.com/us/en_US/p/range-gaultier-divine/gaultier-divine-le-parfum-eau-de-parfum-intense-000000000065199917
+jean-paul-gaultier|Gaultier Divine Elixir|parfum|||f||||||jpg-gaultier-divine-edp|conf=high;cand=https://www.jeanpaulgaultier.com/ww/en/p/range-gaultier-divine/gaultier-divine-elixir-parfum-000000000065216989
+jean-paul-gaultier|Gaultier Divine Couture|edp|||f||||||jpg-gaultier-divine-edp|conf=high;cand=https://www.jeanpaulgaultier.com/uk/en/p/range-gaultier-divine/gaultier-divine-couture-eau-de-parfum-000000000065227958
+jean-paul-gaultier|Classique|edp|||f||||||jpg-classique-edt|conf=high;cand=https://www.jeanpaulgaultier.com/ww/en/p/range-classique/classique-eau-de-parfum-000000000065119965
+jean-paul-gaultier|Ma Dame|edt|||f|||||||conf=high;cand=https://www.jeanpaulgaultier.com/uk/en/p/range-ma-dame/ma-dame-eau-de-toilette-000000000065228005
+jean-paul-gaultier|La Favorite|edp|||f|||||||conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-la-favorite/la-favorite-eau-de-parfum-000000000065220484
+jean-paul-gaultier|Gaultier²|edp|||u|||||||conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-gaultier2/gaultier2-eau-de-parfum-000000000065189880
+jean-paul-gaultier|Ambre Tatouage|edp|||u|||||||line=jpg-les-ateliers-gaultier;conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-les-ateliers-gaultier/ambre-tatouage-eau-de-parfum-000000000065222176
+jean-paul-gaultier|Cuir 1976|edp|||u|||||||line=jpg-les-ateliers-gaultier;conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-les-ateliers-gaultier/cuir-1976-eau-de-parfum-000000000065222173
+jean-paul-gaultier|French Oud|edp|||u|||||||line=jpg-les-ateliers-gaultier;conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-les-ateliers-gaultier/french-oud-eau-de-parfum-000000000065222172
+jean-paul-gaultier|Musc Terrible|edp|||u|||||||line=jpg-les-ateliers-gaultier;conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-les-ateliers-gaultier/musc-terrible-eau-de-parfum-000000000065222175
+jean-paul-gaultier|Rose Palace|edp|||u|||||||line=jpg-les-ateliers-gaultier;conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-les-ateliers-gaultier/rose-palace-eau-de-parfum-000000000065222171
+jean-paul-gaultier|Santal Paname|edp|||u|||||||line=jpg-les-ateliers-gaultier;conf=high;cand=https://www.jeanpaulgaultier.com/de/de/p/linie-les-ateliers-gaultier/santal-paname-eau-de-parfum-000000000065222174
+#
+# Burberry — official sitemap of burberry.com (row.burberry.com). conf=high, URLs as candidates.
+#  Burberry Signatures (incl. Extreme Botanicals) is the house's premium collection (private tier).
+burberry|Brit for Her|edp|||f|||||||conf=high;cand=https://row.burberry.com/burberry-brit-for-her-eau-de-parfum-100ml-p34547181
+burberry|Brit for Her|edt|||f|||||||conf=high;cand=https://row.burberry.com/burberry-brit-for-her-eau-de-toilette-100ml-p38927341
+burberry|Burberry for Men|edt|||m|||||||conf=high;cand=https://row.burberry.com/burberry-for-men-eau-de-toilette-50ml-p34547041
+burberry|Burberry for Women|edp|||f|||||||conf=high;cand=https://row.burberry.com/burberry-for-women-eau-de-parfum-50ml-p34547011
+burberry|Goddess Intense|edp|||f||||||burberry-goddess-edp|conf=high;cand=https://row.burberry.com/burberry-goddess-eau-de-parfum-intense-for-women-30ml-p40844131
+burberry|Goddess Amber Vanilla|edp|||f||||||burberry-goddess-edp|conf=high;cand=https://row.burberry.com/burberry-goddess-amber-vanilla-eau-de-parfum-intense-30ml-p40856451
+burberry|Goddess|parfum|||f||||||burberry-goddess-edp|conf=high;cand=https://row.burberry.com/burberry-goddess-parfum-30ml-p40851851
+burberry|Her Intense|edp|||f||||||burberry-her-edp|conf=high;cand=https://row.burberry.com/burberry-her-eau-de-parfum-intense-30ml-p40848091
+burberry|Her|edt|||f||||||burberry-her-edp|conf=high;cand=https://row.burberry.com/her-eau-de-toilette-30ml-p40826241
+burberry|Her Elixir|parfum|||f||||||burberry-her-edp|conf=high;cand=https://row.burberry.com/her-elixir-de-parfum-30ml-p40828131
+burberry|Her|parfum|||f||||||burberry-her-edp|conf=high;cand=https://row.burberry.com/her-parfum-30ml-p40852281
+burberry|Hero|edp|||m||||||burberry-hero-edt|conf=high;cand=https://row.burberry.com/burberry-hero-eau-de-parfum-50ml-p40827891
+burberry|Hero Elixir|parfum|||m||||||burberry-hero-edt|conf=high;cand=https://row.burberry.com/burberry-hero-elixir-de-parfum-60ml-p40855271
+burberry|Hero|parfum|||m||||||burberry-hero-edt|conf=high;cand=https://row.burberry.com/burberry-hero-parfum-50ml-p40841021
+burberry|Hero Parfum Intense|parfum|||m||||||burberry-hero-edt|conf=high;cand=https://row.burberry.com/burberry-hero-parfum-intense-50ml-p40848631
+burberry|London|edp|||f|||||||conf=high;cand=https://row.burberry.com/burberry-london-eau-de-parfum-50ml-p34547271
+burberry|Touch|edp|||f|||||||conf=high;cand=https://row.burberry.com/burberry-touch-eau-de-parfum-50ml-p34546271
+burberry|Weekend|edp|||f|||||||conf=high;cand=https://row.burberry.com/burberry-weekend-eau-de-parfum-100ml-p34547061
+burberry|Weekend|edt||||||||||conf=high;cand=https://row.burberry.com/burberry-weekend-eau-de-toilette-100ml-p34547091
+burberry|Mr. Burberry|edp|||m||||||burberry-mr-burberry-edt|conf=high;cand=https://row.burberry.com/mr-burberry-eau-de-parfum-50ml-p40382721
+burberry|My Burberry|edp|||f|||||||conf=high;cand=https://row.burberry.com/my-burberry-eau-de-parfum-50ml-p39289901
+burberry|My Burberry Black|parfum|||f||||||burberry-my-burberry-edp|conf=high;cand=https://row.burberry.com/my-burberry-black-parfum-50ml-p40115501
+burberry|My Burberry Blush|edp|||f||||||burberry-my-burberry-edp|conf=high;cand=https://row.burberry.com/my-burberry-blush-eau-de-parfum-30ml-p40493311
+burberry|Amber Heath|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-amber-heath-eau-de-parfum-100ml-p40815771
+burberry|Garden Roses|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-garden-roses-eau-de-parfum-100ml-p40815791
+burberry|Hawthorn Bloom|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-hawthorn-bloom-eau-de-parfum-100ml-p40815781
+burberry|High Tea|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-high-tea-eau-de-parfum-100ml-p40821431
+burberry|Midnight Journey|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-midnight-journey-eau-de-parfum-100ml-p40821441
+burberry|Tudor Rose|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-tudor-rose-eau-de-parfum-100ml-p40815801
+burberry|Windsor Tonic|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-windsor-tonic-eau-de-parfum-100ml-p40821421
+burberry|Golden Haze|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-extreme-botanicals-golden-haze-eau-de-parfum-100ml-p40849211
+burberry|Oud Storm|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-extreme-botanicals-oud-storm-eau-de-parfum-100ml-p40833221
+burberry|Rose Ember|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-extreme-botanicals-rose-ember-eau-de-parfum-100ml-p40849201
+burberry|Snow Blossom|edp|||u|||||||line=burberry-signatures;conf=high;cand=https://row.burberry.com/burberry-signatures-extreme-botanicals-snow-blossom-eau-de-parfum-100ml-p40833211
+#
+# Carolina Herrera — official sitemap of carolinaherrera.com (product pages "p-fragrance"); the
+#  Confidential Collection is the house's private collection ("fragrancesprivatecollection").
+#  Editorial-only pages and limited bottle editions are not separate records.
+carolina-herrera|212 VIP Black Elixir|other|||m||||||ch-212-vip-black-edp|conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/212-vip-black-elixir
+carolina-herrera|212 VIP Rosé Elixir|other|||f||||||ch-212-vip-rose-edp|conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/212-vip-rose-elixir
+carolina-herrera|212 VIP Wins|edp|||f|||||||conf=high;cand=https://www.carolinaherrera.com/mx/en/p-fragrance/212-vip-wins-100-ml-eau-de-parfum
+carolina-herrera|Bad Boy Elixir|other|||m||||||ch-bad-boy-edt|conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/badboy-elixir
+carolina-herrera|Bad Boy Cobalt Elixir|other|||m||||||ch-bad-boy-cobalt-edp|conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/badboy-cobalt-elixir
+carolina-herrera|Bad Boy Le Parfum|parfum|||m||||||ch-bad-boy-edt|conf=high;cand=https://www.carolinaherrera.com/ae/ar/editorial/fragrances-bad-boy-le-parfum
+carolina-herrera|Bad Boy Extreme|other|||m||||||ch-bad-boy-edt|conf=high;cand=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-badboy-extreme
+carolina-herrera|Good Girl Blush|edp|||f||||||ch-good-girl-edp|conf=high
+carolina-herrera|Good Girl Blush Elixir|other|||f||||||ch-good-girl-edp|conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/good-girl-blush-elixir
+carolina-herrera|Good Girl Supreme|edp|||f||||||ch-good-girl-edp|conf=high;cand=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-goodgirl-supreme
+carolina-herrera|Very Good Girl Elixir|other|||f||||||ch-good-girl-edp|conf=high;cand=https://www.carolinaherrera.com/br/en/p-fragrance/very-good-girl-elixir-bodylotion-hd25
+carolina-herrera|La Bomba|edp|||f|||||||conf=high;cand=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba
+carolina-herrera|La Bomba Intensa|other|||f||||||ch-la-bomba-edp|conf=high;cand=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba-intensa
+carolina-herrera|Carolina Herrera|edp|||f|||||||conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/carolina-herrera-eau-de-parfum
+carolina-herrera|Carolina Herrera|edt|||f|||||||conf=high;cand=https://www.carolinaherrera.com/br/en/p-fragrance/carolina-herrera-eau-de-toilette
+carolina-herrera|CH Men|edt|||m|||||||conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/ch-men-edt-100ml
+carolina-herrera|CH|edt|||f|||||||conf=high;cand=https://www.carolinaherrera.com/de/de/p-fragrance/ch-women-eau-de-toilette
+carolina-herrera|Amazonian Rose|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/br/en/p-fragrance/amazonian-rose-eau-de-parfum
+carolina-herrera|Amethyst Haze|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/amethyst-haze-eau-de-parfum
+carolina-herrera|Cedar Chic|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/cedar-chic-eau-de-parfum
+carolina-herrera|Emerald Musk|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/confidendital-emerald-musk-eau-de-parfum
+carolina-herrera|Stallion Leather|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/confidential-stallion-leather-eau-de-parfum
+carolina-herrera|Stallion Leather Suede|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/br/en/p-fragrance/stallion-leather-suede-eau-de-parfum
+carolina-herrera|Stallion Leather Sirocco|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/stallion-leather-sirocco-eau-de-parfum
+carolina-herrera|True Oud|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/ae/ar/p-fragrance/true-oud-eau-de-parfum
+carolina-herrera|Peccato Nobile|edp|||u|||||||line=ch-confidential;conf=high;cand=https://www.carolinaherrera.com/br/en/p-fragrance/peccato-nobile-eau-de-parfum
+carolina-herrera|Gold Incense|edp|||u|||||||line=ch-confidential;conf=medium
+carolina-herrera|Gold Myrrh Absolute|edp|||u|||||||line=ch-confidential;conf=medium
+#
+# Tom Ford — official Shopify store tomfordbeauty.com (/products.json). Private Blend / Signature
+#  membership taken from the store's own collections (/collections/private-blend, /collections/signature).
+tom-ford|Amber Intrigue|edp||||||||||src=https://www.tomfordbeauty.com/products/amber-intrigue-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Azure Lime|edp||||||||||src=https://www.tomfordbeauty.com/products/azure-lime-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Black Lacquer|edp||||||||||src=https://www.tomfordbeauty.com/products/black-lacquer-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Black Orchid|edt||||||||||src=https://www.tomfordbeauty.com/products/black-orchid-eau-de-toilette;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Black Orchid|parfum||||||||||src=https://www.tomfordbeauty.com/products/black-orchid-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Black Orchid Reserve|parfum||||||||||src=https://www.tomfordbeauty.com/products/black-orchid-reserve-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Bois Marocain|edp||||||||||src=https://www.tomfordbeauty.com/products/bois-marocain-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Bois Pacifique|edp||||||||||src=https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Café Rose|edp||||||||||src=https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Cherry Smoke|edp||||||||||src=https://www.tomfordbeauty.com/products/cherry-smoke-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Costa Azzurra|edp||||||||||src=https://www.tomfordbeauty.com/products/costa-azzurra-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Costa Azzurra|parfum||||||||||src=https://www.tomfordbeauty.com/products/costa-azzurra-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Eau d’Ombré Leather|edt||||||||||src=https://www.tomfordbeauty.com/products/eau-dombre-leather-eau-de-toilette;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Eau de Grey Vetiver|edt||||||||||src=https://www.tomfordbeauty.com/products/eau-de-grey-vetiver-eau-de-toilette;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Eau de Soleil Blanc|edt||||||||||src=https://www.tomfordbeauty.com/products/eau-de-soleil-blanc-eau-de-toilette;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Ébène Fumé|edp||||||||||src=https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Electric Cherry|edp||||||||||src=https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Figue Érotique|edp||||||||||src=https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Fougère d'Argent|edp||||||||||src=https://www.tomfordbeauty.com/products/fougere-dargent-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Fucking Fabulous|parfum||||||||||src=https://www.tomfordbeauty.com/products/fucking-fabulous-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Grey Vetiver|parfum||||||||||src=https://www.tomfordbeauty.com/products/grey-vetiver-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Jasmin Rouge|edp||||||||||src=https://www.tomfordbeauty.com/products/jasmin-rouge-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Mandarino di Amalfi|edp||||||||||src=https://www.tomfordbeauty.com/products/mandarino-di-amalfi-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Myrrhe Mystère|edp||||||||||src=https://www.tomfordbeauty.com/products/myrrhe-mystere-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Neroli Portofino|parfum||||||||||src=https://www.tomfordbeauty.com/products/neroli-portofino-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Noir Extreme|parfum||||||||||src=https://www.tomfordbeauty.com/products/noir-extreme-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Oud Minérale|edp||||||||||src=https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Oud Voyager|edp||||||||||src=https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Oud Wood|parfum||||||||||src=https://www.tomfordbeauty.com/products/oud-wood-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Rose d'Amalfi|edp||||||||||src=https://www.tomfordbeauty.com/products/rose-damalfi-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Rose Exposed|edp||||||||||src=https://www.tomfordbeauty.com/products/rose-exposed-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Santal Blush|edp||||||||||src=https://www.tomfordbeauty.com/products/santal-blush-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Soleil Blanc|parfum||||||||||src=https://www.tomfordbeauty.com/products/soleil-blanc-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Soleil de Feu|edp||||||||||src=https://www.tomfordbeauty.com/products/soleil-de-feu-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Soleil Neige|edp||||||||||src=https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Taormina Orange|edp||||||||||src=https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Tobacco Chocolat|edp||||||||||src=https://www.tomfordbeauty.com/products/tobacco-chocolat-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Tobacco Vanille|parfum||||||||||src=https://www.tomfordbeauty.com/products/tobacco-vanille-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Vanilla Sex|edp||||||||||src=https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Vanille Fatale|edp||||||||||src=https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Velvet Orchid|edp||||||||||src=https://www.tomfordbeauty.com/products/velvet-orchid-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|White Suede|edp||||||||||src=https://www.tomfordbeauty.com/products/white-suede-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend
+tom-ford|Ombré Leather Reserve|other||||||||||src=https://www.tomfordbeauty.com/products/ombre-leather-reserve;verified=2026-12-08;conf=high;line=tom-ford-signature
+tom-ford|Noir de Noir|edp||||||||||src=https://www.tomfordbeauty.com/products/noir-de-noir-eau-de-parfum;verified=2026-12-08;conf=high;line=tom-ford-private-blend

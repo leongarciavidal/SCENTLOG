@@ -20,8 +20,8 @@ burberry|Brit for Him|edt|2004|amber|m|||||warm-spicy,amber,woody||
 ralph-lauren|Ralph's Club|edp|2021|woody|m|||||woody,aromatic,fresh||
 carolina-herrera|212 VIP Rosé|edp||floral-fruity|f|||||fruity,floral,fresh||
 carolina-herrera|Bad Boy Cobalt|edp||amber|m|||||warm-spicy,amber,aromatic|ch-bad-boy-edt|
-tom-ford|Ombré Leather|parfum|2021|leather|u|||||leather,floral,woody|tom-ford-ombre-leather-edp|
-tom-ford|Rose Prick|edp|2020|floral|u|||||rose,warm-spicy,fresh||
+tom-ford|Ombré Leather|parfum|2021|leather|u|||||leather,floral,woody|tom-ford-ombre-leather-edp|line=tom-ford-signature
+tom-ford|Rose Prick|edp|2020|floral|u|||||rose,warm-spicy,fresh||line=tom-ford-private-blend
 tom-ford|Tobacco Oud|edp|2013|woody|u|||||tobacco,oud,warm-spicy,woody||
 guerlain|Shalimar|edt||amber|f|||||amber,citrus,vanilla,powdery|guerlain-shalimar-edp|
 montblanc|Legend|edp|2020|aromatic|m|||||aromatic,woody,fresh|montblanc-legend-edt|

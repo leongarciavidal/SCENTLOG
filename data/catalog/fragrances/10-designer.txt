@@ -66,7 +66,7 @@ prada|Luna Rossa Ocean|edt|2021|aromatic|m|||||fresh,citrus,aromatic,iris||
 prada|L'Homme|edt|2016|woody|m|Daniela Andrier|neroli,pepper,cardamom|iris,violet,geranium|amber,cedar,patchouli|iris,powdery,fresh-spicy,woody||
 prada|Paradoxe|edp|2022|amber-floral|f|Antoine Maisondieu,Nadège Le Garlantezec,Shyamala Maisondieu|neroli,bergamot|orange-blossom,jasmine|amber,vanilla,musk|white-floral,amber,musky,vanilla||
 prada|Candy|edp|2011|amber|f|Daniela Andrier||caramel|benzoin,musk|sweet,balsamic,powdery,vanilla||
-prada|Infusion d'Iris|edp|2007|floral|f|Daniela Andrier||||iris,powdery,citrus,woody||
+prada|Infusion d'Iris|edp|2007|floral|f|Daniela Andrier||||iris,powdery,citrus,woody||line=prada-les-infusions
 # --- Versace -------------------------------------------------------------------------------------------
 versace|Eros|edt|2012|aromatic-fougere|m|Aurélien Guichard|mint,apple,lemon|tonka-bean,ambroxan,geranium|vanilla,vetiver,oakmoss,cedar|fresh,sweet,vanilla,aromatic||
 versace|Eros|edp|2020|aromatic-fougere|m|||||sweet,vanilla,aromatic,fresh-spicy|versace-eros-edt|
@@ -138,19 +138,19 @@ carolina-herrera|212 VIP Black|edp|2017|aromatic-fougere|m|||||lavender,aromatic
 carolina-herrera|Bad Boy|edt|2019|amber-spicy|m||pepper,bergamot|sage,cedar|tonka-bean,cacao,amber|warm-spicy,sweet,amber,aromatic||
 carolina-herrera|Good Girl|edp|2016|amber-floral|f|Louise Turner|almond,coffee|tuberose,jasmine|tonka-bean,cacao|sweet,white-floral,coffee,vanilla||
 # --- Tom Ford -------------------------------------------------------------------------------------------
-tom-ford|Tobacco Vanille|edp|2007|amber|u|Olivier Gillotin|tobacco,cinnamon|tonka-bean,cacao|vanilla,dried-fruits|tobacco,vanilla,sweet,warm-spicy||slug=tom-ford-tobacco-vanille-edp
-tom-ford|Ombré Leather|edp|2018|leather|u|Sonia Constant|cardamom|leather,jasmine|amber,moss,patchouli|leather,animalic,warm-spicy,woody||src=https://www.parfumo.com/Perfumes/Tom_Ford/ombre-leather-2018-eau-de-parfum;verified=2026-12-01;conf=high
-tom-ford|Oud Wood|edp|2007|woody|u|Richard Herpin|rosewood,cardamom,pepper|oud,sandalwood,vetiver|tonka-bean,vanilla,amber|oud,woody,warm-spicy,amber||
-tom-ford|Noir Extreme|edp|2015|amber|m||cardamom,mandarin,nutmeg|rose,orange-blossom|vanilla,amber,sandalwood|sweet,warm-spicy,vanilla,amber||
-tom-ford|Lost Cherry|edp|2018|amber|u|Louise Turner|cherry,almond|rose,jasmine|peru-balsam,tonka-bean,sandalwood|fruity,sweet,balsamic,amber||
-tom-ford|Tuscan Leather|edp|2007|leather|u||raspberry,saffron,thyme|jasmine,incense|leather,suede,amber|leather,fruity,animalic,smoky||
-tom-ford|Fucking Fabulous|edp|2017|leather|u|||||leather,lavender,powdery,vanilla||
-tom-ford|Black Orchid|edp|2006|amber|f|David Apel,Pierre Negrin||||amber,warm-spicy,earthy,sweet||
-tom-ford|Neroli Portofino|edp|2011|citrus|u|Rodrigo Flores-Roux||||citrus,aromatic,fresh,white-floral||
-tom-ford|Bitter Peach|edp|2020|amber|u|||||fruity,sweet,warm-spicy||
-tom-ford|Soleil Blanc|edp|2016|amber-floral|u|||||coconut,white-floral,tropical,amber||
-tom-ford|Grey Vetiver|edp|2009|woody|m|||||woody,earthy,citrus,aromatic||
-tom-ford|Noir|edp|2012|amber|m|||||amber,powdery,warm-spicy,aromatic||
+tom-ford|Tobacco Vanille|edp|2007|amber|u|Olivier Gillotin|tobacco,cinnamon|tonka-bean,cacao|vanilla,dried-fruits|tobacco,vanilla,sweet,warm-spicy||slug=tom-ford-tobacco-vanille-edp;line=tom-ford-private-blend
+tom-ford|Ombré Leather|edp|2018|leather|u|Sonia Constant|cardamom|leather,jasmine|amber,moss,patchouli|leather,animalic,warm-spicy,woody||src=https://www.parfumo.com/Perfumes/Tom_Ford/ombre-leather-2018-eau-de-parfum;verified=2026-12-01;conf=high;line=tom-ford-signature
+tom-ford|Oud Wood|edp|2007|woody|u|Richard Herpin|rosewood,cardamom,pepper|oud,sandalwood,vetiver|tonka-bean,vanilla,amber|oud,woody,warm-spicy,amber||line=tom-ford-private-blend
+tom-ford|Noir Extreme|edp|2015|amber|m||cardamom,mandarin,nutmeg|rose,orange-blossom|vanilla,amber,sandalwood|sweet,warm-spicy,vanilla,amber||line=tom-ford-signature
+tom-ford|Lost Cherry|edp|2018|amber|u|Louise Turner|cherry,almond|rose,jasmine|peru-balsam,tonka-bean,sandalwood|fruity,sweet,balsamic,amber||line=tom-ford-private-blend
+tom-ford|Tuscan Leather|edp|2007|leather|u||raspberry,saffron,thyme|jasmine,incense|leather,suede,amber|leather,fruity,animalic,smoky||line=tom-ford-private-blend
+tom-ford|Fucking Fabulous|edp|2017|leather|u|||||leather,lavender,powdery,vanilla||line=tom-ford-private-blend
+tom-ford|Black Orchid|edp|2006|amber|f|David Apel,Pierre Negrin||||amber,warm-spicy,earthy,sweet||line=tom-ford-signature
+tom-ford|Neroli Portofino|edp|2011|citrus|u|Rodrigo Flores-Roux||||citrus,aromatic,fresh,white-floral||line=tom-ford-private-blend
+tom-ford|Bitter Peach|edp|2020|amber|u|||||fruity,sweet,warm-spicy||line=tom-ford-private-blend
+tom-ford|Soleil Blanc|edp|2016|amber-floral|u|||||coconut,white-floral,tropical,amber||line=tom-ford-private-blend
+tom-ford|Grey Vetiver|edp|2009|woody|m|||||woody,earthy,citrus,aromatic||line=tom-ford-signature
+tom-ford|Noir|edp|2012|amber|m|||||amber,powdery,warm-spicy,aromatic||line=tom-ford-signature
 tom-ford|Beau de Jour|edp|2019|aromatic-fougere|m|||||lavender,aromatic,woody||
 # --- Hermès ----------------------------------------------------------------------------------------------
 hermes|Terre d'Hermès|edt|2006|woody-spicy|m|Jean-Claude Ellena|orange,grapefruit|pepper,geranium|vetiver,cedar,benzoin|woody,citrus,earthy,fresh-spicy||slug=hermes-terre-d-hermes-edt

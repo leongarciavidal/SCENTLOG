@@ -3,3 +3,8 @@
 armani-prive|giorgio-armani|Armani/Privé|private
 tom-ford-private-blend|tom-ford|Private Blend|private
 tom-ford-signature|tom-ford|Signature|main
+prada-olfactories|prada|Olfactories|private
+prada-les-infusions|prada|Les Infusions de Prada|main
+jpg-les-ateliers-gaultier|jean-paul-gaultier|Les Ateliers Gaultier|private
+burberry-signatures|burberry|Burberry Signatures|private
+ch-confidential|carolina-herrera|Confidential Collection|private
