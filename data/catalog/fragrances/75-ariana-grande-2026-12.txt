@@ -1,0 +1,21 @@
+# Ariana Grande — official store www.arianagrandefragrances.com (Shopify feed), read 2026-12-08.
+# The store does not state gender, year or a note pyramid: left empty. Concentration only where
+# the official text says "Eau de Parfum". Sets, duos, travel and vault collections skipped.
+ariana-grande|Cloud|other||||||||||src=https://www.arianagrandefragrances.com/products/cloud;verified=2026-12-08;conf=high
+ariana-grande|Cloud Pink|other|||||||||ariana-grande-cloud-other|src=https://www.arianagrandefragrances.com/products/cloud-pink;verified=2026-12-08;conf=high
+ariana-grande|Cloud 2.0 Intense|edp|||||||||ariana-grande-cloud-other|src=https://www.arianagrandefragrances.com/products/cloud-2-0-intense;verified=2026-12-08;conf=high
+ariana-grande|Cloud Aurora|other|||||||||ariana-grande-cloud-other|src=https://www.arianagrandefragrances.com/products/cloud-aurora;verified=2026-12-08;conf=high
+ariana-grande|Thank U, Next|edp||||||||||src=https://www.arianagrandefragrances.com/products/thank-u-next;verified=2026-12-08;conf=high
+ariana-grande|Thank U, Next 2.0|other|||||||||ariana-grande-thank-u-next-edp|src=https://www.arianagrandefragrances.com/products/thank-u-next-2-0;verified=2026-12-08;conf=high
+ariana-grande|R.E.M.|other||||||||||src=https://www.arianagrandefragrances.com/products/r-e-m;verified=2026-12-08;conf=high
+ariana-grande|R.E.M. Cherry Eclipse|other|||||||||ariana-grande-r-e-m-other|src=https://www.arianagrandefragrances.com/products/r-e-m-cherry-eclipse;verified=2026-12-08;conf=high
+ariana-grande|God Is a Woman|other||||||||||src=https://www.arianagrandefragrances.com/products/god-is-a-woman;verified=2026-12-08;conf=high
+ariana-grande|Sweet Like Candy|other||||||||||src=https://www.arianagrandefragrances.com/products/sweet-like-candy;verified=2026-12-08;conf=high
+ariana-grande|Ari|other||||||||||src=https://www.arianagrandefragrances.com/products/ari-by-ariana-grande;verified=2026-12-08;conf=high
+ariana-grande|Moonlight|other||||||||||src=https://www.arianagrandefragrances.com/products/moonlight;verified=2026-12-08;conf=high
+ariana-grande|MOD Blush|other||||||||||src=https://www.arianagrandefragrances.com/products/mod-blush;verified=2026-12-08;conf=high
+ariana-grande|MOD Vanilla|other||||||||||src=https://www.arianagrandefragrances.com/products/mod-vanilla;verified=2026-12-08;conf=high
+ariana-grande|Lovenotes Vanilla Suede|other||||||||||src=https://www.arianagrandefragrances.com/products/lovenotes-vanilla-suede;verified=2026-12-08;conf=high
+ariana-grande|Lovenotes Angels Kiss|other||||||||||src=https://www.arianagrandefragrances.com/products/lovenotes-angels-kiss;verified=2026-12-08;conf=high
+ariana-grande|Lovenotes Pink Woods|other||||||||||src=https://www.arianagrandefragrances.com/products/lovenotes-pink-woods;verified=2026-12-08;conf=high
+ariana-grande|Lovenotes Pressed Petals|other||||||||||src=https://www.arianagrandefragrances.com/products/lovenotes-pressed-petals;verified=2026-12-08;conf=high

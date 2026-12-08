@@ -18,3 +18,6 @@ guerlain-l-art-et-la-matiere|guerlain|L'Art & La Matière|private
 gucci-alchemists-garden|gucci|The Alchemist's Garden|private
 bvlgari-le-gemme|bvlgari|Le Gemme|private
 bentley-beyond-the-collection|bentley|Beyond the Collection|private
+gisada-prestige-line|gisada|Prestige Line|main
+gisada-luxury-line|gisada|Luxury Line|main
+chloe-atelier-des-fleurs|chloe|Atelier des Fleurs|private

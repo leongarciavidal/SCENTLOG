@@ -1,0 +1,57 @@
+# Feminine lines — 2026-12-08. Each record was confirmed on the house's OFFICIAL site
+# (search restricted to the brand's own domain). Gender "f" only where the official page
+# files it under women / "for her". Concentration as the official page states it;
+# "other" when the page does not state it. Year, perfumers, notes left empty unless the
+# official page states them. conf=medium (official page found through search, not crawled).
+# --- Gucci (gucci.com, "fragrances-for-women") ---
+gucci|Bloom Intense|edp|||f||||||gucci-bloom-edp|cand=https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom/gucci-bloom-eau-de-parfum-intense-100ml-p-729160999990099;conf=medium
+gucci|Flora Gorgeous Orchid|edp|||f|||||||cand=https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-flora-gorgeous-orchid-100ml-eau-de-parfum-p-792056999990099;conf=medium
+gucci|Flora Gorgeous Magnolia|edp|||f|||||||cand=https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-flora/gucci-flora-gorgeous-magnolia-100ml-eau-de-parfum-p-757363999990099;conf=medium
+gucci|Flora Gorgeous Jasmine|edp|||f|||||||cand=https://www.gucci.com/us/en/pr/beauty/beauty-makeup/gucci-flora-gorgeous-jasmine-50ml-eau-de-parfum-p-701228999990099;conf=medium
+# --- Marc Jacobs (marcjacobs.com, "Women's Designer Fragrances") ---
+marc-jacobs|Daisy Eau So Fresh|edt|||f||||||marc-jacobs-daisy-edt|conf=medium
+marc-jacobs|Daisy Dream|edt|||f||||||marc-jacobs-daisy-edt|conf=medium
+marc-jacobs|Daisy Eau So Intense|edp|||f||||||marc-jacobs-daisy-edt|conf=medium
+marc-jacobs|Daisy Wild|edp|||f||||||marc-jacobs-daisy-edt|conf=medium
+marc-jacobs|Daisy Wild Eau So Extra|edp|||f||||||marc-jacobs-daisy-edt|conf=medium
+marc-jacobs|Daisy Wild Intense|edp|||f||||||marc-jacobs-daisy-edt|conf=medium
+marc-jacobs|Daisy Violet|edt|||f||||||marc-jacobs-daisy-edt|cand=https://www.marcjacobs.com/us-en/daisy-edt-violet-crush-50ml/3616307984973-000.html;conf=medium
+marc-jacobs|Perfect Intense|edp|||f||||||marc-jacobs-perfect-edp|cand=https://www.marcjacobs.com/us-en/perfect-intense-eau-de-parfum-100-ml/3616302779994.html;conf=medium
+# --- Yves Saint Laurent (yslbeauty, "fragrances for her") ---
+yves-saint-laurent|Mon Paris Intensément|edp|||f||||||ysl-mon-paris-edp|cand=https://www.yslbeautyus.com/fragrance/womens-fragrances/mon-paris/mon-paris-eau-de-parfum-intensement/361YSL.html;conf=medium
+yves-saint-laurent|Libre L'Absolu Platine|other|||f||||||ysl-libre-edp|cand=https://yslbeauty.ca/en_CA/fragrances/fragrances-for-her/libre/libre-l-absolu-platine/WW-51114YSL.html;conf=medium
+yves-saint-laurent|Libre Flowers & Flames|other|||f||||||ysl-libre-edp|conf=medium
+# --- Givenchy (givenchybeauty.com, "perfume for women") ---
+givenchy|L'Interdit|edt|||f||bitter-orange|orange-blossom,tuberose,jasmine|patchouli,vetiver,musk||givenchy-l-interdit-edp|cand=https://www.givenchybeauty.com/us/p/l-interdit-P069311.html;conf=medium
+givenchy|Irresistible Very Floral|edp|||f||||||givenchy-irresistible-edp|cand=https://www.givenchybeauty.com/us/p/irresistible-very-floral-F10100210.html;conf=medium
+givenchy|Very Irrésistible|edt|||f|||||||cand=https://www.givenchybeauty.com/us/p/very-irresistible-eau-de-toilette-P136226.html;conf=medium
+givenchy|Ange ou Démon|edp|||f|||||||cand=https://www.givenchybeauty.com/ca/fr/p/ange-ou-demon-F10100001.html;conf=medium
+givenchy|Ange ou Démon Le Secret|other|||f||||||givenchy-ange-ou-demon-edp|conf=medium
+# --- Narciso Rodriguez (narcisorodriguezparfums.com, "for her") ---
+narciso-rodriguez|For Her Pure Musc|edp|||f||||||narciso-rodriguez-for-her-edp|conf=medium
+narciso-rodriguez|For Her Musc Noir|edp|||f||||||narciso-rodriguez-for-her-edp|cand=https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-musc-noir/for-her-MUSC-NOIR.html;conf=medium
+narciso-rodriguez|For Her Musc Noir Rose|edp|||f||||||narciso-rodriguez-for-her-edp|cand=https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-musc-noir-rose/for-her-MUSC-NOIR-ROSE.html;conf=medium
+narciso-rodriguez|Narciso Poudrée|edp|||f||||||narciso-rodriguez-narciso-edp|conf=medium
+narciso-rodriguez|Narciso Ambrée|edp|||f||||||narciso-rodriguez-narciso-edp|conf=medium
+# --- Bvlgari (bulgari.com, "women's fragrances") ---
+bvlgari|Omnia Coral|edt|||f|||||||cand=https://www.bulgari.com/en-us/product/42549;conf=medium
+bvlgari|Omnia Amethyste|other|||f|||||||conf=medium
+bvlgari|Rose Goldea Blossom Delight|edp|||f|||||||conf=medium
+bvlgari|Rose Goldea Blossom Delight|edt|||f|||||||conf=medium
+# --- Mugler (mugler.com, "women's fragrances") ---
+mugler|Alien Hypersense|edp|||f|Dominique Ropion|||||mugler-alien-edp|cand=https://www.mugler.com/fragrance/womens-fragrances/alien/alien-hypersense-eau-de-parfum/M020604329.html;conf=medium
+mugler|Angel Fantasm|edp|2024||f||||||mugler-angel-edp|cand=https://www.mugler.com/fragrance/womens-fragrances/angel/angel-fantasm/M020604343.html;conf=medium
+mugler|Aura Mugler|edp|||f|||||||cand=https://www.mugler.com/discontinued-products/aura-mugler-eau-de-parfum/M020604002.html;conf=medium;discontinued
+# --- Valentino (valentino-beauty, "fragrances for women") ---
+valentino|Donna Born in Roma Coral Fantasy|edp|||f||||||valentino-donna-born-in-roma-edp|cand=https://www.valentino-beauty.us/fragrances/fragrances-women/fragrances-women-born-in-roma-coral/born-in-roma-donna-coral-fantasy-eau-de-parfum-MPL01751.html;conf=medium
+valentino|Donna Born in Roma Intense|edp|||f||||||valentino-donna-born-in-roma-edp|conf=medium
+# --- Prada (prada.com / prada-beauty.com, women's fragrances) ---
+prada|Candy Sugar Pop|other|||f||||||prada-candy-edp|cand=https://www.prada.com/us/en/pradasphere/fragrances/prada-candy/prada-candy-sugar-pop.html;conf=medium
+# --- Carolina Herrera (carolinaherrera.com, women's fragrances / Good Girl) ---
+carolina-herrera|Very Good Girl|edp|||f||||||ch-good-girl-edp|cand=https://www.carolinaherrera.com/us/en/p-fragrance/very-good-girl;conf=medium
+carolina-herrera|Good Girl Légère|edp|||f||||||ch-good-girl-edp|cand=https://www.carolinaherrera.com/es/en/p-fragrance/good-girl-legere-eau-de-parfum;conf=medium
+# --- Chanel (chanel.com, "Women's Perfume") ---
+chanel|Chance|edp|||f||||||chanel-chance-edt|cand=https://www.chanel.com/gb/fragrance/p/126520/chance-eau-de-parfum-spray/;conf=medium
+chanel|Chance Eau Tendre|edp|||f||||||chanel-chance-eau-tendre-edt|cand=https://www.chanel.com/us/fragrance/p/126260/chance-eau-tendre-eau-de-parfum-spray/;conf=medium
+# --- Giorgio Armani (giorgioarmanibeauty-usa.com, "women's perfume") ---
+giorgio-armani|My Way Nectar|edp|||f||||||armani-my-way-edp|cand=https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/my-way-eau-de-parfum-nectar/ww-00837-arm.html;conf=medium

@@ -38,5 +38,37 @@
     "withSource": 79,
     "withCandidate": 115,
     "inPrivateLines": 5
+  },
+  {
+    "migration": "../../../tmp/claude-0/-home-user-scentlog/82d98cb8-2240-5fc2-802c-d194937f9a16/scratchpad/test.sql",
+    "date": "2026-12-08",
+    "files": [
+      "73-gisada-2026-12.txt",
+      "74-feminine-2026-12.txt",
+      "75-ariana-grande-2026-12.txt",
+      "76-chloe-2026-12.txt"
+    ],
+    "fragrances": 121,
+    "withYear": 1,
+    "withGender": 76,
+    "withSource": 81,
+    "withCandidate": 25,
+    "inPrivateLines": 27
+  },
+  {
+    "migration": "supabase/migrations/20261224100000_catalogue_gisada_chloe_feminine.sql",
+    "date": "2026-12-08",
+    "files": [
+      "73-gisada-2026-12.txt",
+      "74-feminine-2026-12.txt",
+      "75-ariana-grande-2026-12.txt",
+      "76-chloe-2026-12.txt"
+    ],
+    "fragrances": 121,
+    "withYear": 1,
+    "withGender": 76,
+    "withSource": 81,
+    "withCandidate": 25,
+    "inPrivateLines": 27
   }
 ]

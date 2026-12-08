@@ -244,8 +244,8 @@ seguridad (RLS) de cada tabla nueva.
 
 ## Peticiones de Leo para la próxima sesión (2026-12-06)
 
-1. **Añadir la marca Gisada** (casa suiza; web oficial por confirmar, probablemente gisada.com). Es una marca nueva: hay que darla de alta en `data/catalog/brands.txt` y luego importar su catálogo desde la fuente oficial, con las mismas reglas.
-2. **Añadir más perfumes de mujer.** Dar prioridad a las líneas femeninas de las marcas con fuente oficial y a las grandes marcas de diseñador con perfumes femeninos populares, revisados a mano en su web oficial. Hoy hay pocos perfumes con género "femenino" en el catálogo.
+1. ✅ (hecho 2026-12-08) **Añadir la marca Gisada** (casa suiza; web oficial por confirmar, probablemente gisada.com). Es una marca nueva: hay que darla de alta en `data/catalog/brands.txt` y luego importar su catálogo desde la fuente oficial, con las mismas reglas.
+2. ✅ (en curso, primer lote 2026-12-08) **Añadir más perfumes de mujer.** Dar prioridad a las líneas femeninas de las marcas con fuente oficial y a las grandes marcas de diseñador con perfumes femeninos populares, revisados a mano en su web oficial. Hoy hay pocos perfumes con género "femenino" en el catálogo.
 
 ## Siguiente lote (C)
 
@@ -262,3 +262,12 @@ seguridad (RLS) de cada tabla nueva.
 - **Pendiente de verificar:** 363 perfumes con enlace oficial candidato sin comprobar; 2.938 con confianza media y 102 con confianza baja.
 - **Migraciones nuevas:** `20261221100000_brand_lines`, `20261222100000`, `20261222110000`, `20261222120000` (catálogo) y `20261223100000_layerings`.
 - **Layering:** tablas `layerings`, `layering_items`, `layering_likes`, `layering_saves` + RPC `save_layering`; páginas `/layering`, `/layering/new`, `/layering/[id]`, `/layering/[id]/edit`, pestaña de perfil y sección en la ficha del perfume.
+
+## Gisada, Chloé, Ariana Grande y perfumes de mujer (2026-12-08, segunda tanda)
+
+- **Migración:** `20261224100000_catalogue_gisada_chloe_feminine` (121 perfumes).
+- **Gisada (nueva):** 19 perfumes de su tienda oficial (Prestige Line y Luxury Line). Género tomado de los datos de la propia tienda.
+- **Chloé (nueva):** 44 perfumes leídos de chloe.com (incluida la colección Atelier des Fleurs, marcada como línea aparte y sin género porque la web no lo dice).
+- **Ariana Grande (nueva):** 18 perfumes de su tienda oficial; sin género porque la tienda no lo indica.
+- **Líneas femeninas de diseñador:** 40 versiones confirmadas en las webs oficiales (Gucci, Marc Jacobs, YSL, Givenchy, Narciso Rodriguez, Bvlgari, Mugler, Valentino, Prada, Carolina Herrera, Chanel, Armani).
+- **Perfumes de mujer:** 540 → 601 en la base local. Total: 3.497 → 3.618. Marcas: 119 → 122.

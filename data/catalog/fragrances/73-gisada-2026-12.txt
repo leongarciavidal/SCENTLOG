@@ -1,0 +1,24 @@
+# Gisada (Switzerland) — official store www.gisada.com (Shopify feed), read 2026-12-08.
+# Gender from the store's own product data ("for": men/women/unisex). Concentration only
+# where the official text says "Eau de Parfum"; otherwise "other" (not stated). Sets,
+# samples, candles, shower gels and clothing skipped. Notes left empty: the store gives
+# prose descriptions, not a top/heart/base pyramid.
+gisada|Gold|edp|||m|||||||src=https://www.gisada.com/products/gold;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Ambassadora Gold|edp|||f|||||||src=https://www.gisada.com/products/ambassadora-gold;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Ambassador Men|other|||m|||||||src=https://www.gisada.com/products/ambassador-men;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Ambassador Intense|other|||m|||||||src=https://www.gisada.com/products/ambassador-intense;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Ambassador Women|other|||f|||||||src=https://www.gisada.com/products/ambassador-women;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Ambassadora|edp|||f|||||||src=https://www.gisada.com/products/ambassadora;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Donna|other|||f|||||||src=https://www.gisada.com/products/donna;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Uomo|edp|||m|||||||src=https://www.gisada.com/products/uomo;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Titanium|other|||m|||||||src=https://www.gisada.com/products/titanium;verified=2026-12-08;conf=high;line=gisada-prestige-line
+gisada|Fata Morgana|other|||u|||||||src=https://www.gisada.com/products/fata-morgana;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Paraiba|other|||u|||||||src=https://www.gisada.com/products/paraiba;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Verde|other|||u|||||||src=https://www.gisada.com/products/verde;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Madagascar|other|||u|||||||src=https://www.gisada.com/products/madagascar;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Magenta|other|||u|||||||src=https://www.gisada.com/products/magenta;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Royal|other|||u|||||||src=https://www.gisada.com/products/luxury-royal;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Rose|other|||u|||||||src=https://www.gisada.com/products/luxury-rose;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Oud|other|||u|||||||src=https://www.gisada.com/products/luxury-oud-1;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Iris|other|||u|||||||src=https://www.gisada.com/products/luxury-iris-1;verified=2026-12-08;conf=high;line=gisada-luxury-line
+gisada|Imperial|other|||u|||||||src=https://www.gisada.com/products/luxury-imperial-new;verified=2026-12-08;conf=high;line=gisada-luxury-line

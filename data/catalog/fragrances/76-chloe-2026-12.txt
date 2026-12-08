@@ -1,0 +1,49 @@
+# Chloé — official site www.chloe.com (US product sitemap + each product page's own name), read 2026-12-08.
+# Sizes, refills, solid perfumes, sets and body care merged or skipped. Concentration from the official
+# product name. Gender "f" for the Chloé signature and Nomade lines: the house sells women's fashion only
+# and the pages describe them through "femininity". Atelier des Fleurs (sold as a separate collection)
+# is left without gender: the pages do not state one. conf=high where read from the page itself.
+chloe|Atelier des Fleurs Cedrus|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217678.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Cedrus de Nuit|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50257870.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Cedrus Intense|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50201239.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Chêne|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217694.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Herba Mimosa|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217681.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Hibiscus Abelmoschus|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217686.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Hysope|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217692.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Immortelle|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217693.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Iris|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50089408.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Jasminum Sambac|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217684.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Lavanda|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217685.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Magnolia Alba|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217682.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Neroli|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217683.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Nuit d'Oranger|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50195361.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Orchidée de Minuit|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50195363.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Papyrus|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50051932.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Plage du Figuier|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50221898.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Rosa Damascena|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217680.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Sable Lavande|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50241013.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Santalum|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217691.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Sous les Pins|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50221897.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Tuberosa 1974|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217709.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Tubéreuse Lazuli|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50195362.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Vanilla Planifolia|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217689.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Verbena|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217688.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Vert Soleil|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50221896.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Atelier des Fleurs Ylang Cananga|edp||||||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50217690.html;verified=2026-12-08;conf=high;line=chloe-atelier-des-fleurs
+chloe|Chloé|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50133819.html;verified=2026-12-08;conf=high
+chloe|Chloé Lumineuse|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50181555.html;verified=2026-12-08;conf=high
+chloe|Chloé Naturelle|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50081232.html;verified=2026-12-08;conf=high
+chloe|Chloé L'Eau de Parfum Intense|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50153175.html;verified=2026-12-08;conf=high
+chloe|Chloé Le Nectar|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50260547.html;verified=2026-12-08;conf=high
+chloe|Chloé Le Parfum|parfum|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50219490.html;verified=2026-12-08;conf=high
+chloe|Love Story|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA64788116.html;verified=2026-12-08;conf=high
+chloe|Nomade|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA64994052.html;verified=2026-12-08;conf=high
+chloe|Nomade|edt|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-toilette/CHCA64500010.html;verified=2026-12-08;conf=high
+chloe|Rose Naturelle|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50133820.html;verified=2026-12-08;conf=high
+chloe|Rose Naturelle Intense|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA20133809.html;verified=2026-12-08;conf=high
+chloe|Rose Tangerine|edt|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50089431.html;verified=2026-12-08;conf=high
+chloe|Nomade Jardin d'Égypte|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/CHCA50227141.html;verified=2026-12-08;conf=high
+chloe|Nomade Jasmin Naturel|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50053966.html;verified=2026-12-08;conf=high
+chloe|Nomade Jasmin Naturel Intense|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50153393.html;verified=2026-12-08;conf=high
+chloe|Nomade Lumière d'Égypte|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50195373.html;verified=2026-12-08;conf=high
+chloe|Nomade Nuit d'Égypte|edp|||f|||||||src=https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50186025.html;verified=2026-12-08;conf=high

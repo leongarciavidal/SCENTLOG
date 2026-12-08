@@ -373,5 +373,14 @@
       "deluxe",
       "bottle"
     ]
+  },
+  "gisada": {
+    "site": "https://www.gisada.com"
+  },
+  "ariana-grande": {
+    "site": "https://www.arianagrandefragrances.com"
+  },
+  "chloe": {
+    "site": "https://www.chloe.com"
   }
 }

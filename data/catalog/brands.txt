@@ -126,3 +126,8 @@ bentley|Bentley|GB|designer||
 abercrombie-fitch|Abercrombie & Fitch|US|designer|1892|
 electimuss|Electimuss|GB|niche||
 theodoros-kalotinis|Theodoros Kalotinis|GR|niche||
+# --- Added 2026-12-08 (official store arianagrandefragrances.com) ---
+ariana-grande|Ariana Grande|US|mass||
+chloe|Chloé|FR|designer|1952|
+# --- Added 2026-12-08 (Leo's request; Swiss house, official store gisada.com) ---
+gisada|Gisada|CH|niche||
