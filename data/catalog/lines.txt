@@ -10,3 +10,8 @@ burberry-signatures|burberry|Burberry Signatures|private
 ch-confidential|carolina-herrera|Confidential Collection|private
 dg-velvet-collection|dolce-gabbana|Velvet Collection|private
 hermes-hermessence|hermes|Hermessence|private
+givenchy-la-collection-particuliere|givenchy|La Collection Particulière|private
+dior-la-collection-privee|dior|La Collection Privée Christian Dior|private
+ysl-le-vestiaire-des-parfums|yves-saint-laurent|Le Vestiaire des Parfums|private
+chanel-les-exclusifs|chanel|Les Exclusifs de Chanel|private
+guerlain-l-art-et-la-matiere|guerlain|L'Art & La Matière|private
