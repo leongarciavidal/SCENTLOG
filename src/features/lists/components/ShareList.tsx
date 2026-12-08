@@ -17,9 +17,12 @@ export function ShareList({
   listId,
   title,
   showUrl = false,
+  path,
   className,
 }: {
   listId: string;
+  /** Page to share, without language prefix. Defaults to the list page. */
+  path?: string;
   title: string;
   /** Also show the link as text (in the editor), so it can be selected by hand. */
   showUrl?: boolean;
@@ -33,7 +36,7 @@ export function ShareList({
     () => "",
   );
   const canShare = useSyncExternalStore(noSubscribe, supportsShare, () => false);
-  const url = `${origin}/lists/${listId}`;
+  const url = `${origin}${path ?? `/lists/${listId}`}`;
   const [status, setStatus] = useState<"idle" | "copied" | "failed">("idle");
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 

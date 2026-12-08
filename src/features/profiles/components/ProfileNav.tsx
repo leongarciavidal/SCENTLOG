@@ -15,6 +15,7 @@ export const PROFILE_TABS = [
   { key: "reviews", path: "/reviews" },
   { key: "wishlist", path: "/wishlist" },
   { key: "lists", path: "/lists" },
+  { key: "layering", path: "/layering" },
   { key: "likes", path: "/likes" },
   { key: "tags", path: "/tags" },
   { key: "network", path: "/followers", also: ["/following"] },

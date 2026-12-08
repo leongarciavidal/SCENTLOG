@@ -321,6 +321,104 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"layering_items": {
+                  Row: {
+                    "fragrance_id": string,"layering_id": string,"percentage": number,"position": number
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "fragrance_id": string,"layering_id": string,"percentage": number,"position": number
+                  }
+                  Update: {
+                    "fragrance_id"?: string,"layering_id"?: string,"percentage"?: number,"position"?: number
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "layering_items_fragrance_id_fkey"
+      columns: ["fragrance_id"]
+isOneToOne: false
+      referencedRelation: "fragrances"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "layering_items_layering_id_fkey"
+      columns: ["layering_id"]
+isOneToOne: false
+      referencedRelation: "layerings"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"layering_likes": {
+                  Row: {
+                    "created_at": string,"layering_id": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"layering_id": string,"user_id": string
+                  }
+                  Update: {
+                    "created_at"?: string,"layering_id"?: string,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "layering_likes_layering_id_fkey"
+      columns: ["layering_id"]
+isOneToOne: false
+      referencedRelation: "layerings"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "layering_likes_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"layering_saves": {
+                  Row: {
+                    "created_at": string,"layering_id": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"layering_id": string,"user_id": string
+                  }
+                  Update: {
+                    "created_at"?: string,"layering_id"?: string,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "layering_saves_layering_id_fkey"
+      columns: ["layering_id"]
+isOneToOne: false
+      referencedRelation: "layerings"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "layering_saves_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"layerings": {
+                  Row: {
+                    "application": string | null,"created_at": string,"description": string | null,"id": string,"is_public": boolean,"item_count": number,"like_count": number,"save_count": number,"title": string,"updated_at": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "application"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"is_public"?: boolean,"item_count"?: number,"like_count"?: number,"save_count"?: number,"title": string,"updated_at"?: string,"user_id": string
+                  }
+                  Update: {
+                    "application"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"is_public"?: boolean,"item_count"?: number,"like_count"?: number,"save_count"?: number,"title"?: string,"updated_at"?: string,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "layerings_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"list_fragrances": {
                   Row: {
                     "added_at": string,"fragrance_id": string,"list_id": string,"note": string | null,"position": number
@@ -794,6 +892,9 @@ isOneToOne: false
                            },
 "reorder_list_items":
 { Args: { "p_fragrance_ids": (string)[],"p_list_id": string }; Returns: undefined
+                           },
+"save_layering":
+{ Args: { "p_application": string,"p_description": string,"p_fragrance_ids": (string)[],"p_id": string,"p_is_public": boolean,"p_percentages": (number)[],"p_title": string }; Returns: string
                            },
 "set_profile_favorites":
 { Args: { "fragrance_ids": (string)[] }; Returns: undefined

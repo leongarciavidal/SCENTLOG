@@ -45,6 +45,7 @@ const CLIENT_NAMESPACES = [
   "JournalAdmin",
   "Languages",
   "Lists",
+  "Layering",
   "Logs",
   "Nav",
   "Profile",

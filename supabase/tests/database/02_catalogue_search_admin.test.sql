@@ -26,7 +26,10 @@ select is(
   'reverie d''ambre maison hiver edp eau de parfum maison ete reverie', 'renaming a brand refreshes its fragrances');
 
 select is(
-  (select count(*)::int from public.fragrances where search_text like '%' || public.normalize_search('RÊVERIE') || '%'),
+  -- (scoped to the test house: the real catalogue also has other "Rêverie"s)
+  (select count(*)::int from public.fragrances
+   where brand_id = 'cccccccc-0000-0000-0000-000000000001'
+     and search_text like '%' || public.normalize_search('RÊVERIE') || '%'),
   1, 'normalised queries match regardless of accents and case');
 
 -- Regular user ----------------------------------------------------------------

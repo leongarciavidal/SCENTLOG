@@ -14,6 +14,8 @@ import { FragranceLikeButton } from "@/features/logs/components/FragranceLikeBut
 import { LogForm } from "@/features/logs/components/LogForm";
 import { getFragranceLikeCount, getMyLogsFor, isFragranceLiked } from "@/features/logs/queries";
 import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-params";
+import { LayeringCard } from "@/features/layering/components/LayeringCard";
+import { getLayeringsWithFragrance } from "@/features/layering/queries";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
 import { fragranceHasDemoRatings } from "@/features/demo/queries";
@@ -91,6 +93,8 @@ export default async function FragrancePage({ params }: Props) {
     likeCount,
     myLogs,
     demoRatings,
+    layerings,
+    tLayering,
   ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
@@ -114,6 +118,8 @@ export default async function FragrancePage({ params }: Props) {
     getFragranceLikeCount(fragrance.id),
     uid ? getMyLogsFor(uid, fragrance.id) : [],
     fragrance.rating_count > 0 ? fragranceHasDemoRatings(fragrance.id) : false,
+    getLayeringsWithFragrance(fragrance.id, 3),
+    getTranslations("Layering"),
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
@@ -478,6 +484,35 @@ export default async function FragrancePage({ params }: Props) {
           )}
         </div>
       </Section>
+
+      {/* --------------------------------------------------------- Layering */}
+      {layerings.length > 0 || profile ? (
+        <Section
+          title={tLayering("withThis")}
+          aside={
+            <Link
+              href={
+                profile
+                  ? `/layering/new?with=${fragrance.id}`
+                  : `/login?next=${encodeURIComponent(`/${locale}/layering/new?with=${fragrance.id}`)}`
+              }
+              className="link-underline text-sm text-fg-muted"
+            >
+              + {tLayering("createWithThis")}
+            </Link>
+          }
+        >
+          {layerings.length > 0 ? (
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {layerings.map((layering) => (
+                <LayeringCard key={layering.id} layering={layering} />
+              ))}
+            </div>
+          ) : (
+            <p className="max-w-lg text-fg-muted">{tLayering("intro")}</p>
+          )}
+        </Section>
+      ) : null}
 
       {/* ---------------------------------------------------- More from brand */}
       {moreFromBrand.length > 0 ? (

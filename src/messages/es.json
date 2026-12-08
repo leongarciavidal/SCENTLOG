@@ -28,7 +28,8 @@
     "journal": "Journal",
     "journalAdmin": "Journal · Panel",
     "rankings": "Rankings",
-    "notifications": "Notificaciones"
+    "notifications": "Notificaciones",
+    "layering": "Layering"
   },
   "Home": {
     "heroEyebrow": "Un diario de perfumes",
@@ -196,7 +197,11 @@
       "alreadyUsed": "Ya lo está usando otra entrada.",
       "unknownSlugs": "Uno o más de estos slugs no están en el catálogo.",
       "incompleteForPublish": "Para publicar hacen falta título, resumen y texto en los dos idiomas, además del nombre y el enlace de la fuente.",
-      "termsRequired": "Revisa las condiciones de uso (fecha) y añade la dirección del feed antes de activar una fuente."
+      "termsRequired": "Revisa las condiciones de uso (fecha) y añade la dirección del feed antes de activar una fuente.",
+      "layeringTooFew": "Añade al menos 2 perfumes.",
+      "layeringTooMany": "Máximo 5 perfumes.",
+      "layeringDuplicate": "Cada perfume solo puede aparecer una vez.",
+      "layeringPercentages": "Las proporciones deben sumar 100 %."
     },
     "success": {
       "checkEmail": "Casi listo. Te hemos enviado un enlace de confirmación por email: ábrelo para activar tu cuenta.",
@@ -849,7 +854,8 @@
     "likes": "Me gusta",
     "tags": "Etiquetas",
     "network": "Red",
-    "ratings": "Valoraciones"
+    "ratings": "Valoraciones",
+    "layering": "Layering"
   },
   "ProfileStats": {
     "collection": "Colección",
@@ -1212,5 +1218,72 @@
       "invalid": "Datos no válidos.",
       "url": "La URL debe empezar por https:// y ser pública."
     }
+  },
+  "Layering": {
+    "eyebrow": "Layering",
+    "title": "Creador de layering",
+    "metaTitle": "Layering de perfumes · combinaciones de la comunidad",
+    "metaDescription": "Combina dos o más perfumes con sus proporciones, compártelo y descubre los layerings de otros miembros de SCENTLOG.",
+    "intro": "Combina dos o más perfumes, decide cuánto pesa cada uno y guarda tu receta. Compártela o descubre las de la comunidad.",
+    "new": "Crear layering",
+    "newTitle": "Nuevo layering",
+    "editTitle": "Editar layering",
+    "popular": "Más queridos",
+    "recent": "Recientes",
+    "mine": "Mis layerings",
+    "saved": "Guardados",
+    "empty": "Todavía no hay layerings públicos. ¡Crea el primero!",
+    "emptyMine": "Aún no has creado ningún layering.",
+    "emptySaved": "Aún no has guardado ningún layering.",
+    "emptyUser": "Este miembro aún no ha compartido layerings.",
+    "signInToCreate": "Inicia sesión para crear tu layering",
+    "steps": {
+      "pick": "1 · Elige los perfumes",
+      "mix": "2 · Ajusta las proporciones",
+      "name": "3 · Ponle nombre y cuéntalo"
+    },
+    "searchLabel": "Buscar un perfume",
+    "searchPlaceholder": "Nombre o casa… (mín. 2 letras)",
+    "noResults": "Sin resultados.",
+    "add": "Añadir",
+    "added": "Añadido",
+    "remove": "Quitar",
+    "maxReached": "Máximo {max} perfumes por layering.",
+    "needMore": "Añade al menos {min} perfumes.",
+    "share": "Proporción de {name}",
+    "balance": "Repartir a partes iguales",
+    "total": "Total: {total} %",
+    "composition": "Composición",
+    "fields": {
+      "title": "Nombre del layering",
+      "titlePlaceholder": "Ej. Nube de ámbar",
+      "description": "Descripción",
+      "descriptionPlaceholder": "¿Qué consigues con esta mezcla? ¿Cómo evoluciona?",
+      "application": "Cómo aplicarlo",
+      "applicationPlaceholder": "Ej. 2 pulverizaciones del primero en el pecho y 1 del segundo en las muñecas.",
+      "isPublic": "Público (otros miembros pueden verlo, darle me gusta y guardarlo)"
+    },
+    "save": "Guardar layering",
+    "saving": "Guardando…",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Eliminar este layering? No se puede deshacer.",
+    "edit": "Editar",
+    "by": "por {name}",
+    "private": "Privado",
+    "like": "Me gusta",
+    "unlike": "Te gusta",
+    "likes": "{count, plural, =0 {Sin me gusta} one {# me gusta} other {# me gusta}}",
+    "saveAction": "Guardar",
+    "savedAction": "Guardado",
+    "saves": "{count, plural, =0 {Nadie lo ha guardado} one {Guardado # vez} other {Guardado # veces}}",
+    "fragrances": "{count, plural, one {# perfume} other {# perfumes}}",
+    "howTo": "Cómo aplicarlo",
+    "about": "Sobre esta mezcla",
+    "withThis": "Layerings con este perfume",
+    "createWithThis": "Crear un layering con este perfume",
+    "shareLink": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "notFound": "Este layering no existe o es privado.",
+    "loginToInteract": "Inicia sesión para dar me gusta o guardar"
   }
 }

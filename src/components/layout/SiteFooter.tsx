@@ -17,6 +17,7 @@ export function SiteFooter({ showJournal = false }: { showJournal?: boolean }) {
     ["/fragrances", tn("fragrances")],
     ["/brands", tn("brands")],
     ["/lists", tn("lists")],
+    ["/layering", tn("layering")],
     ["/rankings", tn("rankings")],
     ...(showJournal ? ([["/journal", tn("journal")]] as const) : []),
   ];

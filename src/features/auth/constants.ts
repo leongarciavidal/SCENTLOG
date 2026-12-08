@@ -50,6 +50,8 @@ export const RESERVED_USERNAMES = new Set([
   "diary",
   "activity",
   "popular",
+  "layering",
+  "layerings",
 ]);
 
 export const PASSWORD_MIN_LENGTH = 8;
