@@ -1,0 +1,42 @@
+[
+  {
+    "migration": "supabase/migrations/20261222100000_catalogue_lines_existing.sql",
+    "date": "2026-12-08",
+    "files": [
+      "10-designer.txt",
+      "50-additions.txt"
+    ],
+    "fragrances": 289,
+    "withYear": 265,
+    "withGender": 289,
+    "withSource": 17,
+    "withCandidate": 0,
+    "inPrivateLines": 9
+  },
+  {
+    "migration": "supabase/migrations/20261222110000_catalogue_designer_expansion.sql",
+    "date": "2026-12-08",
+    "files": [
+      "71-designer-search-2026-12.txt"
+    ],
+    "fragrances": 621,
+    "withYear": 14,
+    "withGender": 568,
+    "withSource": 44,
+    "withCandidate": 352,
+    "inPrivateLines": 228
+  },
+  {
+    "migration": "supabase/migrations/20261222120000_catalogue_new_brands_niche.sql",
+    "date": "2026-12-08",
+    "files": [
+      "72-new-brands-2026-12.txt"
+    ],
+    "fragrances": 211,
+    "withYear": 0,
+    "withGender": 202,
+    "withSource": 79,
+    "withCandidate": 115,
+    "inPrivateLines": 5
+  }
+]

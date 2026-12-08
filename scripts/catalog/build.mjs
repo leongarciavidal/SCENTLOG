@@ -492,7 +492,7 @@ where fr.slug = x.fragrance
 update public.fragrances child
 set parent_id = parent.id
 from (values
-${values(batch.filter((f) => f.parent).map((f) => [q(f.slug), q(f.parent)]))}
+${values(batch.filter((f) => f.parent).map((f) => [q(f.slug), q(f.parent)])) || "  (null, null)"}
 ) as x (child, parent)
 join public.fragrances parent on parent.slug = x.parent
 where child.slug = x.child and child.parent_id is distinct from parent.id;
@@ -500,7 +500,7 @@ where child.slug = x.child and child.parent_id is distinct from parent.id;
 insert into public.fragrance_perfumers (fragrance_id, perfumer_id)
 select fr.id, p.id
 from (values
-${values(batch.flatMap((f) => f.credits.map((c) => [q(f.slug), q(c)])))}
+${values(batch.flatMap((f) => f.credits.map((c) => [q(f.slug), q(c)]))) || "  (null, null)"}
 ) as x (fragrance, perfumer)
 join public.fragrances fr on fr.slug = x.fragrance
 join public.perfumers p on p.slug = x.perfumer
@@ -520,7 +520,10 @@ where fn.fragrance_id = fr.id
 insert into public.fragrance_notes (fragrance_id, note_id, layer, position)
 select fr.id, nt.id, x.layer::public.note_layer, x.pos
 from (values
-${values(batch.flatMap((f) => f.pyramid.map((p) => [q(f.slug), q(p.note), q(p.layer), n(p.position)])))}
+${
+  values(batch.flatMap((f) => f.pyramid.map((p) => [q(f.slug), q(p.note), q(p.layer), n(p.position)]))) ||
+  "  (null, null, null, null::smallint)"
+}
 ) as x (fragrance, note, layer, pos)
 join public.fragrances fr on fr.slug = x.fragrance
 join public.notes nt on nt.slug = x.note
