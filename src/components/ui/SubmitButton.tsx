@@ -9,13 +9,19 @@ import { Button } from "./Button";
 /** Submit button that disables itself while its form is being sent. */
 export function SubmitButton({
   children,
+  disabled,
   ...props
 }: Omit<ComponentPropsWithoutRef<typeof Button>, "type">) {
   const { pending } = useFormStatus();
   const t = useTranslations("Forms");
 
   return (
-    <Button type="submit" disabled={pending} aria-disabled={pending} {...props}>
+    <Button
+      type="submit"
+      disabled={pending || disabled}
+      aria-disabled={pending || disabled}
+      {...props}
+    >
       {pending ? (
         <>
           <span

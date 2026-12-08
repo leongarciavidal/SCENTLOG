@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useActionState, useState } from "react";
+import { useActionState, useRef, useState } from "react";
 
 import { FormAlert } from "@/components/ui/FormAlert";
 import { SubmitButton } from "@/components/ui/SubmitButton";
@@ -9,9 +9,11 @@ import type { FormState } from "@/lib/forms";
 import { cn } from "@/lib/utils";
 
 import { saveReview } from "../actions";
+import type { ReviewPhoto } from "../photos";
 import { REVIEW_DIMENSIONS, type ReviewDimension } from "../schemas";
+import { ReviewPhotoPicker, type PhotoPickerHandle } from "./ReviewPhotoPicker";
 
-type Existing = { body: string } & Record<ReviewDimension, number | null>;
+type Existing = { body: string; photos?: ReviewPhoto[] } & Record<ReviewDimension, number | null>;
 
 function DimensionInput({
   name,
@@ -67,9 +69,21 @@ export function ReviewEditor({
 }) {
   const t = useTranslations("Reviews");
   const te = useTranslations("Forms.errors");
-  const [state, action] = useActionState(saveReview.bind(null, fragranceId), {
-    status: "idle",
-  } as FormState);
+  const photos = useRef<PhotoPickerHandle>(null);
+  const [photosBusy, setPhotosBusy] = useState(false);
+  // The review is saved first (photos need it), then the photo changes.
+  const [state, action] = useActionState(
+    async (previous: FormState, formData: FormData) => {
+      const saved = await saveReview(fragranceId, previous, formData);
+      if (saved.status !== "success" || !photos.current) return saved;
+      const sync = await photos.current.sync(fragranceId);
+      return sync.ok
+        ? saved
+        : { ...saved, status: "error" as const, formError: "photosFailed" as const };
+    },
+    { status: "idle" } as FormState,
+  );
+  const savedPhotos = existing?.photos ?? [];
 
   return (
     <form
@@ -108,8 +122,17 @@ export function ReviewEditor({
           ))}
         </div>
       </div>
+      {/* Remounts when the saved photos change (after a save) to start clean. */}
+      <ReviewPhotoPicker
+        key={savedPhotos.map((photo) => `${photo.id}:${photo.position}`).join()}
+        ref={photos}
+        saved={savedPhotos}
+        onBusyChange={setPhotosBusy}
+      />
       {!existing ? <p className="text-xs text-fg-faint">{t("autoDiary")}</p> : null}
-      <SubmitButton className="self-start">{existing ? t("update") : t("publish")}</SubmitButton>
+      <SubmitButton className="self-start" disabled={photosBusy}>
+        {existing ? t("update") : t("publish")}
+      </SubmitButton>
     </form>
   );
 }

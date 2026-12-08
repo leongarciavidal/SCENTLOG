@@ -729,6 +729,38 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"review_photos": {
+                  Row: {
+                    "created_at": string,"fragrance_id": string,"height": number,"id": string,"path": string,"position": number,"review_id": string,"thumb_path": string,"user_id": string,"width": number
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"fragrance_id": string,"height": number,"id"?: string,"path": string,"position"?: number,"review_id": string,"thumb_path": string,"user_id": string,"width": number
+                  }
+                  Update: {
+                    "created_at"?: string,"fragrance_id"?: string,"height"?: number,"id"?: string,"path"?: string,"position"?: number,"review_id"?: string,"thumb_path"?: string,"user_id"?: string,"width"?: number
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "review_photos_fragrance_id_fkey"
+      columns: ["fragrance_id"]
+isOneToOne: false
+      referencedRelation: "fragrances"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "review_photos_review_id_fkey"
+      columns: ["review_id"]
+isOneToOne: false
+      referencedRelation: "reviews"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "review_photos_user_id_fkey"
+      columns: ["user_id"]
+isOneToOne: false
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"review_translations": {
                   Row: {
                     "attempts": number,"created_at": string,"error": string | null,"model": string | null,"review_id": string,"source_language": string | null,"status": string,"target_language": string,"translated_body": string | null,"updated_at": string

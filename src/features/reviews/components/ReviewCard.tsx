@@ -14,6 +14,7 @@ import type { ReviewCardData } from "../queries";
 import { REVIEW_DIMENSIONS } from "../schemas";
 import { DeleteButton } from "./DeleteButton";
 import { LikeButton } from "./LikeButton";
+import { ReviewPhotos } from "./ReviewPhotos";
 
 /** One review: author, rating, text, optional dimensions, likes and comments. */
 export async function ReviewCard({
@@ -107,6 +108,12 @@ export async function ReviewCard({
           "max-w-3xl text-body leading-[1.7] whitespace-pre-line text-fg",
           !full && "line-clamp-6",
         )}
+      />
+
+      <ReviewPhotos
+        photos={review.photos ?? []}
+        author={name}
+        fragrance={`${review.fragrance.brand.name} ${review.fragrance.name}`}
       />
 
       {dimensions.length > 0 ? (

@@ -43,6 +43,7 @@ export type ErrorCode =
   | "unknownSlugs"
   | "incompleteForPublish"
   | "termsRequired"
+  | "photosFailed"
   | "unknown";
 
 /** Codes for success messages → Forms.success */

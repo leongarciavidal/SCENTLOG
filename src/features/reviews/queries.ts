@@ -13,6 +13,7 @@ export const REVIEW_COLUMNS = `
   longevity, projection, sillage, versatility, value,
   author:profiles!reviews_user_id_fkey ( username, display_name, avatar_url, is_demo ),
   entry:user_fragrances!reviews_diary_entry_fk ( rating ),
+  photos:review_photos ( id, path, thumb_path, width, height, position ),
   fragrance:fragrances!reviews_fragrance_id_fkey ( slug, name, concentration, release_year, image_url, brand:brands!inner ( name ), family:fragrance_families ( slug ) )
 ` as const;
 
@@ -45,7 +46,9 @@ export async function getMyReview(userId: string, fragranceId: string) {
   const supabase = await createClient();
   const { data } = await supabase
     .from("reviews")
-    .select("id, body, longevity, projection, sillage, versatility, value")
+    .select(
+      "id, body, longevity, projection, sillage, versatility, value, photos:review_photos ( id, path, thumb_path, width, height, position )",
+    )
     .eq("user_id", userId)
     .eq("fragrance_id", fragranceId)
     .maybeSingle();
@@ -122,3 +125,25 @@ export async function getLikedReviews(userId: string, limit = 50) {
   const order = new Map(ids.map((id, index) => [id, index]));
   return (data ?? []).sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
 }
+
+// ---------------------------------------------------------------------------
+// Community photos: every photo posted in reviews of one fragrance
+// ---------------------------------------------------------------------------
+export const COMMUNITY_PHOTO_COLUMNS = `
+  id, review_id, path, thumb_path, width, height, created_at,
+  author:profiles!review_photos_user_id_fkey ( username, display_name, avatar_url )
+` as const;
+
+export async function getFragrancePhotos(fragranceId: string, limit = 12, offset = 0) {
+  const supabase = await createClient();
+  const { data, count } = await supabase
+    .from("review_photos")
+    .select(COMMUNITY_PHOTO_COLUMNS, { count: "exact" })
+    .eq("fragrance_id", fragranceId)
+    .order("created_at", { ascending: false })
+    .order("id")
+    .range(offset, offset + limit - 1);
+  return { photos: data ?? [], total: count ?? 0 };
+}
+
+export type CommunityPhoto = Awaited<ReturnType<typeof getFragrancePhotos>>["photos"][number];

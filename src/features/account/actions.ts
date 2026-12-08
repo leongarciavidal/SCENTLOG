@@ -39,6 +39,17 @@ export async function deleteAccount(
     if (paths.length > 0) await supabase.storage.from(bucket).remove(paths);
   }
 
+  // Review photos are nested one level deeper: <user>/<review>/<file>.
+  {
+    const photos = supabase.storage.from("review-photos");
+    const { data: folders } = await photos.list(userId, { limit: 1000 });
+    for (const folder of folders ?? []) {
+      const { data: files } = await photos.list(`${userId}/${folder.name}`, { limit: 100 });
+      const paths = (files ?? []).map((file) => `${userId}/${folder.name}/${file.name}`);
+      if (paths.length > 0) await photos.remove(paths);
+    }
+  }
+
   // 2. The account itself; everything else is removed in cascade by the database.
   const { error } = await supabase.rpc("delete_my_account");
   if (error) {

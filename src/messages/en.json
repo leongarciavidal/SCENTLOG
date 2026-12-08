@@ -201,7 +201,8 @@
       "layeringTooFew": "Add at least 2 fragrances.",
       "layeringTooMany": "Up to 5 fragrances.",
       "layeringDuplicate": "Each fragrance can only appear once.",
-      "layeringPercentages": "Proportions must add up to 100 %."
+      "layeringPercentages": "Proportions must add up to 100 %.",
+      "photosFailed": "The review was saved, but some photos could not be uploaded."
     },
     "success": {
       "checkEmail": "Almost there. We have sent a confirmation link to your email — open it to activate your account.",
@@ -1325,6 +1326,47 @@
       "invalid": "Check the date and the rating.",
       "reviewTooLong": "The review is too long.",
       "unknown": "Could not log it. Please try again."
+    }
+  },
+  "ReviewPhotos": {
+    "title": "Photos",
+    "optional": "optional",
+    "count": "{count} of {max}",
+    "selected": "Selected photos",
+    "add": "Add photos",
+    "hint": "Drop images here or click to choose · JPG, PNG or WEBP · up to {max}",
+    "previewAlt": "Preview of photo {number}",
+    "cover": "Cover",
+    "pending": "Uploads when you publish",
+    "moveLeft": "Move photo {number} left",
+    "moveRight": "Move photo {number} right",
+    "remove": "Remove photo {number}",
+    "uploading": "Uploading photos…",
+    "listLabel": "{count, plural, one {# photo} other {# photos}}",
+    "open": "Enlarge photo {number}",
+    "alt": "Photo {number} of {fragrance} by {author}",
+    "viewer": "Photo viewer",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "counter": "{current} / {total}",
+    "communityTitle": "Community photos",
+    "communityAlt": "{fragrance}, photo by {author}",
+    "openCommunity": "Enlarge the photo by {author}",
+    "viewReview": "View the review",
+    "seeAll": "See all ({count})",
+    "photoCount": "{count, plural, one {# photo} other {# photos}}",
+    "pageTitle": "Community photos — {fragrance}",
+    "pageIntro": "{count, plural, one {# real photo} other {# real photos}} of {fragrance} shared in reviews.",
+    "empty": "No photos yet.",
+    "errors": {
+      "sessionExpired": "Your session expired. Please sign in again.",
+      "noReview": "Publish the review before adding photos.",
+      "invalid": "Only JPG, PNG or WEBP images are accepted.",
+      "tooLarge": "The image is too large (25 MB max).",
+      "tooMany": "You can add up to 6 photos per review.",
+      "rateLimited": "Too many uploads in a row. Wait a moment.",
+      "unknown": "A photo could not be uploaded. Please try again."
     }
   }
 }

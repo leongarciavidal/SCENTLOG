@@ -201,7 +201,8 @@
       "layeringTooFew": "Añade al menos 2 perfumes.",
       "layeringTooMany": "Máximo 5 perfumes.",
       "layeringDuplicate": "Cada perfume solo puede aparecer una vez.",
-      "layeringPercentages": "Las proporciones deben sumar 100 %."
+      "layeringPercentages": "Las proporciones deben sumar 100 %.",
+      "photosFailed": "La reseña se ha guardado, pero alguna fotografía no se ha podido subir."
     },
     "success": {
       "checkEmail": "Casi listo. Te hemos enviado un enlace de confirmación por email: ábrelo para activar tu cuenta.",
@@ -1325,6 +1326,47 @@
       "invalid": "Revisa la fecha y la puntuación.",
       "reviewTooLong": "La reseña es demasiado larga.",
       "unknown": "No se ha podido registrar. Inténtalo de nuevo."
+    }
+  },
+  "ReviewPhotos": {
+    "title": "Fotografías",
+    "optional": "opcional",
+    "count": "{count} de {max}",
+    "selected": "Fotografías seleccionadas",
+    "add": "Añadir fotografías",
+    "hint": "Arrastra imágenes aquí o pulsa para elegirlas · JPG, PNG o WEBP · hasta {max}",
+    "previewAlt": "Vista previa de la fotografía {number}",
+    "cover": "Portada",
+    "pending": "Se subirá al publicar",
+    "moveLeft": "Mover la fotografía {number} a la izquierda",
+    "moveRight": "Mover la fotografía {number} a la derecha",
+    "remove": "Quitar la fotografía {number}",
+    "uploading": "Subiendo fotografías…",
+    "listLabel": "{count, plural, one {# fotografía} other {# fotografías}}",
+    "open": "Ampliar la fotografía {number}",
+    "alt": "Fotografía {number} de {fragrance}, por {author}",
+    "viewer": "Visor de fotografías",
+    "close": "Cerrar",
+    "previous": "Fotografía anterior",
+    "next": "Fotografía siguiente",
+    "counter": "{current} / {total}",
+    "communityTitle": "Fotos de la comunidad",
+    "communityAlt": "{fragrance}, fotografía de {author}",
+    "openCommunity": "Ampliar la fotografía de {author}",
+    "viewReview": "Ver la reseña",
+    "seeAll": "Ver todas ({count})",
+    "photoCount": "{count, plural, one {# fotografía} other {# fotografías}}",
+    "pageTitle": "Fotos de la comunidad — {fragrance}",
+    "pageIntro": "{count, plural, one {# fotografía real} other {# fotografías reales}} de {fragrance} compartidas en reseñas.",
+    "empty": "Todavía no hay fotografías.",
+    "errors": {
+      "sessionExpired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
+      "noReview": "Publica la reseña antes de añadir fotografías.",
+      "invalid": "Solo se admiten imágenes JPG, PNG o WEBP.",
+      "tooLarge": "La imagen es demasiado grande (máximo 25 MB).",
+      "tooMany": "Puedes añadir hasta 6 fotografías por reseña.",
+      "rateLimited": "Demasiadas subidas seguidas. Espera un momento.",
+      "unknown": "No se ha podido subir una fotografía. Inténtalo de nuevo."
     }
   }
 }

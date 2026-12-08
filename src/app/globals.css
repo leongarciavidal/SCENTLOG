@@ -605,6 +605,26 @@ html[data-theme-switching]::view-transition-new(root) {
   }
 }
 
+/* --- Photo viewer ----------------------------------------------------------- */
+.lightbox {
+  opacity: 0;
+  transition:
+    opacity 200ms var(--ease-out-soft),
+    overlay 200ms allow-discrete,
+    display 200ms allow-discrete;
+}
+.lightbox[open] {
+  opacity: 1;
+}
+@starting-style {
+  .lightbox[open] {
+    opacity: 0;
+  }
+}
+.lightbox::backdrop {
+  background: rgb(8 8 7 / 0.94);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

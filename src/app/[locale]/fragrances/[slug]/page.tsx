@@ -22,8 +22,10 @@ import { fragranceHasDemoRatings } from "@/features/demo/queries";
 import { CommunityRating } from "@/features/ratings/components/CommunityRating";
 import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
+import { CommunityPhotos } from "@/features/reviews/components/CommunityPhotos";
 import { ReviewEditor } from "@/features/reviews/components/ReviewEditor";
 import {
+  getFragrancePhotos,
   getFragranceReviews,
   getLikedReviewIdsForFragrance,
   getMyReview,
@@ -95,6 +97,8 @@ export default async function FragrancePage({ params }: Props) {
     demoRatings,
     layerings,
     tLayering,
+    communityPhotos,
+    tPhotos,
   ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
@@ -120,6 +124,8 @@ export default async function FragrancePage({ params }: Props) {
     fragrance.rating_count > 0 ? fragranceHasDemoRatings(fragrance.id) : false,
     getLayeringsWithFragrance(fragrance.id, 3),
     getTranslations("Layering"),
+    getFragrancePhotos(fragrance.id, 12),
+    getTranslations("ReviewPhotos"),
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
@@ -449,6 +455,32 @@ export default async function FragrancePage({ params }: Props) {
       {editions.length > 0 ? (
         <Section title={t("editions")}>
           <FragranceGrid items={editions} />
+        </Section>
+      ) : null}
+
+      {/* ------------------------------------------------- Community photos */}
+      {communityPhotos.total > 0 ? (
+        <Section
+          title={tPhotos("communityTitle")}
+          aside={
+            communityPhotos.total > communityPhotos.photos.length ? (
+              <Link
+                href={`/fragrances/${fragrance.slug}/photos`}
+                className="folio link-underline hover:text-fg"
+              >
+                {tPhotos("seeAll", { count: communityPhotos.total })}
+              </Link>
+            ) : (
+              <span className="folio">
+                {tPhotos("photoCount", { count: communityPhotos.total })}
+              </span>
+            )
+          }
+        >
+          <CommunityPhotos
+            photos={communityPhotos.photos}
+            fragrance={`${fragrance.brand.name} ${fragrance.name}`}
+          />
         </Section>
       ) : null}
 

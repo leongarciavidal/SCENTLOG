@@ -7,6 +7,7 @@ import { text, toFieldErrors, type FormState } from "@/lib/forms";
 import { isRateLimited } from "@/lib/supabase/errors";
 import { createClient } from "@/lib/supabase/server";
 
+import { removeReviewPhotoFiles } from "./photo-files";
 import { commentSchema, REVIEW_DIMENSIONS, reviewSchema } from "./schemas";
 
 type ReviewField = "body" | (typeof REVIEW_DIMENSIONS)[number];
@@ -81,6 +82,9 @@ export async function deleteReview(reviewId: string): Promise<{ ok: boolean }> {
   if (!uuid.safeParse(reviewId).success) return { ok: false };
   const { supabase, userId } = await session();
   if (!userId) return { ok: false };
+  // Stored photo files first (the rows go with the review in cascade).
+  // Storage policies allow the author or an admin, like the review itself.
+  await removeReviewPhotoFiles(supabase, reviewId);
   // RLS allows the author or an admin.
   const { data: deleted, error } = await supabase
     .from("reviews")

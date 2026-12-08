@@ -236,7 +236,7 @@ export function QuickLogDialog() {
         // A click on the backdrop lands on the <dialog> itself.
         if (event.target === dialogRef.current) close();
       }}
-      className="quicklog m-0 mx-auto mt-3 w-[calc(100%-1.5rem)] max-w-xl overflow-visible bg-transparent p-0 text-fg backdrop:bg-transparent sm:mt-[12vh]"
+      className="quicklog m-0 mx-auto mt-3 w-[calc(100%-1.5rem)] max-w-xl overflow-visible bg-transparent p-0 text-fg sm:mt-[12vh]"
     >
       <div className="flex max-h-[calc(100dvh-1.5rem)] flex-col overflow-hidden rounded-xl border border-line-strong bg-surface/95 shadow-[0_24px_80px_-12px_rgb(0_0_0/0.55)] backdrop-blur-xl sm:max-h-[76vh]">
         {view.kind === "search" ? (
