@@ -311,7 +311,7 @@ paris-corner|Arcana|edp||||||||||src=https://pariscornerperfumes.com/collections
 paris-corner|Quatre Iv Expressions North Stag|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Trois Iii Expressions North Stag|extrait|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Charuto Regal Reserve|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
-paris-corner|Noir D'arabie|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Noir D'arabie|edp|||m||saffron,bergamot|oud,rose|tonka-bean,sugar-cane,amber,musk,oakmoss|||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Veteran Oud|edp|||m||saffron,oud,lavender|cedar,chestnut,leather|vanilla,oakmoss,amber|||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Voux Patisserie|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Juicy Melange|edp||||||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
@@ -328,12 +328,12 @@ paris-corner|Deux Ii Expressions North Stag|extrait|||m|||||||src=https://parisc
 paris-corner|Un I Expressions North Stag|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Arwa|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Kaheela Platinum|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
-paris-corner|Manaal|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Manaal|edp|||m||pear,rhubarb,blackcurrant|tuberose,orange-blossom,rose|sandalwood,hazelnut,woody-notes|||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Oud Faek|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Qawafi|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium;sizes=100
 paris-corner|Oud Wahaaj|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Soothing Zephyr|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
-paris-corner|Nouf|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
+paris-corner|Nouf|edp|||m||saffron,pineapple|jasmine,fir-resin|oud,cedar,amber|||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Misty Dawn Musk Collection|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Tranquil Night Musk Collection|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium
 paris-corner|Twilight Shadow Musk Collection|edp|||m|||||||src=https://pariscornerperfumes.com/collections/all;verified=2026-12-03;conf=medium

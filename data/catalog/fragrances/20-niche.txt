@@ -83,12 +83,12 @@ le-labo|Rose 31|edp|2006|floral|u|Daphné Bugey||||rose,warm-spicy,woody||
 le-labo|Bergamote 22|edp|2006|citrus|u|Daphné Bugey||||citrus,musky,fresh||
 le-labo|Thé Noir 29|edp|2015|woody|u|Frank Voelkl||||woody,fruity,smoky||
 # --- Diptyque -------------------------------------------------------------------------------------------
-diptyque|Philosykos|edt|1996|green|u|Olivia Giacobetti|fig-leaf|fig|cedar|green,fruity,woody,coconut||slug=diptyque-philosykos-edt
-diptyque|Tam Dao|edt|2003|woody|u|Daniel Molière|cypress|sandalwood,cedar|musk|woody,powdery,aromatic||slug=diptyque-tam-dao-edt
-diptyque|Do Son|edt|2005|floral|f|Fabrice Pellegrin||||white-floral,marine,fresh||
-diptyque|Eau Duelle|edt|2010|amber|u|||||vanilla,warm-spicy,amber||
-diptyque|Fleur de Peau|edp|2016|floral|u|||||musky,iris,powdery||
-diptyque|Orphéon|edp|2021|woody|u|||||woody,powdery,white-floral||
+diptyque|Philosykos|edt|1996|green|u|Olivia Giacobetti|fig-leaf|fig|cedar|green,fruity,woody,coconut||slug=diptyque-philosykos-edt;src=https://www.diptyqueparis.com/products/eau-de-toilette-philosykos-philo100v2;verified=2026-12-08;conf=medium
+diptyque|Tam Dao|edt|2003|woody|u|Daniel Molière|cypress|sandalwood,cedar|musk|woody,powdery,aromatic||slug=diptyque-tam-dao-edt;src=https://www.diptyqueparis.com/products/eau-de-toilette-tam-dao-tamdao100v2;verified=2026-12-08;conf=medium
+diptyque|Do Son|edt|2005|floral|f|Fabrice Pellegrin||||white-floral,marine,fresh||src=https://www.diptyqueparis.com/products/eau-de-toilette-do-son-doson100v2;verified=2026-12-08;conf=medium
+diptyque|Eau Duelle|edt|2010|amber|u|||||vanilla,warm-spicy,amber||src=https://www.diptyqueparis.com/products/eau-de-toilette-eau-duelle-duelle100v2;verified=2026-12-08;conf=medium
+diptyque|Fleur de Peau|edp|2016|floral|u|||||musky,iris,powdery||src=https://www.diptyqueparis.com/products/eau-de-parfum-fleur-de-peau-fleurp75cv1;verified=2026-12-08;conf=medium
+diptyque|Orphéon|edp|2021|woody|u|||||woody,powdery,white-floral||src=https://www.diptyqueparis.com/products/eau-de-parfum-orpheon-orphp75c;verified=2026-12-08;conf=medium
 # --- Kilian Paris ---------------------------------------------------------------------------------------
 kilian-paris|Angels' Share|edp|2020|amber|u|Benoist Lapouza||||sweet,warm-spicy,vanilla,amber||
 kilian-paris|Black Phantom|edp|2017|gourmand|u|||||coffee,sweet,amber,gourmand||
@@ -119,8 +119,8 @@ tiziana-terenzi|Kirke|extrait||chypre-fruity|u|||||fruity,sweet,musky||
 tiziana-terenzi|Andromeda|extrait||amber|u|||||sweet,fruity,amber||
 tiziana-terenzi|Orion|extrait||amber|u|||||fruity,warm-spicy,sweet||
 # --- Maison Crivelli ------------------------------------------------------------------------------------
-maison-crivelli|Oud Maracujá|extrait||woody|u|||||oud,fruity,tropical,leather||conf=low
-maison-crivelli|Hibiscus Mahajad|extrait||floral|u|||||floral,fruity,leather||conf=low
+maison-crivelli|Oud Maracujá|extrait||woody|u|||||oud,fruity,tropical,leather||conf=low;src=https://maisoncrivelli.com/products/oud-maracuja;verified=2026-12-08;sizes=50/100
+maison-crivelli|Hibiscus Mahajad|extrait||floral|u|||||floral,fruity,leather||conf=low;src=https://maisoncrivelli.com/products/hibiscus-mahajad;verified=2026-12-08;sizes=50/100
 # --- Roja Parfums ---------------------------------------------------------------------------------------
 roja-parfums|Elysium Pour Homme|other|2017|citrus|m|||||citrus,fresh,aromatic||conf=low
 roja-parfums|Enigma Pour Homme|parfum||amber|m|||||tobacco,sweet,warm-spicy||conf=low;src=https://rojaparfums.com/products/enigma-homme;verified=2026-12-06;sizes=50/100

@@ -20,8 +20,8 @@ burberry|Brit for Him|edt|2004|amber|m|||||warm-spicy,amber,woody||
 ralph-lauren|Ralph's Club|edp|2021|woody|m|||||woody,aromatic,fresh||
 carolina-herrera|212 VIP Rosé|edp||floral-fruity|f|||||fruity,floral,fresh||
 carolina-herrera|Bad Boy Cobalt|edp||amber|m|||||warm-spicy,amber,aromatic|ch-bad-boy-edt|
-tom-ford|Ombré Leather|parfum|2021|leather|u|||||leather,floral,woody|tom-ford-ombre-leather-edp|line=tom-ford-signature
-tom-ford|Rose Prick|edp|2020|floral|u|||||rose,warm-spicy,fresh||line=tom-ford-private-blend
+tom-ford|Ombré Leather|parfum|2021|leather|u|||||leather,floral,woody|tom-ford-ombre-leather-edp|line=tom-ford-signature;src=https://www.tomfordbeauty.com/products/ombre-leather-parfum;verified=2026-12-08;conf=medium
+tom-ford|Rose Prick|edp|2020|floral|u|||||rose,warm-spicy,fresh||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/rose-prick-eau-de-parfum;verified=2026-12-08;conf=medium
 tom-ford|Tobacco Oud|edp|2013|woody|u|||||tobacco,oud,warm-spicy,woody||
 guerlain|Shalimar|edt||amber|f|||||amber,citrus,vanilla,powdery|guerlain-shalimar-edp|
 montblanc|Legend|edp|2020|aromatic|m|||||aromatic,woody,fresh|montblanc-legend-edt|
@@ -52,9 +52,9 @@ maison-francis-kurkdjian|Amyris Homme|edt|2012|woody|m|Francis Kurkdjian||||wood
 byredo|Mixed Emotions|edp|2021|woody|u|||||woody,smoky,fruity||
 le-labo|Patchouli 24|edp|2006|leather|u|||||smoky,leather,vanilla||
 le-labo|Vetiver 46|edp|2006|woody|u|||||woody,smoky,warm-spicy||
-diptyque|Philosykos|edp||green|u|||||green,fruity,woody|diptyque-philosykos-edt|
-diptyque|Eau Rose|edt|2012|floral|f|||||rose,fresh,floral||
-diptyque|Tempo|edp|2018|woody|u|||||earthy,woody,green||
+diptyque|Philosykos|edp||green|u|||||green,fruity,woody|diptyque-philosykos-edt|src=https://www.diptyqueparis.com/products/eau-de-parfum-philosykos-philop75cv1;verified=2026-12-08;conf=medium
+diptyque|Eau Rose|edt|2012|floral|f|||||rose,fresh,floral||src=https://www.diptyqueparis.com/products/eau-de-toilette-eau-rose-rose100v2;verified=2026-12-08;conf=medium
+diptyque|Tempo|edp|2018|woody|u|||||earthy,woody,green||src=https://www.diptyqueparis.com/products/eau-de-parfum-tempo-tempop75cv1;verified=2026-12-08;conf=medium
 kilian-paris|Moonlight in Heaven|edp||citrus|u|||||citrus,coconut,tropical||
 frederic-malle|Lipstick Rose|edp|2000|floral|f|||||rose,powdery,floral||
 frederic-malle|Une Rose|edp|2003|floral|f|||||rose,earthy,woody||
@@ -71,7 +71,7 @@ maison-alhambra|Salvo Elixir|edp||aromatic-fougere|m|||||fresh-spicy,amber,warm-
 maison-alhambra|Kismet Moscow|edp||amber|u|||||sweet,warm-spicy,amber||
 zimaya|Sharaf The Club|edp||amber|u|||||sweet,amber,woody|zimaya-sharaf-blend-edp|
 zimaya|Sharaf Divine|edp|2025|amber|u|||||sweet,amber,floral|zimaya-sharaf-blend-edp|
-paris-corner|Qissa Pink|edp||floral-fruity|f|||||fruity,sweet,floral||
+paris-corner|Qissa Pink|edp||floral-fruity|f|||||fruity,sweet,floral||src=https://pariscornerperfumes.com/products/qissa-pink;verified=2026-12-08;conf=medium
 paris-corner|Qissa Blue|edp||aquatic|u|||||fresh,marine,citrus||
 # --- Mass market ------------------------------------------------------------------------------------------
 zara|For Him Red Edition|edp||amber|m|||||sweet,warm-spicy,fruity||src=https://www.parfumo.com/Perfumes/Zara/for-him-red-edition-eau-de-parfum;verified=2026-12-01;conf=medium

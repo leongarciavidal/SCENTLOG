@@ -70,5 +70,22 @@
     "withSource": 81,
     "withCandidate": 25,
     "inPrivateLines": 27
+  },
+  {
+    "migration": "supabase/migrations/20261224110000_catalogue_enrich_official.sql",
+    "date": "2026-12-08",
+    "files": [
+      "10-designer.txt",
+      "20-niche.txt",
+      "30-middle-eastern.txt",
+      "50-additions.txt",
+      "62-official-sites-2026-12c.txt"
+    ],
+    "fragrances": 894,
+    "withYear": 366,
+    "withGender": 619,
+    "withSource": 503,
+    "withCandidate": 0,
+    "inPrivateLines": 9
   }
 ]

@@ -14,7 +14,7 @@ lattafa|Yara Moi|edp||floral|f|||||floral,fruity,sweet|lattafa-yara-edp|
 lattafa|Yara Tous|edp||floral-fruity|f|||||tropical,fruity,sweet|lattafa-yara-edp|
 lattafa|Bade'e Al Oud Oud for Glory|edp||woody|u|||||oud,warm-spicy,smoky,woody||
 lattafa|Bade'e Al Oud Sublime|edp||chypre-fruity|u|||||fruity,sweet,woody||
-lattafa|Bade'e Al Oud Amethyst|edp||floral|u|||||rose,sweet,woody||
+lattafa|Bade'e Al Oud Amethyst|edp||floral|u|||||rose,sweet,woody||src=https://www.lattafa-usa.com/products/badee-al-oud-amethyst;verified=2026-12-08;conf=medium;sizes=100
 lattafa|Ana Abiyedh|edp||floral|u|||||musky,powdery,fresh||
 lattafa|Hayaati|edp||aromatic|m|||||fresh,fruity,woody||
 lattafa|Ajwad|edp||floral-fruity|u|||||fruity,sweet,floral||
@@ -60,10 +60,10 @@ al-haramain|Amber Oud Aqua Dubai|edp||aquatic|u|||||fresh,marine,citrus||
 al-haramain|L'Aventure|edp||chypre-fruity|m|||||fruity,smoky,citrus||
 al-haramain|Detour Noir|edp||amber|u|||||warm-spicy,amber,woody||
 # --- Paris Corner ---------------------------------------------------------------------------------------------
-paris-corner|Khair Confection|edp||gourmand|u|||||gourmand,sweet,vanilla||
-paris-corner|Khair Pistachio|edp||gourmand|u|||||gourmand,sweet||
-paris-corner|Qissa Delicious|edp||gourmand|u|||||sweet,fruity||
-paris-corner|Taskeen Caramel Cascade|edp||gourmand|u|||||sweet,gourmand,vanilla||
+paris-corner|Khair Confection|edp||gourmand|u|||||gourmand,sweet,vanilla||src=https://pariscornerperfumes.com/products/khair-confection;verified=2026-12-08;conf=medium
+paris-corner|Khair Pistachio|edp||gourmand|m|||||gourmand,sweet||src=https://pariscornerperfumes.com/products/khair-pistachio;verified=2026-12-08;conf=medium
+paris-corner|Qissa Delicious|edp||gourmand|u|||||sweet,fruity||src=https://pariscornerperfumes.com/products/qissa-delicious;verified=2026-12-08;conf=medium
+paris-corner|Taskeen Caramel Cascade|edp||gourmand|u|||||sweet,gourmand,vanilla||src=https://pariscornerperfumes.com/products/taskeen-caramel-cascade;verified=2026-12-08;conf=medium
 # --- Maison Alhambra ------------------------------------------------------------------------------------------
 maison-alhambra|Jean Lowe Immortel|edp||aromatic|m|||||aromatic,fresh-spicy,woody||
 maison-alhambra|Salvo|edp||aromatic-fougere|m|||||fresh-spicy,aromatic,amber||
@@ -82,7 +82,7 @@ riiffs|Valiance|edp||aromatic|m|||||fresh,aromatic,woody||conf=low
 riiffs|Infamous|edp||amber|m|||||sweet,warm-spicy,amber||conf=low
 riiffs|Imperial Rouge|edp||amber-floral|f|||||amber,sweet,floral||conf=low
 riiffs|Noble Oud|edp||woody|u|||||oud,woody,warm-spicy||conf=low
-khadlaj|Island|extrait||gourmand|u|||||sweet,tropical,vanilla||conf=low
+khadlaj|Island|extrait||gourmand|u|||||sweet,tropical,vanilla||conf=low;src=https://khadlaj-perfumes.com/products/island-100-ml-extrait-de-parfum-spray-for-men-and-women;verified=2026-12-08;sizes=100
 khadlaj|Hareem Al Sultan Gold|edp||amber|u|||||amber,sweet,fruity||conf=low
 ajmal|Evoke for Him|edp||aromatic|m|||||fresh-spicy,woody,aromatic||
 ajmal|Aristocrat for Him|edp||chypre-fruity|m|||||fruity,woody,fresh||

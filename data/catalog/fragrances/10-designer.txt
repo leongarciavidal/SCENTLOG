@@ -138,18 +138,18 @@ carolina-herrera|212 VIP Black|edp|2017|aromatic-fougere|m|||||lavender,aromatic
 carolina-herrera|Bad Boy|edt|2019|amber-spicy|m||pepper,bergamot|sage,cedar|tonka-bean,cacao,amber|warm-spicy,sweet,amber,aromatic||
 carolina-herrera|Good Girl|edp|2016|amber-floral|f|Louise Turner|almond,coffee|tuberose,jasmine|tonka-bean,cacao|sweet,white-floral,coffee,vanilla||
 # --- Tom Ford -------------------------------------------------------------------------------------------
-tom-ford|Tobacco Vanille|edp|2007|amber|u|Olivier Gillotin|tobacco,cinnamon|tonka-bean,cacao|vanilla,dried-fruits|tobacco,vanilla,sweet,warm-spicy||slug=tom-ford-tobacco-vanille-edp;line=tom-ford-private-blend
+tom-ford|Tobacco Vanille|edp|2007|amber|u|Olivier Gillotin|tobacco,cinnamon|tonka-bean,cacao|vanilla,dried-fruits|tobacco,vanilla,sweet,warm-spicy||slug=tom-ford-tobacco-vanille-edp;line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum;verified=2026-12-08;conf=medium
 tom-ford|Ombré Leather|edp|2018|leather|u|Sonia Constant|cardamom|leather,jasmine|amber,moss,patchouli|leather,animalic,warm-spicy,woody||src=https://www.parfumo.com/Perfumes/Tom_Ford/ombre-leather-2018-eau-de-parfum;verified=2026-12-01;conf=high;line=tom-ford-signature
-tom-ford|Oud Wood|edp|2007|woody|u|Richard Herpin|rosewood,cardamom,pepper|oud,sandalwood,vetiver|tonka-bean,vanilla,amber|oud,woody,warm-spicy,amber||line=tom-ford-private-blend
-tom-ford|Noir Extreme|edp|2015|amber|m||cardamom,mandarin,nutmeg|rose,orange-blossom|vanilla,amber,sandalwood|sweet,warm-spicy,vanilla,amber||line=tom-ford-signature
-tom-ford|Lost Cherry|edp|2018|amber|u|Louise Turner|cherry,almond|rose,jasmine|peru-balsam,tonka-bean,sandalwood|fruity,sweet,balsamic,amber||line=tom-ford-private-blend
-tom-ford|Tuscan Leather|edp|2007|leather|u||raspberry,saffron,thyme|jasmine,incense|leather,suede,amber|leather,fruity,animalic,smoky||line=tom-ford-private-blend
-tom-ford|Fucking Fabulous|edp|2017|leather|u|||||leather,lavender,powdery,vanilla||line=tom-ford-private-blend
-tom-ford|Black Orchid|edp|2006|amber|f|David Apel,Pierre Negrin||||amber,warm-spicy,earthy,sweet||line=tom-ford-signature
-tom-ford|Neroli Portofino|edp|2011|citrus|u|Rodrigo Flores-Roux||||citrus,aromatic,fresh,white-floral||line=tom-ford-private-blend
-tom-ford|Bitter Peach|edp|2020|amber|u|||||fruity,sweet,warm-spicy||line=tom-ford-private-blend
-tom-ford|Soleil Blanc|edp|2016|amber-floral|u|||||coconut,white-floral,tropical,amber||line=tom-ford-private-blend
-tom-ford|Grey Vetiver|edp|2009|woody|m|||||woody,earthy,citrus,aromatic||line=tom-ford-signature
+tom-ford|Oud Wood|edp|2007|woody|u|Richard Herpin|rosewood,cardamom,pepper|oud,sandalwood,vetiver|tonka-bean,vanilla,amber|oud,woody,warm-spicy,amber||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Noir Extreme|edp|2015|amber|m||cardamom,mandarin,nutmeg|rose,orange-blossom|vanilla,amber,sandalwood|sweet,warm-spicy,vanilla,amber||line=tom-ford-signature;src=https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Lost Cherry|edp|2018|amber|u|Louise Turner|cherry,almond|rose,jasmine|peru-balsam,tonka-bean,sandalwood|fruity,sweet,balsamic,amber||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Tuscan Leather|edp|2007|leather|u||raspberry,saffron,thyme|jasmine,incense|leather,suede,amber|leather,fruity,animalic,smoky||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/tuscan-leather-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Fucking Fabulous|edp|2017|leather|u|||||leather,lavender,powdery,vanilla||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/fucking-fabulous-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Black Orchid|edp|2006|amber|f|David Apel,Pierre Negrin||||amber,warm-spicy,earthy,sweet||line=tom-ford-signature;src=https://www.tomfordbeauty.com/products/black-orchid-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Neroli Portofino|edp|2011|citrus|u|Rodrigo Flores-Roux||||citrus,aromatic,fresh,white-floral||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/neroli-portofino-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Bitter Peach|edp|2020|amber|u|||||fruity,sweet,warm-spicy||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/bitter-peach-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Soleil Blanc|edp|2016|amber-floral|u|||||coconut,white-floral,tropical,amber||line=tom-ford-private-blend;src=https://www.tomfordbeauty.com/products/soleil-blanc-eau-de-parfum;verified=2026-12-08;conf=medium
+tom-ford|Grey Vetiver|edp|2009|woody|m|||||woody,earthy,citrus,aromatic||line=tom-ford-signature;src=https://www.tomfordbeauty.com/products/grey-vetiver-eau-de-parfum;verified=2026-12-08;conf=medium
 tom-ford|Noir|edp|2012|amber|m|||||amber,powdery,warm-spicy,aromatic||line=tom-ford-signature
 tom-ford|Beau de Jour|edp|2019|aromatic-fougere|m|||||lavender,aromatic,woody||
 # --- Hermès ----------------------------------------------------------------------------------------------
