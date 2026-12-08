@@ -252,3 +252,13 @@ seguridad (RLS) de cada tabla nueva.
 - **Pirámides oficiales:** leer, de forma pausada, la página oficial de cada producto (donde las marcas ponen las notas) para las ~1.950 fichas sin notas que tienen enlace a su web oficial.
 - **Revisar a mano:** Swiss Arabian, las ediciones de botella de Xerjoff y las marcas de diseñador grandes.
 - **Marcas sin tienda pública:** necesitan revisión manual en la web oficial o un dataset con licencia.
+
+## Expansión masiva + Layering (2026-12-08)
+
+- **Total:** 2.664 → 3.496 perfumes en los ficheros (3.497 en la base local). +832.
+- **Diseñador:** 283 → 973 (de ellos 242 en líneas privadas / lujo y 731 líneas principales).
+- **Marcas:** 111 → 119 (nuevas: Moschino, Ferragamo, Coach, Mercedes-Benz, Bentley, Abercrombie & Fitch, Electimuss, Theodoros Kalotinis).
+- **Líneas privadas clasificadas:** 273 perfumes con `brand_line_id` (Armani Privé, TF Private Blend, Dior La Collection Privée, Chanel Les Exclusifs, Hermessence, Guerlain L'Art et la Matière, Gucci Alchemist's Garden, Bvlgari Le Gemme, etc.).
+- **Pendiente de verificar:** 363 perfumes con enlace oficial candidato sin comprobar; 2.938 con confianza media y 102 con confianza baja.
+- **Migraciones nuevas:** `20261221100000_brand_lines`, `20261222100000`, `20261222110000`, `20261222120000` (catálogo) y `20261223100000_layerings`.
+- **Layering:** tablas `layerings`, `layering_items`, `layering_likes`, `layering_saves` + RPC `save_layering`; páginas `/layering`, `/layering/new`, `/layering/[id]`, `/layering/[id]/edit`, pestaña de perfil y sección en la ficha del perfume.

@@ -107,7 +107,7 @@ test("log, rate, make private, pick as favourite and remove a fragrance", async 
   await page.goto("/en/settings/favorites");
   // Search the whole catalogue, add two, reorder, remove one and save.
   await page.getByLabel("Search the catalogue").fill("habit rouge");
-  await page.getByRole("button", { name: /Guerlain — Habit Rouge/ }).click();
+  await page.getByRole("button", { name: /Guerlain — Habit Rouge EDT/ }).click();
   await page.getByLabel("Search the catalogue").fill("aventus creed");
   await page
     .getByRole("button", { name: /Creed — Aventus/ })

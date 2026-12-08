@@ -27,25 +27,29 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await page.getByRole("searchbox").fill("hermes");
   await page.getByRole("button", { name: "Search" }).click();
   await expect(page).toHaveURL(/q=hermes/);
-  await expect(cards(page)).toHaveCount(8);
+  // Hermès has more than a page of fragrances now: the first page is full.
+  await expect(cards(page)).toHaveCount(24);
   await expect(page.getByRole("link", { name: "Un Jardin sur le Nil" })).toBeVisible();
 
   // Selecting a concentration submits immediately and narrows the results.
   await page.getByLabel("Concentration").selectOption("parfum");
   await expect(page).toHaveURL(/concentration=parfum/);
-  await expect(cards(page)).toHaveCount(1);
+  // Terre d'Hermès Parfum (2009) and Voyage d'Hermès Parfum.
+  await expect(cards(page)).toHaveCount(2);
   await expect(page.getByText("Parfum · 2009")).toBeVisible();
 
   await page.getByRole("link", { name: "Clear filters" }).click();
   await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
 
   // Every word must match, in any order; single letters match whole words.
+  // ("Y" EDP and "Y Intense" EDP; not "MYSLF" or "Libre").
   await page.goto("/en/fragrances?q=edp+y+laurent");
-  await expect(cards(page)).toHaveCount(1);
+  await expect(cards(page)).toHaveCount(2);
   await expect(cards(page).first()).toContainText("Yves Saint Laurent");
   // Short brand names work through the slug prefix.
   await page.goto("/en/fragrances?q=ysl+myslf");
-  await expect(cards(page)).toHaveCount(1);
+  await expect(cards(page).first()).toContainText("MYSLF");
+  await expect(page.locator("main article", { hasNotText: "MYSLF" })).toHaveCount(0);
 
   // Category, accord and gender filters.
   await page.goto("/en/fragrances");
@@ -106,12 +110,12 @@ test("fragrance page: details, notes, editions, perfumer and brand links", async
   await page.goto("/en/fragrances/dior-sauvage-edt");
   await page.locator("main").getByRole("link", { name: "Dior", exact: true }).first().click();
   await expect(page).toHaveURL(/\/en\/brands\/dior$/);
-  // The house's full catalogue (shelves above it repeat some cards).
-  await expect(page.locator("#catalogue article")).toHaveCount(15);
+  // The house's catalogue, first page (shelves above it repeat some cards).
+  await expect(page.locator("#catalogue article")).toHaveCount(24);
 
   // Records checked against a source show where and when.
-  await page.goto("/en/fragrances/ysl-y-edp");
-  await expect(page.getByRole("link", { name: "yslbeauty.ca" })).toBeVisible();
+  await page.goto("/en/fragrances/lattafa-asad-edp");
+  await expect(page.getByRole("link", { name: "lattafa-usa.com" })).toBeVisible();
   await expect(page.getByText("Data confidence: high")).toBeVisible();
 });
 
