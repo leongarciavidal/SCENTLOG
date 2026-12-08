@@ -1,0 +1,5 @@
+# House collections: slug | brand | name | tier (main | private)
+# private = private / exclusive line sold apart from the mainstream range.
+armani-prive|giorgio-armani|Armani/Privé|private
+tom-ford-private-blend|tom-ford|Private Blend|private
+tom-ford-signature|tom-ford|Signature|main

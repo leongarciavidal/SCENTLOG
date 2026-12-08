@@ -1,0 +1,59 @@
+# Designer expansion (2026-12-08) — houses whose own sites block automated access.
+# Method: every name below appears on the brand's OFFICIAL website, as indexed by a web
+#  search restricted to that domain (allowed_domains = the brand's own sites). The sites
+#  themselves answer 403 to our checker, so the page was not read by us: records are
+#  conf=medium and the official URL, when the index gave one, is stored as a source
+#  candidate (cand=) for review in /admin/sources — never shown as a verified source.
+# Years, perfumers and notes are left empty unless the official result stated them.
+# Concentration is the one in the official product name; "other" when it was not stated.
+#
+# Giorgio Armani — armanibeauty.com, giorgioarmanibeauty-usa.com, armanibeauty.co.uk
+giorgio-armani|Acqua di Giò|edp|||m||||||armani-acqua-di-gio-edt|conf=medium;cand=https://www.armanibeauty.com/int/fragrances/men-s-fragrance/acqua-di-gio/acqua-di-gio-eau-de-parfum-refill/ww-00635-arm.html
+giorgio-armani|Acqua di Giò Intense|edp|||m||||||armani-acqua-di-gio-edt|conf=medium
+giorgio-armani|Acqua di Giò Elixir|other|||m||||||armani-acqua-di-gio-edt|conf=medium
+giorgio-armani|Code|edp|||m||||||armani-code-edt|conf=medium
+giorgio-armani|Code|parfum|||m||||||armani-code-edt|conf=medium;cand=https://www.armanibeauty.com/int/fragrances/men-s-fragrance/armani-code-men/armani-code-parfum-refill/ww-00651-arm.html
+giorgio-armani|Code Elixir|other|||m||||||armani-code-edt|conf=medium
+giorgio-armani|Stronger With You Powerfully|edp|||m||||||armani-stronger-with-you-edt|conf=medium;cand=https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/stronger-with-you/stronger-with-you-powerfully-eau-de-parfum/ww-01048-arm.html
+giorgio-armani|Stronger With You Amber|edp|||m||||||armani-stronger-with-you-edt|conf=medium
+giorgio-armani|Stronger With You|parfum|||m||||||armani-stronger-with-you-edt|conf=medium;cand=https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/stronger-with-you-parfum/3614274219548.html
+giorgio-armani|I Will|edp|||m|||||||conf=medium
+giorgio-armani|Acqua di Gioia Intense|edp|||f||||||armani-acqua-di-gioia-edp|conf=medium;cand=https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/acqua-di-gioia/acqua-di-gioia-eau-de-parfum-intense/A2754.html
+giorgio-armani|My Way Intense|edp|||f||||||armani-my-way-edp|conf=medium;cand=https://www.armanibeauty.com/int/fragrances/women-s-fragrance/my-way/my-way-eau-de-parfum-intense/ww-00537-arm.html
+giorgio-armani|My Way|parfum|||f||||||armani-my-way-edp|conf=medium;cand=https://www.armanibeauty.com/int/my-way-parfum.html
+giorgio-armani|My Way Sunny Vanilla|edp|||f||||||armani-my-way-edp|conf=medium
+giorgio-armani|Sì Intense|edp|||f||||||armani-si-edp|conf=medium
+giorgio-armani|Sì Passione|edp|||f||||||armani-si-edp|conf=medium
+giorgio-armani|Sì Passione Intense|edp|||f||||||armani-si-edp|conf=medium
+giorgio-armani|Power of You|edp|||f|||||||conf=medium
+giorgio-armani|Because It's You|edp|||f|||||||conf=medium;cand=https://www.armanibeauty.com/int/fragrances/women-s-fragrance/emporio-armani/emporio-armani-because-it-s-you/ww-00085-arm.html
+giorgio-armani|In Love With You|edp|||f|||||||conf=medium;cand=https://www.armanibeauty.com/int/fragrances/women-s-fragrance/emporio-armani/emporio-armani-in-love-with-you/ww-00179-arm.html
+giorgio-armani|Orangerie Venise|edt|||u|||||||line=armani-prive;conf=medium;cand=https://www.armanibeauty.com/int/armani-prive/les-eaux/armani-prive-orangerie-venise/ww-00207-arm.html
+giorgio-armani|Orange Méditerranée|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Iris Bleu|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Thé Yulong|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Vétiver d'Hiver|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Pivoine Suzhou|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Santal Dān Shā|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Cyprès Pantelleria|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Rose Milano|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Gardénia Antigua|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Figuier Eden|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Jasmin Kusamono|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Blanc Kogane|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Noir Kogane|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Rouge Malachite|edp|||u|||||||line=armani-prive;conf=medium;cand=https://www.armanibeauty.com/int/armani-prive/les-terres-precieuses/armani-prive-rouge-malachite/ww-00103-arm.html
+giorgio-armani|Magenta Tanzanite|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Bleu Turquoise|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Indigo Tanzanite|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Oud Nacré|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Vert Malachite|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Bleu Lazuli|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Bois d'Encens|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Cuir Rubis|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Cuir Nu|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Oud Royal|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Musc Shamal|other|||u|||||||line=armani-prive;conf=medium
+giorgio-armani|Rose d'Arabie|other|||u|||||||line=armani-prive;conf=medium;cand=https://armanibeauty.com/int/armani-prive/les-mille-et-une-nuits/armani-prive-rose-d-arabie/ww-00167-arm.html
+giorgio-armani|Ambre Eccentrico|edp|||u|||||||line=armani-prive;conf=medium;cand=https://www.armanibeauty.com/int/armani-prive/la-collection/armani-prive-ambre-eccentrico/ww-00396-arm.html
+giorgio-armani|Iris Céladon|other|||u|||||||line=armani-prive;conf=medium

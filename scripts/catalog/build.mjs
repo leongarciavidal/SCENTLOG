@@ -8,6 +8,10 @@
  *
  *   node scripts/catalog/build.mjs                 → validate + print stats
  *   node scripts/catalog/build.mjs --out <file>    → also write the migration
+ *   … --out <file> --only 70-,71-                    → batch: the migration only
+ *       upserts the fragrances of the files whose names start with those
+ *       prefixes (brands, lines, notes and perfumers are always included).
+ *       Every write is recorded in data/catalog/imports.json.
  *
  * Idempotency rules (safe to run any number of times):
  *   - every row is keyed by its slug; existing rows are never deleted;
@@ -110,6 +114,18 @@ for (const { cells, where } of readRows(path.join(DATA, "notes.txt"))) {
   notes.set(slug, { slug, en, es });
 }
 
+// House collections: slug | brand | name | tier (main | private)
+const lines = new Map();
+for (const { cells, where } of readRows(path.join(DATA, "lines.txt"))) {
+  const [slug, brandSlug, name, tier] = cells;
+  if (slug !== slugify(slug)) fail(where, `bad line slug ${slug}`);
+  if (lines.has(slug)) fail(where, `duplicate line ${slug}`);
+  if (!brands.has(brandSlug)) fail(where, `unknown brand ${brandSlug}`);
+  if (!name) fail(where, "line needs a name");
+  if (!["main", "private"].includes(tier)) fail(where, `bad tier ${tier}`);
+  lines.set(slug, { slug, brand: brandSlug, name, tier, used: 0 });
+}
+
 const perfumers = new Map();
 const fragrances = [];
 const slugs = new Map();
@@ -197,6 +213,19 @@ for (const file of fragranceFiles) {
       return pslug;
     });
 
+    const line = flags.line ?? null;
+    if (line) {
+      const l = lines.get(line);
+      if (!l) fail(where, `unknown line ${line}`);
+      else if (l.brand !== brandSlug) fail(where, `line ${line} belongs to ${l.brand}`);
+      else l.used += 1;
+    }
+    // cand=: the brand's official page for this fragrance, found through a search
+    // engine's index (the site blocks automated reading). Stored as a source
+    // candidate for review in /admin/sources, never shown as a verified source.
+    const candidate = flags.cand ?? null;
+    if (candidate && !candidate.startsWith("https://")) fail(where, "cand must be an https URL");
+
     const source = flags.src ?? null;
     if (source && !source.startsWith("https://")) fail(where, "src must be an https URL");
     const confidence = flags.conf ?? (source ? "high" : "medium");
@@ -221,13 +250,17 @@ for (const file of fragranceFiles) {
       verifiedOn: flags.verified ?? null,
       confidence,
       parent: parent || null,
+      file,
+      line,
+      candidate,
       credits,
       pyramid,
       // "pyramid=official": the pyramid comes from the brand and replaces an
       // earlier unsourced one (otherwise notes are only ever added).
       replacePyramid: flags.pyramid === "official",
     });
-    if (flags.pyramid && flags.pyramid !== "official") fail(where, `bad pyramid flag ${flags.pyramid}`);
+    if (flags.pyramid && flags.pyramid !== "official")
+      fail(where, `bad pyramid flag ${flags.pyramid}`);
     if (flags.pyramid === "official" && (!source || pyramid.length === 0))
       fail(where, "pyramid=official needs src= and a pyramid");
   }
@@ -310,6 +343,20 @@ for (const f of fragrances) {
   }
   byHouse.set(key, [...(byHouse.get(key) ?? []), { name, slug: f.slug }]);
 }
+// The same name stored once without a stated concentration ("other") and once
+// with one is very likely the same product entered twice.
+const byName = new Map();
+for (const f of fragrances) {
+  const key = `${f.brand}|${slugify(f.name)}`;
+  byName.set(key, [...(byName.get(key) ?? []), f]);
+}
+for (const group of byName.values()) {
+  const other = group.filter((f) => f.conc === "other");
+  const stated = group.filter((f) => f.conc !== "other");
+  for (const o of other)
+    for (const s of stated)
+      reviewList.push(`${o.slug} ~ ${s.slug} (concentration not stated vs ${s.conc})`);
+}
 if (reviewList.length) {
   console.warn(
     `Possible duplicates to review (${reviewList.length}):\n  ${reviewList.join("\n  ")}`,
@@ -319,6 +366,16 @@ if (reviewList.length) {
 const outIndex = process.argv.indexOf("--out");
 if (outIndex === -1) process.exit(0);
 const outFile = path.resolve(ROOT, process.argv[outIndex + 1]);
+const onlyIndex = process.argv.indexOf("--only");
+const onlyPrefixes =
+  onlyIndex === -1 ? null : process.argv[onlyIndex + 1].split(",").filter(Boolean);
+const batch = onlyPrefixes
+  ? fragrances.filter((f) => onlyPrefixes.some((p) => f.file.startsWith(p)))
+  : fragrances;
+if (onlyPrefixes && batch.length === 0) {
+  console.error(`✗ --only ${onlyPrefixes.join(",")} matches no fragrance file`);
+  process.exit(1);
+}
 
 const q = (v) => (v === null || v === undefined ? "null" : `'${String(v).replace(/'/g, "''")}'`);
 const n = (v) => (v === null || v === undefined ? "null" : String(Number(v)));
@@ -330,7 +387,7 @@ const values = (rows) => rows.map((r) => `  (${r.join(", ")})`).join(",\n");
 const sql = `-- =============================================================================
 -- SCENTLOG catalogue — GENERATED FILE, do not edit by hand.
 -- Source: data/catalog/ · Generator: scripts/catalog/build.mjs
--- ${stats.fragrances} fragrances · ${stats.brands} brands · ${stats.perfumers} perfumers · ${stats.notes} notes
+-- ${batch.length} fragrances${onlyPrefixes ? ` (batch: ${onlyPrefixes.join(", ")})` : ""} · ${stats.brands} brands · ${stats.perfumers} perfumers · ${stats.notes} notes
 --
 -- Idempotent: rows are keyed by slug, nothing is deleted, empty facts never
 -- overwrite stored ones, and images/descriptions/ratings are left untouched.
@@ -355,11 +412,19 @@ insert into public.notes (slug, name_en, name_es) values
 ${values([...notes.values()].map((x) => [q(x.slug), q(x.en), q(x.es)]))}
 on conflict (slug) do nothing;
 
+insert into public.brand_lines (slug, brand_id, name, tier)
+select x.slug, br.id, x.name, x.tier
+from (values
+${values([...lines.values()].map((l) => [q(l.slug), q(l.brand), q(l.name), q(l.tier)])) || "  (null, null, null, null)"}
+) as x (slug, brand, name, tier)
+join public.brands br on br.slug = x.brand
+on conflict (slug) do update set name = excluded.name, tier = excluded.tier;
+
 with f (slug, brand, name, concentration, release_year, family, gender, accords, sizes_ml,
         discontinued, data_source, source_url, verified_on, confidence) as (
   values
 ${values(
-  fragrances.map((f) => [
+  batch.map((f) => [
     q(f.slug),
     q(f.brand),
     q(f.name),
@@ -395,16 +460,39 @@ on conflict (slug) do update set
   sizes_ml     = case when cardinality(excluded.sizes_ml) > 0
                       then excluded.sizes_ml else public.fragrances.sizes_ml end,
   discontinued = coalesce(excluded.discontinued, public.fragrances.discontinued),
-  data_source  = excluded.data_source,
+  -- A source verified by the sources research keeps its provenance.
+  data_source  = case when public.fragrances.source_status = 'verified'
+                      then public.fragrances.data_source else excluded.data_source end,
   source_url   = coalesce(excluded.source_url, public.fragrances.source_url),
   verified_on  = coalesce(excluded.verified_on, public.fragrances.verified_on),
-  confidence   = excluded.confidence;
+  confidence   = case when public.fragrances.source_status = 'verified'
+                      then public.fragrances.confidence else excluded.confidence end;
+
+-- House collections (flag line=).
+update public.fragrances fr
+set brand_line_id = l.id
+from (values
+${values(batch.filter((f) => f.line).map((f) => [q(f.slug), q(f.line)])) || "  (null, null)"}
+) as x (fragrance, line)
+join public.brand_lines l on l.slug = x.line
+where fr.slug = x.fragrance and fr.brand_line_id is distinct from l.id;
+
+-- Official pages found through a search index wait for review (flag cand=).
+update public.fragrances fr
+set source_candidate_url = x.url
+from (values
+${values(batch.filter((f) => f.candidate).map((f) => [q(f.slug), q(f.candidate)])) || "  (null, null)"}
+) as x (fragrance, url)
+where fr.slug = x.fragrance
+  and fr.source_candidate_url is null
+  and fr.source_status is distinct from 'verified'
+  and fr.source_url is distinct from x.url;
 
 -- Editions and flankers point to their original.
 update public.fragrances child
 set parent_id = parent.id
 from (values
-${values(fragrances.filter((f) => f.parent).map((f) => [q(f.slug), q(f.parent)]))}
+${values(batch.filter((f) => f.parent).map((f) => [q(f.slug), q(f.parent)]))}
 ) as x (child, parent)
 join public.fragrances parent on parent.slug = x.parent
 where child.slug = x.child and child.parent_id is distinct from parent.id;
@@ -412,7 +500,7 @@ where child.slug = x.child and child.parent_id is distinct from parent.id;
 insert into public.fragrance_perfumers (fragrance_id, perfumer_id)
 select fr.id, p.id
 from (values
-${values(fragrances.flatMap((f) => f.credits.map((c) => [q(f.slug), q(c)])))}
+${values(batch.flatMap((f) => f.credits.map((c) => [q(f.slug), q(c)])))}
 ) as x (fragrance, perfumer)
 join public.fragrances fr on fr.slug = x.fragrance
 join public.perfumers p on p.slug = x.perfumer
@@ -422,12 +510,17 @@ on conflict do nothing;
 delete from public.fragrance_notes fn
 using public.fragrances fr
 where fn.fragrance_id = fr.id
-  and fr.slug in (${fragrances.filter((f) => f.replacePyramid).map((f) => q(f.slug)).join(", ") || "null"});
+  and fr.slug in (${
+    batch
+      .filter((f) => f.replacePyramid)
+      .map((f) => q(f.slug))
+      .join(", ") || "null"
+  });
 
 insert into public.fragrance_notes (fragrance_id, note_id, layer, position)
 select fr.id, nt.id, x.layer::public.note_layer, x.pos
 from (values
-${values(fragrances.flatMap((f) => f.pyramid.map((p) => [q(f.slug), q(p.note), q(p.layer), n(p.position)])))}
+${values(batch.flatMap((f) => f.pyramid.map((p) => [q(f.slug), q(p.note), q(p.layer), n(p.position)])))}
 ) as x (fragrance, note, layer, pos)
 join public.fragrances fr on fr.slug = x.fragrance
 join public.notes nt on nt.slug = x.note
@@ -435,4 +528,25 @@ on conflict do nothing;
 `;
 
 fs.writeFileSync(outFile, sql);
-console.log(`✓ wrote ${path.relative(ROOT, outFile)}`);
+console.log(`✓ wrote ${path.relative(ROOT, outFile)} (${batch.length} fragrances)`);
+
+// Import log: which batch went into which migration, so an interrupted
+// expansion can be resumed and nothing is imported twice by mistake.
+const logFile = path.join(DATA, "imports.json");
+const log = fs.existsSync(logFile) ? JSON.parse(fs.readFileSync(logFile, "utf8")) : [];
+const migration = path.relative(ROOT, outFile);
+const entry = {
+  migration,
+  date: new Date().toISOString().slice(0, 10),
+  files: [...new Set(batch.map((f) => f.file))],
+  fragrances: batch.length,
+  withYear: batch.filter((f) => f.year).length,
+  withGender: batch.filter((f) => f.gender).length,
+  withSource: batch.filter((f) => f.source).length,
+  withCandidate: batch.filter((f) => f.candidate).length,
+  inPrivateLines: batch.filter((f) => f.line && lines.get(f.line).tier === "private").length,
+};
+const at = log.findIndex((e) => e.migration === migration);
+if (at === -1) log.push(entry);
+else log[at] = entry;
+fs.writeFileSync(logFile, JSON.stringify(log, null, 2) + "\n");

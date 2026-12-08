@@ -1040,7 +1040,111 @@ async function report() {
   } else console.log(text);
 }
 
-const commands = { probe, research, migrate, report };
+// -------------------------------------------------------------- discover run
+// Lists the fragrances a brand's OFFICIAL catalogue (Shopify store or sitemap)
+// offers that SCENTLOG does not have yet. Nothing is written to the catalogue:
+// the output is a review sheet (data/catalog/expansion/discover-<brand>.tsv)
+// that a person turns into catalogue lines.
+//   discover --brand <slug> [--path <regex>]   (--path keeps sitemap URLs matching it)
+async function discover() {
+  const slug = opt("brand");
+  if (!slug || slug === true) throw new Error("discover needs --brand <slug>");
+  const conf = readJson(SITES_CONFIG, {})[slug];
+  const site = readJson(SITES_STATE, {})[slug];
+  if (!conf?.site || !site?.origin) throw new Error(`${slug}: run probe first (no usable site)`);
+  const catalogue = (await loadCatalogue()).filter((f) => f.brand.slug === slug);
+  const brandName = catalogue[0]?.brand.name ?? conf.name ?? slug;
+  const house = houseWords(conf, { brand: { name: brandName } });
+  let products;
+  if (site.shopify) products = await shopifyProducts(site);
+  else {
+    const keep = opt("path") ? new RegExp(String(opt("path")), "i") : null;
+    products = (await sitemapUrls(site, 120))
+      .filter((u) => !keep || keep.test(u))
+      .map((u) => {
+        const name = safeDecode(new URL(u).pathname.split("/").filter(Boolean).pop() ?? "")
+          .replace(/\.html?$/, "")
+          .replace(/[-_]+/g, " ");
+        return { url: u, name, conc: detectConc(name) };
+      });
+  }
+  const rows = new Map();
+  for (const p of products) {
+    if (p.nonFragrance || NON_FRAGRANCE.test(norm(p.name))) continue;
+    // Only perfumes: the concentration or a perfume word must be stated (no make-up, no skincare).
+    if (
+      !opt("all") &&
+      !p.conc &&
+      !/\b(eau|parfum|perfume|fragrance|cologne|extrait|elixir|intense)\b/i.test(p.name)
+    )
+      continue;
+    const key = `${core(p.name)
+      .filter((t) => !tokens(house).includes(t))
+      .sort()
+      .join(" ")}|${p.conc ?? ""}`;
+    const prev = rows.get(key);
+    // One row per name and concentration; prefer the full-size product page.
+    if (prev && !smallSize(`${prev.name} ${prev.url}`)) continue;
+    const exists = catalogue.find((f) => {
+      const cmp = compareNames(f, p.name, house);
+      if (!cmp.exact && !cmp.genderOnly) return false;
+      return !p.conc || f.concentration === "other" || f.concentration === p.conc;
+    });
+    rows.set(key, {
+      status: exists ? `exists:${exists.slug}` : "new",
+      name: p.name,
+      conc: p.conc ?? "",
+      url: p.url,
+    });
+  }
+  const list = [...rows.values()].sort(
+    (a, b) => a.status.localeCompare(b.status) || a.name.localeCompare(b.name),
+  );
+  const out = `data/catalog/expansion/discover-${slug}.tsv`;
+  writeFileSync(
+    out,
+    [
+      "status\tname\tconc\turl",
+      ...list.map((r) => [r.status, r.name, r.conc, r.url].join("\t")),
+    ].join("\n") + "\n",
+  );
+  // Ready-to-review catalogue lines for the new ones (official page as source).
+  const clean = (name) =>
+    name
+      .replace(/\b\d+([.,]\d+)?\s?(ml|oz|fl\.? ?oz)\b/gi, " ")
+      .replace(
+        /\b(eau de parfum|eau de toilette|eau de cologne|extrait de parfum|parfum|edp|edt|edc)\b/gi,
+        " ",
+      )
+      .replace(new RegExp(`^\\s*${brandName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s+`, "i"), "")
+      .replace(/\s+/g, " ")
+      .trim();
+  const linesOut = list
+    .filter((r) => r.status === "new")
+    .map((r) =>
+      [
+        slug,
+        clean(r.name) || r.name,
+        r.conc || "other",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        `src=${r.url};verified=${TODAY};conf=high`,
+      ].join("|"),
+    );
+  writeFileSync(`data/catalog/expansion/discover-${slug}.lines.txt`, linesOut.join("\n") + "\n");
+  console.log(
+    `${slug}: ${list.filter((r) => r.status === "new").length} new, ${list.length - list.filter((r) => r.status === "new").length} already in SCENTLOG → ${out}`,
+  );
+}
+
+const commands = { probe, research, migrate, report, discover };
 if (!commands[command]) {
   console.error("usage: sources.mjs probe|research|migrate|report [options]");
   process.exit(1);

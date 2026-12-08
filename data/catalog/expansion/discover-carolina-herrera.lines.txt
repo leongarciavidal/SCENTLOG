@@ -1,0 +1,81 @@
+carolina-herrera|212 men|parfum||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/212-men-parfum;verified=2026-12-08;conf=high
+carolina-herrera|212 vip black elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/212-vip-black-elixir;verified=2026-12-08;conf=high
+carolina-herrera|212 vip rose elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/212-vip-rose-elixir;verified=2026-12-08;conf=high
+carolina-herrera|212 vip wins|edp||||||||||src=https://www.carolinaherrera.com/mx/en/p-fragrance/212-vip-wins-100-ml-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|amazonian rose|edp||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/amazonian-rose-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|amethyst haze|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/amethyst-haze-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|badboy cobalt elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/badboy-cobalt-elixir;verified=2026-12-08;conf=high
+carolina-herrera|badboy elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/badboy-elixir;verified=2026-12-08;conf=high
+carolina-herrera|badboy elixir megaspritzer gwp 25|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/badboy-elixir-megaspritzer-gwp-25;verified=2026-12-08;conf=high
+carolina-herrera|badboy elixir travelspray|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/badboy-elixir-travelspray;verified=2026-12-08;conf=high
+carolina-herrera|carolina herrera eau de parfum|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/carolina-herrera-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|carolina herrera eau de toilette|edt||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/carolina-herrera-eau-de-toilette;verified=2026-12-08;conf=high
+carolina-herrera|cedar chic|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/cedar-chic-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|ch fragrance chhot stories|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/ch_fragrance_chhot_stories;verified=2026-12-08;conf=high
+carolina-herrera|ch men|edt||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/ch-men-edt-100ml;verified=2026-12-08;conf=high
+carolina-herrera|ch women|edt||||||||||src=https://www.carolinaherrera.com/de/de/p-fragrance/ch-women-eau-de-toilette;verified=2026-12-08;conf=high
+carolina-herrera|confidendital emerald musk|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/confidendital-emerald-musk-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|confidential stallion leather|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/confidential-stallion-leather-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|confidential stallion leather suede|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/confidential-stallion-leather-suede-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|confidential true oud|edp||||||||||src=https://www.carolinaherrera.com/ae/en/p-fragrance/confidential-true-oud-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance 212 x mtv|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-212-x-mtv;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance bad boy le|parfum||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-bad-boy-le-parfum;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance confidential amazonian rose|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-confidential-amazonian-rose;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance good girl blush|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-good-girl-blush;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance good girl colormania|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-good-girl-colormania;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance la bomba|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-la-bomba;verified=2026-12-08;conf=high
+carolina-herrera|featured fragrance peccato nobile|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/featured-fragrance-peccato-nobile;verified=2026-12-08;conf=high
+carolina-herrera|fragrance 212 men|parfum||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-212-men-parfum;verified=2026-12-08;conf=high
+carolina-herrera|fragrance 212 vip black elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-212-vip-black-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrance 212 vip rodeo|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-212-vip-rodeo;verified=2026-12-08;conf=high
+carolina-herrera|fragrance 212 vip rosé capsule collection|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-212-vip-rosé-capsule-collection;verified=2026-12-08;conf=high
+carolina-herrera|fragrance 212 vip smile|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-212-vip-smile;verified=2026-12-08;conf=high
+carolina-herrera|fragrance bad boy cobalt absolute|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-bad-boy-cobalt-absolute;verified=2026-12-08;conf=high
+carolina-herrera|fragrance bad boy elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-bad-boy-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrance bad boy green addiction|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-bad-boy-green-addiction;verified=2026-12-08;conf=high
+carolina-herrera|fragrance badboy cobalt elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-badboy-cobalt-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrance badboy extreme|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-badboy-extreme;verified=2026-12-08;conf=high
+carolina-herrera|fragrance ch birds of paradise|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-ch-birds-of-paradise;verified=2026-12-08;conf=high
+carolina-herrera|fragrance ch hot hot hot|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-ch-hot-hot-hot;verified=2026-12-08;conf=high
+carolina-herrera|fragrance ch swing|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-ch-swing;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl blush delight|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-blush-delight;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl blush polka paradise|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-blush-polka-paradise;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl blush valentines|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-blush-valentines;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl chapter 1|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-chapter-1;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl chapter 2|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-chapter-2;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl chapter 3|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-chapter-3;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl chapter 4|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-chapter-4;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl colormania|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-colormania;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl fantastic pink|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-fantastic-pink;verified=2026-12-08;conf=high
+carolina-herrera|fragrance good girl swarovski edition|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-good-girl-swarovski-edition;verified=2026-12-08;conf=high
+carolina-herrera|fragrance goodgirl blush elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-goodgirl-blush-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrance goodgirl supreme|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-goodgirl-supreme;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba afterparty|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba-afterparty;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba beauty ritual|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba-beauty-ritual;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba country dates|other||||||||||src=https://www.carolinaherrera.com/ae/ar/page/fragrance-la-bomba-country-dates;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba intensa|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba-intensa;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba sustainability|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba-sustainability;verified=2026-12-08;conf=high
+carolina-herrera|fragrance la bomba the story|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-la-bomba-the-story;verified=2026-12-08;conf=high
+carolina-herrera|fragrance very good girl elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrance-very-good-girl-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrances 212 vip rose elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrances-212-vip-rose-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrances 212 viprose elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrances-212-viprose-elixir;verified=2026-12-08;conf=high
+carolina-herrera|fragrances bad boy le|parfum||||||||||src=https://www.carolinaherrera.com/ae/ar/editorial/fragrances-bad-boy-le-parfum;verified=2026-12-08;conf=high
+carolina-herrera|gold absolute|edp||||||||||src=https://www.carolinaherrera.com/sa/ar/p-fragrance/gold-absolute-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|good girl blush elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/good-girl-blush-elixir;verified=2026-12-08;conf=high
+carolina-herrera|good girl bowtastic|edp||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/good-girl-edp-bowtastic;verified=2026-12-08;conf=high
+carolina-herrera|good girl tralve spray|edp||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/good-girl-edp-tralve-spray;verified=2026-12-08;conf=high
+carolina-herrera|good girl leg elixir|other||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/good-girl-leg-elixir-150ml;verified=2026-12-08;conf=high
+carolina-herrera|herrera community good girl blush elixir video four|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/herrera-community-good-girl-blush-elixir-video-four;verified=2026-12-08;conf=high
+carolina-herrera|herrera community good girl blush elixir video one|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/herrera-community-good-girl-blush-elixir-video-one;verified=2026-12-08;conf=high
+carolina-herrera|herrera community good girl blush elixir video three|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/herrera-community-good-girl-blush-elixir-video-three;verified=2026-12-08;conf=high
+carolina-herrera|herrera community good girl blush elixir video two|other||||||||||src=https://www.carolinaherrera.com/ae/ar/story/herrera-community-good-girl-blush-elixir-video-two;verified=2026-12-08;conf=high
+carolina-herrera|peccato nobile|edp||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/peccato-nobile-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|refilll fragrance save on sets|other||||||||||src=https://www.carolinaherrera.com/ae/ar/c/fragrances/refill-fragrance/refilll-fragrance-save-on-sets;verified=2026-12-08;conf=high
+carolina-herrera|stallion leather sirocco|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/stallion-leather-sirocco-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|stallion leather suede|edp||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/stallion-leather-suede-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|summer fragrance sale|other||||||||||src=https://www.carolinaherrera.com/ae/ar/c/summer-fragrance-sale;verified=2026-12-08;conf=high
+carolina-herrera|true oud|edp||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/true-oud-eau-de-parfum;verified=2026-12-08;conf=high
+carolina-herrera|very good girl elixir|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/very-good-girl-elixir;verified=2026-12-08;conf=high
+carolina-herrera|very good girl elixir bodylotion hd25|other||||||||||src=https://www.carolinaherrera.com/br/en/p-fragrance/very-good-girl-elixir-bodylotion-hd25;verified=2026-12-08;conf=high
+carolina-herrera|very good girl elixir travelspray|other||||||||||src=https://www.carolinaherrera.com/ae/ar/p-fragrance/very-good-girl-elixir-travelspray;verified=2026-12-08;conf=high

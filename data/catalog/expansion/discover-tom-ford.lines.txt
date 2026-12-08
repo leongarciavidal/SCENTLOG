@@ -1,0 +1,42 @@
+tom-ford|Amber Intrigue|edp||||||||||src=https://www.tomfordbeauty.com/products/amber-intrigue-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Azure Lime|edp||||||||||src=https://www.tomfordbeauty.com/products/azure-lime-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Black Lacquer|edp||||||||||src=https://www.tomfordbeauty.com/products/black-lacquer-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Black Orchid|edt||||||||||src=https://www.tomfordbeauty.com/products/black-orchid-eau-de-toilette;verified=2026-12-08;conf=high
+tom-ford|Black Orchid|parfum||||||||||src=https://www.tomfordbeauty.com/products/black-orchid-parfum;verified=2026-12-08;conf=high
+tom-ford|Black Orchid Reserve|parfum||||||||||src=https://www.tomfordbeauty.com/products/black-orchid-reserve-parfum;verified=2026-12-08;conf=high
+tom-ford|Bois Marocain|edp||||||||||src=https://www.tomfordbeauty.com/products/bois-marocain-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Bois Pacifique|edp||||||||||src=https://www.tomfordbeauty.com/products/bois-pacifique-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Café Rose|edp||||||||||src=https://www.tomfordbeauty.com/products/cafe-rose-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Cherry Smoke|edp||||||||||src=https://www.tomfordbeauty.com/products/cherry-smoke-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Costa Azzurra|edp||||||||||src=https://www.tomfordbeauty.com/products/costa-azzurra-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Costa Azzurra|parfum||||||||||src=https://www.tomfordbeauty.com/products/costa-azzurra-parfum;verified=2026-12-08;conf=high
+tom-ford|Eau d’Ombré Leather|edt||||||||||src=https://www.tomfordbeauty.com/products/eau-dombre-leather-eau-de-toilette;verified=2026-12-08;conf=high
+tom-ford|Eau De Grey Vetiver|edt||||||||||src=https://www.tomfordbeauty.com/products/eau-de-grey-vetiver-eau-de-toilette;verified=2026-12-08;conf=high
+tom-ford|Eau de Soleil Blanc|edt||||||||||src=https://www.tomfordbeauty.com/products/eau-de-soleil-blanc-eau-de-toilette;verified=2026-12-08;conf=high
+tom-ford|Ébène Fumé|edp||||||||||src=https://www.tomfordbeauty.com/products/ebene-fume-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Electric Cherry|edp||||||||||src=https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Figue Érotique|edp||||||||||src=https://www.tomfordbeauty.com/products/figue-erotique-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Fougère D'Argent|edp||||||||||src=https://www.tomfordbeauty.com/products/fougere-dargent-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Fucking Fabulous|parfum||||||||||src=https://www.tomfordbeauty.com/products/fucking-fabulous-parfum;verified=2026-12-08;conf=high
+tom-ford|Grey Vetiver|parfum||||||||||src=https://www.tomfordbeauty.com/products/grey-vetiver-parfum;verified=2026-12-08;conf=high
+tom-ford|Jasmin Rouge|edp||||||||||src=https://www.tomfordbeauty.com/products/jasmin-rouge-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Mandarino di Amalfi|edp||||||||||src=https://www.tomfordbeauty.com/products/mandarino-di-amalfi-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Myrrhe Mystère|edp||||||||||src=https://www.tomfordbeauty.com/products/myrrhe-mystere-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Neroli Portofino|parfum||||||||||src=https://www.tomfordbeauty.com/products/neroli-portofino-parfum;verified=2026-12-08;conf=high
+tom-ford|Noir Extreme|parfum||||||||||src=https://www.tomfordbeauty.com/products/noir-extreme-parfum;verified=2026-12-08;conf=high
+tom-ford|Oud Minérale|edp||||||||||src=https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Oud Voyager|edp||||||||||src=https://www.tomfordbeauty.com/products/oud-voyager-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Oud Wood|parfum||||||||||src=https://www.tomfordbeauty.com/products/oud-wood-parfum;verified=2026-12-08;conf=high
+tom-ford|Rose D'Amalfi|edp||||||||||src=https://www.tomfordbeauty.com/products/rose-damalfi-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Rose Exposed|edp||||||||||src=https://www.tomfordbeauty.com/products/rose-exposed-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Santal Blush|edp||||||||||src=https://www.tomfordbeauty.com/products/santal-blush-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Soleil Blanc|parfum||||||||||src=https://www.tomfordbeauty.com/products/soleil-blanc-parfum;verified=2026-12-08;conf=high
+tom-ford|Soleil de Feu|edp||||||||||src=https://www.tomfordbeauty.com/products/soleil-de-feu-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Soleil Neige|edp||||||||||src=https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Taormina Orange|edp||||||||||src=https://www.tomfordbeauty.com/products/taormina-orange-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Tobacco Chocolat|edp||||||||||src=https://www.tomfordbeauty.com/products/tobacco-chocolat-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Tobacco Vanille|parfum||||||||||src=https://www.tomfordbeauty.com/products/tobacco-vanille-parfum;verified=2026-12-08;conf=high
+tom-ford|Vanilla Sex|edp||||||||||src=https://www.tomfordbeauty.com/products/vanilla-sex-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Vanille Fatale|edp||||||||||src=https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|Velvet Orchid|edp||||||||||src=https://www.tomfordbeauty.com/products/velvet-orchid-eau-de-parfum;verified=2026-12-08;conf=high
+tom-ford|White Suede|edp||||||||||src=https://www.tomfordbeauty.com/products/white-suede-eau-de-parfum;verified=2026-12-08;conf=high
