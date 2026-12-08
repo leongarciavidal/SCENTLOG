@@ -1293,7 +1293,7 @@
     "logPerfume": "Log perfume",
     "signInToLog": "Sign in to log fragrances",
     "shortcutTitle": "Log a fragrance (L)",
-    "placeholder": "Search a fragrance to log...",
+    "placeholder": "Search a fragrance to log or add...",
     "results": "Results",
     "hint": "Type a name or a brand. For example: “aventus” or “tom ford tobacco”.",
     "noResults": "No fragrances for “{query}”.",
@@ -1302,7 +1302,8 @@
       "move": "move",
       "details": "details",
       "logNow": "log now",
-      "open": "open"
+      "open": "open",
+      "collectNow": "collection"
     },
     "formTitle": "Log fragrance",
     "back": "Back to search",
@@ -1314,8 +1315,6 @@
     "editReview": "Edit it on its page",
     "alreadyToday": "You already logged it today. Another log will be added.",
     "optionalHint": "Rating and review are optional",
-    "save": "Log",
-    "done": "Logged",
     "reviewSkipped": "You already had a review: it was not changed.",
     "another": "Log another",
     "viewFragrance": "View fragrance",
@@ -1326,7 +1325,37 @@
       "invalid": "Check the date and the rating.",
       "reviewTooLong": "The review is too long.",
       "unknown": "Could not log it. Please try again."
-    }
+    },
+    "chooseAction": "What do you want to do?",
+    "modes": {
+      "collect": "Add to collection",
+      "log": "Log a wear",
+      "both": "Both"
+    },
+    "modeHints": {
+      "collect": "Saved to My collection. It does not log a wear.",
+      "log": "Notes that you wore it. It does not add it to your collection.",
+      "both": "Adds it to your collection and logs the wear in your activity."
+    },
+    "inCollection": "In your collection",
+    "inCollectionHint": "Already in your collection. You can log wears as often as you like.",
+    "submit": {
+      "collect": "Add to collection",
+      "log": "Log wear",
+      "both": "Add and log"
+    },
+    "doneTitle": {
+      "collect": "Added to your collection",
+      "log": "Wear logged",
+      "both": "Added and logged",
+      "bothAlready": "Wear logged",
+      "collectAlready": "Already in your collection"
+    },
+    "alreadyNote": "It was already in your collection: nothing was duplicated.",
+    "viewCollection": "View my collection",
+    "collect": "Collection",
+    "collectNowLabel": "Add {name} to your collection",
+    "inCollectionLabel": "{name} is already in your collection"
   },
   "ReviewPhotos": {
     "title": "Photos",

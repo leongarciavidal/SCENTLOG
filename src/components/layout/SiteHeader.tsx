@@ -103,7 +103,7 @@ export async function SiteHeader() {
           )}
         </div>
       </Container>
-      {profile ? <QuickLogDialog /> : null}
+      {profile ? <QuickLogDialog username={profile.username} /> : null}
     </header>
   );
 }

@@ -20,19 +20,36 @@ import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 import {
+  quickAddToCollection,
   quickLog,
   quickLogStatus,
   quickSearch,
+  undoQuickCollection,
+  type QuickCollectionResult,
   type QuickLogResult,
   type QuickResult,
   type QuickStatus,
 } from "../actions";
 import { QUICKLOG_EVENT } from "../open";
 
+/** What the form does: put it in the collection, log a wear, or both. */
+export type QuickMode = "collect" | "log" | "both";
+
+type CollectionChange = Extract<QuickCollectionResult, { ok: true }>;
+
 type View =
   | { kind: "search" }
   | { kind: "form"; fragrance: QuickResult }
-  | { kind: "done"; fragrance: QuickResult; logId: string; reviewSkipped: boolean };
+  | {
+      kind: "done";
+      fragrance: QuickResult;
+      mode: QuickMode;
+      logId: string | null;
+      reviewSkipped: boolean;
+      collection: CollectionChange | null;
+    };
+
+type LogInput = { wornOn: string; rating: number | null; review: string };
 
 const localToday = () => {
   const now = new Date();
@@ -48,7 +65,7 @@ const isTyping = (target: EventTarget | null) =>
  * The Quick Log dialog. Mounted once (in the header) for signed-in users;
  * opened by any QuickLogButton, or by pressing "L" outside a text field.
  */
-export function QuickLogDialog() {
+export function QuickLogDialog({ username }: { username: string }) {
   const t = useTranslations("QuickLog");
   const tf = useTranslations("Fragrance");
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -64,6 +81,11 @@ export function QuickLogDialog() {
   const [pendingId, setPendingId] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
   const cache = useRef(new Map<string, QuickResult[]>());
+  // Collection changes made in this dialog, so cached results stay right.
+  const [ownedNow, setOwnedNow] = useState<Record<string, boolean>>({});
+  const isOwned = (fragrance: QuickResult) => ownedNow[fragrance.id] ?? fragrance.owned;
+  const markOwned = (id: string, owned: boolean) =>
+    setOwnedNow((current) => ({ ...current, [id]: owned }));
   const lastRequest = useRef(0);
 
   const open = useCallback(() => {
@@ -141,48 +163,97 @@ export function QuickLogDialog() {
     }, 140);
   }
 
-  const errorMessage = (result: Extract<QuickLogResult, { ok: false }>) =>
-    t(`errors.${result.error}`);
+  const errorMessage = (
+    result: Extract<QuickLogResult, { ok: false }> | Extract<QuickCollectionResult, { ok: false }>,
+  ) => t(`errors.${result.error}`);
 
   function choose(fragrance: QuickResult) {
     setError(null);
     setStatus(null);
     setView({ kind: "form", fragrance });
-    quickLogStatus(fragrance.id, localToday()).then(setStatus);
+    quickLogStatus(fragrance.id, localToday()).then((found) => {
+      setStatus(found);
+      if (found.signedIn) markOwned(fragrance.id, found.entryStatus === "owned");
+    });
   }
 
-  function submit(
-    fragrance: QuickResult,
-    input: { wornOn: string; rating: number | null; review: string },
-  ) {
+  // One request at a time: a double click never writes twice. (A ref, not
+  // state: the second click of a double click arrives before a re-render.)
+  const inFlight = useRef(false);
+
+  function submit(fragrance: QuickResult, mode: QuickMode, input: LogInput | null) {
+    if (inFlight.current) return;
+    inFlight.current = true;
     setError(null);
     setPendingId(fragrance.id);
     startTransition(async () => {
-      const result = await quickLog({ fragranceId: fragrance.id, ...input });
-      setPendingId(null);
+      try {
+        await run(fragrance, mode, input);
+      } finally {
+        inFlight.current = false;
+        setPendingId(null);
+      }
+    });
+  }
+
+  async function run(fragrance: QuickResult, mode: QuickMode, input: LogInput | null) {
+    if (mode === "collect" || !input) {
+      const result = await quickAddToCollection(fragrance.id);
       if (!result.ok) {
         setError(errorMessage(result));
         return;
       }
+      markOwned(fragrance.id, true);
       setView({
         kind: "done",
         fragrance,
-        logId: result.logId,
-        reviewSkipped: result.reviewSkipped,
+        mode: "collect",
+        logId: null,
+        reviewSkipped: false,
+        collection: result,
       });
+      return;
+    }
+    const result = await quickLog({
+      fragranceId: fragrance.id,
+      ...input,
+      addToCollection: mode === "both",
+      requestId: crypto.randomUUID(),
+    });
+    if (!result.ok) {
+      setError(errorMessage(result));
+      return;
+    }
+    if (result.collection) markOwned(fragrance.id, true);
+    setView({
+      kind: "done",
+      fragrance,
+      mode,
+      logId: result.logId,
+      reviewSkipped: result.reviewSkipped,
+      collection: result.collection ? { ok: true, ...result.collection } : null,
     });
   }
 
-  /** One click: today, no rating, no review. */
+  /** One click: a wear today, no rating, no review. */
   const logNow = (fragrance: QuickResult) =>
-    submit(fragrance, { wornOn: localToday(), rating: null, review: "" });
+    submit(fragrance, "log", { wornOn: localToday(), rating: null, review: "" });
+
+  /** One click: into the collection (no wear logged). */
+  const collectNow = (fragrance: QuickResult) => submit(fragrance, "collect", null);
 
   function onFormSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (view.kind !== "form") return;
     const data = new FormData(event.currentTarget);
+    const picked = String(data.get("mode") ?? "log");
+    const mode: QuickMode = picked === "collect" || picked === "both" ? picked : "log";
+    if (mode === "collect") {
+      submit(view.fragrance, "collect", null);
+      return;
+    }
     const rating = String(data.get("rating") ?? "");
-    submit(view.fragrance, {
+    submit(view.fragrance, mode, {
       wornOn: String(data.get("worn_on") ?? localToday()),
       rating: rating === "" ? null : Number(rating),
       review: String(data.get("review") ?? ""),
@@ -201,9 +272,12 @@ export function QuickLogDialog() {
       event.preventDefault();
       const fragrance = results[active];
       if (!fragrance) return;
-      // Ctrl/⌘ + Enter logs straight away; Enter opens the details.
+      // Ctrl/⌘ + Enter logs a wear straight away, Shift + Enter adds it to
+      // the collection; Enter opens the options.
       if (event.metaKey || event.ctrlKey) logNow(fragrance);
-      else choose(fragrance);
+      else if (event.shiftKey) {
+        if (!isOwned(fragrance)) collectNow(fragrance);
+      } else choose(fragrance);
     }
   }
 
@@ -218,9 +292,13 @@ export function QuickLogDialog() {
     backToSearch();
   }
 
-  function undo(logId: string) {
+  function undo(done: Extract<View, { kind: "done" }>) {
     startTransition(async () => {
-      await deleteLog(logId);
+      if (done.logId) await deleteLog(done.logId);
+      if (done.collection && !done.collection.alreadyOwned) {
+        const undone = await undoQuickCollection(done.fragrance.id, done.collection.previousStatus);
+        if (undone.ok) markOwned(done.fragrance.id, done.collection.previousStatus === "owned");
+      }
       backToSearch();
     });
   }
@@ -331,6 +409,40 @@ export function QuickLogDialog() {
                       {concentration(fragrance)}
                     </span>
                   </span>
+                  {isOwned(fragrance) ? (
+                    <span
+                      title={t("inCollection")}
+                      className="inline-flex h-7 shrink-0 items-center gap-1 rounded-full px-2 text-[0.6875rem] font-medium text-accent"
+                    >
+                      <CheckIcon className="size-3.5" />
+                      <span className="sr-only sm:not-sr-only">{t("inCollection")}</span>
+                      <span className="sr-only">
+                        {t("inCollectionLabel", {
+                          name: `${fragrance.brand_name} ${fragrance.name}`,
+                        })}
+                      </span>
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        collectNow(fragrance);
+                      }}
+                      disabled={pending}
+                      aria-label={t("collectNowLabel", {
+                        name: `${fragrance.brand_name} ${fragrance.name}`,
+                      })}
+                      title={t("modes.collect")}
+                      className={cn(
+                        buttonClasses("ghost", "h-7 shrink-0 px-2 text-xs", "sm"),
+                        "press",
+                      )}
+                    >
+                      <BookmarkPlusIcon className="size-3.5" />
+                      <span className="hidden sm:inline">{t("collect")}</span>
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={(event) => {
@@ -379,6 +491,9 @@ export function QuickLogDialog() {
               <span>
                 <kbd className="font-sans">Ctrl ↵</kbd> {t("keys.logNow")}
               </span>
+              <span>
+                <kbd className="font-sans">⇧ ↵</kbd> {t("keys.collectNow")}
+              </span>
               <span className="ml-auto">
                 <kbd className="font-sans">L</kbd> {t("keys.open")}
               </span>
@@ -387,6 +502,7 @@ export function QuickLogDialog() {
         ) : view.kind === "form" ? (
           <QuickLogForm
             fragrance={view.fragrance}
+            owned={isOwned(view.fragrance)}
             status={status}
             pending={pending}
             error={error}
@@ -395,62 +511,25 @@ export function QuickLogDialog() {
             onSubmit={onFormSubmit}
           />
         ) : (
-          <div className="flex flex-col items-center gap-4 px-6 py-8 text-center" role="status">
-            <span className="grid size-12 place-items-center rounded-full bg-accent/15 text-accent">
-              <svg viewBox="0 0 24 24" className="quicklog-check size-6" aria-hidden="true">
-                <path
-                  d="M5 12.5l4.5 4.5L19 7.5"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </span>
-            <div className="flex flex-col gap-1">
-              <p className="text-h3 font-semibold">{t("done")}</p>
-              <p className="text-sm text-fg-muted">
-                {view.fragrance.brand_name} · {view.fragrance.name}
-              </p>
-              {view.reviewSkipped ? (
-                <p className="mt-1 text-xs text-fg-faint">{t("reviewSkipped")}</p>
-              ) : null}
-            </div>
-            <div className="flex flex-wrap items-center justify-center gap-2">
-              <button
-                type="button"
-                autoFocus
-                onClick={logAnother}
-                className={buttonClasses("primary", undefined, "sm")}
-              >
-                {t("another")}
-              </button>
-              <Link
-                href={`/fragrances/${view.fragrance.slug}`}
-                onClick={close}
-                className={buttonClasses("secondary", undefined, "sm")}
-              >
-                {t("viewFragrance")}
-              </Link>
-              <button
-                type="button"
-                onClick={() => undo(view.logId)}
-                disabled={pending}
-                className="link-underline px-2 text-xs text-fg-muted"
-              >
-                {t("undo")}
-              </button>
-            </div>
-          </div>
+          <QuickLogDone
+            done={view}
+            username={username}
+            pending={pending}
+            onAnother={logAnother}
+            onClose={close}
+            onUndo={() => undo(view)}
+          />
         )}
       </div>
     </dialog>
   );
 }
 
+const MODES: QuickMode[] = ["collect", "log", "both"];
+
 function QuickLogForm({
   fragrance,
+  owned,
   status,
   pending,
   error,
@@ -459,6 +538,7 @@ function QuickLogForm({
   onSubmit,
 }: {
   fragrance: QuickResult;
+  owned: boolean;
   status: QuickStatus | null;
   pending: boolean;
   error: string | null;
@@ -470,6 +550,10 @@ function QuickLogForm({
   const format = useFormatter();
   const today = localToday();
   const submitRef = useRef<HTMLButtonElement>(null);
+  const [picked, setPicked] = useState<QuickMode>("log");
+  // Already in the collection: only logging a wear is left.
+  const mode: QuickMode = owned ? "log" : picked;
+  const logs = mode !== "collect";
 
   return (
     <form onSubmit={onSubmit} className="flex min-h-0 flex-col" aria-label={t("formTitle")}>
@@ -502,72 +586,130 @@ function QuickLogForm({
             size="thumb"
           />
         </span>
-        <span className="flex min-w-0 flex-col">
+        <span className="flex min-w-0 flex-1 flex-col">
           <span className="eyebrow truncate">{fragrance.brand_name}</span>
           <span className="truncate text-h3 font-semibold">{fragrance.name}</span>
           <span className="truncate text-xs text-fg-faint">{subtitle}</span>
         </span>
+        {owned ? (
+          <span className="quicklog-pop hidden shrink-0 items-center gap-1 rounded-full border border-accent/40 bg-accent/10 px-2.5 py-1 text-[0.6875rem] font-medium text-accent sm:inline-flex">
+            <CheckIcon className="size-3" />
+            {t("inCollection")}
+          </span>
+        ) : null}
       </div>
 
       <div className="flex min-h-0 flex-col gap-5 overflow-y-auto p-4 sm:p-5">
-        {status?.loggedToday ? (
-          <p className="rounded-md bg-elevated px-3 py-2 text-xs text-fg-muted">
-            {t("alreadyToday")}
+        <fieldset className="flex flex-col gap-2">
+          <legend className="eyebrow mb-2">{t("chooseAction")}</legend>
+          <div className="grid grid-cols-3 gap-1 rounded-lg border border-line bg-elevated/40 p-1">
+            {MODES.map((option) => {
+              const blocked = owned && option !== "log";
+              const showOwned = owned && option === "collect";
+              return (
+                <label
+                  key={option}
+                  className={cn(
+                    "relative flex min-h-11 cursor-pointer items-center justify-center gap-1.5 rounded-md px-2 py-2 text-center text-xs font-medium transition-[background-color,color,box-shadow] duration-150 sm:text-sm",
+                    "has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent",
+                    mode === option
+                      ? "bg-surface text-fg shadow-[0_1px_0_0_rgb(255_255_255/0.04),0_2px_8px_-2px_rgb(0_0_0/0.35)] ring-1 ring-line-strong"
+                      : "text-fg-muted hover:text-fg",
+                    blocked && "cursor-not-allowed opacity-60 hover:text-fg-muted",
+                    showOwned && "text-accent opacity-100 hover:text-accent",
+                  )}
+                >
+                  <input
+                    type="radio"
+                    name="mode"
+                    value={option}
+                    checked={mode === option}
+                    disabled={blocked}
+                    onChange={() => setPicked(option)}
+                    className="sr-only"
+                  />
+                  {showOwned ? (
+                    <CheckIcon className="size-3.5 shrink-0" />
+                  ) : option === "collect" ? (
+                    <BookmarkPlusIcon className="size-3.5 shrink-0" />
+                  ) : option === "log" ? (
+                    <span aria-hidden="true">+</span>
+                  ) : null}
+                  <span>{showOwned ? t("inCollection") : t(`modes.${option}`)}</span>
+                </label>
+              );
+            })}
+          </div>
+          <p key={mode} className="quicklog-reveal text-xs text-fg-faint">
+            {owned ? t("inCollectionHint") : t(`modeHints.${mode}`)}
           </p>
+        </fieldset>
+
+        {logs ? (
+          <div className="quicklog-reveal flex flex-col gap-5">
+            {status?.loggedToday ? (
+              <p className="rounded-md bg-elevated px-3 py-2 text-xs text-fg-muted">
+                {t("alreadyToday")}
+              </p>
+            ) : null}
+
+            <div className="flex flex-wrap items-end gap-x-6 gap-y-4">
+              <label className="flex flex-col gap-2">
+                <span className="eyebrow">{t("date")}</span>
+                <input
+                  type="date"
+                  name="worn_on"
+                  defaultValue={today}
+                  max={today}
+                  required
+                  className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none"
+                />
+              </label>
+              <span className="text-xs text-fg-faint">
+                {format.dateTime(new Date(), { weekday: "long", day: "numeric", month: "long" })}
+              </span>
+            </div>
+
+            {/* Remounts once the user's current rating is known, to prefill it. */}
+            <RatingInput
+              key={status ? "known" : "loading"}
+              name="rating"
+              defaultValue={status?.rating ?? null}
+            />
+
+            {status?.hasReview ? (
+              <p className="text-sm text-fg-muted">
+                {t("hasReview")}{" "}
+                <Link
+                  href={`/fragrances/${fragrance.slug}#review`}
+                  className="link-underline text-fg"
+                >
+                  {t("editReview")}
+                </Link>
+              </p>
+            ) : (
+              <label className="flex flex-col gap-2">
+                <span className="eyebrow">
+                  {t("review")}{" "}
+                  <span className="font-normal text-fg-faint normal-case">· {t("optional")}</span>
+                </span>
+                <textarea
+                  name="review"
+                  maxLength={10000}
+                  rows={3}
+                  placeholder={t("reviewPlaceholder")}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" && (event.metaKey || event.ctrlKey)) {
+                      event.preventDefault();
+                      submitRef.current?.click();
+                    }
+                  }}
+                  className="min-h-20 resize-y rounded-md border border-line-strong bg-surface px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
+                />
+              </label>
+            )}
+          </div>
         ) : null}
-
-        <div className="flex flex-wrap items-end gap-x-6 gap-y-4">
-          <label className="flex flex-col gap-2">
-            <span className="eyebrow">{t("date")}</span>
-            <input
-              type="date"
-              name="worn_on"
-              defaultValue={today}
-              max={today}
-              required
-              className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none"
-            />
-          </label>
-          <span className="text-xs text-fg-faint">
-            {format.dateTime(new Date(), { weekday: "long", day: "numeric", month: "long" })}
-          </span>
-        </div>
-
-        {/* Remounts once the user's current rating is known, to prefill it. */}
-        <RatingInput
-          key={status ? "known" : "loading"}
-          name="rating"
-          defaultValue={status?.rating ?? null}
-        />
-
-        {status?.hasReview ? (
-          <p className="text-sm text-fg-muted">
-            {t("hasReview")}{" "}
-            <Link href={`/fragrances/${fragrance.slug}#review`} className="link-underline text-fg">
-              {t("editReview")}
-            </Link>
-          </p>
-        ) : (
-          <label className="flex flex-col gap-2">
-            <span className="eyebrow">
-              {t("review")}{" "}
-              <span className="font-normal text-fg-faint normal-case">· {t("optional")}</span>
-            </span>
-            <textarea
-              name="review"
-              maxLength={10000}
-              rows={3}
-              placeholder={t("reviewPlaceholder")}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" && (event.metaKey || event.ctrlKey)) {
-                  event.preventDefault();
-                  submitRef.current?.click();
-                }
-              }}
-              className="min-h-20 resize-y rounded-md border border-line-strong bg-surface px-3 py-2.5 text-sm leading-relaxed text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none"
-            />
-          </label>
-        )}
 
         {error ? (
           <p role="alert" className="text-sm text-danger">
@@ -577,22 +719,154 @@ function QuickLogForm({
       </div>
 
       <div className="flex items-center justify-between gap-3 border-t border-line px-4 py-3">
-        <span className="hidden text-[0.6875rem] text-fg-faint sm:inline">{t("optionalHint")}</span>
+        {logs ? (
+          <span className="hidden text-[0.6875rem] text-fg-faint sm:inline">
+            {t("optionalHint")}
+          </span>
+        ) : null}
         <button
           ref={submitRef}
           type="submit"
           autoFocus
           disabled={pending}
-          className={buttonClasses("primary", "ml-auto min-w-28")}
+          className={buttonClasses("primary", "ml-auto min-w-32")}
         >
           {pending ? (
             <span className="size-3.5 animate-spin rounded-full border-2 border-current border-t-transparent" />
+          ) : mode === "collect" ? (
+            <BookmarkPlusIcon className="size-4" />
           ) : (
             <span aria-hidden="true">+</span>
           )}
-          {t("save")}
+          {t(`submit.${mode}`)}
         </button>
       </div>
     </form>
+  );
+}
+
+function QuickLogDone({
+  done,
+  username,
+  pending,
+  onAnother,
+  onClose,
+  onUndo,
+}: {
+  done: Extract<View, { kind: "done" }>;
+  username: string;
+  pending: boolean;
+  onAnother: () => void;
+  onClose: () => void;
+  onUndo: () => void;
+}) {
+  const t = useTranslations("QuickLog");
+  const already = done.collection?.alreadyOwned ?? false;
+  const title =
+    done.mode === "collect"
+      ? t(already ? "doneTitle.collectAlready" : "doneTitle.collect")
+      : done.mode === "both"
+        ? t(already ? "doneTitle.bothAlready" : "doneTitle.both")
+        : t("doneTitle.log");
+  // Nothing to undo when the only change asked for was already there.
+  const canUndo = Boolean(done.logId) || (done.collection !== null && !already);
+
+  return (
+    <div className="flex flex-col items-center gap-4 px-6 py-8 text-center" role="status">
+      <span className="grid size-12 place-items-center rounded-full bg-accent/15 text-accent">
+        {done.mode === "collect" && !already ? (
+          <BookmarkPlusIcon className="quicklog-pop size-6" />
+        ) : (
+          <svg viewBox="0 0 24 24" className="quicklog-check size-6" aria-hidden="true">
+            <path
+              d="M5 12.5l4.5 4.5L19 7.5"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        )}
+      </span>
+      <div className="flex flex-col gap-1">
+        <p className="text-h3 font-semibold">{title}</p>
+        <p className="text-sm text-fg-muted">
+          {done.fragrance.brand_name} · {done.fragrance.name}
+        </p>
+        {already && done.mode === "both" ? (
+          <p className="mt-1 text-xs text-fg-faint">{t("alreadyNote")}</p>
+        ) : null}
+        {done.reviewSkipped ? (
+          <p className="mt-1 text-xs text-fg-faint">{t("reviewSkipped")}</p>
+        ) : null}
+      </div>
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <button
+          type="button"
+          autoFocus
+          onClick={onAnother}
+          className={buttonClasses("primary", undefined, "sm")}
+        >
+          {t("another")}
+        </button>
+        {done.collection ? (
+          <Link
+            href={`/${username}/collection`}
+            onClick={onClose}
+            className={buttonClasses("secondary", undefined, "sm")}
+          >
+            {t("viewCollection")}
+          </Link>
+        ) : null}
+        <Link
+          href={`/fragrances/${done.fragrance.slug}`}
+          onClick={onClose}
+          className={buttonClasses("secondary", undefined, "sm")}
+        >
+          {t("viewFragrance")}
+        </Link>
+        {canUndo ? (
+          <button
+            type="button"
+            onClick={onUndo}
+            disabled={pending}
+            className="link-underline px-2 text-xs text-fg-muted"
+          >
+            {t("undo")}
+          </button>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
+function CheckIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <path
+        d="M5 12.5l4.5 4.5L19 7.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function BookmarkPlusIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <path
+        d="M7 3.75h10a1.25 1.25 0 0 1 1.25 1.25v15.25L12 16.5l-6.25 3.75V5A1.25 1.25 0 0 1 7 3.75Z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+      <path d="M12 7.5v5M9.5 10h5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
   );
 }

@@ -1293,7 +1293,7 @@
     "logPerfume": "Log perfume",
     "signInToLog": "Inicia sesión para registrar perfumes",
     "shortcutTitle": "Registrar un perfume (L)",
-    "placeholder": "Busca un perfume para registrar...",
+    "placeholder": "Busca un perfume para registrar o añadir...",
     "results": "Resultados",
     "hint": "Escribe el nombre o la marca. Por ejemplo: «aventus» o «tom ford tobacco».",
     "noResults": "No hay perfumes para «{query}».",
@@ -1302,7 +1302,8 @@
       "move": "moverse",
       "details": "detalles",
       "logNow": "registrar ya",
-      "open": "abrir"
+      "open": "abrir",
+      "collectNow": "colección"
     },
     "formTitle": "Registrar perfume",
     "back": "Volver a la búsqueda",
@@ -1314,8 +1315,6 @@
     "editReview": "Editarla en su ficha",
     "alreadyToday": "Ya lo registraste hoy. Se añadirá otro registro.",
     "optionalHint": "Puntuación y reseña son opcionales",
-    "save": "Registrar",
-    "done": "Registrado",
     "reviewSkipped": "Ya tenías una reseña: no se ha cambiado.",
     "another": "Registrar otro",
     "viewFragrance": "Ver ficha",
@@ -1326,7 +1325,37 @@
       "invalid": "Revisa la fecha y la puntuación.",
       "reviewTooLong": "La reseña es demasiado larga.",
       "unknown": "No se ha podido registrar. Inténtalo de nuevo."
-    }
+    },
+    "chooseAction": "¿Qué quieres hacer?",
+    "modes": {
+      "collect": "Añadir a colección",
+      "log": "Registrar uso",
+      "both": "Ambas"
+    },
+    "modeHints": {
+      "collect": "Se guarda en Mi colección. No crea un registro de uso.",
+      "log": "Anota que lo has llevado. No lo añade a tu colección.",
+      "both": "Lo añade a tu colección y anota el uso en tu actividad."
+    },
+    "inCollection": "En tu colección",
+    "inCollectionHint": "Ya está en tu colección. Puedes registrar usos tantas veces como quieras.",
+    "submit": {
+      "collect": "Añadir a colección",
+      "log": "Registrar uso",
+      "both": "Añadir y registrar"
+    },
+    "doneTitle": {
+      "collect": "Añadido a tu colección",
+      "log": "Uso registrado",
+      "both": "Añadido y registrado",
+      "bothAlready": "Uso registrado",
+      "collectAlready": "Ya estaba en tu colección"
+    },
+    "alreadyNote": "Ya estaba en tu colección: no se ha duplicado.",
+    "viewCollection": "Ver mi colección",
+    "collect": "Colección",
+    "collectNowLabel": "Añadir {name} a tu colección",
+    "inCollectionLabel": "{name} ya está en tu colección"
   },
   "ReviewPhotos": {
     "title": "Fotografías",

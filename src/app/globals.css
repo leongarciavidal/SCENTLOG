@@ -604,6 +604,31 @@ html[data-theme-switching]::view-transition-new(root) {
     stroke-dashoffset: 0;
   }
 }
+/* Options revealed in the Quick Log form, and the "in your collection" mark. */
+.quicklog-reveal {
+  animation: quicklog-reveal 220ms var(--ease-glide) both;
+}
+@keyframes quicklog-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+.quicklog-pop {
+  animation: quicklog-pop 360ms var(--ease-glide) both;
+}
+@keyframes quicklog-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quicklog-reveal,
+  .quicklog-pop {
+    animation: none;
+  }
+}
 
 /* --- Photo viewer ----------------------------------------------------------- */
 .lightbox {
