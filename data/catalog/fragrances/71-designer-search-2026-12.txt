@@ -331,3 +331,77 @@ rabanne|Phantom|parfum|||m||||||rabanne-phantom-edt|conf=high;cand=https://www.r
 rabanne|Phantom Elixir|other|||m||||||rabanne-phantom-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/phantom-elixir--000000000065215596
 rabanne|Phantom Intense|other|||m||||||rabanne-phantom-edt|conf=high;cand=https://www.rabanne.com/br/pt/fragrance/p/phantom-intense--000000000065200223
 rabanne|Oud Montaigne|extrait|||u|||||||conf=high;cand=https://www.rabanne.com/be/fr/fragrance/p/oud-montaigne-extrait--000000000065252295
+
+# --- Azzaro (official sitemap azzaro.com, 2026-12; names from official product URLs, years left blank) ---
+azzaro|Chrome Parfum|parfum|||m||||||azzaro-chrome-edt|conf=high;cand=https://www.azzaro.com/azzaro-chrome/azzaro-chrome-parfum
+azzaro|Forever Wanted Elixir|other|||m||||||azzaro-wanted-edt|conf=high;cand=https://www.azzaro.com/azzaro-forever-wanted-elixir
+azzaro|Pour Homme Intense|edp|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/azzaro-pour-homme-intense/eau-de-parfum
+azzaro|Pour Homme L'Eau|other|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/azzaro-pour-homme-l-eau
+azzaro|Pour Homme Cologne|edt|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/pt/azzaro-pour-homme/cologne-eau-de-toilette
+azzaro|The Most Wanted Intense|edt|||m||||||azzaro-wanted-edt|conf=high;cand=https://www.azzaro.com/azzaro-the-most-wanted-eau-de-toilette-intense
+azzaro|Wanted Girl by Night|edp|||f|||||||conf=high;cand=https://www.azzaro.com/wanted-girl/eau-de-parfum-by-night
+azzaro|Pour Homme Sensual Blends Amber|edt|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/azzaro-pour-homme-sensual-blends/eau-de-toilette-amber
+azzaro|Pour Homme Sensual Blends Ginger|edt|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-ginger
+azzaro|Pour Homme Sensual Blends Leather Intense|edt|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-leather-int
+azzaro|Pour Homme Sensual Blends Pepper Intense|edt|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-pepper-int
+azzaro|Pour Homme Sensual Blends Wild|edt|||m||||||azzaro-pour-homme-edt|conf=high;cand=https://www.azzaro.com/en/azzaro-pour-homme-sensual-blends/eau-de-toilette-wild
+azzaro|Eau Belle|other|||f|||||||conf=high;cand=https://www.azzaro.com/eau-belle
+azzaro|Mademoiselle Eau Très Belle|other|||f|||||||conf=high;cand=https://www.azzaro.com/en/mademoiselle-eau-tres-belle
+azzaro|Mademoiselle Eau Très Charmante|other|||f|||||||conf=high;cand=https://www.azzaro.com/en/mademoiselle-eau-tres-charmante
+azzaro|Mademoiselle Eau Très Florale|other|||f|||||||conf=high;cand=https://www.azzaro.com/en/mademoiselle-eau-tres-florale
+
+# --- Viktor&Rolf (official us.viktor-rolf.com pages via search; site blocks automated access) ---
+viktor-rolf|Spicebomb Night Vision|edt|2019||m||||||viktor-rolf-spicebomb-edt|conf=medium;cand=https://us.viktor-rolf.com/mens-fragrance/spicebomb-collection/spicebomb-night-vision-eau-de-toilette/
+viktor-rolf|Spicebomb Night Vision|edp|2020||m||||||viktor-rolf-spicebomb-night-vision-edt|conf=medium;cand=https://us.viktor-rolf.com/mens-fragrance/spicebomb-collection/spicebomb-night-vision-eau-de-parfum/
+viktor-rolf|Spicebomb Infrared|edp|||m||||||viktor-rolf-spicebomb-edt|conf=medium;cand=https://us.viktor-rolf.com/mens-fragrance/spicebomb-collection/spicebomb-infrared/
+viktor-rolf|Spicebomb Dark Leather|other|||m||||||viktor-rolf-spicebomb-edt|conf=medium
+viktor-rolf|Spicebomb Metallic Musk|edp|||m||||||viktor-rolf-spicebomb-edt|conf=medium
+viktor-rolf|Flowerbomb Ruby Orchid|edp|2021||f||||||viktor-rolf-flowerbomb-edp|conf=medium;cand=https://us.viktor-rolf.com/flowerbomb/collections/flowerbomb-ruby-orchid/
+viktor-rolf|Flowerbomb Tiger Lily|edp|||f||||||viktor-rolf-flowerbomb-edp|conf=medium;cand=https://us.viktor-rolf.com/flowerbomb/flowerbomb-tiger-lily-eau-de-parfum/
+viktor-rolf|Flowerbomb Nectar|edp|||f||||||viktor-rolf-flowerbomb-edp|conf=medium
+viktor-rolf|Flowerbomb Dew|edp|||f||||||viktor-rolf-flowerbomb-edp|conf=medium
+viktor-rolf|Flowerbomb Midnight|edp|||f||||||viktor-rolf-flowerbomb-edp|conf=medium
+viktor-rolf|Good Fortune|edp|||f|||||||conf=medium
+viktor-rolf|Good Fortune Elixir Intense|edp|||f||||||viktor-rolf-good-fortune-edp|conf=medium
+
+# --- Hermès (official product sitemap hermes.cn/cn/en, 2026-12; Hermessence = private line) ---
+hermes|Agar Ébène|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/agar-ebene-eau-de-toilette-V113482V0/
+hermes|Ambre Narguilé|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/ambre-narguile-eau-de-toilette-V113483V0/
+hermes|Cèdre Sambac|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/cedre-sambac-eau-de-toilette-V113485V0/
+hermes|Osmanthe Yunnan|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/osmanthe-yunnan-eau-de-toilette-V113576V0/
+hermes|Poivre Samarcande|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/poivre-samarcande-eau-de-toilette-V113577V0/
+hermes|Rose Ikebana|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/rose-ikebana-eau-de-toilette-V113578V0/
+hermes|Santal Massoïa|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/santal-massoia-eau-de-toilette-V113579V0/
+hermes|Vétiver Tonka|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/vetiver-tonka-eau-de-toilette-V113580V0/
+hermes|Violette Volynka|edt|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/violette-volynka-eau-de-toilette-V113581V0/
+hermes|Oud Alezan|edp|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/oud-alezan-eau-de-parfum-V113467V0/
+hermes|Musc Pallida|edp|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/musc-pallida-eau-de-parfum-V117337V0/
+hermes|Ginseng Biloba|edp|||u|||||||conf=high;line=hermes-hermessence;cand=https://www.hermes.cn/cn/en/product/ginseng-biloba-eau-de-parfum-V116173V0/
+hermes|Eau de Citron Noir|edc|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/eau-de-citron-noir-eau-de-cologne-V40408/
+hermes|Eau de Pamplemousse Rose|edc|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/eau-de-pamplemousse-rose-eau-de-cologne-V25602/
+hermes|Eau de Rhubarbe Écarlate|edc|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/eau-de-rhubarbe-ecarlate-eau-de-cologne-V107157V0/
+hermes|Concentré d'Orange Verte|edt|||u||||||hermes-eau-d-orange-verte-edc|conf=high;cand=https://www.hermes.cn/cn/en/product/concentre-d-orange-verte-eau-de-toilette-V24723/
+hermes|24, Faubourg|edp|||f|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/24-faubourg-eau-de-parfum-V107375V0/
+hermes|Barénia|edp|||f|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/barenia-eau-de-parfum-V115959V0/
+hermes|Barénia Intense|edp|||f||||||hermes-barenia-edp|conf=high;cand=https://www.hermes.cn/cn/en/product/barenia-eau-de-parfum-intense-V116302V0/
+hermes|Barénia Pleine Fleur|edp|||f||||||hermes-barenia-edp|conf=high;cand=https://www.hermes.cn/cn/en/product/barenia-pleine-fleur-eau-de-parfum-V118008V0/
+hermes|Bel Ami|edt|||m|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/bel-ami-eau-de-toilette-V38274/
+hermes|Calèche|edt|||f|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/caleche-eau-de-toilette-V107388V0/
+hermes|Kelly Calèche|edt|||f|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/kelly-caleche-eau-de-toilette-V22217/
+hermes|Eau des Merveilles|edt|||f|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/eau-des-merveilles-eau-de-toilette-V107058V0/
+hermes|Eau des Merveilles Bleue|edt|||f||||||hermes-eau-des-merveilles-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/eau-des-merveilles-bleue-eau-de-toilette-V107059V0/
+hermes|L'Ombre des Merveilles|edp|||f||||||hermes-eau-des-merveilles-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/l-ombre-des-merveilles-eau-de-parfum-V101653V0/
+hermes|Jour d'Hermès|edp|||f|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/jour-d-hermes-eau-de-parfum-V27551/
+hermes|H24|edp|||m||||||hermes-h24-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/h24-eau-de-parfum-V108421V0/
+hermes|H24 Herbes Vives|edp|||m||||||hermes-h24-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/h24-herbes-vives-eau-de-parfum-V113601V0/
+hermes|Le Jardin de Monsieur Li|edt|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/le-jardin-de-monsieur-li-eau-de-toilette-V32118/
+hermes|Un Jardin à Cythère|edt|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/un-jardin-a-cythere-eau-de-toilette-V109287V0/
+hermes|Un Jardin sous la Mer|edt|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/un-jardin-sous-la-mer-eau-de-toilette-V117484V0/
+hermes|Un Jardin sur la Lagune|edt|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/un-jardin-sur-la-lagune-eau-de-toilette-V100079V0/
+hermes|Un Jardin sur le Toit|edt|||u|||||||conf=high;cand=https://www.hermes.cn/cn/en/product/un-jardin-sur-le-toit-eau-de-toilette-V28103/
+hermes|Terre d'Hermès Eau Givrée|edp|||m||||||hermes-terre-d-hermes-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/terre-d-hermes-eau-givree-eau-de-parfum-V107522V0/
+hermes|Terre d'Hermès Intense|edp|||m||||||hermes-terre-d-hermes-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/terre-d-hermes-eau-de-parfum-intense-V111230V0/
+hermes|Twilly d'Hermès Eau Poivrée|edp|||f||||||hermes-twilly-d-hermes-edp|conf=high;cand=https://www.hermes.cn/cn/en/product/twilly-d-hermes-eau-poivree-eau-de-parfum-V107166VN/
+hermes|Twilly d'Hermès Eau Ginger|edp|||f||||||hermes-twilly-d-hermes-edp|conf=high;cand=https://www.hermes.cn/cn/en/product/twilly-eau-ginger-eau-de-parfum-V103949VN/
+hermes|Tutti Twilly d'Hermès|edp|||f||||||hermes-twilly-d-hermes-edp|conf=high;cand=https://www.hermes.cn/cn/en/product/tutti-twilly-d-hermes-eau-de-parfum-V110826VN/
+hermes|Voyage d'Hermès|parfum|||u||||||hermes-voyage-d-hermes-edt|conf=high;cand=https://www.hermes.cn/cn/en/product/voyage-d-hermes-parfum-V107569V0/

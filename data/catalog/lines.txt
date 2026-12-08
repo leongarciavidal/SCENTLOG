@@ -9,3 +9,4 @@ jpg-les-ateliers-gaultier|jean-paul-gaultier|Les Ateliers Gaultier|private
 burberry-signatures|burberry|Burberry Signatures|private
 ch-confidential|carolina-herrera|Confidential Collection|private
 dg-velvet-collection|dolce-gabbana|Velvet Collection|private
+hermes-hermessence|hermes|Hermessence|private
