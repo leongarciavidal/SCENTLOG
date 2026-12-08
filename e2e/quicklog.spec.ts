@@ -6,9 +6,9 @@ test("quick log: search with typos, one-click log, detailed log, undo", async ({
   test.setTimeout(120_000);
   const user = await signUpAndConfirm(page);
 
-  // --- Open from the home page button -----------------------------------------
+  // --- Open from the header button --------------------------------------------
   await page.goto("/en");
-  await page.getByRole("button", { name: "Log perfume" }).click();
+  await page.getByRole("button", { name: "Log", exact: true }).click();
   const dialog = page.getByRole("dialog", { name: "Quick log" });
   await expect(dialog).toBeVisible();
   const search = dialog.getByRole("combobox", { name: "Search a fragrance to log..." });
