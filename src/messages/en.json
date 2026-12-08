@@ -117,7 +117,8 @@
       "designer": "Designer",
       "niche": "Niche",
       "middle_eastern": "Middle Eastern",
-      "mass": "High street"
+      "mass": "High street",
+      "luxury": "Luxury / private lines"
     },
     "genders": {
       "masculine": "Masculine",
@@ -397,7 +398,9 @@
       "medium": "medium",
       "low": "low"
     },
-    "performanceNote": "Longevity, projection and sillage come from community reviews and vary from person to person."
+    "performanceNote": "Longevity, projection and sillage come from community reviews and vary from person to person.",
+    "line": "Line",
+    "privateLine": "{line} · private line"
   },
   "Banner": {
     "title": "Profile banner",
@@ -461,11 +464,13 @@
       "bestHint": "Bayesian community score",
       "recent": "Recent releases",
       "lines": "Lines and collections",
-      "seeAll": "See all"
+      "seeAll": "See all",
+      "collections": "House collections"
     },
     "allFragrances": "All {name} fragrances",
     "noMatches": "No fragrance from this house matches the filters.",
-    "loadError": "The fragrances couldn’t be loaded. Please try again."
+    "loadError": "The fragrances couldn’t be loaded. Please try again.",
+    "privateLine": "Private line"
   },
   "Perfumer": {
     "eyebrow": "Perfumer",

@@ -12,7 +12,7 @@ import {
   ACCORDS,
   CONCENTRATIONS,
   GENDERS,
-  SEGMENTS,
+  SEGMENT_FILTERS,
   SORT_OPTIONS,
   type CatalogueParams,
 } from "../search-params";
@@ -69,7 +69,8 @@ export function CatalogueFilters({
     params.segment ||
     params.accord ||
     params.gender ||
-    params.line,
+    params.line ||
+    params.collection,
   );
   const families = scope
     ? options.families.filter((f) => scope.families.includes(f.slug))
@@ -83,6 +84,9 @@ export function CatalogueFilters({
     // next/form: a GET form that navigates on the client (no full page reload).
     <Form ref={formRef} action={`/${locale}${path}`} role="search" className="flex flex-col gap-4">
       {params.note ? <input type="hidden" name="note" value={params.note} /> : null}
+      {params.collection ? (
+        <input type="hidden" name="collection" value={params.collection} />
+      ) : null}
 
       <div className="flex items-center gap-2 rounded-lg border border-line-strong bg-surface p-1 pl-3 focus-within:border-accent">
         <label className="sr-only" htmlFor="catalogue-q">
@@ -151,7 +155,7 @@ export function CatalogueFilters({
             </Select>
             <Select label={t("segment")} name="segment" value={params.segment} onChange={submit}>
               <option value="">{t("allSegments")}</option>
-              {SEGMENTS.map((code) => (
+              {SEGMENT_FILTERS.map((code) => (
                 <option key={code} value={code}>
                   {tf(`segments.${code}`)}
                 </option>

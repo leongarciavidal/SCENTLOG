@@ -117,7 +117,8 @@
       "designer": "Diseñador",
       "niche": "Nicho",
       "middle_eastern": "Árabe",
-      "mass": "Comercial"
+      "mass": "Comercial",
+      "luxury": "Lujo / líneas privadas"
     },
     "genders": {
       "masculine": "Masculino",
@@ -397,7 +398,9 @@
       "medium": "media",
       "low": "baja"
     },
-    "performanceNote": "La duración, proyección y estela salen de las reseñas de la comunidad y varían de una persona a otra."
+    "performanceNote": "La duración, proyección y estela salen de las reseñas de la comunidad y varían de una persona a otra.",
+    "line": "Línea",
+    "privateLine": "{line} · línea privada"
   },
   "Banner": {
     "title": "Banner del perfil",
@@ -461,11 +464,13 @@
       "bestHint": "Puntuación bayesiana de la comunidad",
       "recent": "Lanzamientos recientes",
       "lines": "Líneas y colecciones",
-      "seeAll": "Ver todos"
+      "seeAll": "Ver todos",
+      "collections": "Colecciones de la casa"
     },
     "allFragrances": "Todos los perfumes de {name}",
     "noMatches": "Ningún perfume de esta casa coincide con los filtros.",
-    "loadError": "No se han podido cargar los perfumes. Inténtalo de nuevo."
+    "loadError": "No se han podido cargar los perfumes. Inténtalo de nuevo.",
+    "privateLine": "Línea privada"
   },
   "Perfumer": {
     "eyebrow": "Perfumista",

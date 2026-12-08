@@ -89,30 +89,45 @@ export async function searchCatalogue(
   const supabase = await createClient();
 
   // Filters by slug are resolved to ids first (small lookups, all indexed).
-  const [family, brand, noteIds, segmentBrands, line] = await Promise.all([
-    params.family
-      ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
-      : null,
-    params.brand
-      ? supabase.from("brands").select("id").eq("slug", params.brand).maybeSingle()
-      : null,
-    params.note ? fragranceIdsWithNote(params.note) : null,
-    params.segment ? supabase.from("brands").select("id").eq("segment", params.segment) : null,
-    params.line
-      ? supabase.from("fragrances").select("id").eq("slug", params.line).maybeSingle()
-      : null,
-  ]);
+  const luxury = params.segment === "luxury";
+  const [family, brand, noteIds, segmentBrands, line, privateLines, collection] = await Promise.all(
+    [
+      params.family
+        ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
+        : null,
+      params.brand
+        ? supabase.from("brands").select("id").eq("slug", params.brand).maybeSingle()
+        : null,
+      params.note ? fragranceIdsWithNote(params.note) : null,
+      params.segment && !luxury
+        ? supabase.from("brands").select("id").eq("segment", params.segment)
+        : null,
+      params.line
+        ? supabase.from("fragrances").select("id").eq("slug", params.line).maybeSingle()
+        : null,
+      // Private (prestige) house lines: the "luxury" category, kept out of "designer".
+      luxury || params.segment === "designer"
+        ? supabase.from("brand_lines").select("id").eq("tier", "private")
+        : null,
+      params.collection
+        ? supabase.from("brand_lines").select("id").eq("slug", params.collection).maybeSingle()
+        : null,
+    ],
+  );
 
   const empty = { status: "ok" as const, data: { items: [], total: 0, pageCount: 0 } };
   if (
     (params.family && !family?.data) ||
     (params.brand && !brand?.data) ||
-    (params.line && !line?.data)
+    (params.line && !line?.data) ||
+    (params.collection && !collection?.data)
   )
     return empty;
   if (noteIds && noteIds.length === 0) return empty;
   const segmentBrandIds = segmentBrands ? (segmentBrands.data ?? []).map((b) => b.id) : null;
   if (segmentBrandIds && segmentBrandIds.length === 0) return empty;
+  const privateLineIds = privateLines ? (privateLines.data ?? []).map((l) => l.id) : null;
+  if (luxury && (!privateLineIds || privateLineIds.length === 0)) return empty;
 
   let query = cards(supabase);
   // Every word must appear (in any order): "y edp", "terre hermes parfum".
@@ -131,6 +146,10 @@ export async function searchCatalogue(
   if (params.concentration) query = query.eq("concentration", params.concentration);
   if (noteIds) query = query.in("id", noteIds);
   if (segmentBrandIds) query = query.in("brand_id", segmentBrandIds);
+  if (collection?.data) query = query.eq("brand_line_id", collection.data.id);
+  if (luxury && privateLineIds) query = query.in("brand_line_id", privateLineIds);
+  if (params.segment === "designer" && privateLineIds && privateLineIds.length > 0)
+    query = query.or(`brand_line_id.is.null,brand_line_id.not.in.(${privateLineIds.join(",")})`);
   if (params.accord) query = query.contains("accords", [params.accord]);
   if (params.gender) query = query.eq("gender", params.gender);
 
@@ -217,6 +236,7 @@ export const getFragranceBySlug = cache(async (slug: string) => {
       parent_id, brand_id, gender, accords, sizes_ml, discontinued,
       data_source, source_url, source_status, source_kind, verified_on, confidence,
       brand:brands!inner ( slug, name, country, segment ),
+      line:brand_lines ( slug, name, tier ),
       family:fragrance_families ( slug, name_en, name_es ),
       perfumers:fragrance_perfumers ( perfumer:perfumers ( slug, name ) ),
       notes:fragrance_notes ( layer, position, note:notes ( slug, name_en, name_es ) )
@@ -402,4 +422,23 @@ export async function getPopularFragrances(limit = 8) {
     .order("rating_avg", { ascending: false, nullsFirst: false })
     .limit(limit);
   return data ?? [];
+}
+
+/** A house's collections (main and private lines) with how many fragrances each holds. */
+export async function getBrandCollections(brandId: string) {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("brand_lines")
+    .select("slug, name, tier, fragrances(count)")
+    .eq("brand_id", brandId)
+    .order("tier")
+    .order("name");
+  return (data ?? [])
+    .map((line) => ({
+      slug: line.slug,
+      name: line.name,
+      tier: line.tier,
+      count: line.fragrances[0]?.count ?? 0,
+    }))
+    .filter((line) => line.count > 0);
 }

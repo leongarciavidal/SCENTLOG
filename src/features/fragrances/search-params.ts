@@ -5,6 +5,13 @@ export type SortOption = (typeof SORT_OPTIONS)[number];
 
 export const CONCENTRATIONS = ["edc", "edt", "edp", "parfum", "extrait", "other"] as const;
 export const SEGMENTS = ["designer", "niche", "middle_eastern", "mass"] as const;
+/**
+ * Catalogue categories. "luxury" is not a brand segment: it is the private
+ * (prestige) lines of a house — Dior La Collection Privée, Tom Ford Private
+ * Blend… — so "designer" lists a designer house's mainstream line only.
+ */
+export const SEGMENT_FILTERS = [...SEGMENTS, "luxury"] as const;
+export type SegmentFilter = (typeof SEGMENT_FILTERS)[number];
 export const GENDERS = ["masculine", "feminine", "unisex"] as const;
 /** Same controlled vocabulary as the fragrances_accords_valid constraint. */
 export const ACCORDS = [
@@ -55,9 +62,11 @@ const catalogueSchema = z.object({
   brand: slug.optional().catch(undefined),
   /** A fragrance line: the original (by slug) and its editions and flankers. */
   line: slug.optional().catch(undefined),
+  /** A house collection (brand_lines), e.g. dior-la-collection-privee. */
+  collection: slug.optional().catch(undefined),
   note: slug.optional().catch(undefined),
   concentration: z.enum(CONCENTRATIONS).optional().catch(undefined),
-  segment: z.enum(SEGMENTS).optional().catch(undefined),
+  segment: z.enum(SEGMENT_FILTERS).optional().catch(undefined),
   accord: z.enum(ACCORDS).optional().catch(undefined),
   gender: z.enum(GENDERS).optional().catch(undefined),
   sort: z.enum(SORT_OPTIONS).catch("popular"),
@@ -73,6 +82,7 @@ export function parseCatalogueParams(raw: Record<string, string | string[] | und
     family: first(raw.family) || undefined,
     brand: first(raw.brand) || undefined,
     line: first(raw.line) || undefined,
+    collection: first(raw.collection) || undefined,
     note: first(raw.note) || undefined,
     concentration: first(raw.concentration) || undefined,
     segment: first(raw.segment) || undefined,
@@ -90,6 +100,7 @@ export function catalogueQuery(params: Partial<CatalogueParams>): string {
   if (params.family) search.set("family", params.family);
   if (params.brand) search.set("brand", params.brand);
   if (params.line) search.set("line", params.line);
+  if (params.collection) search.set("collection", params.collection);
   if (params.note) search.set("note", params.note);
   if (params.concentration) search.set("concentration", params.concentration);
   if (params.segment) search.set("segment", params.segment);

@@ -10,6 +10,7 @@ import { RatingStars } from "@/components/ui/RatingStars";
 import { CatalogueFilters } from "@/features/fragrances/components/CatalogueFilters";
 import {
   getBrandBySlug,
+  getBrandCollections,
   getBrandProfile,
   getBrandShelves,
   getCatalogueFilterOptions,
@@ -77,33 +78,36 @@ export default async function BrandPage({ params, searchParams }: Props) {
       filters.concentration ||
       filters.accord ||
       filters.gender ||
-      filters.line,
+      filters.line ||
+      filters.collection,
     ) ||
     filters.sort !== "popular" ||
     filters.page > 1;
   const withShelves = !browsing && profile.fragrance_count > SHELF_MIN;
 
-  const [t, tf, format, result, options, shelves, best, mostPopular] = await Promise.all([
-    getTranslations("Brands"),
-    getTranslations("Fragrance"),
-    getFormatter(),
-    // `brand` and `segment` always come from the page, never from the URL.
-    searchCatalogue({ ...filters, brand: brand.slug, segment: undefined, note: undefined }),
-    getCatalogueFilterOptions(),
-    withShelves ? getBrandShelves(brand.id) : null,
-    withShelves && profile.rating_count > 0
-      ? getRanking({
-          kind: "best",
-          brand: brand.slug,
-          family: null,
-          concentration: null,
-          gender: null,
-          page: 1,
-          limit: 5,
-        })
-      : null,
-    profile.most_popular ? getFragranceCardBySlug(profile.most_popular) : null,
-  ]);
+  const [t, tf, format, result, options, shelves, best, mostPopular, collections] =
+    await Promise.all([
+      getTranslations("Brands"),
+      getTranslations("Fragrance"),
+      getFormatter(),
+      // `brand` and `segment` always come from the page, never from the URL.
+      searchCatalogue({ ...filters, brand: brand.slug, segment: undefined, note: undefined }),
+      getCatalogueFilterOptions(),
+      withShelves ? getBrandShelves(brand.id) : null,
+      withShelves && profile.rating_count > 0
+        ? getRanking({
+            kind: "best",
+            brand: brand.slug,
+            family: null,
+            concentration: null,
+            gender: null,
+            page: 1,
+            limit: 5,
+          })
+        : null,
+      profile.most_popular ? getFragranceCardBySlug(profile.most_popular) : null,
+      getBrandCollections(brand.id),
+    ]);
 
   const description = localized(brand, "description", locale);
   const country = countryName(brand.country, locale);
@@ -338,6 +342,35 @@ export default async function BrandPage({ params, searchParams }: Props) {
             </section>
           ) : null}
         </>
+      ) : null}
+
+      {collections.length > 0 ? (
+        <section aria-labelledby="brand-collections" className="border-b border-line">
+          <Container className="flex flex-col gap-5 py-8 sm:py-10">
+            <h2 id="brand-collections" className="section-title">
+              {t("shelves.collections")}
+            </h2>
+            <ul className="flex flex-wrap gap-2">
+              {collections.map((line) => (
+                <li key={line.slug}>
+                  <Link
+                    href={`${path}?collection=${line.slug}#catalogue`}
+                    aria-current={filters.collection === line.slug ? "true" : undefined}
+                    className="inline-flex h-9 items-center gap-2 rounded-sm border border-line-strong px-3 text-sm text-fg-muted transition-colors hover:border-fg hover:text-fg aria-[current]:border-fg aria-[current]:text-fg"
+                  >
+                    {line.name}
+                    {line.tier === "private" ? (
+                      <span className="rounded-full border border-accent px-1.5 text-[0.65rem] tracking-wide text-accent uppercase">
+                        {t("privateLine")}
+                      </span>
+                    ) : null}
+                    <span className="text-xs text-fg-faint tabular-nums">{line.count}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
       ) : null}
 
       {/* ------------------------------------------------------------- Catalogue */}

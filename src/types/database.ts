@@ -93,6 +93,32 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"brand_lines": {
+                  Row: {
+                    "brand_id": string,"created_at": string,"id": string,"name": string,"slug": string,"tier": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "brand_id": string,"created_at"?: string,"id"?: string,"name": string,"slug": string,"tier"?: string
+                  }
+                  Update: {
+                    "brand_id"?: string,"created_at"?: string,"id"?: string,"name"?: string,"slug"?: string,"tier"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "brand_lines_brand_id_fkey"
+      columns: ["brand_id"]
+isOneToOne: false
+      referencedRelation: "brand_stats"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "brand_lines_brand_id_fkey"
+      columns: ["brand_id"]
+isOneToOne: false
+      referencedRelation: "brands"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"brands": {
                   Row: {
                     "country": string | null,"created_at": string,"description_en": string | null,"description_es": string | null,"founded_year": number | null,"id": string,"logo_url": string | null,"name": string,"segment": string | null,"slug": string,"updated_at": string,"website_url": string | null
@@ -253,14 +279,14 @@ isOneToOne: false
                   ]
                 },"fragrances": {
                   Row: {
-                    "accords": (string)[],"brand_id": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence": string | null,"created_at": string,"data_source": string | null,"description_en": string | null,"description_es": string | null,"diary_count": number,"discontinued": boolean | null,"family_id": number | null,"gender": string | null,"id": string,"image_credit": string | null,"image_url": string | null,"name": string,"parent_id": string | null,"rating_avg": number | null,"rating_count": number,"rating_dist": (number)[],"rating_sum": number,"release_year": number | null,"review_count": number,"search_text": string,"sizes_ml": (number)[],"slug": string,"source_candidate_url": string | null,"source_checked_at": string | null,"source_domain": string | null,"source_http_status": number | null,"source_kind": string | null,"source_note": string | null,"source_status": string | null,"source_url": string | null,"updated_at": string,"verified_on": string | null
+                    "accords": (string)[],"brand_id": string,"brand_line_id": string | null,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence": string | null,"created_at": string,"data_source": string | null,"description_en": string | null,"description_es": string | null,"diary_count": number,"discontinued": boolean | null,"family_id": number | null,"gender": string | null,"id": string,"image_credit": string | null,"image_url": string | null,"name": string,"parent_id": string | null,"rating_avg": number | null,"rating_count": number,"rating_dist": (number)[],"rating_sum": number,"release_year": number | null,"review_count": number,"search_text": string,"sizes_ml": (number)[],"slug": string,"source_candidate_url": string | null,"source_checked_at": string | null,"source_domain": string | null,"source_http_status": number | null,"source_kind": string | null,"source_note": string | null,"source_status": string | null,"source_url": string | null,"updated_at": string,"verified_on": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "accords"?: (string)[],"brand_id": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name": string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug": string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
+                    "accords"?: (string)[],"brand_id": string,"brand_line_id"?: string | null,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name": string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug": string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
                   }
                   Update: {
-                    "accords"?: (string)[],"brand_id"?: string,"concentration"?: Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name"?: string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug"?: string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
+                    "accords"?: (string)[],"brand_id"?: string,"brand_line_id"?: string | null,"concentration"?: Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name"?: string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug"?: string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
                   }
                   Relationships: [
                     {
@@ -274,6 +300,12 @@ isOneToOne: false
       columns: ["brand_id"]
 isOneToOne: false
       referencedRelation: "brands"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "fragrances_brand_line_id_fkey"
+      columns: ["brand_line_id"]
+isOneToOne: false
+      referencedRelation: "brand_lines"
       referencedColumns: ["id"]
     },{
       foreignKeyName: "fragrances_family_id_fkey"

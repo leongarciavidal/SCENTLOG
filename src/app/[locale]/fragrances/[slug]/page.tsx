@@ -304,13 +304,31 @@ export default async function FragrancePage({ params }: Props) {
                   </Link>
                 </Fact>
               ) : null}
-              {fragrance.brand.segment ? (
+              {fragrance.line?.tier === "private" ? (
+                <Fact label={t("category")}>
+                  <Link href="/fragrances?segment=luxury" className="link-underline">
+                    {tr("segments.luxury")}
+                  </Link>
+                </Fact>
+              ) : fragrance.brand.segment ? (
                 <Fact label={t("category")}>
                   <Link
                     href={`/fragrances?segment=${fragrance.brand.segment}`}
                     className="link-underline"
                   >
                     {tr(`segments.${fragrance.brand.segment as Segment}`)}
+                  </Link>
+                </Fact>
+              ) : null}
+              {fragrance.line ? (
+                <Fact label={t("line")}>
+                  <Link
+                    href={`/brands/${fragrance.brand.slug}?collection=${fragrance.line.slug}#catalogue`}
+                    className="link-underline"
+                  >
+                    {fragrance.line.tier === "private"
+                      ? t("privateLine", { line: fragrance.line.name })
+                      : fragrance.line.name}
                   </Link>
                 </Fact>
               ) : null}
