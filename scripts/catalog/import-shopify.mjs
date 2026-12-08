@@ -340,7 +340,7 @@ for (const p of products) {
   let mapped = pyramid.map((raw) => raw.map(mapNote));
   const complete = pyramid.some((l) => l.length) && mapped.every((l) => l.every(Boolean));
   if (!complete) {
-    pyramid.flat().forEach((raw, i) => {
+    pyramid.flat().forEach((raw) => {
       if (!mapNote(raw)) unknown.set(normalise(raw), (unknown.get(normalise(raw)) ?? 0) + 1);
     });
     mapped = [[], [], []];
