@@ -271,3 +271,21 @@ seguridad (RLS) de cada tabla nueva.
 - **Ariana Grande (nueva):** 18 perfumes de su tienda oficial; sin género porque la tienda no lo indica.
 - **Líneas femeninas de diseñador:** 40 versiones confirmadas en las webs oficiales (Gucci, Marc Jacobs, YSL, Givenchy, Narciso Rodriguez, Bvlgari, Mugler, Valentino, Prada, Carolina Herrera, Chanel, Armani).
 - **Perfumes de mujer:** 540 → 601 en la base local. Total: 3.497 → 3.618. Marcas: 119 → 122.
+
+## Lorenzo Pazzaglia (2026-12-12, petición de Leo)
+
+- **Migraciones:** `20261227100000_catalogue_lorenzo_pazzaglia` (catálogo) y
+  `20261227100100_fragrance_sources_lorenzo_pazzaglia` (fuentes verificadas).
+- **Marca nueva:** "PAX by Lorenzo Pazzaglia", Italia, nicho, fundada en 2021 (según su web oficial).
+- **37 perfumes:** todos los que vende la casa en lorenzopazzaglia.com (tienda WooCommerce,
+  catálogo público leído en italiano e inglés; robots.txt lo permite). Se saltaron kits,
+  cajas regalo, "Three little owls" (caja de tres 28 ml) y la tarjeta regalo.
+- **Datos oficiales completos:** Extrait de Parfum (la web dice "His perfumes are intense Extrait
+  de Parfum"), perfumista Lorenzo Pazzaglia, pirámide completa de salida/corazón/fondo en los 37,
+  tamaños 28/50 ml, familia oficial cuando existe en nuestra lista y acordes a partir de la familia
+  y las "notas prevalentes" oficiales. Enlace verificado a la página de producto de cada uno.
+- **Errores de traducción corregidos con el original italiano:** "Cedro" = cidra (no cedro, que es
+  "Legno di Cedro"), "Iso e Super" = Iso E Super, y Pax con salida/corazón cambiados en la web inglesa.
+- **Vocabulario:** 53 notas nuevas reales (p. ej. cidra, algas, uva, vino, humo, guayaba, tinta,
+  gasolina, vodka) y variantes nuevas en `import-shopify.mjs`.
+- **Sin año ni género:** la web no los publica, así que se dejan vacíos.

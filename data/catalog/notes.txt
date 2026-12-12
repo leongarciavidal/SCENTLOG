@@ -190,3 +190,57 @@ artemisia|Artemisia|Artemisa
 fruity-notes|Fruity notes|Notas afrutadas
 floral-notes|Floral notes|Notas florales
 aromatic-notes|Aromatic notes|Notas aromáticas
+# --- Added 2026-12-12 (notes used by Lorenzo Pazzaglia, official pyramids) ---
+citron|Citron|Cidra
+sugar|Sugar|Azúcar
+seaweed|Seaweed|Algas
+aquatic-notes|Aquatic notes|Notas acuáticas
+oak|Oak|Roble
+broom|Broom|Retama
+green-tea|Green tea|Té verde
+mate|Mate|Mate
+whisky|Whisky|Whisky
+iso-e-super|Iso E Super|Iso E Super
+metallic-notes|Metallic notes|Notas metálicas
+robinia|Robinia|Robinia
+cannabis|Cannabis|Cannabis
+gin|Gin|Ginebra
+tarragon|Tarragon|Estragón
+lemon-balm|Lemon balm|Melisa
+lemongrass|Lemongrass|Hierba limón
+papaya|Papaya|Papaya
+star-fruit|Star fruit|Carambola
+soursop|Soursop|Guanábana
+mangosteen|Mangosteen|Mangostán
+banana|Banana|Plátano
+pitaya|Pitaya|Pitaya
+plantain|Plantain|Plátano macho
+mulberry|Mulberry|Mora
+biscuit|Biscuit|Galleta
+timur-pepper|Timur pepper|Pimienta timur
+resins|Resins|Resinas
+smoke|Smoke|Humo
+grape|Grape|Uva
+wine|Wine|Vino
+guava|Guava|Guayaba
+hibiscus|Hibiscus|Hibisco
+caviar|Caviar|Caviar
+ink|Ink|Tinta
+mineral-notes|Mineral notes|Notas minerales
+plastic-notes|Plastic notes|Notas plásticas
+gasoline|Gasoline|Gasolina
+vodka|Vodka|Vodka
+rain-notes|Rain notes|Notas de lluvia
+caper-flower|Caper flower|Flor de alcaparra
+prickly-pear|Prickly pear|Higo chumbo
+pittosporum|Pittosporum|Pitosporo
+mallow|Mallow|Malva
+argan|Argan|Argán
+butter|Butter|Mantequilla
+cream|Cream|Nata
+custard|Pastry cream|Crema pastelera
+frangipane|Frangipane|Frangipane
+oregano|Oregano|Orégano
+wisteria|Wisteria|Glicinia
+almond-blossom|Almond blossom|Flor de almendro
+pomelo|Pomelo|Pomelo

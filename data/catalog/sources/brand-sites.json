@@ -382,5 +382,9 @@
   },
   "chloe": {
     "site": "https://www.chloe.com"
+  },
+  "lorenzo-pazzaglia": {
+    "site": "https://www.lorenzopazzaglia.com",
+    "note": "WooCommerce store (not Shopify); catalogue read through its public Store API, product pages under /prodotto/<slug>/."
   }
 }

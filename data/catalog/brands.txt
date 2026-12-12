@@ -131,3 +131,5 @@ ariana-grande|Ariana Grande|US|mass||
 chloe|Chloé|FR|designer|1952|
 # --- Added 2026-12-08 (Leo's request; Swiss house, official store gisada.com) ---
 gisada|Gisada|CH|niche||
+# --- Added 2026-12-12 (Leo's request; Italian house "PAX by Lorenzo Pazzaglia", founded 2021 per lorenzopazzaglia.com/en/brand/) ---
+lorenzo-pazzaglia|Lorenzo Pazzaglia|IT|niche|2021|
