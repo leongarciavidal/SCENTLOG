@@ -31,7 +31,7 @@ export async function getSeenAt(): Promise<string> {
 
 export async function getNotifications(userId: string) {
   const supabase = await createClient();
-  const [follows, reviewLikes, listLikes, comments] = await Promise.all([
+  const [follows, reviewLikes, listLikes, comments, replies] = await Promise.all([
     supabase
       .from("follows")
       .select(`created_at, follower_id, actor:profiles!follows_follower_id_fkey ( ${ACTOR} )`)
@@ -69,6 +69,7 @@ export async function getNotifications(userId: string) {
       .neq("user_id", userId)
       .order("created_at", { ascending: false })
       .limit(PER_KIND),
+    supabase.rpc("notification_replies", { p_limit: PER_KIND }),
   ]);
 
   const items = [
@@ -100,8 +101,60 @@ export async function getNotifications(userId: string) {
       review: row.review,
       body: row.body,
     })),
+    ...(replies.data ?? []).map((row) => ({
+      kind: "reply" as const,
+      key: `reply:${row.id}`,
+      created_at: row.created_at,
+      actor: {
+        username: row.actor_username,
+        display_name: row.actor_display_name,
+        avatar_url: row.actor_avatar_url,
+        is_demo: row.actor_is_demo,
+      },
+      reviewId: row.review_id,
+      reviewAuthor: row.review_author_display_name || row.review_author_username,
+      fragrance: `${row.brand_name} ${row.fragrance_name}`,
+      body: row.body,
+    })),
   ];
-  return items.sort((a, b) => b.created_at.localeCompare(a.created_at)).slice(0, LIMIT);
+  return groupLikes(items)
+    .sort((a, b) => b.created_at.localeCompare(a.created_at))
+    .slice(0, LIMIT);
+}
+
+type Actor = {
+  username: string;
+  display_name: string | null;
+  avatar_url: string | null;
+  is_demo: boolean;
+};
+
+/**
+ * Several likes on the same review or list become one notification ("Ana and
+ * 3 others liked your review"): the newest liker leads, the rest are `others`.
+ */
+function groupLikes<T extends { kind: string; key: string; created_at: string; actor: Actor }>(
+  items: T[],
+): (T & { others: Actor[] })[] {
+  const groups = new Map<string, T & { others: Actor[] }>();
+  const result: (T & { others: Actor[] })[] = [];
+  for (const item of [...items].sort((a, b) => b.created_at.localeCompare(a.created_at))) {
+    const target =
+      item.kind === "reviewLike"
+        ? `review:${(item as unknown as { review: { id: string } }).review.id}`
+        : item.kind === "listLike"
+          ? `list:${(item as unknown as { list: { id: string } }).list.id}`
+          : null;
+    const existing = target ? groups.get(target) : undefined;
+    if (existing) {
+      existing.others.push(item.actor);
+      continue;
+    }
+    const entry = { ...item, others: [] as Actor[] };
+    if (target) groups.set(target, entry);
+    result.push(entry);
+  }
+  return result;
 }
 
 export type Notification = Awaited<ReturnType<typeof getNotifications>>[number];
@@ -110,6 +163,8 @@ export type Notification = Awaited<ReturnType<typeof getNotifications>>[number];
 export async function countNewNotifications(userId: string, since: string) {
   const supabase = await createClient();
   const head = { count: "exact" as const, head: true };
+  // Replies come from an RPC; it runs alongside the four counts.
+  const repliesP = supabase.rpc("notification_replies", { p_limit: 30 });
   const results = await Promise.all([
     supabase
       .from("follows")
@@ -136,5 +191,7 @@ export async function countNewNotifications(userId: string, since: string) {
       .neq("user_id", userId)
       .gt("created_at", since),
   ]);
-  return results.reduce((sum, r) => sum + (r.count ?? 0), 0);
+  const { data: replies } = await repliesP;
+  const newReplies = (replies ?? []).filter((r) => r.created_at > since).length;
+  return results.reduce((sum, r) => sum + (r.count ?? 0), 0) + newReplies;
 }

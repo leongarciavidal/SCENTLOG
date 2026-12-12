@@ -82,3 +82,32 @@ export async function getProfileFavorites(userId: string) {
     .order("position");
   return data ?? [];
 }
+
+type TasteNamed = { slug: string; name_en: string; name_es: string | null; count: number };
+export type ProfileTaste = {
+  statuses: Record<"owned" | "tested" | "wishlist" | "finished", number>;
+  rated: number;
+  rating_avg: number | null;
+  rating_dist: number[];
+  families: TasteNamed[];
+  notes: TasteNamed[];
+  accords: { slug: string; count: number }[];
+  brands: { slug: string; name: string; count: number }[];
+  segments: Record<"designer" | "niche" | "middle_eastern" | "mass" | "unknown", number>;
+  last_active: string | null;
+};
+
+/**
+ * What a user's diary says about their taste (public entries; the owner also
+ * sees their private ones). One database call; counts only.
+ */
+export async function getProfileTaste(userId: string): Promise<ProfileTaste | null> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("profile_taste", { p_user_id: userId });
+  if (error) {
+    console.error("[profiles] taste", error.code, error.message);
+    return null;
+  }
+  const taste = data as unknown as ProfileTaste;
+  return { ...taste, rating_avg: taste.rating_avg === null ? null : Number(taste.rating_avg) };
+}

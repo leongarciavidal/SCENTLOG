@@ -63,11 +63,15 @@ export const getReviewById = cache(async (id: string) => {
   return data ?? null;
 });
 
-export async function getUserReviews(userId: string, limit = 100) {
-  const { data } = await reviews(await createClient())
-    .eq("user_id", userId)
-    .order("created_at", { ascending: false })
-    .limit(limit);
+export async function getUserReviews(
+  userId: string,
+  limit = 100,
+  /** "best": most liked first (then newest), for a profile's highlights. */
+  order: "recent" | "best" = "recent",
+) {
+  let query = reviews(await createClient()).eq("user_id", userId);
+  if (order === "best") query = query.order("like_count", { ascending: false });
+  const { data } = await query.order("created_at", { ascending: false }).limit(limit);
   return data ?? [];
 }
 

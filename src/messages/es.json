@@ -304,7 +304,9 @@
     "viewAllTags": "Todas",
     "statsTitle": "Estadísticas",
     "founder": "Founder",
-    "founderTitle": "Founder de SCENTLOG"
+    "founderTitle": "Founder de SCENTLOG",
+    "tasteTitle": "Perfil olfativo",
+    "bestReviewsTitle": "Reseñas destacadas"
   },
   "Settings": {
     "metaTitle": "Editar perfil",
@@ -711,8 +713,8 @@
     "follow": "empezó a seguir a <u>{user}</u>",
     "you": "Tú",
     "empty": "Tu feed está tranquilo. Sigue a personas para ver qué llevan.",
-    "emptyHint": "Encuentra gente a través de las reseñas de cualquier perfume.",
-    "browse": "Explorar perfumes",
+    "emptyHint": "Prueba la pestaña Comunidad o busca perfumes en Descubrir.",
+    "browse": "Ir a Descubrir",
     "older": "Actividad anterior",
     "self": {
       "diary": {
@@ -736,7 +738,46 @@
     "favorite": "añadió <f>{fragrance}</f> a sus favoritos",
     "reviewLike": "le gustó <r>la reseña de {user}</r> sobre <f>{fragrance}</f>",
     "listLike": "le gustó la lista <l>{title}</l>",
-    "rating": "valoró <f>{fragrance}</f>"
+    "rating": "valoró <f>{fragrance}</f>",
+    "introCommunity": "Lo que se está registrando, reseñando y coleccionando en toda la comunidad.",
+    "scopeLabel": "Qué actividad ver",
+    "scopes": {
+      "following": "Siguiendo",
+      "community": "Comunidad"
+    },
+    "kindLabel": "Filtrar por tipo",
+    "kinds": {
+      "all": "Todo",
+      "reviews": "Reseñas",
+      "collections": "Colecciones",
+      "ratings": "Valoraciones",
+      "lists": "Listas",
+      "wears": "Usos"
+    },
+    "emptyKind": "Nada de este tipo por ahora.",
+    "suggestTitle": "Empieza siguiendo a alguien",
+    "suggestBody": "Su actividad aparecerá aquí: lo que reseñan, coleccionan y llevan.",
+    "suggestStats": "{reviews, plural, one {# reseña} other {# reseñas}} · {lists, plural, one {# lista} other {# listas}}",
+    "seeCommunity": "Ver la actividad de toda la comunidad",
+    "group": {
+      "you": "Tú",
+      "other": {
+        "rating": "valoró {count} perfumes",
+        "owned": "añadió {count} perfumes a su colección",
+        "wishlist": "añadió {count} perfumes a su lista de deseos",
+        "diary_log": "registró {count} usos",
+        "favorite": "añadió {count} perfumes a sus favoritos",
+        "fragrance_like": "dio me gusta a {count} perfumes"
+      },
+      "self": {
+        "rating": "valoraste {count} perfumes",
+        "owned": "añadiste {count} perfumes a tu colección",
+        "wishlist": "añadiste {count} perfumes a tu lista de deseos",
+        "diary_log": "registraste {count} usos",
+        "favorite": "añadiste {count} perfumes a tus favoritos",
+        "fragrance_like": "diste me gusta a {count} perfumes"
+      }
+    }
   },
   "Lists": {
     "metaTitle": "Listas",
@@ -1261,7 +1302,7 @@
   "Notifications": {
     "metaTitle": "Notificaciones",
     "title": "Notificaciones",
-    "intro": "Quién te sigue y qué opinan de tus reseñas y listas.",
+    "intro": "Quién te sigue, qué opinan de tus reseñas y listas, y las respuestas en conversaciones en las que participas.",
     "follow": "empezó a seguirte",
     "reviewLike": "le gustó <r>tu reseña</r> de {fragrance}",
     "comment": "comentó <r>tu reseña</r> de {fragrance}",
@@ -1271,7 +1312,11 @@
     "emptyHint": "Escribe reseñas y crea listas: aquí verás quién las lee y comenta.",
     "discover": "Ir a Descubrir",
     "bell": "Notificaciones",
-    "bellNew": "Notificaciones ({count, plural, one {# nueva} other {# nuevas}})"
+    "bellNew": "Notificaciones ({count, plural, one {# nueva} other {# nuevas}})",
+    "reviewLikeMany": "y {others, plural, one {# persona más} other {# personas más}} dieron me gusta a <r>tu reseña</r> de {fragrance}",
+    "listLikeMany": "y {others, plural, one {# persona más} other {# personas más}} dieron me gusta a tu lista <l>{title}</l>",
+    "reply": "respondió en <r>la reseña de {author}</r> sobre {fragrance}, donde comentaste",
+    "othersLabel": "{count, plural, one {Y # persona más} other {Y # personas más}}"
   },
   "Theme": {
     "label": "Tema",
@@ -1604,5 +1649,23 @@
     "fewRatings": "Con {count, plural, one {solo # valoración} other {solo # valoraciones}}, la media todavía puede cambiar mucho.",
     "trend": "Evolución de la valoración",
     "trendHint": "Media de cada mes con al menos {min} valoraciones."
+  },
+  "Taste": {
+    "families": "Familias que más registra",
+    "notes": "Notas recurrentes",
+    "houses": "Casas favoritas",
+    "segments": "Tipo de casas en su colección · {count}",
+    "ratingStyle": "Cómo puntúa",
+    "style": {
+      "generous": "{name} puntúa con generosidad.",
+      "balanced": "{name} puntúa con equilibrio.",
+      "demanding": "{name} es exigente al puntuar."
+    },
+    "styleSelf": {
+      "generous": "Puntúas con generosidad.",
+      "balanced": "Puntúas con equilibrio.",
+      "demanding": "Eres exigente al puntuar."
+    },
+    "styleDetail": "Media de {avg} en {count, plural, one {# valoración} other {# valoraciones}}."
   }
 }

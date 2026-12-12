@@ -15,7 +15,8 @@ import { LogItem } from "@/features/logs/components/LogItem";
 import { getUserLogs, getUserTags } from "@/features/logs/queries";
 import { ProfileEmpty, ProfileSection } from "@/features/profiles/components/ProfileSection";
 import { loadProfile } from "@/features/profiles/load";
-import { getProfileFavorites } from "@/features/profiles/queries";
+import { TasteProfile } from "@/features/profiles/components/TasteProfile";
+import { getProfileFavorites, getProfileTaste } from "@/features/profiles/queries";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { getLikedReviewIds, getUserReviews } from "@/features/reviews/queries";
 import { Link } from "@/i18n/navigation";
@@ -50,9 +51,9 @@ export default async function ProfileOverviewPage({ params }: Props) {
   if (!profile) notFound();
 
   const viewerP = getCurrentUser();
-  // The overview shows two of each.
-  const reviewsP = getUserReviews(profile.id, 2);
-  const [t, td, tl, viewer, favorites, recent, reviews, lists, logs, tags, likedReviewIds] =
+  // The overview shows two of each; the most appreciated reviews first.
+  const reviewsP = getUserReviews(profile.id, 2, "best");
+  const [t, td, tl, viewer, favorites, recent, reviews, lists, logs, tags, likedReviewIds, taste] =
     await Promise.all([
       getTranslations("Profile"),
       getTranslations("Diary"),
@@ -71,7 +72,9 @@ export default async function ProfileOverviewPage({ params }: Props) {
           items.slice(0, 2).map((r) => r.id),
         ),
       ),
+      getProfileTaste(profile.id),
     ]);
+  const bestReviews = reviews.some((r) => r.like_count > 0);
   const isOwn = viewer?.id === profile.id;
   const base = `/${profile.username}`;
   const today = new Date().toISOString().slice(0, 10);
@@ -200,7 +203,7 @@ export default async function ProfileOverviewPage({ params }: Props) {
         {reviews.length > 0 ? (
           <ProfileSection
             id="recent-reviews"
-            title={t("reviewsTitle")}
+            title={bestReviews ? t("bestReviewsTitle") : t("reviewsTitle")}
             href={`${base}/reviews`}
             linkLabel={t("viewAllReviews")}
           >
@@ -221,6 +224,14 @@ export default async function ProfileOverviewPage({ params }: Props) {
 
       {/* --------------------------------------------------------- Sidebar */}
       <aside className="flex flex-col gap-12 lg:col-span-4">
+        {taste ? (
+          <TasteSection
+            taste={taste}
+            title={t("tasteTitle")}
+            name={isOwn ? null : profile.display_name || profile.username}
+          />
+        ) : null}
+
         <ProfileSection
           id="recent-diary"
           title={t("diaryTitle")}
@@ -269,5 +280,24 @@ export default async function ProfileOverviewPage({ params }: Props) {
         ) : null}
       </aside>
     </Container>
+  );
+}
+
+/** Renders nothing when the diary is too thin to say anything about taste. */
+async function TasteSection({
+  taste,
+  title,
+  name,
+}: {
+  taste: NonNullable<Awaited<ReturnType<typeof getProfileTaste>>>;
+  title: string;
+  name: string | null;
+}) {
+  const body = await TasteProfile({ taste, name });
+  if (!body) return null;
+  return (
+    <ProfileSection id="taste" title={title}>
+      {body}
+    </ProfileSection>
   );
 }

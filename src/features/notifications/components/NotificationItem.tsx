@@ -24,9 +24,23 @@ export async function NotificationItem({ item, isNew }: { item: Notification; is
       break;
     case "listLike": {
       href = `/lists/${item.list.id}`;
-      sentence = t.rich("listLike", {
+      sentence = t.rich(item.others.length ? "listLikeMany" : "listLike", {
         title: item.list.title,
+        others: item.others.length,
         l: (chunks) => (
+          <Link href={href} className={linkClass}>
+            {chunks}
+          </Link>
+        ),
+      });
+      break;
+    }
+    case "reply": {
+      href = `/reviews/${item.reviewId}`;
+      sentence = t.rich("reply", {
+        author: item.reviewAuthor,
+        fragrance: item.fragrance,
+        r: (chunks) => (
           <Link href={href} className={linkClass}>
             {chunks}
           </Link>
@@ -38,14 +52,18 @@ export async function NotificationItem({ item, isNew }: { item: Notification; is
     case "comment": {
       href = `/reviews/${item.review.id}`;
       const fragrance = `${item.review.fragrance.brand.name} ${item.review.fragrance.name}`;
-      sentence = t.rich(item.kind, {
-        fragrance,
-        r: (chunks) => (
-          <Link href={href} className={linkClass}>
-            {chunks}
-          </Link>
-        ),
-      });
+      sentence = t.rich(
+        item.kind === "reviewLike" && item.others.length ? "reviewLikeMany" : item.kind,
+        {
+          fragrance,
+          others: item.others.length,
+          r: (chunks) => (
+            <Link href={href} className={linkClass}>
+              {chunks}
+            </Link>
+          ),
+        },
+      );
       break;
     }
   }
@@ -63,7 +81,27 @@ export async function NotificationItem({ item, isNew }: { item: Notification; is
           {actor.is_demo ? <DemoBadge className="mr-1 align-middle" /> : null}
           {sentence}
         </p>
-        {item.kind === "comment" ? (
+        {item.others.length > 0 ? (
+          <p
+            className="flex items-center gap-1.5"
+            aria-label={t("othersLabel", { count: item.others.length })}
+          >
+            {item.others.slice(0, 6).map((other) => (
+              <Link
+                key={other.username}
+                href={`/${other.username}`}
+                title={other.display_name || other.username}
+              >
+                <Avatar
+                  url={other.avatar_url}
+                  name={other.display_name || other.username}
+                  size="sm"
+                />
+              </Link>
+            ))}
+          </p>
+        ) : null}
+        {item.kind === "comment" || item.kind === "reply" ? (
           <Link
             href={href}
             className="line-clamp-2 border-l border-line-strong pl-4 text-sm text-fg-muted hover:text-fg"

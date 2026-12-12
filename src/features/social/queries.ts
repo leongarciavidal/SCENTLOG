@@ -77,6 +77,88 @@ export async function getFeed(beforeId?: number) {
 
 export type FeedEvent = Awaited<ReturnType<typeof getFeed>>[number];
 
+export const FEED_SCOPES = ["following", "community"] as const;
+export type FeedScope = (typeof FEED_SCOPES)[number];
+/** Feed filters, each mapped to the event types it shows. */
+export const FEED_KINDS = {
+  all: null,
+  reviews: ["review"],
+  collections: ["diary_entry", "favorite"],
+  ratings: ["rating"],
+  lists: ["list"],
+  wears: ["diary_log"],
+} as const;
+export type FeedKind = keyof typeof FEED_KINDS;
+
+/** Feed for a scope (people you follow, or the whole community) and kind. */
+export async function getFeedV2({
+  scope,
+  kind,
+  before,
+}: {
+  scope: FeedScope;
+  kind: FeedKind;
+  before?: number;
+}) {
+  const supabase = await createClient();
+  const kinds = FEED_KINDS[kind];
+  const { data, error } = await supabase
+    .rpc("feed_events_v2", {
+      p_scope: scope,
+      p_kinds: kinds ? [...kinds] : undefined,
+      page_size: FEED_PAGE_SIZE,
+      before_id: before ?? undefined,
+    })
+    .select(EVENT_COLUMNS);
+  if (error) throw new Error(error.message);
+  return (data ?? []) as FeedEvent[];
+}
+
+/** How many people the user follows (an empty "following" feed explains itself). */
+export async function getFollowingCount(userId: string) {
+  const supabase = await createClient();
+  const { count } = await supabase
+    .from("follows")
+    .select("following_id", { count: "exact", head: true })
+    .eq("follower_id", userId);
+  return count ?? 0;
+}
+
+/** Same person doing the same thing several times in a row, within a few hours. */
+const GROUPABLE = new Set(["rating", "diary_entry", "diary_log", "favorite", "fragrance_like"]);
+const GROUP_WINDOW_MS = 12 * 60 * 60 * 1000;
+
+export type FeedRow = { kind: "single"; event: FeedEvent } | { kind: "group"; events: FeedEvent[] };
+
+/**
+ * Collapses runs of the same actor doing the same groupable thing ("Ana rated
+ * 6 fragrances") so one busy evening does not bury everyone else.
+ */
+export function groupFeed(events: FeedEvent[]): FeedRow[] {
+  const rows: FeedRow[] = [];
+  for (const event of events) {
+    const last = rows.at(-1);
+    const lastEvent = last?.kind === "group" ? last.events[0] : last?.event;
+    const sameStatus = (a: FeedEvent, b: FeedEvent) =>
+      a.type !== "diary_entry" || a.entry?.status === b.entry?.status;
+    if (
+      last &&
+      lastEvent &&
+      GROUPABLE.has(event.type) &&
+      event.actor_id === lastEvent.actor_id &&
+      event.type === lastEvent.type &&
+      sameStatus(event, lastEvent) &&
+      Date.parse(lastEvent.created_at) - Date.parse(event.created_at) < GROUP_WINDOW_MS
+    ) {
+      if (last.kind === "group") last.events.push(event);
+      else rows[rows.length - 1] = { kind: "group", events: [last.event, event] };
+    } else {
+      rows.push({ kind: "single", event });
+    }
+  }
+  return rows;
+}
+
 /** Activity filters on a profile, each mapped to the event types it covers. */
 export const ACTIVITY_FILTERS = {
   all: null,

@@ -304,7 +304,9 @@
     "viewAllTags": "All tags",
     "statsTitle": "Stats",
     "founder": "Founder",
-    "founderTitle": "Founder of SCENTLOG"
+    "founderTitle": "Founder of SCENTLOG",
+    "tasteTitle": "Scent profile",
+    "bestReviewsTitle": "Standout reviews"
   },
   "Settings": {
     "metaTitle": "Edit profile",
@@ -711,8 +713,8 @@
     "follow": "started following <u>{user}</u>",
     "you": "You",
     "empty": "Your feed is quiet. Follow people to see what they are wearing.",
-    "emptyHint": "Find people through the reviews on any fragrance page.",
-    "browse": "Browse fragrances",
+    "emptyHint": "Try the Community tab or look for fragrances in Discover.",
+    "browse": "Go to Discover",
     "older": "Older activity",
     "self": {
       "diary": {
@@ -736,7 +738,46 @@
     "favorite": "added <f>{fragrance}</f> to their favourites",
     "reviewLike": "liked <r>{user}’s review</r> of <f>{fragrance}</f>",
     "listLike": "liked the list <l>{title}</l>",
-    "rating": "rated <f>{fragrance}</f>"
+    "rating": "rated <f>{fragrance}</f>",
+    "introCommunity": "What is being logged, reviewed and collected across the whole community.",
+    "scopeLabel": "Which activity to see",
+    "scopes": {
+      "following": "Following",
+      "community": "Community"
+    },
+    "kindLabel": "Filter by type",
+    "kinds": {
+      "all": "All",
+      "reviews": "Reviews",
+      "collections": "Collections",
+      "ratings": "Ratings",
+      "lists": "Lists",
+      "wears": "Wears"
+    },
+    "emptyKind": "Nothing of this kind yet.",
+    "suggestTitle": "Start by following someone",
+    "suggestBody": "Their activity will show up here: what they review, collect and wear.",
+    "suggestStats": "{reviews, plural, one {# review} other {# reviews}} · {lists, plural, one {# list} other {# lists}}",
+    "seeCommunity": "See the whole community's activity",
+    "group": {
+      "you": "You",
+      "other": {
+        "rating": "rated {count} fragrances",
+        "owned": "added {count} fragrances to their collection",
+        "wishlist": "added {count} fragrances to their wishlist",
+        "diary_log": "logged {count} wears",
+        "favorite": "added {count} fragrances to their favourites",
+        "fragrance_like": "liked {count} fragrances"
+      },
+      "self": {
+        "rating": "rated {count} fragrances",
+        "owned": "added {count} fragrances to your collection",
+        "wishlist": "added {count} fragrances to your wishlist",
+        "diary_log": "logged {count} wears",
+        "favorite": "added {count} fragrances to your favourites",
+        "fragrance_like": "liked {count} fragrances"
+      }
+    }
   },
   "Lists": {
     "metaTitle": "Lists",
@@ -1261,7 +1302,7 @@
   "Notifications": {
     "metaTitle": "Notifications",
     "title": "Notifications",
-    "intro": "Who follows you and what people think of your reviews and lists.",
+    "intro": "Who follows you, what people think of your reviews and lists, and replies in conversations you joined.",
     "follow": "started following you",
     "reviewLike": "liked <r>your review</r> of {fragrance}",
     "comment": "commented on <r>your review</r> of {fragrance}",
@@ -1271,7 +1312,11 @@
     "emptyHint": "Write reviews and make lists: this is where you’ll see who reads and comments on them.",
     "discover": "Go to Discover",
     "bell": "Notifications",
-    "bellNew": "Notifications ({count, plural, one {# new} other {# new}})"
+    "bellNew": "Notifications ({count, plural, one {# new} other {# new}})",
+    "reviewLikeMany": "and {others, plural, one {# other} other {# others}} liked <r>your review</r> of {fragrance}",
+    "listLikeMany": "and {others, plural, one {# other} other {# others}} liked your list <l>{title}</l>",
+    "reply": "replied on <r>{author}'s review</r> of {fragrance}, where you commented",
+    "othersLabel": "{count, plural, one {And # other} other {And # others}}"
   },
   "Theme": {
     "label": "Theme",
@@ -1604,5 +1649,23 @@
     "fewRatings": "With {count, plural, one {only # rating} other {only # ratings}}, the average can still change a lot.",
     "trend": "Rating over time",
     "trendHint": "Monthly average, months with at least {min} ratings."
+  },
+  "Taste": {
+    "families": "Most logged families",
+    "notes": "Recurring notes",
+    "houses": "Favourite houses",
+    "segments": "Kind of houses in the collection · {count}",
+    "ratingStyle": "How they rate",
+    "style": {
+      "generous": "{name} rates generously.",
+      "balanced": "{name} rates evenly.",
+      "demanding": "{name} is a tough rater."
+    },
+    "styleSelf": {
+      "generous": "You rate generously.",
+      "balanced": "You rate evenly.",
+      "demanding": "You are a tough rater."
+    },
+    "styleDetail": "Average {avg} across {count, plural, one {# rating} other {# ratings}}."
   }
 }

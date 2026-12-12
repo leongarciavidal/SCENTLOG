@@ -956,6 +956,25 @@ isOneToOne: false
         isOneToOne: false
         isSetofReturn: true
       } },
+"feed_events_v2":
+{ Args: { "before_id"?: number,"p_kinds"?: (Database["public"]['Enums']["activity_type"])[],"p_scope"?: string,"page_size"?: number }; Returns: {
+              "actor_id": string,
+"created_at": string,
+"diary_log_id": string | null,
+"fragrance_id": string | null,
+"id": number,
+"list_id": string | null,
+"review_id": string | null,
+"target_user_id": string | null,
+"type": Database["public"]['Enums']["activity_type"],
+"user_fragrance_id": string | null
+            }[]
+                          SetofOptions: {
+        from: "*"
+        to: "activity_events"
+        isOneToOne: false
+        isSetofReturn: true
+      } },
 "fragrance_rankings":
 { Args: { "p_brand"?: string,"p_concentration"?: Database["public"]['Enums']["fragrance_concentration"],"p_family"?: string,"p_gender"?: string,"p_kind": string,"p_limit"?: number,"p_offset"?: number }; Returns: {
               "average": number,"fragrance_id": string,"score": number,"total": number,"votes": number
@@ -981,8 +1000,16 @@ isOneToOne: false
 "normalize_search":
 { Args: { "value": string }; Returns: string
                            },
+"notification_replies":
+{ Args: { "p_limit"?: number }; Returns: {
+              "actor_avatar_url": string,"actor_display_name": string,"actor_is_demo": boolean,"actor_username": string,"body": string,"brand_name": string,"created_at": string,"fragrance_name": string,"id": string,"review_author_display_name": string,"review_author_username": string,"review_id": string
+            }[]
+                           },
 "profile_origin":
 { Args: { "uid": string }; Returns: string
+                           },
+"profile_taste":
+{ Args: { "p_user_id": string }; Returns: Json
                            },
 "quick_search_brands":
 { Args: { "p_limit"?: number,"p_query": string }; Returns: {
