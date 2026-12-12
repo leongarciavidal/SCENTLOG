@@ -36,7 +36,6 @@ export function FragranceCard({
   const t = useTranslations("Fragrance");
   const format = useFormatter();
   const shown = displayRating(fragrance);
-  const td = useTranslations("Demo");
   const ratingLabel = (value: number) =>
     t("ratingLabel", {
       rating: format.number(value, { minimumFractionDigits: 1, maximumFractionDigits: 1 }),
@@ -87,9 +86,6 @@ export function FragranceCard({
             <>
               <RatingStars rating={shown.average} label={ratingLabel(shown.average)} />
               <span className="tabular-nums">{t("ratingCount", { count: shown.count })}</span>
-              {shown.demoCount > 0 ? (
-                <span className="text-[0.625rem] tracking-[0.08em] lowercase">{td("badge")}</span>
-              ) : null}
             </>
           )}
           {showReviews && fragrance.review_count > 0 ? (
