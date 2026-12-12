@@ -17,7 +17,7 @@ import {
   LAYERING_MAX_ITEMS,
   LAYERING_MIN_ITEMS,
   rebalance,
-} from "../schemas";
+} from "../constants";
 import { CompositionBar } from "./CompositionBar";
 
 export type CreatorFragrance = { id: string; name: string; brand: string; concentration: string };

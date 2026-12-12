@@ -14,8 +14,8 @@ import {
   GENDERS,
   SEGMENT_FILTERS,
   SORT_OPTIONS,
-  type CatalogueParams,
-} from "../search-params";
+} from "../catalogue-options";
+import type { CatalogueParams } from "../search-params";
 
 type Options = {
   families: { slug: string; name_en: string; name_es: string }[];

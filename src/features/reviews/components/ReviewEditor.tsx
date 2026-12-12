@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 
 import { saveReview } from "../actions";
 import type { ReviewPhoto } from "../photos";
-import { REVIEW_DIMENSIONS, type ReviewDimension } from "../schemas";
+import { REVIEW_DIMENSIONS, type ReviewDimension } from "../constants";
 import { ReviewPhotoPicker, type PhotoPickerHandle } from "./ReviewPhotoPicker";
 
 type Existing = { body: string; photos?: ReviewPhoto[] } & Record<ReviewDimension, number | null>;

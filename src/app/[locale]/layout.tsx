@@ -7,6 +7,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { hasPublishedJournal } from "@/features/journal/queries";
+import { CLIENT_NAMESPACES, pickMessages } from "@/i18n/client-messages";
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/env";
 
@@ -23,49 +24,6 @@ const inter = Inter({
   variable: "--font-inter",
   display: "swap",
 });
-
-/**
- * Translation namespaces used by Client Components ("use client"). Only these
- * are sent to the browser; Server Components read every namespace on the
- * server. When a client component starts using a new namespace, add it here.
- */
-const CLIENT_NAMESPACES = [
-  "Account",
-  "Admin",
-  "SourcesAdmin",
-  "BrandsAdmin",
-  "DemoAdmin",
-  "Auth",
-  "Banner",
-  "Catalogue",
-  "Diary",
-  "Errors",
-  "Favorites",
-  "Forms",
-  "Fragrance",
-  "Journal",
-  "JournalAdmin",
-  "Languages",
-  "Lists",
-  "Layering",
-  "Logs",
-  "Nav",
-  "Profile",
-  "QuickLog",
-  "ReviewPhotos",
-  "ProfileNav",
-  "Ratings",
-  "ReviewTranslation",
-  "Reviews",
-  "Settings",
-  "Social",
-  "Theme",
-  "Wishlist",
-] as const;
-
-function pickMessages(messages: Record<string, unknown>, keys: readonly string[]) {
-  return Object.fromEntries(keys.filter((k) => k in messages).map((k) => [k, messages[k]]));
-}
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

@@ -1,18 +1,12 @@
 import { z } from "zod";
 
-import { MAX_TAGS, normalizeTags, TAG_PATTERN } from "@/features/logs/schemas";
+import { VISIBLE_STATUSES } from "./constants";
 
-export const DIARY_STATUSES = ["owned", "tested", "wishlist", "finished"] as const;
-export type DiaryStatus = (typeof DIARY_STATUSES)[number];
-/**
- * Statuses offered in the interface. "tested" and "finished" stay in the
- * database (a review of a fragrance you don't own still needs a diary entry,
- * stored as "tested") but are not shown or selectable.
- */
-export const VISIBLE_STATUSES = ["owned", "wishlist"] as const;
-export type VisibleStatus = (typeof VISIBLE_STATUSES)[number];
-export const isVisibleStatus = (status: string): status is VisibleStatus =>
-  (VISIBLE_STATUSES as readonly string[]).includes(status);
+// Plain values and helpers live in constants.ts so client components can use
+// them without bundling zod; they are re-exported here for server code.
+export * from "./constants";
+
+import { MAX_TAGS, normalizeTags, TAG_PATTERN } from "@/features/logs/schemas";
 
 // The rating is not part of the collection form: it is saved on its own
 // (features/ratings), so editing a collection entry never changes it.

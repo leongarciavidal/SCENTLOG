@@ -99,7 +99,10 @@ export default async function BrandPage({ params, searchParams }: Props) {
       getTranslations("Fragrance"),
       getFormatter(),
       // `brand` and `segment` always come from the page, never from the URL.
-      searchCatalogue({ ...filters, brand: brand.slug, segment: undefined, note: undefined }),
+      searchCatalogue(
+        { ...filters, brand: brand.slug, segment: undefined, note: undefined },
+        { brandId: brand.id },
+      ),
       getCatalogueFilterOptions(),
       withShelves ? getBrandShelves(brand.id) : null,
       withShelves && profile.rating_count > 0

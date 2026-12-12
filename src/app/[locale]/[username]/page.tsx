@@ -49,23 +49,29 @@ export default async function ProfileOverviewPage({ params }: Props) {
   const profile = await loadProfile(username);
   if (!profile) notFound();
 
-  const [t, td, tl, viewer, favorites, recent, reviews, lists, logs, tags] = await Promise.all([
-    getTranslations("Profile"),
-    getTranslations("Diary"),
-    getTranslations("Lists"),
-    getCurrentUser(),
-    getProfileFavorites(profile.id),
-    getRecentEntries(profile.id, 4),
-    // The overview shows two of each.
-    getUserReviews(profile.id, 2),
-    getUserLists(profile.id, 3),
-    getUserLogs(profile.id, { page: 1 }),
-    getUserTags(profile.id),
-  ]);
-  const likedReviewIds = await getLikedReviewIds(
-    viewer?.id,
-    reviews.slice(0, 2).map((r) => r.id),
-  );
+  const viewerP = getCurrentUser();
+  // The overview shows two of each.
+  const reviewsP = getUserReviews(profile.id, 2);
+  const [t, td, tl, viewer, favorites, recent, reviews, lists, logs, tags, likedReviewIds] =
+    await Promise.all([
+      getTranslations("Profile"),
+      getTranslations("Diary"),
+      getTranslations("Lists"),
+      viewerP,
+      getProfileFavorites(profile.id),
+      getRecentEntries(profile.id, 4),
+      reviewsP,
+      getUserLists(profile.id, 3),
+      getUserLogs(profile.id, { page: 1 }),
+      getUserTags(profile.id),
+      // Chained on its two inputs only, so it does not wait for the whole wave.
+      Promise.all([viewerP, reviewsP]).then(([user, items]) =>
+        getLikedReviewIds(
+          user?.id,
+          items.slice(0, 2).map((r) => r.id),
+        ),
+      ),
+    ]);
   const isOwn = viewer?.id === profile.id;
   const base = `/${profile.username}`;
   const today = new Date().toISOString().slice(0, 10);

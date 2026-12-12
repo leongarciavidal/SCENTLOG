@@ -7,7 +7,7 @@ import { hasPublishedJournal } from "@/features/journal/queries";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
-import { QuickLogDialog } from "@/features/quicklog/components/QuickLog";
+import { QuickLogLazy } from "@/features/quicklog/components/QuickLogLazy";
 import { QuickLogButton } from "@/features/quicklog/components/QuickLogButton";
 import { ThemeToggleButton } from "@/features/theme/ThemeToggle";
 
@@ -103,7 +103,7 @@ export async function SiteHeader() {
           )}
         </div>
       </Container>
-      {profile ? <QuickLogDialog username={profile.username} /> : null}
+      {profile ? <QuickLogLazy username={profile.username} /> : null}
     </header>
   );
 }

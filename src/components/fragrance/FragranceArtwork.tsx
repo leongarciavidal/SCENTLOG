@@ -2,11 +2,19 @@ import Image from "next/image";
 import { ViewTransition } from "react";
 
 import { familyTint } from "@/features/lists/tones";
+import { canOptimize } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
-function isLocalUrl(url: string) {
-  return /^https?:\/\/(127\.0\.0\.1|localhost)(:|\/)/.test(url);
-}
+/**
+ * Rendered widths: grids are 2 columns on phones, 3 from sm, 4–5 from lg;
+ * "compact" posters sit 4 to a row on phones; "thumb" is a small list image.
+ */
+const SIZES = {
+  large: "(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw",
+  default: "(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw",
+  compact: "(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 25vw",
+  thumb: "96px",
+} as const;
 
 type Props = {
   name: string;
@@ -65,12 +73,10 @@ export function FragranceArtwork({
         alt={`${brand} ${name}`}
         fill
         preload={priority}
-        // Local Supabase (127.0.0.1) is blocked by Next's optimiser for
-        // security; those dev-only images are served as-is.
-        unoptimized={isLocalUrl(imageUrl)}
-        sizes={
-          size === "large" ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 25vw, 50vw"
-        }
+        // Only hosted Supabase Storage goes through the optimiser (local
+        // Supabase in development and other hosts are served as-is).
+        unoptimized={!canOptimize(imageUrl)}
+        sizes={SIZES[size]}
         className="fade-in object-cover transition-transform duration-700 ease-[var(--ease-glide)] group-hover:scale-[1.04] motion-reduce:transition-none"
       />
     </div>

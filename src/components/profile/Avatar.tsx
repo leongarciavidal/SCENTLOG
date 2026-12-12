@@ -1,5 +1,6 @@
 import Image from "next/image";
 
+import { canOptimize } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
 /** Intrinsic size hints (largest rendered size) so the browser reserves space. */
@@ -13,9 +14,9 @@ const SIZES = {
 
 /**
  * Round profile picture. Falls back to the first letter of the name.
- * Avatars are resized to 512px WebP before upload, so small avatars use a
- * plain lazy <img>; only the profile header photo (priority) goes through
- * Next's optimiser.
+ * Avatars are uploaded as 512px WebP and served through Next's optimiser at
+ * the size they are shown (a 28px avatar no longer downloads 512px). Only
+ * the profile header photo (priority) is fetched eagerly.
  */
 export function Avatar({
   url,
@@ -37,7 +38,7 @@ export function Avatar({
     className,
   );
 
-  if (url && priority) {
+  if (url && (priority || canOptimize(url))) {
     // The profile header photo is the page's main image: served through Next's
     // optimiser so it comes from our own origin (no extra connection to
     // Storage), cached at the edge and resized to the displayed size.
@@ -48,10 +49,10 @@ export function Avatar({
         width={PIXELS[size]}
         height={PIXELS[size]}
         sizes={size === "lg" ? "(min-width: 640px) 112px, 64px" : `${PIXELS[size]}px`}
-        preload
-        fetchPriority="high"
-        // Local Supabase (127.0.0.1) is blocked by the optimiser; dev only.
-        unoptimized={/^https?:\/\/(127\.0\.0\.1|localhost)(:|\/)/.test(url)}
+        preload={priority}
+        fetchPriority={priority ? "high" : undefined}
+        // Local Supabase in development and other hosts are served as-is.
+        unoptimized={!canOptimize(url)}
         className={cn(base, "object-cover")}
       />
     );

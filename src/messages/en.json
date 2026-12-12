@@ -5,7 +5,8 @@
   },
   "Common": {
     "skipToContent": "Skip to content",
-    "brandTagline": "A diary of fragrance."
+    "brandTagline": "A diary of fragrance.",
+    "loading": "Loading…"
   },
   "Nav": {
     "label": "Main",

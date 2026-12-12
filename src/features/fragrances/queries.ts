@@ -52,25 +52,38 @@ export async function getFeaturedFragrances(
 
 /**
  * One fragrance picked at random from the whole catalogue (homepage hero).
- * Two light queries: a row count (no rows transferred) and a single row at a
- * random position. Ordered by id so every position maps to exactly one row.
+ * Ordered by id so every position maps to exactly one row. The catalogue size
+ * is remembered for a few minutes by the server instance, so most visits need a
+ * single query instead of a count followed by the row (one round trip less).
  * Runs on every request: the homepage is rendered dynamically, never cached.
  */
+let catalogueSize: { count: number; at: number } | null = null;
+const CATALOGUE_SIZE_TTL = 10 * 60 * 1000;
+
 export async function getRandomFragrance(): Promise<FragranceCardData | null> {
   // Different output per request: never prerender or reuse a static render.
   await connection();
   if (!getSupabaseConfig()) return null;
   const supabase = await createClient();
+  const pick = async (count: number) => {
+    const offset = Math.floor(Math.random() * count);
+    const { data } = await supabase
+      .from("fragrances")
+      .select(FRAGRANCE_CARD_COLUMNS)
+      .order("id")
+      .range(offset, offset)
+      .maybeSingle();
+    return data;
+  };
+  if (catalogueSize && Date.now() - catalogueSize.at < CATALOGUE_SIZE_TTL) {
+    const data = await pick(catalogueSize.count);
+    // A miss means the catalogue shrank: count again below.
+    if (data) return data;
+  }
   const { count } = await supabase.from("fragrances").select("id", { count: "exact", head: true });
   if (!count) return null;
-  const offset = Math.floor(Math.random() * count);
-  const { data } = await supabase
-    .from("fragrances")
-    .select(FRAGRANCE_CARD_COLUMNS)
-    .order("id")
-    .range(offset, offset)
-    .maybeSingle();
-  return data;
+  catalogueSize = { count, at: Date.now() };
+  return pick(count);
 }
 
 // ---------------------------------------------------------------------------
@@ -85,6 +98,8 @@ function escapeLike(value: string) {
 
 export async function searchCatalogue(
   params: CatalogueParams,
+  /** Ids the caller already knows (a brand page), so no lookup is needed. */
+  known: { brandId?: string } = {},
 ): Promise<QueryResult<{ items: FragranceCardData[]; total: number; pageCount: number }>> {
   if (!getSupabaseConfig()) return { status: "unconfigured" };
   const supabase = await createClient();
@@ -96,9 +111,11 @@ export async function searchCatalogue(
       params.family
         ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
         : null,
-      params.brand
+      params.brand && !known.brandId
         ? supabase.from("brands").select("id").eq("slug", params.brand).maybeSingle()
-        : null,
+        : known.brandId
+          ? { data: { id: known.brandId } }
+          : null,
       params.note ? fragranceIdsWithNote(params.note) : null,
       params.segment && !luxury
         ? supabase.from("brands").select("id").eq("segment", params.segment)

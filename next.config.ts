@@ -82,6 +82,8 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
+    // AVIF first (smaller than WebP at the same quality), WebP as fallback.
+    formats: ["image/avif", "image/webp"],
     remotePatterns: [
       // Public files stored in a hosted Supabase project's Storage.
       { protocol: "https", hostname: "*.supabase.co", pathname: "/storage/v1/object/public/**" },

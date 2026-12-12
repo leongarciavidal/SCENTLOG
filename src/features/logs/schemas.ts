@@ -1,41 +1,10 @@
 import { z } from "zod";
 
-/** Same values as the diary_logs_occasion_valid constraint. */
-export const OCCASIONS = [
-  "daily",
-  "work",
-  "evening",
-  "date",
-  "special",
-  "sport",
-  "travel",
-  "home",
-] as const;
-export type Occasion = (typeof OCCASIONS)[number];
+import { MAX_TAGS, normalizeTags, OCCASIONS, TAG_PATTERN } from "./constants";
 
-export const TAG_PATTERN = /^[\p{Ll}\p{Nd}]+(-[\p{Ll}\p{Nd}]+)*$/u;
-export const MAX_TAGS = 10;
-
-/**
- * "Verano, noche de cena" → ["verano", "noche-de-cena"]. Lower-case, spaces
- * become hyphens, punctuation is dropped, duplicates removed.
- */
-export function normalizeTags(value: string): string[] {
-  const tags = value
-    .split(/[,;\n]+/)
-    .map((tag) =>
-      tag
-        .trim()
-        .toLocaleLowerCase("es")
-        .replace(/^#/, "")
-        .replace(/[\s_]+/g, "-")
-        .replace(/[^\p{Ll}\p{Nd}-]/gu, "")
-        .replace(/-+/g, "-")
-        .replace(/^-|-$/g, ""),
-    )
-    .filter(Boolean);
-  return [...new Set(tags)];
-}
+// Plain values and helpers live in constants.ts so client components can use
+// them without bundling zod; they are re-exported here for server code.
+export * from "./constants";
 
 const rating = z
   .string()

@@ -9,7 +9,7 @@ import { RatingInput } from "@/features/diary/components/RatingInput";
 import type { FormState } from "@/lib/forms";
 
 import { saveLog, type LogField } from "../actions";
-import { OCCASIONS } from "../schemas";
+import { OCCASIONS } from "../constants";
 
 const CONTROL =
   "h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";

@@ -1,13 +1,8 @@
 import { z } from "zod";
 
-export const REVIEW_DIMENSIONS = [
-  "longevity",
-  "projection",
-  "sillage",
-  "versatility",
-  "value",
-] as const;
-export type ReviewDimension = (typeof REVIEW_DIMENSIONS)[number];
+// Plain values and helpers live in constants.ts so client components can use
+// them without bundling zod; they are re-exported here for server code.
+export * from "./constants";
 
 /** "" → null, otherwise an integer from 1 to 5. */
 const dimension = z

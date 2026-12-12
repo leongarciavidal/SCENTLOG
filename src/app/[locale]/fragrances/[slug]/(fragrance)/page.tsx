@@ -73,6 +73,9 @@ export default async function FragrancePage({ params }: Props) {
   const [fragrance, user] = await Promise.all([getFragranceBySlug(slug), getCurrentUser()]);
   if (!fragrance) notFound();
   const uid = user?.id ?? null;
+  // What visitors see: real and demo ratings together. `rating` (real only)
+  // stays the one for structured data.
+  const shown = displayRating(fragrance);
 
   const [
     t,
@@ -99,6 +102,7 @@ export default async function FragrancePage({ params }: Props) {
     tLayering,
     communityPhotos,
     tPhotos,
+    demoDist,
   ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
@@ -125,17 +129,13 @@ export default async function FragrancePage({ params }: Props) {
     getTranslations("Layering"),
     getFragrancePhotos(fragrance.id, 12),
     getTranslations("ReviewPhotos"),
+    shown && shown.demoCount > 0 ? getDemoRatingDistribution(fragrance.id) : null,
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
   const today = new Date().toISOString().slice(0, 10);
   const description = localized(fragrance, "description", locale);
   const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);
-  // What visitors see: real and demo ratings together. `rating` (real only)
-  // stays the one for structured data.
-  const shown = displayRating(fragrance);
-  const demoDist =
-    shown && shown.demoCount > 0 ? await getDemoRatingDistribution(fragrance.id) : null;
   const shownDist = demoDist
     ? fragrance.rating_dist.map((n, i) => n + demoDist[i])
     : fragrance.rating_dist;

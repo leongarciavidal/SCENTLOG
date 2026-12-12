@@ -39,37 +39,59 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
   const { locale } = await params;
   setRequestLocale(locale as Locale);
 
-  const [t, viewer, popularLogged, topRated, reviews, lists, brands, gems, recent, people] =
-    await Promise.all([
-      getTranslations("Discover"),
-      getCurrentUser(),
-      getPopularFragrances(8),
-      getRanking({
-        kind: "best",
-        brand: null,
-        family: null,
-        concentration: null,
-        gender: null,
-        page: 1,
-      }).then((r) => r.items.slice(0, 8).map((i) => i.fragrance)),
-      getRecentReviews(4),
-      getPopularLists(6),
-      getBrandsWithCounts(),
-      getDemoHiddenGems(5),
-      getRecentReleases(5),
-      getDiscoverProfiles(8),
-    ]);
+  // Every section loads in one parallel wave. The fallbacks (demo top rated,
+  // catalogue favourites) are fetched alongside instead of after the sections
+  // they stand in for: a cheap extra query beats an extra network round trip.
+  const viewerP = getCurrentUser();
+  const reviewsP = getRecentReviews(4);
+  const [
+    t,
+    viewer,
+    popularLogged,
+    topRated,
+    reviews,
+    lists,
+    brands,
+    gems,
+    recent,
+    people,
+    demoTopAll,
+    featured,
+    liked,
+  ] = await Promise.all([
+    getTranslations("Discover"),
+    viewerP,
+    getPopularFragrances(8),
+    getRanking({
+      kind: "best",
+      brand: null,
+      family: null,
+      concentration: null,
+      gender: null,
+      page: 1,
+    }).then((r) => r.items.slice(0, 8).map((i) => i.fragrance)),
+    reviewsP,
+    getPopularLists(6),
+    getBrandsWithCounts(),
+    getDemoHiddenGems(5),
+    getRecentReleases(5),
+    getDiscoverProfiles(8),
+    getDemoTopRated(10),
+    getFeaturedFragrances(8),
+    Promise.all([viewerP, reviewsP]).then(([user, recentReviews]) =>
+      getLikedReviewIds(
+        user?.id,
+        recentReviews.status === "ok" ? recentReviews.data.map((r) => r.id) : [],
+      ),
+    ),
+  ]);
   // Real ratings first. While the community has rated too little, show what
   // the demo accounts rate highest instead (with a small "demo" mark).
-  const demoTop = topRated.length >= 4 ? [] : await getDemoTopRated(10);
+  const demoTop = topRated.length >= 4 ? [] : demoTopAll;
   // Early on, few fragrances are in diaries: fill "popular" from the catalogue.
-  const featured = popularLogged.length >= 4 ? null : await getFeaturedFragrances(8);
-  const popular = featured?.status === "ok" ? featured.data.items : popularLogged;
+  const popular =
+    popularLogged.length < 4 && featured.status === "ok" ? featured.data.items : popularLogged;
   const reviewItems = reviews.status === "ok" ? reviews.data : [];
-  const liked = await getLikedReviewIds(
-    viewer?.id,
-    reviewItems.map((r) => r.id),
-  );
   const topBrands = [...brands].sort((a, b) => b.count - a.count).slice(0, 12);
 
   return (

@@ -1,3 +1,6 @@
+import Image from "next/image";
+
+import { canOptimize } from "@/lib/images";
 import { cn } from "@/lib/utils";
 
 import type { ListCardData } from "../queries";
@@ -18,12 +21,22 @@ export function ListCover({
 }) {
   if (list.cover_image_url) {
     return (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={list.cover_image_url}
-        alt=""
-        className={cn("fade-in aspect-[3/2] w-full rounded-md object-cover", className)}
-      />
+      // Covers are uploaded at up to 1600px: resized to the shown width and
+      // loaded only when they come near the screen.
+      <div className={cn("relative aspect-[3/2] w-full overflow-hidden rounded-md", className)}>
+        <Image
+          src={list.cover_image_url}
+          alt=""
+          fill
+          unoptimized={!canOptimize(list.cover_image_url)}
+          sizes={
+            large
+              ? "(min-width: 1024px) 50vw, 100vw"
+              : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          }
+          className="fade-in object-cover"
+        />
+      </div>
     );
   }
 

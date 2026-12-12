@@ -30,7 +30,7 @@ import {
   type QuickResult,
   type QuickStatus,
 } from "../actions";
-import { QUICKLOG_EVENT } from "../open";
+import { QUICKLOG_EVENT, takeQuickLogRequest } from "../open";
 
 /** What the form does: put it in the collection, log a wear, or both. */
 export type QuickMode = "collect" | "log" | "both";
@@ -56,10 +56,6 @@ const localToday = () => {
   const pad = (n: number) => String(n).padStart(2, "0");
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 };
-
-const isTyping = (target: EventTarget | null) =>
-  target instanceof HTMLElement &&
-  (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName));
 
 /**
  * The Quick Log dialog. Mounted once (in the header) for signed-in users;
@@ -100,29 +96,16 @@ export function QuickLogDialog({ username }: { username: string }) {
 
   const close = useCallback(() => dialogRef.current?.close(), []);
 
-  // Open from any trigger button, or with the "L" key.
+  // Open from any trigger button or the "L" key (see QuickLogLazy).
   useEffect(() => {
-    const onOpen = () => open();
-    const onKey = (event: KeyboardEvent) => {
-      if (
-        event.key.toLowerCase() !== "l" ||
-        event.metaKey ||
-        event.ctrlKey ||
-        event.altKey ||
-        event.repeat ||
-        isTyping(event.target) ||
-        dialogRef.current?.open
-      )
-        return;
-      event.preventDefault();
+    const onOpen = () => {
+      takeQuickLogRequest();
       open();
     };
     window.addEventListener(QUICKLOG_EVENT, onOpen);
-    window.addEventListener("keydown", onKey);
-    return () => {
-      window.removeEventListener(QUICKLOG_EVENT, onOpen);
-      window.removeEventListener("keydown", onKey);
-    };
+    // A trigger pressed while this code was still loading.
+    if (takeQuickLogRequest()) open();
+    return () => window.removeEventListener(QUICKLOG_EVENT, onOpen);
   }, [open]);
 
   // Debounced, cached search, run from the input's change event. Late

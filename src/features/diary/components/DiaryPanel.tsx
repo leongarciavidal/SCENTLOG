@@ -15,7 +15,7 @@ import {
   VISIBLE_STATUSES,
   type DiaryStatus,
   type VisibleStatus,
-} from "../schemas";
+} from "../constants";
 
 type Entry = {
   status: DiaryStatus;

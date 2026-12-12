@@ -5,7 +5,8 @@
   },
   "Common": {
     "skipToContent": "Saltar al contenido",
-    "brandTagline": "Un diario de perfumes."
+    "brandTagline": "Un diario de perfumes.",
+    "loading": "Cargando…"
   },
   "Nav": {
     "label": "Principal",

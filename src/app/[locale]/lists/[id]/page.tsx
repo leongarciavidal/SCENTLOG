@@ -64,15 +64,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ListPage({ params }: Props) {
   const { locale, id } = await params;
   setRequestLocale(locale as Locale);
-  const list = await load(id);
-  if (!list) notFound();
-
-  const [t, format, viewer, items] = await Promise.all([
+  // The list and its items load together (items are only read once the
+  // list itself is known to exist and be visible).
+  const valid = z.uuid().safeParse(id).success;
+  const [list, t, format, viewer, items] = await Promise.all([
+    load(id),
     getTranslations("Lists"),
     getFormatter(),
     getCurrentUser(),
-    getListItems(list.id),
+    valid ? getListItems(id) : [],
   ]);
+  if (!list) notFound();
   const [liked, ratings] = await Promise.all([
     hasLikedList(viewer?.id, list.id),
     getCreatorRatings(

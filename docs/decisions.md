@@ -116,11 +116,13 @@ A short log of the important choices and why they were made.
 
 **SEO.** Every public page has its own canonical URL and hreflang alternates (`lib/seo.ts`). There is a sitemap (hourly), robots rules that keep private pages out of search, a default Open Graph image per language and page-specific Open Graph data.
 
-**No route-level `loading.tsx`.** Streaming the page before `notFound()` runs turned real 404s into 200s, so correct status codes won over a loading bar.
+**Loading placeholders, real 404s.** Discover, the catalogue, fragrance, brand and profile pages have a `loading.tsx` skeleton, so navigation responds at once. Streaming a placeholder before `notFound()` would turn real 404s into 200s, so the existence check lives in a layout above the placeholder (`fragrances/[slug]/layout.tsx`, `brands/[slug]/layout.tsx`; profiles already did this). The lookup is cached per request, so the page does not query again. There is no generic skeleton for every page: on short pages it made the footer jump.
 
 **Accessibility.** axe (WCAG 2.1 AA) runs on 21 pages in the e2e suite. The faint text colour was raised to `#8f8a80` (≥ 4.8:1 contrast on every surface).
 
 **Performance.** Measured on a throttled mid-range phone, LCP is under 1 s on key pages, with CLS 0 and about 40 KB transferred after the first visit. No changes needed.
+
+**Performance pass (December 2026).** Every page loads its data in as few database round trips as possible: independent queries run together, and follow-up queries are chained only on their own inputs. Client code avoids zod (plain constants live in `constants.ts` / `catalogue-options.ts`). The Quick Log dialog loads after the page, and admin-only translations are sent only by the admin layout. Images are resized to their shown size (`lib/images.ts`, AVIF/WebP). The catalogue's default order uses its own index.
 
 **Emails.** Auth emails are branded and bilingual (`supabase/templates`), with the language picked from the user's sign-up locale.
 
