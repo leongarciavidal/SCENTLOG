@@ -7,7 +7,7 @@ import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
 import { Container } from "@/components/ui/Container";
 import { Pagination } from "@/components/ui/Pagination";
 import { RatingStars } from "@/components/ui/RatingStars";
-import { BrandLogo } from "@/features/brands/components/BrandLogo";
+import { BrandHeading } from "@/features/brands/components/BrandHeading";
 import { resolveBrandLogo } from "@/features/brands/logo";
 import { CatalogueFilters } from "@/features/fragrances/components/CatalogueFilters";
 import {
@@ -212,17 +212,8 @@ export default async function BrandPage({ params, searchParams }: Props) {
                 <p className="eyebrow text-accent">
                   {isSegment(brand.segment) ? tf(`segments.${brand.segment}`) : t("eyebrow")}
                 </p>
-                {/* Name, and the brand's logo to its right (below it when there is no room). */}
-                <div className="flex flex-wrap items-center gap-x-8 gap-y-5 sm:gap-x-10">
-                  <h1 className="text-display leading-none text-balance">{brand.name}</h1>
-                  {logo ? (
-                    <BrandLogo
-                      key={logo.onLight}
-                      logo={logo}
-                      className="h-8 max-w-40 sm:h-10 sm:max-w-52 lg:h-12 lg:max-w-60"
-                    />
-                  ) : null}
-                </div>
+                {/* The logo when there is one, the written name otherwise. */}
+                <BrandHeading name={brand.name} logo={logo} />
               </div>
 
               <ul className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-fg-muted">

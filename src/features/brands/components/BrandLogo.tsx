@@ -10,7 +10,37 @@ type Props = {
   logo: BrandLogoData;
   /** Height and max width of the logo box (the width follows the logo's own ratio). */
   className?: string;
+  /**
+   * Size each logo by its proportions instead of by height alone, so a long
+   * wordmark and a square emblem look equally present (see opticalWidth).
+   * The box keeps the height given by className; the logo is centred in it.
+   */
+  optical?: boolean;
+  /** Called once when there is no logo to show (both versions failed). */
+  onMissing?: () => void;
 };
+
+/**
+ * Optical sizing: every logo covers roughly the same AREA, so its height
+ * shrinks as it gets wider (h = sqrt(area / ratio)). Clamped so a square
+ * emblem never outgrows the box and a very long wordmark stays legible.
+ * Values in px at desktop size; the CSS variable --logo-scale shrinks them on
+ * small screens, and max-width: 100% keeps any logo inside its column.
+ */
+const OPTICAL_AREA = 56 * 56 * 6; // a 6:1 wordmark ends up 56px tall
+const OPTICAL_MAX_HEIGHT = 104;
+const OPTICAL_MAX_WIDTH = 440;
+
+export function opticalWidth(ratio: number): number {
+  const height = Math.min(Math.sqrt(OPTICAL_AREA / ratio), OPTICAL_MAX_HEIGHT);
+  return Math.round(Math.min(height * ratio, OPTICAL_MAX_WIDTH));
+}
+
+function ratioOf(img: HTMLImageElement): number | null {
+  return img.naturalWidth > 0 && img.naturalHeight > 0
+    ? img.naturalWidth / img.naturalHeight
+    : null;
+}
 
 /**
  * A brand's logo, sized by height so it keeps its original proportions.
@@ -24,8 +54,12 @@ type Props = {
  * The images load straight from their source (no next/image optimizer):
  * Brandfetch requires hotlinking, and official files are small SVG/PNG.
  */
-export function BrandLogo({ logo, className }: Props) {
+export function BrandLogo({ logo, className, optical = false, onMissing }: Props) {
   const [missing, setMissing] = useState(false);
+  const [ratio, setRatio] = useState<{ light: number | null; dark: number | null }>({
+    light: null,
+    dark: null,
+  });
   const [darkSrc, setDarkSrc] = useState(logo.onDark);
   const [whiten, setWhiten] = useState(logo.whitenOnDark);
   const [loaded, setLoaded] = useState({ light: false, dark: false });
@@ -43,24 +77,43 @@ export function BrandLogo({ logo, className }: Props) {
     }
   }, [darkSrc, logo.onLight]);
 
+  const onLoad = useCallback((img: HTMLImageElement, which: "light" | "dark") => {
+    setLoaded((state) => ({ ...state, [which]: true }));
+    setRatio((state) => ({ ...state, [which]: ratioOf(img) }));
+  }, []);
+
   // An image can finish (or fail) before React attaches its handlers.
   useEffect(() => {
     const check = (img: HTMLImageElement | null, which: "light" | "dark") => {
       if (!img || !img.complete || !img.currentSrc) return;
-      if (img.naturalWidth > 0) setLoaded((state) => ({ ...state, [which]: true }));
+      if (img.naturalWidth > 0) onLoad(img, which);
       else if (which === "light") onLightError();
       else onDarkError();
     };
     check(lightRef.current, "light");
     check(darkRef.current, "dark");
-  }, [onLightError, onDarkError]);
+  }, [onLightError, onDarkError, onLoad]);
+
+  useEffect(() => {
+    if (missing) onMissing?.();
+  }, [missing, onMissing]);
 
   if (missing) return null;
 
-  const image = "block h-full w-auto max-w-full object-contain transition-opacity duration-500";
+  const image = optical
+    ? "block h-auto max-h-full max-w-full object-contain transition-opacity duration-500"
+    : "block h-full w-auto max-w-full object-contain transition-opacity duration-500";
+  // Until its proportions are known a logo stays invisible, so it never jumps.
+  const sized = (which: "light" | "dark") => {
+    const value = ratio[which];
+    return optical && value
+      ? { width: `calc(${opticalWidth(value)}px * var(--logo-scale, 1))` }
+      : undefined;
+  };
   return (
     <span
-      // The brand's name is written right next to it: the logo is decorative.
+      // The brand's name is always in the text next to it (visible or for
+      // screen readers): the logo itself is decorative.
       aria-hidden="true"
       className={cn("brand-logo flex shrink-0 items-center", className)}
     >
@@ -72,8 +125,9 @@ export function BrandLogo({ logo, className }: Props) {
         loading="lazy"
         decoding="async"
         referrerPolicy="strict-origin-when-cross-origin"
-        onLoad={() => setLoaded((state) => ({ ...state, light: true }))}
+        onLoad={(event) => onLoad(event.currentTarget, "light")}
         onError={onLightError}
+        style={sized("light")}
         className={cn("brand-logo-on-light", image, loaded.light ? "opacity-100" : "opacity-0")}
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -84,8 +138,9 @@ export function BrandLogo({ logo, className }: Props) {
         loading="lazy"
         decoding="async"
         referrerPolicy="strict-origin-when-cross-origin"
-        onLoad={() => setLoaded((state) => ({ ...state, dark: true }))}
+        onLoad={(event) => onLoad(event.currentTarget, "dark")}
         onError={onDarkError}
+        style={sized("dark")}
         className={cn(
           "brand-logo-on-dark",
           image,

@@ -127,8 +127,8 @@ test("brand index and Spanish fragrance page", async ({ page }) => {
   expect(await page.locator("main li").count()).toBeGreaterThanOrEqual(109);
 
   await page.goto("/es/fragrances/chanel-no-5-edp");
-  await expect(page.getByText("Salida")).toBeVisible();
-  await expect(page.getByText("Corazón")).toBeVisible();
+  await expect(page.getByText("Salida", { exact: true })).toBeVisible();
+  await expect(page.getByText("Corazón", { exact: true })).toBeVisible();
   await expect(page.getByText("Fondo", { exact: true })).toBeVisible();
   await expect(page.getByRole("link", { name: "Aldehídos" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Floral aldehídica" })).toBeVisible();
