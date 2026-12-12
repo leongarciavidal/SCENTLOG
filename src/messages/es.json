@@ -32,7 +32,8 @@
     "demoAdmin": "Contenido demo",
     "rankings": "Rankings",
     "notifications": "Notificaciones",
-    "layering": "Layering"
+    "layering": "Layering",
+    "wrapped": "Tu año en perfume"
   },
   "Home": {
     "heroEyebrow": "Un diario de perfumes",
@@ -1680,5 +1681,56 @@
       "demanding": "Eres exigente al puntuar."
     },
     "styleDetail": "Media de {avg} en {count, plural, one {# valoración} other {# valoraciones}}."
+  },
+  "Wrapped": {
+    "metaTitle": "Tu {year} en perfume",
+    "eyebrow": "SCENTLOG Wrapped · {year}",
+    "otherYears": "Otros años",
+    "thinTitle": "Tu año aún se está escribiendo",
+    "thinBody": "Para contar tu año necesitamos al menos {min} registros (perfumes añadidos, valoraciones, reseñas o usos). Llevas {done}. Todo lo que aparece aquí sale solo de tu diario.",
+    "thinCta": "Explorar perfumes",
+    "coverTitle": "Tu {year} en perfume",
+    "coverBody": "{name}, este año pasaron por tu diario {count, plural, one {# perfume} other {# perfumes}}. Esto es lo que cuentan.",
+    "scroll": "Desliza para verlo ↓",
+    "activityEyebrow": "Tu actividad",
+    "activityTitle": "{months, plural, one {Un mes} other {# meses}} oliendo, apuntando y decidiendo.",
+    "figures": {
+      "added": "{count, plural, one {perfume añadido} other {perfumes añadidos}}",
+      "rated": "{count, plural, one {valoración} other {valoraciones}}",
+      "reviews": "{count, plural, one {reseña} other {reseñas}}",
+      "wears": "{count, plural, one {uso registrado} other {usos registrados}}",
+      "wishlisted": "{count, plural, one {deseo nuevo} other {deseos nuevos}}",
+      "lists": "{count, plural, one {lista creada} other {listas creadas}}"
+    },
+    "peak": "Tu mes más activo fue {month}.",
+    "discoveriesEyebrow": "Descubrimientos",
+    "discoveriesTitle": "{count, plural, one {Un perfume} other {# perfumes}} pasaron por tus manos.",
+    "firstAdded": "El primero del año",
+    "lastAdded": "El más reciente",
+    "profileEyebrow": "Tu perfil olfativo",
+    "profileTitle": "Tu familia del año: {family}.",
+    "notes": "Las notas que más se repitieron",
+    "housesEyebrow": "Tus casas",
+    "housesTitle": "{house} fue tu casa del año.",
+    "houseCount": "{count, plural, one {# perfume} other {# perfumes}}",
+    "highlightsEyebrow": "Lo más destacado",
+    "highlightsTitle": "Lo que más te gustó y lo que más llevaste.",
+    "bestRated": "Tus mejores valoraciones",
+    "bestRatedAvg": "Tus mejores valoraciones · media del año {avg}",
+    "mostWorn": "Lo que más llevaste · {days, plural, one {# día} other {# días}} con perfume",
+    "occasion": "sobre todo para {occasion}",
+    "timesWorn": "{count, plural, one {# vez} other {# veces}}",
+    "closingEyebrow": "Tu tarjeta",
+    "closingTitle": "Tu {year}, en una imagen.",
+    "closingBody": "Solo tú la ves. Se descarga o se comparte únicamente si tú lo decides; SCENTLOG no publica nada por ti.",
+    "share": {
+      "preview": "Vista previa de tu tarjeta del año",
+      "download": "Descargar imagen",
+      "share": "Compartir",
+      "text": "Mi {year} en perfume · SCENTLOG",
+      "preparing": "Preparando…",
+      "failed": "No se pudo compartir. Prueba a descargar la imagen."
+    },
+    "housesTie": "Las casas que exploraste."
   }
 }

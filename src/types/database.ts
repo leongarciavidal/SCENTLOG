@@ -1057,6 +1057,12 @@ isOneToOne: false
                            },
 "tags_are_valid":
 { Args: { "tags": (string)[] }; Returns: boolean
+                           },
+"wrapped_year":
+{ Args: { "p_year": number }; Returns: Json
+                           },
+"wrapped_years":
+{ Args: Record<PropertyKey, never>; Returns: (number)[]
                            }
           }
           Enums: {

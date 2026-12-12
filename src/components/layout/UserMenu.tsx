@@ -59,6 +59,9 @@ export async function UserMenu({
         <Link href={`/${username}/lists`} className={itemClass}>
           {t("myLists")}
         </Link>
+        <Link href="/wrapped" className={itemClass}>
+          {t("wrapped")}
+        </Link>
         <Link href="/settings/profile" className={itemClass}>
           {t("settings")}
         </Link>
