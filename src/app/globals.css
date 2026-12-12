@@ -500,6 +500,27 @@
     animation-delay: calc(var(--i, 0) * 45ms);
   }
 
+  /* Small pill link (filters, facets, search shortcuts). */
+  .chip {
+    border: 1px solid var(--color-line-strong);
+    border-radius: 9999px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: var(--color-fg-muted);
+  }
+  .chip:hover,
+  .chip:focus-visible {
+    border-color: var(--color-accent);
+    color: var(--color-fg);
+  }
+
+  /* Instant results drop in under their field. */
+  .results-in {
+    animation: menu-in var(--duration-state) var(--ease-out-soft);
+    transform-origin: top center;
+  }
+
   /* Loading placeholder. */
   .skeleton {
     background: linear-gradient(

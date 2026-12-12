@@ -1,14 +1,19 @@
 // Fails when a Client Component ("use client") uses a translation namespace
-// that the locale layout does not send to the browser (CLIENT_NAMESPACES).
+// that the layouts do not send to the browser (CLIENT_NAMESPACES).
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
-const layout = readFileSync("src/app/[locale]/layout.tsx", "utf8");
-const listed = new Set(
-  [...(layout.match(/CLIENT_NAMESPACES = \[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map(
-    (m) => m[1],
-  ),
-);
+// Lists live in src/i18n/client-messages.ts. Admin-only namespaces are sent by
+// the admin layout, so they count as listed too.
+const source = readFileSync("src/i18n/client-messages.ts", "utf8");
+const names = (constant) =>
+  [
+    ...(source.match(new RegExp(`${constant} = \\[([\\s\\S]*?)\\]`))?.[1] ?? "").matchAll(
+      /"([^"]+)"/g,
+    ),
+  ].map((m) => m[1]);
+const listed = new Set([...names("CLIENT_NAMESPACES"), ...names("ADMIN_NAMESPACES")]);
+if (listed.size === 0) throw new Error("Could not read CLIENT_NAMESPACES");
 
 function* files(dir) {
   for (const name of readdirSync(dir)) {

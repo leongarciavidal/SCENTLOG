@@ -7,6 +7,7 @@ import { Pagination } from "@/components/ui/Pagination";
 import { CatalogueFilters } from "@/features/fragrances/components/CatalogueFilters";
 import {
   getCatalogueFilterOptions,
+  getFuzzyMatches,
   getNoteBySlug,
   searchCatalogue,
 } from "@/features/fragrances/queries";
@@ -14,7 +15,7 @@ import { catalogueQuery, parseCatalogueParams } from "@/features/fragrances/sear
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/seo";
-import { localized } from "@/lib/localized";
+import { countryName, localized } from "@/lib/localized";
 
 export async function generateMetadata({
   params,
@@ -43,6 +44,46 @@ export default async function CataloguePage({
     filters.note ? getNoteBySlug(filters.note) : null,
   ]);
   const activeLocale = await getLocale();
+  // Nothing word for word: offer close matches (typos) instead of a dead end.
+  const fuzzy =
+    result.status === "ok" && result.data.items.length === 0 && filters.q
+      ? await getFuzzyMatches(filters.q)
+      : [];
+  // Filters set from Discover (no select of their own): removable chips.
+  const chips = [
+    filters.note
+      ? {
+          key: "note",
+          label: t("noteFilter", {
+            note: note ? (localized(note, "name", activeLocale) ?? filters.note) : filters.note,
+          }),
+          href: catalogueQuery({ ...filters, note: undefined, page: 1 }),
+        }
+      : null,
+    filters.country
+      ? {
+          key: "country",
+          label: t("countryFilter", {
+            country: countryName(filters.country, activeLocale) ?? filters.country,
+          }),
+          href: catalogueQuery({ ...filters, country: undefined, page: 1 }),
+        }
+      : null,
+    filters.season
+      ? {
+          key: "season",
+          label: t(`seasonFilter.${filters.season}`),
+          href: catalogueQuery({ ...filters, season: undefined, page: 1 }),
+        }
+      : null,
+    filters.time
+      ? {
+          key: "time",
+          label: t(`timeFilter.${filters.time}`),
+          href: catalogueQuery({ ...filters, time: undefined, page: 1 }),
+        }
+      : null,
+  ].filter((chip) => chip !== null);
 
   return (
     <Container className="py-10 sm:py-12">
@@ -60,19 +101,26 @@ export default async function CataloguePage({
 
       <div className="mb-12 flex flex-col gap-5">
         <CatalogueFilters key={JSON.stringify(filters)} params={filters} options={options} />
-        {filters.note ? (
-          <Link
-            href={`/fragrances${catalogueQuery({ ...filters, note: undefined, page: 1 })}`}
-            aria-label={t("removeFilter")}
-            className="inline-flex items-center gap-3 self-start bg-fg px-3 py-1.5 text-sm text-canvas transition-colors hover:bg-accent"
-          >
-            {t("noteFilter", {
-              note: note ? (localized(note, "name", activeLocale) ?? filters.note) : filters.note,
-            })}
-            <span aria-hidden="true" className="opacity-70">
-              ×
-            </span>
-          </Link>
+        {chips.length > 0 ? (
+          <ul className="flex flex-wrap gap-2">
+            {chips.map((chip) => (
+              <li key={chip.key}>
+                <Link
+                  href={`/fragrances${chip.href}`}
+                  aria-label={`${t("removeFilter")}: ${chip.label}`}
+                  className="inline-flex items-center gap-3 bg-fg px-3 py-1.5 text-sm text-canvas transition-colors hover:bg-accent"
+                >
+                  {chip.label}
+                  <span aria-hidden="true" className="opacity-70">
+                    ×
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+        {filters.season || filters.time ? (
+          <p className="max-w-2xl text-xs text-fg-faint">{t("wearHint")}</p>
         ) : null}
       </div>
 
@@ -83,10 +131,28 @@ export default async function CataloguePage({
       ) : null}
 
       {result.status === "ok" && result.data.items.length === 0 ? (
-        <div className="flex flex-col gap-3 py-10">
-          <p className="text-h3 text-fg-muted">{t("empty")}</p>
-          <p className="text-sm text-fg-faint">{t("emptyHint")}</p>
-        </div>
+        fuzzy.length > 0 ? (
+          <div className="flex flex-col gap-8">
+            <div className="flex flex-col gap-2 border-l-2 border-accent pl-4">
+              <p className="text-h3 text-fg">{t("fuzzyTitle", { query: filters.q })}</p>
+              <p className="text-sm text-fg-muted">{t("fuzzyHint")}</p>
+            </div>
+            <FragranceGrid items={fuzzy} morph={false} />
+          </div>
+        ) : (
+          <div className="flex flex-col gap-4 py-10">
+            <p className="text-h3 text-fg-muted">{t("empty")}</p>
+            <p className="text-sm text-fg-faint">{t("emptyHint")}</p>
+            <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <Link href="/fragrances" className="link-underline text-fg-muted">
+                {t("clear")}
+              </Link>
+              <Link href="/discover" className="link-underline text-fg-muted">
+                {t("emptyDiscover")}
+              </Link>
+            </p>
+          </div>
+        )
       ) : null}
 
       {result.status === "ok" && result.data.items.length > 0 ? (

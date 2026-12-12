@@ -349,7 +349,8 @@
       "rating": "Highest rated",
       "reviews": "Most reviewed",
       "newest": "Newest",
-      "az": "A–Z"
+      "az": "A–Z",
+      "added": "Recently added"
     },
     "clear": "Clear filters",
     "noteFilter": "Note: {note}",
@@ -367,7 +368,22 @@
     "gender": "Marketed for",
     "allGenders": "Any",
     "line": "Line",
-    "allLines": "All lines"
+    "allLines": "All lines",
+    "countryFilter": "Country: {country}",
+    "seasonFilter": {
+      "spring": "Spring",
+      "summer": "Summer",
+      "autumn": "Autumn",
+      "winter": "Winter"
+    },
+    "timeFilter": {
+      "day": "Daytime",
+      "night": "Night"
+    },
+    "wearHint": "From review votes: at least two people and half of those who voted.",
+    "fuzzyTitle": "Nothing matches “{query}” exactly. Did you mean:",
+    "fuzzyHint": "Close matches, in case of a typo.",
+    "emptyDiscover": "Go to Discover"
   },
   "FragrancePage": {
     "by": "by",
@@ -807,12 +823,12 @@
   },
   "Discover": {
     "metaTitle": "Discover",
-    "metaDescription": "Popular and highly rated fragrances, recent reviews and lists from the SCENTLOG community.",
+    "metaDescription": "Discover fragrances without knowing what you are after: recommendations from your taste, what the community is wearing, and exploring by family, note, house, country and concentration.",
     "eyebrow": "Discover",
-    "title": "What the community is wearing",
-    "popular": "Popular this season",
-    "popularHint": "Most logged in diaries",
-    "topRated": "Highest rated",
+    "title": "Your next fragrance is here",
+    "popular": "Most logged",
+    "popularHint": "The fragrances that appear most in community diaries",
+    "topRated": "Top rated by the community",
     "topRatedHint": "Community Bayesian score",
     "reviews": "Recent reviews",
     "lists": "Popular lists",
@@ -827,10 +843,73 @@
     "people": "Profiles to explore",
     "peopleHint": "Collections, reviews and lists to browse",
     "personStats": "{reviews, plural, one {# review} other {# reviews}} · {lists, plural, one {# list} other {# lists}} · {collection} in collection",
-    "gems": "Hidden gems",
-    "gemsHint": "Highly rated, away from the big houses",
+    "gems": "Little-known gems",
+    "gemsHint": "Average of 4 or more from at least 3 ratings, and still in few diaries",
     "recent": "Recent releases",
-    "recentHint": "By release year, from the catalogue"
+    "recentHint": "By release year, from the catalogue",
+    "lead": "Search by name, house or note, let your ratings recommend for you, or explore the catalogue by what you love to smell.",
+    "week": "Popular this week",
+    "weekHint": "Different people who logged, rated or reviewed them in the last 7 days",
+    "reviewed": "Most reviewed lately",
+    "reviewedHint": "Reviews published in the last 30 days",
+    "rising": "Gaining momentum",
+    "risingHint": "More people in the last 14 days than in the 14 before",
+    "collected": "Most collected",
+    "collectedHint": "In the most public collections (bottles people own)",
+    "risingBrands": "Houses gaining interest",
+    "risingBrandsHint": "Houses with more people active on their fragrances in the last 14 days than in the 14 before",
+    "gemsDemoHint": "An example from the demo accounts' ratings while real ones arrive",
+    "added": "New to the catalogue",
+    "addedHint": "The latest fragrances added to SCENTLOG",
+    "meta": {
+      "week": "{count, plural, one {# person} other {# people}} this week",
+      "reviewed": "{count, plural, one {# review} other {# reviews}} this month",
+      "rising": "{count, plural, one {# person} other {# people}} · was {prev}",
+      "collected": "In {count, plural, one {# collection} other {# collections}}",
+      "added": "Added {date}"
+    },
+    "waitingTitle": "Sections arriving with the community",
+    "waitingBody": "We only use real activity. These sections will appear once there is enough data for them to mean something: {sections}.",
+    "forYou": {
+      "title": "For you",
+      "hint": "From your high ratings, your collection and your top four. Only fragrances you have not logged yet.",
+      "signedOutTitle": "Recommendations from your taste",
+      "signedOutBody": "Rate a few fragrances and SCENTLOG will suggest others with the notes, families and houses you already like — and say why.",
+      "signUp": "Create account",
+      "logIn": "I have an account",
+      "needMoreTitle": "Almost ready to recommend",
+      "needMoreBody": "Rate 4 or more, add to your collection or pick your favourites: {missing, plural, one {# more fragrance} other {# more fragrances}} to get started.",
+      "progress": "{count} of {total} fragrances",
+      "noneTitle": "No clear matches yet",
+      "noneBody": "Your fragrances have little note or family data in the catalogue. Rate a few more and we will try again.",
+      "browse": "Explore the catalogue",
+      "because": {
+        "note": "Shares {note} with {seed}",
+        "family": "{family}, like {seed}",
+        "accord": "{accord} accord, like {seed}",
+        "brand": "By {brand}, like {seed}"
+      }
+    },
+    "explore": {
+      "title": "Explore by what you like",
+      "hint": "Each entry opens the catalogue filtered. Figures are fragrances in the catalogue.",
+      "families": "Olfactive family",
+      "notes": "Key notes",
+      "houses": "Type of house",
+      "allHouses": "All houses",
+      "countries": "House country",
+      "concentration": "Concentration",
+      "wear": "When to wear it",
+      "wearEmpty": "Season and day or night come from review votes. They will appear once at least two people agree on a fragrance.",
+      "wearOptions": {
+        "spring": "Spring",
+        "summer": "Summer",
+        "autumn": "Autumn",
+        "winter": "Winter",
+        "day": "Daytime",
+        "night": "Night"
+      }
+    }
   },
   "Account": {
     "dataTitle": "Your data",
@@ -1476,5 +1555,15 @@
       "rateLimited": "Too many uploads in a row. Wait a moment.",
       "unknown": "A photo could not be uploaded. Please try again."
     }
+  },
+  "DiscoverSearch": {
+    "label": "Search fragrances, houses or notes",
+    "placeholder": "Try “Aventus”, “Montale” or “vanilla”",
+    "status": "{count, plural, =0 {No results} one {# result} other {# results}}",
+    "house": "House",
+    "note": "Note",
+    "empty": "Nothing looks like “{query}”.",
+    "emptyHint": "Try the house name, a note or fewer words.",
+    "all": "See all results for “{query}”"
   }
 }

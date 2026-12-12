@@ -4,8 +4,10 @@ import {
   ACCORDS,
   CONCENTRATIONS,
   GENDERS,
+  SEASONS,
   SEGMENT_FILTERS,
   SORT_OPTIONS,
+  TIMES,
 } from "./catalogue-options";
 
 // Plain values and helpers live in catalogue-options.ts so client components can use
@@ -31,6 +33,14 @@ const catalogueSchema = z.object({
   segment: z.enum(SEGMENT_FILTERS).optional().catch(undefined),
   accord: z.enum(ACCORDS).optional().catch(undefined),
   gender: z.enum(GENDERS).optional().catch(undefined),
+  /** Brand country, ISO 3166-1 alpha-2 (as stored on brands). */
+  country: z
+    .string()
+    .regex(/^[A-Z]{2}$/)
+    .optional()
+    .catch(undefined),
+  season: z.enum(SEASONS).optional().catch(undefined),
+  time: z.enum(TIMES).optional().catch(undefined),
   sort: z.enum(SORT_OPTIONS).catch("popular"),
   page: z.coerce.number().int().min(1).max(1000).catch(1),
 });
@@ -50,6 +60,9 @@ export function parseCatalogueParams(raw: Record<string, string | string[] | und
     segment: first(raw.segment) || undefined,
     accord: first(raw.accord) || undefined,
     gender: first(raw.gender) || undefined,
+    country: first(raw.country)?.toUpperCase() || undefined,
+    season: first(raw.season) || undefined,
+    time: first(raw.time) || undefined,
     sort: first(raw.sort) ?? "popular",
     page: first(raw.page) ?? 1,
   });
@@ -68,6 +81,9 @@ export function catalogueQuery(params: Partial<CatalogueParams>): string {
   if (params.segment) search.set("segment", params.segment);
   if (params.accord) search.set("accord", params.accord);
   if (params.gender) search.set("gender", params.gender);
+  if (params.country) search.set("country", params.country);
+  if (params.season) search.set("season", params.season);
+  if (params.time) search.set("time", params.time);
   if (params.sort && params.sort !== "popular") search.set("sort", params.sort);
   if (params.page && params.page > 1) search.set("page", String(params.page));
   const value = search.toString();

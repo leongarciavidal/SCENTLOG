@@ -11,6 +11,7 @@ export const CLIENT_NAMESPACES = [
   "Banner",
   "Catalogue",
   "Diary",
+  "DiscoverSearch",
   "Errors",
   "Favorites",
   "Forms",

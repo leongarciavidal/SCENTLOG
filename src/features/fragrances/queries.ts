@@ -11,7 +11,7 @@ import { normalizeSearch, type CatalogueParams } from "./search-params";
 
 /** Columns needed to render a FragranceCard. */
 export const FRAGRANCE_CARD_COLUMNS = `
-  id, slug, name, concentration, release_year, image_url, rating_avg, rating_count, review_count,
+  id, slug, name, concentration, release_year, image_url, rating_avg, rating_count, review_count, created_at,
   demo_rating_avg, demo_rating_count,
   brand:brands!inner ( name, slug ),
   family:fragrance_families ( slug, name_en, name_es )
@@ -106,32 +106,44 @@ export async function searchCatalogue(
 
   // Filters by slug are resolved to ids first (small lookups, all indexed).
   const luxury = params.segment === "luxury";
-  const [family, brand, noteIds, segmentBrands, line, privateLines, collection] = await Promise.all(
-    [
-      params.family
-        ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
+  const [
+    family,
+    brand,
+    noteIds,
+    segmentBrands,
+    line,
+    privateLines,
+    collection,
+    countryBrands,
+    wearIds,
+  ] = await Promise.all([
+    params.family
+      ? supabase.from("fragrance_families").select("id").eq("slug", params.family).maybeSingle()
+      : null,
+    params.brand && !known.brandId
+      ? supabase.from("brands").select("id").eq("slug", params.brand).maybeSingle()
+      : known.brandId
+        ? { data: { id: known.brandId } }
         : null,
-      params.brand && !known.brandId
-        ? supabase.from("brands").select("id").eq("slug", params.brand).maybeSingle()
-        : known.brandId
-          ? { data: { id: known.brandId } }
-          : null,
-      params.note ? fragranceIdsWithNote(params.note) : null,
-      params.segment && !luxury
-        ? supabase.from("brands").select("id").eq("segment", params.segment)
-        : null,
-      params.line
-        ? supabase.from("fragrances").select("id").eq("slug", params.line).maybeSingle()
-        : null,
-      // Private (prestige) house lines: the "luxury" category, kept out of "designer".
-      luxury || params.segment === "designer"
-        ? supabase.from("brand_lines").select("id").eq("tier", "private")
-        : null,
-      params.collection
-        ? supabase.from("brand_lines").select("id").eq("slug", params.collection).maybeSingle()
-        : null,
-    ],
-  );
+    params.note ? fragranceIdsWithNote(params.note) : null,
+    params.segment && !luxury
+      ? supabase.from("brands").select("id").eq("segment", params.segment)
+      : null,
+    params.line
+      ? supabase.from("fragrances").select("id").eq("slug", params.line).maybeSingle()
+      : null,
+    // Private (prestige) house lines: the "luxury" category, kept out of "designer".
+    luxury || params.segment === "designer"
+      ? supabase.from("brand_lines").select("id").eq("tier", "private")
+      : null,
+    params.collection
+      ? supabase.from("brand_lines").select("id").eq("slug", params.collection).maybeSingle()
+      : null,
+    params.country ? supabase.from("brands").select("id").eq("country", params.country) : null,
+    params.season || params.time
+      ? supabase.rpc("fragrances_for_wear", { p_season: params.season, p_time: params.time })
+      : null,
+  ]);
 
   const empty = { status: "ok" as const, data: { items: [], total: 0, pageCount: 0 } };
   if (
@@ -144,6 +156,10 @@ export async function searchCatalogue(
   if (noteIds && noteIds.length === 0) return empty;
   const segmentBrandIds = segmentBrands ? (segmentBrands.data ?? []).map((b) => b.id) : null;
   if (segmentBrandIds && segmentBrandIds.length === 0) return empty;
+  const countryBrandIds = countryBrands ? (countryBrands.data ?? []).map((b) => b.id) : null;
+  if (countryBrandIds && countryBrandIds.length === 0) return empty;
+  const wearFragranceIds = wearIds ? ((wearIds.data ?? []) as string[]) : null;
+  if (wearFragranceIds && wearFragranceIds.length === 0) return empty;
   const privateLineIds = privateLines ? (privateLines.data ?? []).map((l) => l.id) : null;
   if (luxury && (!privateLineIds || privateLineIds.length === 0)) return empty;
 
@@ -170,6 +186,8 @@ export async function searchCatalogue(
     query = query.or(`brand_line_id.is.null,brand_line_id.not.in.(${privateLineIds.join(",")})`);
   if (params.accord) query = query.contains("accords", [params.accord]);
   if (params.gender) query = query.eq("gender", params.gender);
+  if (countryBrandIds) query = query.in("brand_id", countryBrandIds);
+  if (wearFragranceIds) query = query.in("id", wearFragranceIds);
 
   switch (params.sort) {
     case "rating":
@@ -184,6 +202,9 @@ export async function searchCatalogue(
       break;
     case "newest":
       query = query.order("release_year", { ascending: false, nullsFirst: false });
+      break;
+    case "added":
+      query = query.order("created_at", { ascending: false });
       break;
     case "az":
       query = query.order("name");
@@ -510,9 +531,37 @@ export async function getRecentReleases(limit = 5) {
   return data ?? [];
 }
 
+/** Latest additions to the catalogue (when SCENTLOG added them, not release year). */
+export async function getRecentlyAdded(limit = 10) {
+  const { data } = await cards(await createClient())
+    .order("created_at", { ascending: false })
+    .order("id")
+    .limit(limit);
+  return data ?? [];
+}
+
 /** Profiles to visit: real accounts with activity first, then demo ones. */
 export async function getDiscoverProfiles(limit = 8) {
   const supabase = await createClient();
   const { data } = await supabase.rpc("discover_profiles", { p_limit: limit });
   return data ?? [];
+}
+
+/**
+ * Close matches for a search that found nothing word for word (typos such as
+ * "aventis" or "creeed"), ranked by the same typo-tolerant search as the
+ * quick log. Cards in rank order.
+ */
+export async function getFuzzyMatches(q: string, limit = 12): Promise<FragranceCardData[]> {
+  if (q.trim().length < 2) return [];
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("quick_search_fragrances", {
+    p_query: q,
+    p_limit: limit,
+  });
+  if (error || !data?.length) return [];
+  const ids = data.map((row) => row.id);
+  const { data: rows } = await cards(supabase).in("id", ids);
+  const byId = new Map((rows ?? []).map((f) => [f.id, f]));
+  return ids.map((id) => byId.get(id)).filter((f): f is FragranceCardData => Boolean(f));
 }

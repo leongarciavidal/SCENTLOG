@@ -803,14 +803,14 @@ isOneToOne: false
                   ]
                 },"reviews": {
                   Row: {
-                    "body": string,"comment_count": number,"created_at": string,"fragrance_id": string,"id": string,"language": string | null,"like_count": number,"longevity": number | null,"projection": number | null,"sillage": number | null,"updated_at": string,"user_id": string,"value": number | null,"versatility": number | null
+                    "body": string,"comment_count": number,"created_at": string,"fragrance_id": string,"id": string,"language": string | null,"like_count": number,"longevity": number | null,"projection": number | null,"seasons": (string)[],"sillage": number | null,"times": (string)[],"updated_at": string,"user_id": string,"value": number | null,"versatility": number | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "body": string,"comment_count"?: number,"created_at"?: string,"fragrance_id": string,"id"?: string,"language"?: string | null,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"sillage"?: number | null,"updated_at"?: string,"user_id": string,"value"?: number | null,"versatility"?: number | null
+                    "body": string,"comment_count"?: number,"created_at"?: string,"fragrance_id": string,"id"?: string,"language"?: string | null,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"seasons"?: (string)[],"sillage"?: number | null,"times"?: (string)[],"updated_at"?: string,"user_id": string,"value"?: number | null,"versatility"?: number | null
                   }
                   Update: {
-                    "body"?: string,"comment_count"?: number,"created_at"?: string,"fragrance_id"?: string,"id"?: string,"language"?: string | null,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"sillage"?: number | null,"updated_at"?: string,"user_id"?: string,"value"?: number | null,"versatility"?: number | null
+                    "body"?: string,"comment_count"?: number,"created_at"?: string,"fragrance_id"?: string,"id"?: string,"language"?: string | null,"like_count"?: number,"longevity"?: number | null,"projection"?: number | null,"seasons"?: (string)[],"sillage"?: number | null,"times"?: (string)[],"updated_at"?: string,"user_id"?: string,"value"?: number | null,"versatility"?: number | null
                   }
                   Relationships: [
                     {
@@ -913,7 +913,7 @@ isOneToOne: false
 { Args: Record<PropertyKey, never>; Returns: undefined
                            },
 "demo_fill_ratings":
-{ Args: { "p_max_fragrances"?: number,"p_min_per_fragrance"?: number }; Returns: number
+{ Args: { "p_include_low"?: boolean,"p_max_fragrances"?: number,"p_min_per_fragrance"?: number }; Returns: number
                            },
 "demo_seed_active":
 { Args: { "uid": string }; Returns: boolean
@@ -926,10 +926,16 @@ isOneToOne: false
 "demo_unit":
 { Args: { "k": string }; Returns: number
                            },
+"discover_facets":
+{ Args: Record<PropertyKey, never>; Returns: Json
+                           },
 "discover_profiles":
 { Args: { "p_limit"?: number }; Returns: {
               "avatar_url": string,"bio": string,"collection": number,"display_name": string,"id": string,"is_demo": boolean,"lists": number,"reviews": number,"username": string
             }[]
+                           },
+"discover_signals":
+{ Args: { "p_limit"?: number }; Returns: Json
                            },
 "feed_events":
 { Args: { "before_id"?: number,"page_size"?: number }; Returns: {
@@ -955,6 +961,14 @@ isOneToOne: false
               "average": number,"fragrance_id": string,"score": number,"total": number,"votes": number
             }[]
                            },
+"fragrance_wear_votes":
+{ Args: { "p_fragrance_id": string }; Returns: {
+              "autumn": number,"day": number,"night": number,"spring": number,"summer": number,"voters": number,"winter": number
+            }[]
+                           },
+"fragrances_for_wear":
+{ Args: { "p_season"?: string,"p_time"?: string }; Returns: string[]
+                           },
 "is_admin":
 { Args: Record<PropertyKey, never>; Returns: boolean
                            },
@@ -967,9 +981,19 @@ isOneToOne: false
 "profile_origin":
 { Args: { "uid": string }; Returns: string
                            },
+"quick_search_brands":
+{ Args: { "p_limit"?: number,"p_query": string }; Returns: {
+              "country": string,"fragrances": number,"name": string,"slug": string
+            }[]
+                           },
 "quick_search_fragrances":
 { Args: { "p_limit"?: number,"p_query": string }; Returns: {
               "brand_name": string,"concentration": Database["public"]['Enums']["fragrance_concentration"],"family_slug": string,"id": string,"image_url": string,"name": string,"release_year": number,"slug": string
+            }[]
+                           },
+"quick_search_notes":
+{ Args: { "p_limit"?: number,"p_query": string }; Returns: {
+              "name_en": string,"name_es": string,"slug": string
             }[]
                            },
 "rate_fragrance":
@@ -977,6 +1001,14 @@ isOneToOne: false
                            },
 "rating_bucket":
 { Args: { "r": number }; Returns: number
+                           },
+"recommend_fragrances":
+{ Args: { "p_limit"?: number }; Returns: {
+              "fragrance_id": string,"reason": string,"reason_slug": string,"score": number,"seed_id": string,"seeds": number
+            }[]
+                           },
+"recommendation_seed_count":
+{ Args: Record<PropertyKey, never>; Returns: number
                            },
 "recompute_fragrance_rating_stats":
 { Args: { "target": string }; Returns: undefined
