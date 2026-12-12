@@ -118,7 +118,9 @@ test("discover page and navigation", async ({ page }) => {
   ).toBeVisible();
   // Until enough real people rate, the demo accounts' top list stands in (with a demo mark).
   await expect(
-    page.getByRole("heading", { name: /^(Top rated by the community|Rated highest by the demo accounts)/ }),
+    page.getByRole("heading", {
+      name: /^(Top rated by the community|Rated highest by the demo accounts)/,
+    }),
   ).toBeVisible();
   await page.locator('main a[href^="/en/fragrances?family="]').first().click();
   await expect(page).toHaveURL(/\/en\/fragrances\?family=[a-z0-9-]+$/);
