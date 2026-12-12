@@ -30,7 +30,7 @@ test("wrapped: private, honest when thin, a story and a downloadable card", asyn
     ["hermes-terre-d-hermes-edt", "4.5 stars"],
     ["tom-ford-tobacco-vanille-edp", "4 stars"],
     ["diptyque-tam-dao-edt", "3.5 stars"],
-    ["lattafa-khamrah-edp", "4 stars"],
+    ["chanel-bleu-de-chanel-edp", "4 stars"],
   ];
   for (const [slug, stars] of ratings) {
     await page.goto(`/en/fragrances/${slug}`);

@@ -42,7 +42,8 @@ test.describe("demo content", () => {
   test("demo ratings are shown with a small demo mark and never reach search engines", async ({
     page,
   }) => {
-    await page.goto("/es/fragrances/lattafa-khamrah-edp");
+    // Rated only by demo accounts, and by no other test (other specs rate as real people).
+    await page.goto("/es/fragrances/ysl-l-homme-edt");
     const block = page.locator("section[aria-labelledby='community-rating-title']");
     await expect(block.getByRole("img", { name: /^Media de la comunidad/ })).toBeVisible();
     await expect(block.getByText(/^\d+ valoraciones$/)).toBeVisible();

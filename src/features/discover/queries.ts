@@ -1,5 +1,8 @@
 import "server-only";
 
+import { unstable_cache } from "next/cache";
+
+import { createPublicClient } from "@/lib/supabase/public";
 import { createClient } from "@/lib/supabase/server";
 import { FRAGRANCE_CARD_COLUMNS, type FragranceCardData } from "@/features/fragrances/queries";
 
@@ -34,13 +37,39 @@ const EMPTY: DiscoverSignals = {
  * Community signals (authentic accounts, public activity only), with the
  * cards for every fragrance they mention fetched in a single second query.
  */
+/**
+ * Community aggregates are the same for every visitor and change slowly, so
+ * they are computed at most every few minutes (anonymous client, no cookies:
+ * nothing personal can end up in the shared cache). Errors are not cached.
+ */
+const cachedSignals = unstable_cache(
+  async (limit: number) => {
+    const { data, error } = await createPublicClient().rpc("discover_signals", { p_limit: limit });
+    if (error) throw new Error(`${error.code} ${error.message}`);
+    return data;
+  },
+  ["discover-signals-v1"],
+  { revalidate: 300 },
+);
+
+const cachedFacets = unstable_cache(
+  async () => {
+    const { data, error } = await createPublicClient().rpc("discover_facets");
+    if (error) throw new Error(`${error.code} ${error.message}`);
+    return data;
+  },
+  ["discover-facets-v1"],
+  { revalidate: 600 },
+);
+
 export async function getDiscoverSignals(limit = 10): Promise<DiscoverSignals> {
-  const supabase = await createClient();
-  const { data, error } = await supabase.rpc("discover_signals", { p_limit: limit });
-  if (error || !data) {
-    if (error) console.error("[discover] signals", error.code, error.message);
-    return EMPTY;
+  let data: Awaited<ReturnType<typeof cachedSignals>> | null = null;
+  try {
+    data = await cachedSignals(limit);
+  } catch (error) {
+    console.error("[discover] signals", error);
   }
+  if (!data) return EMPTY;
   const raw = data as unknown as RawSignals;
   const lists = ["week", "rising", "reviewed", "collected", "gems"] as const;
   const ids = [...new Set(lists.flatMap((key) => raw[key].map((row) => row.id)))];
@@ -77,13 +106,12 @@ export type DiscoverFacets = {
 };
 
 export async function getDiscoverFacets(): Promise<DiscoverFacets | null> {
-  const supabase = await createClient();
-  const { data, error } = await supabase.rpc("discover_facets");
-  if (error) {
-    console.error("[discover] facets", error.code, error.message);
+  try {
+    return (await cachedFacets()) as unknown as DiscoverFacets;
+  } catch (error) {
+    console.error("[discover] facets", error);
     return null;
   }
-  return data as unknown as DiscoverFacets;
 }
 
 export type Recommendation = {

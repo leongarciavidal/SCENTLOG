@@ -85,6 +85,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         .from("profiles")
         .select("username, updated_at")
         .eq("is_demo", false)
+        .eq("is_test", false)
         .order("id")
         .range(a, b),
     ),
