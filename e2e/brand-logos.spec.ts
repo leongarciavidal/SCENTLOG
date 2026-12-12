@@ -5,6 +5,7 @@ import { makeAdmin, signUpAndConfirm } from "./helpers";
 // Fake logo host, answered by the test itself (no external request).
 const HOST = "https://logos.scentlog.test";
 const SQUARE = `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><rect width="120" height="120" fill="#7a5c3a"/></svg>`;
+const TINY = `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><rect width="32" height="32" fill="#7a5c3a"/></svg>`;
 const WIDE = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="100"><rect width="600" height="100" fill="#7a5c3a"/></svg>`;
 
 async function serveLogos(page: Page) {
@@ -13,7 +14,9 @@ async function serveLogos(page: Page) {
       ? route.fulfill({ contentType: "image/svg+xml", body: SQUARE })
       : route.request().url().endsWith("/wide.svg")
         ? route.fulfill({ contentType: "image/svg+xml", body: WIDE })
-        : route.fulfill({ status: 404, body: "" }),
+        : route.request().url().endsWith("/tiny.svg")
+          ? route.fulfill({ contentType: "image/svg+xml", body: TINY })
+          : route.fulfill({ status: 404, body: "" }),
   );
 }
 
@@ -78,6 +81,13 @@ test("a brand header shows only its logo, or only its name when there is no usab
 
     // Broken link: the written name instead of a broken image or empty space.
     await setLogo(page, "official", `${HOST}/missing.svg`);
+    await page.goto("/en/brands/nishane");
+    await expect(heading).toBeVisible();
+    await expect(logo(page)).toHaveCount(0);
+    expect(await nameIsHidden(page)).toBe(false);
+
+    // A favicon-sized thumbnail would look broken blown up: the name instead.
+    await setLogo(page, "official", `${HOST}/tiny.svg`);
     await page.goto("/en/brands/nishane");
     await expect(heading).toBeVisible();
     await expect(logo(page)).toHaveCount(0);

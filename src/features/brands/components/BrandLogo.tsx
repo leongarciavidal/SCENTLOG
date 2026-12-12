@@ -36,6 +36,17 @@ export function opticalWidth(ratio: number): number {
   return Math.round(Math.min(height * ratio, OPTICAL_MAX_WIDTH));
 }
 
+/**
+ * The provider is asked for a 128px-tall logo. A file much smaller than that
+ * is a favicon-sized thumbnail (often with its own box behind it): blown up to
+ * header size it looks broken, so it counts as "no logo".
+ */
+const MIN_LOGO_PX = 64;
+
+function isUsable(img: HTMLImageElement): boolean {
+  return Math.max(img.naturalWidth, img.naturalHeight) >= MIN_LOGO_PX;
+}
+
 function ratioOf(img: HTMLImageElement): number | null {
   return img.naturalWidth > 0 && img.naturalHeight > 0
     ? img.naturalWidth / img.naturalHeight
@@ -77,10 +88,18 @@ export function BrandLogo({ logo, className, optical = false, onMissing }: Props
     }
   }, [darkSrc, logo.onLight]);
 
-  const onLoad = useCallback((img: HTMLImageElement, which: "light" | "dark") => {
-    setLoaded((state) => ({ ...state, [which]: true }));
-    setRatio((state) => ({ ...state, [which]: ratioOf(img) }));
-  }, []);
+  const onLoad = useCallback(
+    (img: HTMLImageElement, which: "light" | "dark") => {
+      if (!isUsable(img)) {
+        if (which === "light") onLightError();
+        else onDarkError();
+        return;
+      }
+      setLoaded((state) => ({ ...state, [which]: true }));
+      setRatio((state) => ({ ...state, [which]: ratioOf(img) }));
+    },
+    [onLightError, onDarkError],
+  );
 
   // An image can finish (or fail) before React attaches its handlers.
   useEffect(() => {

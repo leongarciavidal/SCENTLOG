@@ -3,6 +3,7 @@ import { useFormatter, useTranslations } from "next-intl";
 import { RatingStars } from "@/components/ui/RatingStars";
 import { Link } from "@/i18n/navigation";
 import type { FragranceCardData } from "@/features/fragrances/queries";
+import { displayRating } from "@/features/ratings/display";
 import { cn } from "@/lib/utils";
 
 import { FragranceArtwork } from "./FragranceArtwork";
@@ -34,7 +35,12 @@ export function FragranceCard({
 }) {
   const t = useTranslations("Fragrance");
   const format = useFormatter();
-  const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);
+  const shown = displayRating(fragrance);
+  const td = useTranslations("Demo");
+  const ratingLabel = (value: number) =>
+    t("ratingLabel", {
+      rating: format.number(value, { minimumFractionDigits: 1, maximumFractionDigits: 1 }),
+    });
 
   return (
     <article className={cn("group relative flex flex-col", className)}>
@@ -75,22 +81,15 @@ export function FragranceCard({
         <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-fg-faint">
           {meta ? (
             meta
-          ) : rating === null ? (
+          ) : shown === null ? (
             <span>{t("notRated")}</span>
           ) : (
             <>
-              <RatingStars
-                rating={rating}
-                label={t("ratingLabel", {
-                  rating: format.number(rating, {
-                    minimumFractionDigits: 1,
-                    maximumFractionDigits: 1,
-                  }),
-                })}
-              />
-              <span className="tabular-nums">
-                {t("ratingCount", { count: fragrance.rating_count })}
-              </span>
+              <RatingStars rating={shown.average} label={ratingLabel(shown.average)} />
+              <span className="tabular-nums">{t("ratingCount", { count: shown.count })}</span>
+              {shown.demoCount > 0 ? (
+                <span className="text-[0.625rem] tracking-[0.08em] lowercase">{td("badge")}</span>
+              ) : null}
             </>
           )}
           {showReviews && fragrance.review_count > 0 ? (

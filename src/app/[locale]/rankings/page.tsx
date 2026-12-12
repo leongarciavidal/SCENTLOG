@@ -6,7 +6,6 @@ import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { Container } from "@/components/ui/Container";
 import { Pagination } from "@/components/ui/Pagination";
 import { RatingStars } from "@/components/ui/RatingStars";
-import { hasDemoContent } from "@/features/demo/queries";
 import { CONCENTRATIONS, GENDERS } from "@/features/fragrances/search-params";
 import { ratingFormatter } from "@/features/ratings/components/CommunityRating";
 import { RANKING_KINDS, getRanking, type RankingKind } from "@/features/ratings/queries";
@@ -60,16 +59,14 @@ export default async function RankingsPage({ params, searchParams }: Props) {
   const filters = parse(await searchParams);
 
   const supabase = await createClient();
-  const [t, tf, tr, td, format, ranking, brands, families, demoNote] = await Promise.all([
+  const [t, tf, tr, format, ranking, brands, families] = await Promise.all([
     getTranslations("Rankings"),
     getTranslations("Fragrance"),
     getTranslations("Ratings"),
-    getTranslations("Demo"),
     getFormatter(),
     getRanking(filters),
     supabase.from("brands").select("slug, name").order("name").limit(1000),
     supabase.from("fragrance_families").select("slug, name_en, name_es").order("slug"),
-    hasDemoContent(),
   ]);
   const fmt = ratingFormatter(format);
 
@@ -96,7 +93,6 @@ export default async function RankingsPage({ params, searchParams }: Props) {
         <Container className="flex flex-col gap-4 pt-10 sm:pt-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
           <h1 className="text-display">{t("title")}</h1>
-          {demoNote ? <p className="text-xs text-fg-faint">{td("rankingsNote")}</p> : null}
           <nav aria-label={t("kindsLabel")} className="-mx-4 mt-4 overflow-x-auto px-4">
             <ul className="flex gap-6 whitespace-nowrap">
               {RANKING_KINDS.map((kind) => (

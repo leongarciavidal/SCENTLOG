@@ -11,28 +11,24 @@ export function ratingFormatter(format: Awaited<ReturnType<typeof getFormatter>>
 }
 
 /**
- * Community rating block: real mean of real accounts (never invented), stars,
- * number of ratings and the half-star distribution as horizontal bars.
- * Ratings from demo accounts never enter that mean; when there are some they
- * get their own line, labelled as demo.
+ * Rating block: mean, stars, number of ratings and the half-star distribution
+ * as horizontal bars. Callers pass the displayed figures (real and demo
+ * ratings together, see features/ratings/display); when some come from demo
+ * accounts a small "demo" mark sits next to the count.
  */
 export async function CommunityRating({
   average,
   count,
   distribution,
-  demo = null,
+  demoCount = 0,
 }: {
   average: number | null;
   count: number;
   distribution: number[];
-  /** Mean and number of ratings from demo accounts (kept apart). */
-  demo?: { average: number; count: number } | null;
+  /** How many of `count` come from demo accounts. */
+  demoCount?: number;
 }) {
-  const [t, td, format] = await Promise.all([
-    getTranslations("Ratings"),
-    getTranslations("Demo"),
-    getFormatter(),
-  ]);
+  const [t, format] = await Promise.all([getTranslations("Ratings"), getFormatter()]);
   const fmt = ratingFormatter(format);
 
   return (
@@ -50,15 +46,12 @@ export async function CommunityRating({
               <span className="text-sm text-fg-faint">/ 5</span>
             </p>
             <RatingStars rating={average} label={t("averageLabel", { rating: fmt(average) })} />
-            <p className="folio">{t("count", { count })}</p>
+            <p className="folio flex items-center gap-2">
+              <span>{t("count", { count })}</span>
+              {demoCount > 0 ? <DemoBadge /> : null}
+            </p>
           </>
         )}
-        {demo && demo.count > 0 ? (
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-fg-muted">
-            <DemoBadge />
-            <span>{td("score", { rating: fmt(demo.average), count: demo.count })}</span>
-          </p>
-        ) : null}
       </div>
 
       {count > 0 ? <RatingHistogram distribution={distribution} count={count} /> : null}

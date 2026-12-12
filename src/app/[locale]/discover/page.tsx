@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { DemoBadge } from "@/components/demo/DemoBadge";
 import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
@@ -13,9 +13,7 @@ import {
   getFeaturedFragrances,
   getPopularFragrances,
   getRecentReleases,
-  type FragranceCardData,
 } from "@/features/fragrances/queries";
-import { ratingFormatter } from "@/features/ratings/components/CommunityRating";
 import { ListCard } from "@/features/lists/components/ListCard";
 import { getPopularLists } from "@/features/lists/queries";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
@@ -41,10 +39,9 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
   const { locale } = await params;
   setRequestLocale(locale as Locale);
 
-  const [t, format, viewer, popularLogged, topRated, reviews, lists, brands, gems, recent, people] =
+  const [t, viewer, popularLogged, topRated, reviews, lists, brands, gems, recent, people] =
     await Promise.all([
       getTranslations("Discover"),
-      getFormatter(),
       getCurrentUser(),
       getPopularFragrances(8),
       getRanking({
@@ -63,16 +60,8 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
       getDiscoverProfiles(8),
     ]);
   // Real ratings first. While the community has rated too little, show what
-  // the demo accounts rate highest instead, labelled as such (never mixed).
+  // the demo accounts rate highest instead (with a small "demo" mark).
   const demoTop = topRated.length >= 4 ? [] : await getDemoTopRated(10);
-  const fmt = ratingFormatter(format);
-  const demoMeta = (f: FragranceCardData) =>
-    f.demo_rating_avg === null ? null : (
-      <p className="flex items-center gap-1.5 text-xs text-fg-muted">
-        <span className="numeral text-fg">{fmt(Number(f.demo_rating_avg))}</span>
-        <span>· {t("demoVotes", { count: f.demo_rating_count })}</span>
-      </p>
-    );
   // Early on, few fragrances are in diaries: fill "popular" from the catalogue.
   const featured = popularLogged.length >= 4 ? null : await getFeaturedFragrances(8);
   const popular = featured?.status === "ok" ? featured.data.items : popularLogged;
@@ -102,8 +91,8 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
       </Section>
 
       {demoTop.length > 0 ? (
-        <Section title={t("demoTopRated")} hint={t("demoTopRatedHint")} demo>
-          <FragranceGrid items={demoTop} morph={false} metaFor={demoMeta} />
+        <Section title={t("demoTopRated")} demo>
+          <FragranceGrid items={demoTop} morph={false} />
         </Section>
       ) : (
         <Section
@@ -183,7 +172,7 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
 
       {gems.length > 0 ? (
         <Section title={t("gems")} hint={t("gemsHint")} demo>
-          <FragranceGrid items={gems} morph={false} metaFor={demoMeta} />
+          <FragranceGrid items={gems} morph={false} />
         </Section>
       ) : null}
 

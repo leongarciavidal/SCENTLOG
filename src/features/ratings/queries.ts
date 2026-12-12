@@ -139,3 +139,25 @@ export async function getRanking({
     pageCount: Math.ceil(total / limit),
   };
 }
+
+/**
+ * Half-star distribution (10 buckets, 0.5 → index 0) of the demo accounts'
+ * ratings of one fragrance. Not stored like the real one (rating_dist), so
+ * it is counted here: a fragrance has a handful of demo ratings at most.
+ */
+export async function getDemoRatingDistribution(fragranceId: string): Promise<number[]> {
+  const dist = Array<number>(10).fill(0);
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("user_fragrances")
+    .select("rating, profile:profiles!user_fragrances_user_id_fkey!inner ( is_demo )")
+    .eq("fragrance_id", fragranceId)
+    .eq("profile.is_demo", true)
+    .not("rating", "is", null)
+    .limit(500);
+  for (const row of data ?? []) {
+    const index = Math.round(Number(row.rating) * 2) - 1;
+    if (index >= 0 && index < 10) dist[index] += 1;
+  }
+  return dist;
+}

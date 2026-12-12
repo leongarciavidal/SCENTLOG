@@ -113,7 +113,7 @@ test("discover page and navigation", async ({ page }) => {
   await expect(page).toHaveURL(/\/en\/discover$/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("What the community is wearing");
   await expect(page.getByRole("heading", { name: "Popular this season" })).toBeVisible();
-  // Until enough real people rate, the demo accounts' top list stands in (labelled demo).
+  // Until enough real people rate, the demo accounts' top list stands in (with a demo mark).
   await expect(
     page.getByRole("heading", { name: /^(Highest rated|Rated highest by the demo accounts)/ }),
   ).toBeVisible();

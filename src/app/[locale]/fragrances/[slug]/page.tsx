@@ -19,6 +19,8 @@ import { getLayeringsWithFragrance } from "@/features/layering/queries";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
 import { CommunityRating } from "@/features/ratings/components/CommunityRating";
+import { displayRating } from "@/features/ratings/display";
+import { getDemoRatingDistribution } from "@/features/ratings/queries";
 import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { CommunityPhotos } from "@/features/reviews/components/CommunityPhotos";
@@ -129,6 +131,14 @@ export default async function FragrancePage({ params }: Props) {
   const today = new Date().toISOString().slice(0, 10);
   const description = localized(fragrance, "description", locale);
   const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);
+  // What visitors see: real and demo ratings together. `rating` (real only)
+  // stays the one for structured data.
+  const shown = displayRating(fragrance);
+  const demoDist =
+    shown && shown.demoCount > 0 ? await getDemoRatingDistribution(fragrance.id) : null;
+  const shownDist = demoDist
+    ? fragrance.rating_dist.map((n, i) => n + demoDist[i])
+    : fragrance.rating_dist;
   const perfumers = fragrance.perfumers.map((p) => p.perfumer).filter(Boolean);
 
   const pageUrl = `${siteUrl}/${locale}/fragrances/${fragrance.slug}`;
@@ -229,17 +239,10 @@ export default async function FragrancePage({ params }: Props) {
               className="flex flex-col gap-6 border-b border-rule pb-8"
             >
               <CommunityRating
-                average={rating}
-                count={fragrance.rating_count}
-                distribution={fragrance.rating_dist}
-                demo={
-                  fragrance.demo_rating_avg === null
-                    ? null
-                    : {
-                        average: Number(fragrance.demo_rating_avg),
-                        count: fragrance.demo_rating_count,
-                      }
-                }
+                average={shown?.average ?? null}
+                count={shown?.count ?? 0}
+                distribution={shownDist}
+                demoCount={shown?.demoCount ?? 0}
               />
               <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-5">
                 {profile ? (

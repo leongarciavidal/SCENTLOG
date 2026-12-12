@@ -39,10 +39,14 @@ test.describe("demo content", () => {
     await expect(page.locator("h1")).toContainText("Reseña de");
   });
 
-  test("demo ratings are shown apart and never reach search engines", async ({ page }) => {
+  test("demo ratings are shown with a small demo mark and never reach search engines", async ({
+    page,
+  }) => {
     await page.goto("/es/fragrances/lattafa-khamrah-edp");
-    await expect(page.getByText(/^Media de las cuentas demo: /)).toBeVisible();
-    await expect(page.getByText(/No cuenta en la media de la comunidad/)).toBeVisible();
+    const block = page.locator("section[aria-labelledby='community-rating-title']");
+    await expect(block.getByRole("img", { name: /^Media de la comunidad/ })).toBeVisible();
+    await expect(block.getByText(/^\d+ valoraciones$/)).toBeVisible();
+    await expect(block.locator("span[title]", { hasText: "Demo" })).toBeVisible();
     // Only real people's ratings would go into the structured data, and there are none here.
     const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents();
     expect(jsonLd.join("")).not.toContain("aggregateRating");
