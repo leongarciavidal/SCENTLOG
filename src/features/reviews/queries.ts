@@ -10,7 +10,7 @@ import { createClient } from "@/lib/supabase/server";
 export const REVIEW_COLUMNS = `
   id, user_id, fragrance_id, body, language, created_at, updated_at, like_count, comment_count,
   translations:review_translations ( target_language, translated_body ),
-  longevity, projection, sillage, versatility, value,
+  longevity, projection, sillage, versatility, value, seasons, times,
   author:profiles!reviews_user_id_fkey ( username, display_name, avatar_url, is_demo ),
   entry:user_fragrances!reviews_diary_entry_fk ( rating ),
   photos:review_photos ( id, path, thumb_path, width, height, position ),
@@ -47,7 +47,7 @@ export async function getMyReview(userId: string, fragranceId: string) {
   const { data } = await supabase
     .from("reviews")
     .select(
-      "id, body, longevity, projection, sillage, versatility, value, photos:review_photos ( id, path, thumb_path, width, height, position )",
+      "id, body, longevity, projection, sillage, versatility, value, seasons, times, photos:review_photos ( id, path, thumb_path, width, height, position )",
     )
     .eq("user_id", userId)
     .eq("fragrance_id", fragranceId)
@@ -147,3 +147,24 @@ export async function getFragrancePhotos(fragranceId: string, limit = 12, offset
 }
 
 export type CommunityPhoto = Awaited<ReturnType<typeof getFragrancePhotos>>["photos"][number];
+
+type Dim = { avg: number | null; n: number };
+export type ReviewInsights = {
+  dimensions: Record<"longevity" | "projection" | "sillage" | "versatility" | "value", Dim>;
+  wear: Record<"voters" | "spring" | "summer" | "autumn" | "winter" | "day" | "night", number>;
+  spread: { n: number; sd: number };
+  trend: { month: string; avg: number; n: number }[];
+};
+
+/** Performance, wear votes, agreement and trend from authentic reviews and ratings. */
+export async function getReviewInsights(fragranceId: string): Promise<ReviewInsights | null> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("fragrance_review_insights", {
+    p_fragrance_id: fragranceId,
+  });
+  if (error) {
+    console.error("[reviews] insights", error.code, error.message);
+    return null;
+  }
+  return data as unknown as ReviewInsights;
+}

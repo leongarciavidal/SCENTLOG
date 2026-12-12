@@ -5,7 +5,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(12);
+select plan(14);
 
 insert into public.brands (id, slug, name, country) values
   ('c2222222-0000-0000-0000-0000000000b1', 'disc-test-maison', 'Disctest Maison', 'IS');
@@ -69,6 +69,12 @@ select ok(
 select is(
   (select voters from public.fragrance_wear_votes('c3333333-0000-0000-0000-0000000000c1')),
   2, 'wear votes count authentic reviewers only');
+select is(
+  (public.fragrance_review_insights('c3333333-0000-0000-0000-0000000000c1')->'wear'->>'winter')::int,
+  2, 'review insights: wear votes from authentic reviewers only');
+select is(
+  (public.fragrance_review_insights('c3333333-0000-0000-0000-0000000000c1')->'spread'->>'n')::int,
+  2, 'review insights: rating spread ignores private and demo ratings');
 select throws_ok(
   $$ select * from public.recommend_fragrances(5) $$,
   '42501', null, 'anonymous visitors cannot ask for recommendations');

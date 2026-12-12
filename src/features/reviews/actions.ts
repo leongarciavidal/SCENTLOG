@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 
+import { isValidRating } from "@/features/ratings/scale";
 import { text, toFieldErrors, type FormState } from "@/lib/forms";
 import { isRateLimited } from "@/lib/supabase/errors";
 import { createClient } from "@/lib/supabase/server";
@@ -10,7 +11,7 @@ import { createClient } from "@/lib/supabase/server";
 import { removeReviewPhotoFiles } from "./photo-files";
 import { commentSchema, REVIEW_DIMENSIONS, reviewSchema } from "./schemas";
 
-type ReviewField = "body" | (typeof REVIEW_DIMENSIONS)[number];
+type ReviewField = "body" | "rating" | (typeof REVIEW_DIMENSIONS)[number];
 
 async function session() {
   const supabase = await createClient();
@@ -32,8 +33,19 @@ export async function saveReview(
   const values = Object.fromEntries(
     ["body", ...REVIEW_DIMENSIONS].map((key) => [key, text(formData, key)]),
   ) as Record<ReviewField, string>;
-  const parsed = reviewSchema.safeParse(values);
+  const parsed = reviewSchema.safeParse({
+    ...values,
+    seasons: formData.getAll("seasons").map(String),
+    times: formData.getAll("times").map(String),
+  });
   if (!parsed.success) return { status: "error", fieldErrors: toFieldErrors(parsed.error), values };
+  // The rating lives on the diary entry. Only sent when the editor shows it:
+  // "" clears it, a half-star value from 0.5 to 5 sets it.
+  const ratingField = formData.has("rating") ? text(formData, "rating") : undefined;
+  const rating =
+    ratingField === undefined ? undefined : ratingField === "" ? null : Number(ratingField);
+  if (rating !== undefined && rating !== null && !isValidRating(rating))
+    return { status: "error", fieldErrors: { rating: "unknown" }, values };
   if (!uuid.safeParse(fragranceId).success)
     return { status: "error", formError: "unknown", values };
 
@@ -52,6 +64,19 @@ export async function saveReview(
       .insert({ user_id: userId, fragrance_id: fragranceId, status: "tested" });
     if (error) {
       console.error("[review] diary entry", error.code, error.message);
+      return { status: "error", formError: "unknown", values };
+    }
+  }
+
+  if (rating !== undefined) {
+    const { error } = await supabase
+      .from("user_fragrances")
+      .update({ rating })
+      .eq("user_id", userId)
+      .eq("fragrance_id", fragranceId);
+    if (error) {
+      if (isRateLimited(error)) return { status: "error", formError: "rateLimited", values };
+      console.error("[review] rating", error.code, error.message);
       return { status: "error", formError: "unknown", values };
     }
   }

@@ -25,6 +25,9 @@ alter table public.reviews
     and cardinality(times) <= 2
   );
 
+-- Reviews use column-level grants: authors may write these two as well.
+grant insert (seasons, times), update (seasons, times) on public.reviews to authenticated;
+
 comment on column public.reviews.seasons is 'Seasons the reviewer recommends it for (optional).';
 comment on column public.reviews.times is 'Day and/or night, as recommended by the reviewer (optional).';
 

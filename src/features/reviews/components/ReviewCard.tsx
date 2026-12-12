@@ -116,6 +116,23 @@ export async function ReviewCard({
         fragrance={`${review.fragrance.brand.name} ${review.fragrance.name}`}
       />
 
+      {review.seasons.length + review.times.length > 0 ? (
+        <p className="flex flex-wrap items-center gap-2">
+          <span className="eyebrow text-fg-faint">{t("wearsIt")}</span>
+          {[
+            ...review.seasons.map((s) => t(`seasons.${s as "spring"}`)),
+            ...review.times.map((s) => t(`times.${s as "day"}`)),
+          ].map((label) => (
+            <span
+              key={label}
+              className="rounded-full bg-elevated px-2.5 py-0.5 text-xs text-fg-muted"
+            >
+              {label}
+            </span>
+          ))}
+        </p>
+      ) : null}
+
       {dimensions.length > 0 ? (
         <dl className="flex flex-wrap gap-x-6 gap-y-3">
           {dimensions.map((key) => (

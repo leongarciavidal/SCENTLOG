@@ -25,11 +25,13 @@ import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { CommunityPhotos } from "@/features/reviews/components/CommunityPhotos";
 import { ReviewEditor } from "@/features/reviews/components/ReviewEditor";
+import { ReviewInsights } from "@/features/reviews/components/ReviewInsights";
 import {
   getFragrancePhotos,
   getFragranceReviews,
   getLikedReviewIdsForFragrance,
   getMyReview,
+  getReviewInsights,
 } from "@/features/reviews/queries";
 import { FragranceImageAdmin } from "@/features/fragrances/components/FragranceImageAdmin";
 import { NotesPyramid } from "@/features/fragrances/components/NotesPyramid";
@@ -103,6 +105,7 @@ export default async function FragrancePage({ params }: Props) {
     communityPhotos,
     tPhotos,
     demoDist,
+    insights,
   ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
@@ -130,6 +133,7 @@ export default async function FragrancePage({ params }: Props) {
     getFragrancePhotos(fragrance.id, 12),
     getTranslations("ReviewPhotos"),
     shown && shown.demoCount > 0 ? getDemoRatingDistribution(fragrance.id) : null,
+    getReviewInsights(fragrance.id),
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
@@ -494,9 +498,15 @@ export default async function FragrancePage({ params }: Props) {
       {/* ---------------------------------------------------------- Reviews */}
       <Section title={t("reviews")}>
         <div className="flex flex-col gap-10">
-          <p className="folio -mt-4">{t("performanceNote")}</p>
+          {insights ? (
+            <ReviewInsights insights={insights} ratingCount={fragrance.rating_count} />
+          ) : null}
           {profile ? (
-            <ReviewEditor fragranceId={fragrance.id} existing={myReview} />
+            <ReviewEditor
+              fragranceId={fragrance.id}
+              existing={myReview}
+              rating={diaryEntry?.rating == null ? null : Number(diaryEntry.rating)}
+            />
           ) : (
             <p className="text-sm text-fg-muted">
               <Link

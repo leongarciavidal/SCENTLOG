@@ -961,6 +961,9 @@ isOneToOne: false
               "average": number,"fragrance_id": string,"score": number,"total": number,"votes": number
             }[]
                            },
+"fragrance_review_insights":
+{ Args: { "p_fragrance_id": string }; Returns: Json
+                           },
 "fragrance_wear_votes":
 { Args: { "p_fragrance_id": string }; Returns: {
               "autumn": number,"day": number,"night": number,"spring": number,"summer": number,"voters": number,"winter": number

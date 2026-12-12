@@ -619,7 +619,7 @@
     "edit": "Tu reseña",
     "bodyLabel": "Reseña",
     "bodyPlaceholder": "¿Cómo huele en ti? ¿Cómo evoluciona, cuándo lo llevarías?",
-    "dimensionsTitle": "Valoraciones opcionales",
+    "dimensionsTitle": "Información olfativa (opcional)",
     "dimensions": {
       "longevity": "Duración",
       "projection": "Proyección",
@@ -654,7 +654,31 @@
     "userReviewsTitleOwn": "Tus reseñas",
     "userReviewsEmpty": "Todavía no hay reseñas.",
     "userReviewsCount": "{count, plural, =0 {Ninguna reseña} one {# reseña} other {# reseñas}}",
-    "userReviewsEmptyOwn": "Todavía no has escrito ninguna reseña."
+    "userReviewsEmptyOwn": "Todavía no has escrito ninguna reseña.",
+    "modeLabel": "Modo del editor",
+    "modeWrite": "Escribir",
+    "modePreview": "Vista previa",
+    "previewTitle": "Así se verá tu reseña",
+    "previewEmpty": "Todavía no has escrito nada.",
+    "previewFirst": "Ver vista previa",
+    "draftRestored": "Hemos recuperado el borrador que no llegaste a publicar.",
+    "draftDiscard": "Descartar borrador",
+    "words": "{count, plural, =0 {Sin palabras} one {# palabra} other {# palabras}}",
+    "charsLeft": "{count, plural, one {Queda # carácter} other {Quedan # caracteres}}",
+    "dimensionsHint": "De 1 a 5. Deja «–» en lo que no quieras valorar.",
+    "seasonsLabel": "Estación en la que lo llevarías",
+    "timesLabel": "Momento de uso",
+    "seasons": {
+      "spring": "Primavera",
+      "summer": "Verano",
+      "autumn": "Otoño",
+      "winter": "Invierno"
+    },
+    "times": {
+      "day": "De día",
+      "night": "De noche"
+    },
+    "wearsIt": "Lo recomienda para"
   },
   "Social": {
     "follow": "Seguir",
@@ -1565,5 +1589,20 @@
     "empty": "Nada se parece a «{query}».",
     "emptyHint": "Prueba con el nombre de la casa, una nota o menos palabras.",
     "all": "Ver todos los resultados de «{query}»"
+  },
+  "ReviewInsights": {
+    "performance": "Rendimiento según las reseñas",
+    "people": "{count, plural, one {# persona} other {# personas}}",
+    "wear": "Cuándo llevarlo",
+    "agreement": "¿Hay consenso?",
+    "agreementLevel": {
+      "high": "Bastante consenso",
+      "mixed": "Opiniones variadas",
+      "split": "Opiniones muy divididas"
+    },
+    "agreementDetail": "Las valoraciones se separan de media ±{sd} estrellas ({count} valoraciones).",
+    "fewRatings": "Con {count, plural, one {solo # valoración} other {solo # valoraciones}}, la media todavía puede cambiar mucho.",
+    "trend": "Evolución de la valoración",
+    "trendHint": "Media de cada mes con al menos {min} valoraciones."
   }
 }
