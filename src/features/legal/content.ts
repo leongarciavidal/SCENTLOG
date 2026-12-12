@@ -1,5 +1,3 @@
-import { legalConfig as c } from "./config";
-
 export type LegalDoc = "privacy" | "terms" | "cookies";
 type Section = { heading: string; body: string[] };
 type Document = { title: string; intro: string; sections: Section[] };
@@ -18,7 +16,7 @@ const en: Record<LegalDoc, Document> = {
       {
         heading: "Who is responsible",
         body: [
-          `The data controller is ${c.owner} (${c.taxId}), ${c.address}. Contact: ${c.email}.`,
+          "SCENTLOG is responsible for the processing of the personal data described in this policy, which is used only to run the service.",
         ],
       },
       {
@@ -60,7 +58,7 @@ const en: Record<LegalDoc, Document> = {
       {
         heading: "Your rights",
         body: [
-          "You can access, correct, export and delete your data at any time from Settings (“Download my data” and “Delete account”). You can also object to or restrict processing, or contact us at the address above.",
+          "You can access, correct, export and delete your data at any time from Settings (“Download my data” and “Delete account”). You can also object to or restrict the processing of your data.",
           "You have the right to lodge a complaint with your data protection authority (in Spain, the Agencia Española de Protección de Datos, aepd.es).",
         ],
       },
@@ -87,7 +85,7 @@ const en: Record<LegalDoc, Document> = {
       {
         heading: "The service",
         body: [
-          `SCENTLOG is a social diary for fragrance enthusiasts operated by ${c.owner}. It is not a shop: we do not sell fragrances.`,
+          "SCENTLOG is a social diary for fragrance enthusiasts. It is not a shop: we do not sell fragrances.",
         ],
       },
       {
@@ -136,7 +134,9 @@ const en: Record<LegalDoc, Document> = {
       },
       {
         heading: "Applicable law",
-        body: [`These terms are governed by the laws of ${c.jurisdiction}. Contact: ${c.email}.`],
+        body: [
+          "These terms are governed by the applicable law. This does not affect the mandatory consumer protection rules of the country where you live.",
+        ],
       },
     ],
   },
@@ -183,7 +183,7 @@ const es: Record<LegalDoc, Document> = {
       {
         heading: "Responsable",
         body: [
-          `El responsable del tratamiento es ${c.owner} (${c.taxId}), ${c.address}. Contacto: ${c.email}.`,
+          "SCENTLOG es responsable del tratamiento de los datos personales descritos en esta política, que se usan únicamente para prestar el servicio.",
         ],
       },
       {
@@ -225,7 +225,7 @@ const es: Record<LegalDoc, Document> = {
       {
         heading: "Tus derechos",
         body: [
-          "Puedes acceder, rectificar, exportar y suprimir tus datos en cualquier momento desde Ajustes («Descargar mis datos» y «Borrar cuenta»). También puedes oponerte al tratamiento o limitarlo, o escribirnos a la dirección indicada.",
+          "Puedes acceder, rectificar, exportar y suprimir tus datos en cualquier momento desde Ajustes («Descargar mis datos» y «Borrar cuenta»). También puedes oponerte al tratamiento de tus datos o pedir que se limite.",
           "Tienes derecho a reclamar ante la autoridad de protección de datos (en España, la Agencia Española de Protección de Datos, aepd.es).",
         ],
       },
@@ -251,7 +251,7 @@ const es: Record<LegalDoc, Document> = {
       {
         heading: "El servicio",
         body: [
-          `SCENTLOG es un diario social para amantes de los perfumes gestionado por ${c.owner}. No es una tienda: no vendemos perfumes.`,
+          "SCENTLOG es un diario social para amantes de los perfumes. No es una tienda: no vendemos perfumes.",
         ],
       },
       {
@@ -300,7 +300,9 @@ const es: Record<LegalDoc, Document> = {
       },
       {
         heading: "Ley aplicable",
-        body: [`Estos términos se rigen por las leyes de ${c.jurisdiction}. Contacto: ${c.email}.`],
+        body: [
+          "Estos términos se rigen por la legislación aplicable, sin perjuicio de las normas imperativas de protección de los consumidores del país en el que residas.",
+        ],
       },
     ],
   },

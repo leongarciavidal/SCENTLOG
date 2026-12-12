@@ -37,9 +37,6 @@ Objetivo: que la web esté lista para que entre gente que no conoces.
 - [ ] **(Tú)** Crear cuenta en Resend (emails), verificar el dominio y pegar la
       clave en Supabase → Authentication → SMTP (nunca en el chat)
 - [ ] **(Claude)** Revisar las plantillas de email (confirmación, contraseña)
-- [ ] **(Tú)** Rellenar en Vercel los datos legales: `NEXT_PUBLIC_LEGAL_OWNER`,
-      `NEXT_PUBLIC_LEGAL_TAX_ID`, `NEXT_PUBLIC_LEGAL_ADDRESS`,
-      `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_LEGAL_JURISDICTION`
 - [ ] **(Tú)** Borrar en Vercel las variables de entorno que ya no se usan
       (te digo cuáles)
 - [ ] **(Tú)** Activar copias de seguridad en Supabase (según tu plan)

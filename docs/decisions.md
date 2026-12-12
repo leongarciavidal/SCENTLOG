@@ -124,4 +124,4 @@ A short log of the important choices and why they were made.
 
 **Emails.** Auth emails are branded and bilingual (`supabase/templates`), with the language picked from the user's sign-up locale.
 
-**Legal pages.** Privacy, terms and cookies are written for GDPR/ePrivacy. The owner's identity comes from `NEXT_PUBLIC_LEGAL_*` variables. Only strictly necessary cookies are used, so no consent banner is needed.
+**Legal pages.** Privacy, terms and cookies are written for GDPR/ePrivacy. They deliberately show no personal identity or contact details of the owner. Only strictly necessary cookies are used, so no consent banner is needed.

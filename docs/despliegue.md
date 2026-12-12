@@ -79,11 +79,6 @@ En **Authentication → Providers → Email**: deja activado **Confirm email** y
 | `NEXT_PUBLIC_SUPABASE_URL`             | `https://qazyhjlwjsiydquqqczr.supabase.co`             |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | tu clave `sb_publishable_…` (la misma de `.env.local`) |
 | `NEXT_PUBLIC_SITE_URL`                 | `https://tudominio.es`                                 |
-| `NEXT_PUBLIC_LEGAL_OWNER`              | tu nombre o el de tu empresa                           |
-| `NEXT_PUBLIC_LEGAL_TAX_ID`             | tu NIF/CIF                                             |
-| `NEXT_PUBLIC_LEGAL_ADDRESS`            | dirección postal                                       |
-| `NEXT_PUBLIC_CONTACT_EMAIL`            | email de contacto                                      |
-| `NEXT_PUBLIC_LEGAL_JURISDICTION`       | por ejemplo `España` (o `Spain`)                       |
 
 > La clave **secreta** de Supabase (`sb_secret_…`) **no** se añade. La web no la necesita.
 
