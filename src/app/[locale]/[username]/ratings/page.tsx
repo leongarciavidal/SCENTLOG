@@ -134,7 +134,10 @@ export default async function ProfileRatingsPage({ params, searchParams }: Props
             </Link>
           ) : null}
         </h2>
-        <nav aria-label={t("sortLabel")} className="flex gap-3 text-xs whitespace-nowrap sm:gap-4">
+        <nav
+          aria-label={t("sortLabel")}
+          className="flex flex-wrap gap-x-3 gap-y-1 text-xs whitespace-nowrap sm:gap-4"
+        >
           {USER_RATING_SORTS.map((s) => (
             <Link
               key={s}

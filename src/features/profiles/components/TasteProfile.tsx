@@ -74,7 +74,7 @@ export async function TasteProfile({
                   <span className="relative text-fg group-hover:text-accent">
                     {localized(family, "name", locale) ?? family.name_en}
                   </span>
-                  <span className="folio relative">
+                  <span className="folio relative text-fg-muted">
                     {format.number(family.count / familyTotal, { style: "percent" })}
                   </span>
                 </Link>

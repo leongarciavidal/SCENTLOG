@@ -50,6 +50,25 @@ for (const path of PUBLIC_PAGES) {
   });
 }
 
+// The light theme has its own palette (bone, not an inversion): check it too.
+const LIGHT_PAGES = [
+  "/es",
+  "/es/discover",
+  "/es/fragrances/hermes-terre-d-hermes-edt",
+  "/es/bolsillo_pablo",
+  "/es/bolsillo_pablo/collection",
+  "/en/rankings",
+];
+
+for (const path of LIGHT_PAGES) {
+  test(`accessible in light mode: ${path}`, async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem("scentlog-theme", "light"));
+    await page.goto(path);
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    await expectAccessible(page, `${path} (light)`);
+  });
+}
+
 test("accessible: signed-in pages", async ({ page }) => {
   test.setTimeout(180_000);
   const user = await signUpAndConfirm(page);

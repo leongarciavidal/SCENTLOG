@@ -109,7 +109,7 @@ export function DiscoverSearch() {
           placeholder={t("placeholder")}
           autoComplete="off"
           spellCheck={false}
-          aria-controls={`${id}-results`}
+          aria-controls={open ? `${id}-results` : undefined}
           aria-describedby={`${id}-status`}
           className="min-w-0 flex-1 bg-transparent py-1 text-h3 text-fg placeholder:text-fg-faint focus:outline-none [&::-webkit-search-cancel-button]:hidden"
         />

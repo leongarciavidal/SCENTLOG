@@ -267,7 +267,7 @@ export default async function WrappedPage({ params }: Props) {
                   }
                 />
                 <span className="relative font-semibold">{familyName(f)}</span>
-                <span className="folio relative">
+                <span className="folio relative text-fg-muted">
                   {format.number(f.count / familyTotal, { style: "percent" })}
                 </span>
               </li>

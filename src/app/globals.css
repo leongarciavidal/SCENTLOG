@@ -94,19 +94,19 @@
 
 /* Light theme: same roles, tuned for a light background (not an inversion). */
 :root[data-theme="light"] {
-  --color-canvas: #f6f5f2;
-  --color-surface: #ffffff;
-  --color-elevated: #eeece7;
-  --color-line: #e4e1db;
-  --color-line-strong: #bdb8af;
-  --color-rule: #d9d5ce;
+  --color-canvas: #efebe3; /* bone */
+  --color-surface: #f5f2eb; /* paper, never pure white */
+  --color-elevated: #e5e0d5;
+  --color-line: #dcd6ca;
+  --color-line-strong: #b3ab9c;
+  --color-rule: #d2cbbd;
   --color-fg: #1d1c1a;
   --color-fg-muted: #4e4a44;
-  --color-fg-faint: #6a655d; /* ≥ 5:1 on canvas */
-  --color-accent: #8a621f;
+  --color-fg-faint: #625d55; /* ≥ 5:1 on canvas, ≥ 4.9:1 on elevated */
+  --color-accent: #7f5a1b;
   --color-accent-hover: #6e4d16;
-  --color-moss: #4f6a3a;
-  --color-danger: #b23a2b;
+  --color-moss: #4a6436;
+  --color-danger: #a83526;
 }
 
 @layer base {

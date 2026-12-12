@@ -162,7 +162,7 @@ export async function CollectionStats({
                       style={{ background: familyTint(family.slug, 22) }}
                     >
                       {localized(family, "name", locale) ?? family.name_en}
-                      <span className="text-fg-faint tabular-nums">{count}</span>
+                      <span className="text-fg-muted tabular-nums">{count}</span>
                     </Link>
                   </li>
                 );

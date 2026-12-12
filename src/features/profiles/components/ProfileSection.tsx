@@ -20,11 +20,14 @@ export function ProfileSection({
   return (
     <section aria-labelledby={id} className={cn("flex flex-col gap-3 sm:gap-5", className)}>
       <div className="rule-title items-end">
-        <h2 id={id} className="section-title">
+        <h2 id={id} className="section-title min-w-0">
           {title}
         </h2>
         {href && linkLabel ? (
-          <Link href={href} className="eyebrow text-fg-faint hover:text-accent">
+          <Link
+            href={href}
+            className="eyebrow shrink-0 pb-0.5 whitespace-nowrap text-fg-faint hover:text-accent"
+          >
             {linkLabel}
           </Link>
         ) : null}

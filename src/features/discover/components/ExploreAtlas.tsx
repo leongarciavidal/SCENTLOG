@@ -38,7 +38,7 @@ export async function ExploreAtlas({ facets }: { facets: DiscoverFacets }) {
                 <span className="text-sm leading-snug font-semibold text-fg">
                   {localized(family, "name", locale) ?? family.name_en}
                 </span>
-                <span className="folio flex items-center justify-between">
+                <span className="folio flex items-center justify-between text-fg-muted">
                   {format.number(family.count)}
                   <span
                     aria-hidden="true"
