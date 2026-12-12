@@ -312,7 +312,7 @@ export const getBrandBySlug = cache(async (slug: string) => {
   const { data, error } = await supabase
     .from("brands")
     .select(
-      "id, slug, name, country, founded_year, website_url, logo_url, segment, description_en, description_es",
+      "id, slug, name, country, founded_year, website_url, logo_url, logo_source, logo_domain, logo_dark_url, segment, description_en, description_es",
     )
     .eq("slug", slug)
     .maybeSingle();

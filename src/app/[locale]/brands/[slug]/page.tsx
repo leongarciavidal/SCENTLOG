@@ -7,6 +7,8 @@ import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
 import { Container } from "@/components/ui/Container";
 import { Pagination } from "@/components/ui/Pagination";
 import { RatingStars } from "@/components/ui/RatingStars";
+import { BrandLogo } from "@/features/brands/components/BrandLogo";
+import { resolveBrandLogo } from "@/features/brands/logo";
 import { CatalogueFilters } from "@/features/fragrances/components/CatalogueFilters";
 import {
   getBrandBySlug,
@@ -57,7 +59,12 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
     title,
     description,
     alternates: alternatesFor(locale, `/brands/${slug}`),
-    openGraph: openGraphFor(locale, { title, description, image: brand.logo_url }),
+    openGraph: openGraphFor(locale, {
+      title,
+      description,
+      // Only a file of our own choosing: Brandfetch images must not be fetched by bots.
+      image: brand.logo_source === "official" ? brand.logo_url : null,
+    }),
     twitter: { card: "summary_large_image", title, description },
     robots: filtered ? { index: false, follow: true } : undefined,
   };
@@ -70,6 +77,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
 
   const [brand, profile] = await Promise.all([getBrandBySlug(slug), getBrandProfile(slug)]);
   if (!brand || !profile) notFound();
+  const logo = resolveBrandLogo(brand);
 
   const browsing =
     Boolean(
@@ -154,7 +162,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
         name: brand.name,
         url: `${siteUrl}/${locale}${path}`,
         ...(description ? { description } : {}),
-        ...(brand.logo_url ? { logo: brand.logo_url } : {}),
+        ...(brand.logo_source === "official" && brand.logo_url ? { logo: brand.logo_url } : {}),
         ...(brand.website_url ? { sameAs: [brand.website_url] } : {}),
       },
       {
@@ -200,20 +208,20 @@ export default async function BrandPage({ params, searchParams }: Props) {
 
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="flex flex-col gap-6 lg:col-span-7">
-              <div className="flex items-start gap-5">
-                {brand.logo_url ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={brand.logo_url}
-                    alt={t("logoAlt", { name: brand.name })}
-                    className="size-16 shrink-0 rounded-sm border border-line bg-surface object-contain p-2 sm:size-20"
-                  />
-                ) : null}
-                <div className="flex flex-col gap-4">
-                  <p className="eyebrow text-accent">
-                    {isSegment(brand.segment) ? tf(`segments.${brand.segment}`) : t("eyebrow")}
-                  </p>
+              <div className="flex flex-col gap-4">
+                <p className="eyebrow text-accent">
+                  {isSegment(brand.segment) ? tf(`segments.${brand.segment}`) : t("eyebrow")}
+                </p>
+                {/* Name, and the brand's logo to its right (below it when there is no room). */}
+                <div className="flex flex-wrap items-center gap-x-8 gap-y-5 sm:gap-x-10">
                   <h1 className="text-display leading-none text-balance">{brand.name}</h1>
+                  {logo ? (
+                    <BrandLogo
+                      key={logo.onLight}
+                      logo={logo}
+                      className="h-8 max-w-40 sm:h-10 sm:max-w-52 lg:h-12 lg:max-w-60"
+                    />
+                  ) : null}
                 </div>
               </div>
 

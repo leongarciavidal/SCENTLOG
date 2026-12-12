@@ -27,6 +27,7 @@
     "myLists": "Mis listas",
     "journal": "Journal",
     "journalAdmin": "Journal · Panel",
+    "brandsAdmin": "Marcas · Logotipos",
     "rankings": "Rankings",
     "notifications": "Notificaciones",
     "layering": "Layering"
@@ -1218,6 +1219,33 @@
       "forbidden": "No tienes permiso.",
       "invalid": "Datos no válidos.",
       "url": "La URL debe empezar por https:// y ser pública."
+    }
+  },
+  "BrandsAdmin": {
+    "eyebrow": "Administración",
+    "title": "Logotipos de marcas",
+    "intro": "Logotipo que aparece junto al nombre en cada página de marca. Por defecto se usa Brandfetch con el dominio oficial de la marca. Si el logotipo es incorrecto, cambia el dominio, pon un archivo oficial o elige «Sin logotipo».",
+    "missingClientId": "Falta NEXT_PUBLIC_BRANDFETCH_CLIENT_ID: los logotipos de Brandfetch no se mostrarán hasta configurarlo. Los oficiales sí.",
+    "search": "Buscar marca",
+    "showing": "{count, plural, one {# marca} other {# marcas}}",
+    "noDomain": "sin dominio",
+    "noLogo": "Sin logotipo: solo se muestra el nombre.",
+    "noImage": "No disponible",
+    "sourceLabel": "Origen del logotipo",
+    "domainLabel": "Dominio (p. ej. dior.com)",
+    "urlLabel": "URL del logotipo (https://, fondo claro)",
+    "darkUrlLabel": "URL para fondo oscuro (opcional)",
+    "save": "Guardar",
+    "saved": "Guardado.",
+    "sources": {
+      "brandfetch": "Brandfetch",
+      "official": "Archivo oficial",
+      "none": "Sin logotipo"
+    },
+    "errors": {
+      "forbidden": "No tienes permiso.",
+      "invalid": "Datos no válidos.",
+      "url": "La URL debe empezar por https://."
     }
   },
   "Layering": {

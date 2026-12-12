@@ -121,14 +121,14 @@ isOneToOne: false
                   ]
                 },"brands": {
                   Row: {
-                    "country": string | null,"created_at": string,"description_en": string | null,"description_es": string | null,"founded_year": number | null,"id": string,"logo_url": string | null,"name": string,"segment": string | null,"slug": string,"updated_at": string,"website_url": string | null
+                    "country": string | null,"created_at": string,"description_en": string | null,"description_es": string | null,"founded_year": number | null,"id": string,"logo_dark_url": string | null,"logo_domain": string | null,"logo_source": string,"logo_updated_at": string | null,"logo_url": string | null,"name": string,"segment": string | null,"slug": string,"updated_at": string,"website_url": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_url"?: string | null,"name": string,"segment"?: string | null,"slug": string,"updated_at"?: string,"website_url"?: string | null
+                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_dark_url"?: string | null,"logo_domain"?: string | null,"logo_source"?: string,"logo_updated_at"?: string | null,"logo_url"?: string | null,"name": string,"segment"?: string | null,"slug": string,"updated_at"?: string,"website_url"?: string | null
                   }
                   Update: {
-                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_url"?: string | null,"name"?: string,"segment"?: string | null,"slug"?: string,"updated_at"?: string,"website_url"?: string | null
+                    "country"?: string | null,"created_at"?: string,"description_en"?: string | null,"description_es"?: string | null,"founded_year"?: number | null,"id"?: string,"logo_dark_url"?: string | null,"logo_domain"?: string | null,"logo_source"?: string,"logo_updated_at"?: string | null,"logo_url"?: string | null,"name"?: string,"segment"?: string | null,"slug"?: string,"updated_at"?: string,"website_url"?: string | null
                   }
                   Relationships: [
                     
@@ -855,6 +855,9 @@ isOneToOne: false
           Functions: {
             "add_list_item":
 { Args: { "p_fragrance_id": string,"p_list_id": string }; Returns: undefined
+                           },
+"admin_set_brand_logo":
+{ Args: { "p_brand_id": string,"p_domain"?: string,"p_logo_dark_url"?: string,"p_logo_url"?: string,"p_source": string }; Returns: undefined
                            },
 "admin_set_fragrance_source":
 { Args: { "p_action": string,"p_fragrance_id": string,"p_http_status"?: number,"p_kind"?: string,"p_note"?: string,"p_status"?: string,"p_url"?: string }; Returns: undefined

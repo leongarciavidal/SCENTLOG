@@ -27,6 +27,7 @@
     "myLists": "My lists",
     "journal": "Journal",
     "journalAdmin": "Journal · Dashboard",
+    "brandsAdmin": "Brands · Logos",
     "rankings": "Rankings",
     "notifications": "Notifications",
     "layering": "Layering"
@@ -1218,6 +1219,33 @@
       "forbidden": "You are not allowed to do this.",
       "invalid": "Invalid data.",
       "url": "The URL must start with https:// and be public."
+    }
+  },
+  "BrandsAdmin": {
+    "eyebrow": "Admin",
+    "title": "Brand logos",
+    "intro": "The logo shown next to the name on each brand page. Brandfetch is used by default, with the brand's official domain. If the logo is wrong, change the domain, set an official file or choose “No logo”.",
+    "missingClientId": "NEXT_PUBLIC_BRANDFETCH_CLIENT_ID is not set: Brandfetch logos will not show until it is. Official files still do.",
+    "search": "Search brands",
+    "showing": "{count, plural, one {# brand} other {# brands}}",
+    "noDomain": "no domain",
+    "noLogo": "No logo: only the name is shown.",
+    "noImage": "Not available",
+    "sourceLabel": "Logo source",
+    "domainLabel": "Domain (e.g. dior.com)",
+    "urlLabel": "Logo URL (https://, light background)",
+    "darkUrlLabel": "URL for dark backgrounds (optional)",
+    "save": "Save",
+    "saved": "Saved.",
+    "sources": {
+      "brandfetch": "Brandfetch",
+      "official": "Official file",
+      "none": "No logo"
+    },
+    "errors": {
+      "forbidden": "You do not have permission.",
+      "invalid": "Invalid data.",
+      "url": "The URL must start with https://."
     }
   },
   "Layering": {

@@ -67,6 +67,11 @@ export async function UserMenu({
             {t("journalAdmin")}
           </Link>
         ) : null}
+        {isAdmin ? (
+          <Link href="/admin/brands" className={itemClass}>
+            {t("brandsAdmin")}
+          </Link>
+        ) : null}
         <div className="my-1.5 h-px bg-line" />
         <div className="px-3 py-2">
           <ThemeSwitch className="w-full [&>button]:flex-1 [&>button]:justify-center" />
