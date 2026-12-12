@@ -67,6 +67,7 @@ test("a large house: header, stats, shelves, filters, sorting and navigation", a
     "Highest rated",
     "Most reviewed",
     "Newest",
+    "Recently added",
     "A–Z",
   ]);
 

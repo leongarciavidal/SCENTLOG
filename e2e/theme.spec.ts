@@ -14,7 +14,7 @@ test("dark by default; the header switch changes and remembers the theme", async
 
   await page.getByRole("button", { name: "Switch to light mode" }).click();
   expect(await theme(page)).toBe("light");
-  expect(await background(page)).toBe("rgb(246, 245, 242)");
+  expect(await background(page)).toBe("rgb(239, 235, 227)");
 
   // Persists across reloads and navigation, and is applied before React
   // hydrates (the attribute is already there when the HTML is parsed).
