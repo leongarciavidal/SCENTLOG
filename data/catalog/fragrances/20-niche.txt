@@ -58,12 +58,12 @@ nishane|Ani|extrait|2019|amber|u|Cécile Zarokian||||vanilla,warm-spicy,sweet||
 nishane|Wulong Cha|extrait|2018|aromatic|u|||||green,citrus,fresh||
 nishane|Fan Your Flames|extrait||amber|u|||||tobacco,coconut,sweet||
 # --- Montale --------------------------------------------------------------------------------------------
-montale|Arabians Tonka|edp|2019|amber|u||bergamot,saffron|rose,oud|amber,tonka-bean,brown-sugar,musk,oakmoss|sweet,oud,rose,amber,warm-spicy||src=https://www.harrods.com/en-lt/p/montale-arabians-tonka-eau-de-parfum-100ml-000000000006534453;verified=2026-12-01;conf=high
-montale|Intense Cafe|edp|2013|amber|u|||||coffee,rose,vanilla,sweet||
-montale|Black Aoud|edp|2006|woody|u|||||oud,rose,woody||
-montale|Chocolate Greedy|edp||gourmand|u|||||gourmand,sweet,vanilla||
-montale|Roses Musk|edp||floral|f|||||rose,musky,powdery||
-montale|Starry Nights|edp||amber|u|||||fruity,amber,sweet||
+montale|Arabians Tonka|edp|2019|amber|u||bergamot,saffron|rose,oud|amber,tonka-bean,brown-sugar,musk,oakmoss|sweet,oud,rose,amber,warm-spicy||src=https://www.harrods.com/en-lt/p/montale-arabians-tonka-eau-de-parfum-100ml-000000000006534453;verified=2026-12-01;conf=high;sizes=100/50
+montale|Intense Cafe|edp|2013|gourmand|u||floral-notes|rose,coffee|amber,vanilla,musk|coffee,rose,vanilla,sweet||sizes=100/50
+montale|Black Aoud|edp|2006|amber|u||lemon,mandarin,oud,saffron|rose,patchouli|leather,guaiac-wood,sandalwood,musk|oud,rose,woody||sizes=100/50
+montale|Chocolate Greedy|edp||gourmand|u||bitter-orange|cacao,vanilla|coffee,tonka-bean|gourmand,sweet,vanilla||sizes=100/50
+montale|Roses Musk|edp||floral|f||lemon,rose|rose|amber,musk|rose,musky,powdery||sizes=100/50
+montale|Starry Nights|edp||floral|u||bergamot,lemon|rose,jasmine,patchouli|amber,vanilla,musk|fruity,amber,sweet||sizes=100/50
 # --- Mancera --------------------------------------------------------------------------------------------
 mancera|Cedrat Boise|edp|2011|woody|u|||||citrus,woody,fruity||
 mancera|Red Tobacco|edp|2017|amber|u|||||tobacco,warm-spicy,oud,sweet||

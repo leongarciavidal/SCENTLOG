@@ -12931,6 +12931,376 @@
   "url": null,
   "note": "no product page for this fragrance on www.loewe.com"
  },
+ "lorenzo-pazzaglia-adam-and-eve-s-dress-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/adam-eves-dress/",
+  "http": 200,
+  "matched": "Adam & Eve's Dress"
+ },
+ "lorenzo-pazzaglia-artik-sea-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/artik-sea/",
+  "http": 200,
+  "matched": "Artik Sea"
+ },
+ "lorenzo-pazzaglia-black-sea-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/black-sea/",
+  "http": 200,
+  "matched": "Black Sea"
+ },
+ "lorenzo-pazzaglia-bloody-smoke-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/bloody-smoke/",
+  "http": 200,
+  "matched": "Bloody Smoke"
+ },
+ "lorenzo-pazzaglia-carbonara-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/carbonara/",
+  "http": 200,
+  "matched": "Carbonara"
+ },
+ "lorenzo-pazzaglia-cherry-ink-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/cherry-ink/",
+  "http": 200,
+  "matched": "Cherry Ink"
+ },
+ "lorenzo-pazzaglia-choco-raptor-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/choco-raptor/",
+  "http": 200,
+  "matched": "Choco Raptor"
+ },
+ "lorenzo-pazzaglia-coffeee-passion-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/coffeee-passion/",
+  "http": 200,
+  "matched": "Coffeee Passion"
+ },
+ "lorenzo-pazzaglia-dangerous-maryx-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/dangerous-maryx/",
+  "http": 200,
+  "matched": "Dangerous Maryx"
+ },
+ "lorenzo-pazzaglia-dark-florum-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/dark-florum/",
+  "http": 200,
+  "matched": "Dark Florum"
+ },
+ "lorenzo-pazzaglia-dream-sea-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/dream-sea/",
+  "http": 200,
+  "matched": "Dream Sea"
+ },
+ "lorenzo-pazzaglia-esco-pazzo-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/esco-pazzo/",
+  "http": 200,
+  "matched": "Esco Pazzo"
+ },
+ "lorenzo-pazzaglia-evil-angel-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/evil-angel/",
+  "http": 200,
+  "matched": "Evil Angel"
+ },
+ "lorenzo-pazzaglia-extreme-passion-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/extreme-passion/",
+  "http": 200,
+  "matched": "Extreme Passion"
+ },
+ "lorenzo-pazzaglia-ficus-in-fabula-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/ficus-in-fabula/",
+  "http": 200,
+  "matched": "Ficus in Fabula"
+ },
+ "lorenzo-pazzaglia-fom-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/fom/",
+  "http": 200,
+  "matched": "Fôm"
+ },
+ "lorenzo-pazzaglia-foresta-magica-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/foresta-magica/",
+  "http": 200,
+  "matched": "Foresta Magica"
+ },
+ "lorenzo-pazzaglia-gasoleather-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/gasoleather/",
+  "http": 200,
+  "matched": "Gasoleather"
+ },
+ "lorenzo-pazzaglia-ginfusion-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/gin-fusion/",
+  "http": 200,
+  "matched": "Ginfusion"
+ },
+ "lorenzo-pazzaglia-green-island-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/green-island/",
+  "http": 200,
+  "matched": "Green Island"
+ },
+ "lorenzo-pazzaglia-incenso-notturno-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/incenso-notturno/",
+  "http": 200,
+  "matched": "Incenso notturno"
+ },
+ "lorenzo-pazzaglia-narcotix-citrus-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/narcotix-citrus/",
+  "http": 200,
+  "matched": "Narcotix Citrus"
+ },
+ "lorenzo-pazzaglia-passion-rose-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/passion-rose/",
+  "http": 200,
+  "matched": "Passion Rose"
+ },
+ "lorenzo-pazzaglia-pax-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/pax/",
+  "http": 200,
+  "matched": "Pax"
+ },
+ "lorenzo-pazzaglia-pink-milk-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/pink-milk/",
+  "http": 200,
+  "matched": "Pink Milk"
+ },
+ "lorenzo-pazzaglia-que-chimba-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/que-chimba/",
+  "http": 200,
+  "matched": "Que Chimba!"
+ },
+ "lorenzo-pazzaglia-sex-sea-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/sex-sea/",
+  "http": 200,
+  "matched": "Sex-Sea"
+ },
+ "lorenzo-pazzaglia-speachless-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/speachless/",
+  "http": 200,
+  "matched": "Speachless"
+ },
+ "lorenzo-pazzaglia-sugar-kisses-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/sugar-kisses/",
+  "http": 200,
+  "matched": "Sugar Kisses"
+ },
+ "lorenzo-pazzaglia-summer-hammer-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/summer-hammer/",
+  "http": 200,
+  "matched": "Summer Hammer"
+ },
+ "lorenzo-pazzaglia-sun-gria-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/sun-gria/",
+  "http": 200,
+  "matched": "Sun-gria"
+ },
+ "lorenzo-pazzaglia-sweet-xplosion-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/sweet-xplosion/",
+  "http": 200,
+  "matched": "Sweet Xplosion"
+ },
+ "lorenzo-pazzaglia-tropikalys-karma-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/tropikalys-karma/",
+  "http": 200,
+  "matched": "Tropikalys Karma"
+ },
+ "lorenzo-pazzaglia-van-exstasyx-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/van-exstasyx/",
+  "http": 200,
+  "matched": "Van Exstasyx"
+ },
+ "lorenzo-pazzaglia-van-py-rhum-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/van-py-rhum/",
+  "http": 200,
+  "matched": "Van Py Rhum"
+ },
+ "lorenzo-pazzaglia-van-sea-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/van-sea/",
+  "http": 200,
+  "matched": "Van Sea"
+ },
+ "lorenzo-pazzaglia-vesuviuur-extrait": {
+  "brand": "lorenzo-pazzaglia",
+  "checked": "2026-12-12",
+  "method": "woocommerce",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.lorenzopazzaglia.com/prodotto/vesuviuur/",
+  "http": 200,
+  "matched": "Vesuviuur"
+ },
  "mab-aldebaran-edp": {
   "brand": "marc-antoine-barrois",
   "checked": "2026-12-07",
@@ -14608,6 +14978,146 @@
   "http": 200,
   "matched": "Eau de Parfum - No.15 Vanille Infinie"
  },
+ "montale-amber-and-spices-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "current",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/amber/9-amandes-orientales-argent.html",
+  "http": 200,
+  "matched": "Amber & Spices"
+ },
+ "montale-amber-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/amber/266-amber-musk.html",
+  "http": 200,
+  "matched": "Amber Musk"
+ },
+ "montale-aoud-forest-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/boise/16-aoud-forest.html",
+  "http": 200,
+  "matched": "Aoud Forest"
+ },
+ "montale-aoud-lagoon-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/fruity/224-aoud-lagoon.html",
+  "http": 200,
+  "matched": "Aoud Lagoon"
+ },
+ "montale-aoud-leather-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/cuire/17-aoud-leather.html",
+  "http": 200,
+  "matched": "Aoud Leather"
+ },
+ "montale-aoud-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/ambre/20-aoud-musk.html",
+  "http": 200,
+  "matched": "Aoud Musk"
+ },
+ "montale-aoud-night-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/189-aoud-night.html",
+  "http": 200,
+  "matched": "Aoud Night"
+ },
+ "montale-aoud-queen-roses-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/oriental/22-aoud-queen-roses.html",
+  "http": 200,
+  "matched": "Aoud Queen Roses"
+ },
+ "montale-aoud-sense-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/fruity/209-aoud-sense.html",
+  "http": 200,
+  "matched": "Aoud Sense"
+ },
+ "montale-aqua-gold-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/fruity/255-aqua-gold.html",
+  "http": 200,
+  "matched": "Aqua Gold"
+ },
+ "montale-aqua-palma-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/woody/305-aqua-palma.html",
+  "http": 200,
+  "matched": "Aqua Palma"
+ },
+ "montale-arabians-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/241-arabians.html",
+  "http": 200,
+  "matched": "Arabians"
+ },
+ "montale-arabians-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/348-arabians-musk.html",
+  "http": 200,
+  "matched": "Arabians Musk"
+ },
+ "montale-arabians-rose-leather-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/leathery/358-arabians-rose-leather.html",
+  "http": 200,
+  "matched": "Arabians Rose Leather"
+ },
  "montale-arabians-tonka-edp": {
   "brand": "montale",
   "checked": "2026-12-07",
@@ -14617,6 +15127,36 @@
   "url": "https://www.montaleparfums.com/en/oriental/282-arabians-tonka.html",
   "http": 200,
   "matched": "Arabians Tonka"
+ },
+ "montale-attar-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/oriental/29-attar.html",
+  "http": 200,
+  "matched": "Attar"
+ },
+ "montale-be-my-plum-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/fruity/362-be-my-plum.html",
+  "http": 200,
+  "matched": "Be My Plum"
+ },
+ "montale-beast-love-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/leathery/342-beast-love.html",
+  "http": 200,
+  "matched": "Beast Love"
  },
  "montale-black-aoud-edp": {
   "brand": "montale",
@@ -14628,6 +15168,76 @@
   "http": 200,
   "matched": "Black Aoud"
  },
+ "montale-black-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/ambre/31-black-musk.html",
+  "http": 200,
+  "matched": "Black Musk"
+ },
+ "montale-blue-amber-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/ambre/32-blue-amber.html",
+  "http": 200,
+  "matched": "Blue Amber"
+ },
+ "montale-blue-matcha-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/299-blue-matcha.html",
+  "http": 200,
+  "matched": "Blue Matcha"
+ },
+ "montale-boise-fruite-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/woody/33-boise-fruite.html",
+  "http": 200,
+  "matched": "Boisé Fruité"
+ },
+ "montale-bubble-forever-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/340-bubble-forever.html",
+  "http": 200,
+  "matched": "Bubble Forever"
+ },
+ "montale-candy-rose-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/104-candy-rose.html",
+  "http": 200,
+  "matched": "Candy Rose"
+ },
+ "montale-cedrat-lova-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/367-cedrat-lova.html",
+  "http": 200,
+  "matched": "Cedrat Lova"
+ },
  "montale-chocolate-greedy-edp": {
   "brand": "montale",
   "checked": "2026-12-07",
@@ -14637,6 +15247,186 @@
   "url": "https://www.montaleparfums.com/fr/gourmand/35-chocolate-greedy.html",
   "http": 200,
   "matched": "Chocolate Greedy"
+ },
+ "montale-crazy-in-love-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/293-crazy-in-love.html",
+  "http": 200,
+  "matched": "Crazy In Love"
+ },
+ "montale-crystal-flowers-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/39-crystal-flowers.html",
+  "http": 200,
+  "matched": "Crystal Flowers"
+ },
+ "montale-dallachai-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/spicy/347-dallachai.html",
+  "http": 200,
+  "matched": "Dallachaï"
+ },
+ "montale-dark-aoud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/boise/40-dark-aoud.html",
+  "http": 200,
+  "matched": "Dark Aoud"
+ },
+ "montale-dark-purple-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/fruite/41-dark-purple.html",
+  "http": 200,
+  "matched": "Dark Purple"
+ },
+ "montale-dark-vanilla-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/290-dark-vanilla.html",
+  "http": 200,
+  "matched": "Dark Vanilla"
+ },
+ "montale-day-dreams-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/240-day-dreams.html",
+  "http": 200,
+  "matched": "Day Dreams"
+ },
+ "montale-fantastic-oud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/258-fantastic-oud.html",
+  "http": 200,
+  "matched": "Fantastic Oud"
+ },
+ "montale-fougeres-marine-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/it/fougere/45-fougeres-marine.html",
+  "http": 200,
+  "matched": "Fougères Marine"
+ },
+ "montale-fruits-of-the-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/fruite/46-fruits-of-the-musk.html",
+  "http": 200,
+  "matched": "Fruits of the Musk"
+ },
+ "montale-full-incense-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/oriental/47-full-incense.html",
+  "http": 200,
+  "matched": "Full Incense"
+ },
+ "montale-herbal-aquatica-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/fougere/320-herbal-aquatica.html",
+  "http": 200,
+  "matched": "Herbal Aquatica"
+ },
+ "montale-holy-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/368-holy-musk.html",
+  "http": 200,
+  "matched": "Holy Musk"
+ },
+ "montale-holy-neroli-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/337-holy-neroli.html",
+  "http": 200,
+  "matched": "Holy Neroli"
+ },
+ "montale-honey-aoud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/203-honey-aoud.html",
+  "http": 200,
+  "matched": "Honey Aoud"
+ },
+ "montale-infinity-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/331-infinity.html",
+  "http": 200,
+  "matched": "Infinity"
+ },
+ "montale-intense-amber-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/ambre/334-intense-amber.html",
+  "http": 200,
+  "matched": "Intense Amber"
+ },
+ "montale-intense-black-aoud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/251-black-aoud-intense.html",
+  "http": 200,
+  "matched": "INTENSE Black Aoud"
  },
  "montale-intense-cafe-edp": {
   "brand": "montale",
@@ -14648,6 +15438,346 @@
   "http": 200,
   "matched": "Intense Café"
  },
+ "montale-intense-cherry-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/fruity/237-intense-cherry.html",
+  "http": 200,
+  "matched": "Intense Cherry"
+ },
+ "montale-intense-iris-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/333-intense-iris.html",
+  "http": 200,
+  "matched": "Intense Iris"
+ },
+ "montale-intense-pepper-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/spicy/194-intense-pepper.html",
+  "http": 200,
+  "matched": "Intense Pepper"
+ },
+ "montale-intense-roses-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/213-intense-roses-musk.html",
+  "http": 200,
+  "matched": "INTENSE Roses Musk"
+ },
+ "montale-intense-starry-nights-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/363-intense-starry-nights.html",
+  "http": 200,
+  "matched": "Intense Starry Nights"
+ },
+ "montale-intense-tiare-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/52-intense-tiare.html",
+  "http": 200,
+  "matched": "Intense Tiaré"
+ },
+ "montale-jasmin-full-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/53-jasmin-full.html",
+  "http": 200,
+  "matched": "Jasmin Full"
+ },
+ "montale-leather-patchouli-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/leathery/267-leather-patchouli.html",
+  "http": 200,
+  "matched": "Leather Patchouli"
+ },
+ "montale-lucky-candy-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/339-lucky-candy.html",
+  "http": 200,
+  "matched": "Lucky Candy"
+ },
+ "montale-mango-manga-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/fruite/55-mango-manga.html",
+  "http": 200,
+  "matched": "Mango Manga"
+ },
+ "montale-mukhallat-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/it/gourmand/56-mukhallat.html",
+  "http": 200,
+  "matched": "Mukhallat"
+ },
+ "montale-musk-to-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/boise/57-musk-to-musk.html",
+  "http": 200,
+  "matched": "Musk To Musk"
+ },
+ "montale-nepal-aoud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/186-nepal-aoud.html",
+  "http": 200,
+  "matched": "Nepal Aoud"
+ },
+ "montale-omahata-love-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/omahata-love",
+  "http": 200,
+  "matched": "Omahata Love : Eau de Parfum | Montale"
+ },
+ "montale-oud-dream-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/276-oud-dream.html",
+  "http": 200,
+  "matched": "Oud Dream"
+ },
+ "montale-oud-edition-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/woody/300-oud-edition.html",
+  "http": 200,
+  "matched": "Oud Edition"
+ },
+ "montale-oud-fool-roses-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/341-oud-fool-roses.html",
+  "http": 200,
+  "matched": "Oud Fool Roses"
+ },
+ "montale-oud-island-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/335-oud-island.html",
+  "http": 200,
+  "matched": "Oud Island"
+ },
+ "montale-oud-pashmina-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/amber/291-oud-pashmina.html",
+  "http": 200,
+  "matched": "Oud Pashmina"
+ },
+ "montale-oud-sapparot-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/357-oud-sapparot.html",
+  "http": 200,
+  "matched": "Oud Sapparot"
+ },
+ "montale-oud-tobacco-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/leathery/288-oud-tobacco.html",
+  "http": 200,
+  "matched": "Oud Tobacco"
+ },
+ "montale-oudmazing-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/226-oudmazing.html",
+  "http": 200,
+  "matched": "Oudmazing"
+ },
+ "montale-oudrising-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/287-oudrising.html",
+  "http": 200,
+  "matched": "Oudrising"
+ },
+ "montale-oudyssee-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/330-oudyssee.html",
+  "http": 200,
+  "matched": "Oudyssee"
+ },
+ "montale-patchouli-leaves-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/it/legnosa/60-patchouli-leaves.html",
+  "http": 200,
+  "matched": "Patchouli Leaves"
+ },
+ "montale-powder-flowers-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/61-powder-flowers.html",
+  "http": 200,
+  "matched": "Powder Flowers"
+ },
+ "montale-pretty-fruity-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/fruite/62-pretty-fruity.html",
+  "http": 200,
+  "matched": "Pretty Fruity"
+ },
+ "montale-pure-gold-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/63-pure-gold.html",
+  "http": 200,
+  "matched": "Pure Gold"
+ },
+ "montale-pure-love-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/woody/280-pure-love.html",
+  "http": 200,
+  "matched": "Pure Love"
+ },
+ "montale-red-vetiver-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/boise/66-red-vetiver.html",
+  "http": 200,
+  "matched": "Red Vetiver"
+ },
+ "montale-rendez-vous-a-milan-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/323-rendez-vous-a-milan.html",
+  "http": 200,
+  "matched": "Rendez-vous à Milan"
+ },
+ "montale-rendez-vous-a-paris-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/328-rendez-vous-a-paris.html",
+  "http": 200,
+  "matched": "Rendez-vous à Paris"
+ },
+ "montale-ristretto-intense-cafe-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/321-ristretto-intense-cafe.html",
+  "http": 200,
+  "matched": "Ristretto Intense Café"
+ },
+ "montale-rose-elixir-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/67-rose-elixir.html",
+  "http": 200,
+  "matched": "Rose Elixir"
+ },
  "montale-roses-musk-edp": {
   "brand": "montale",
   "checked": "2026-12-07",
@@ -14658,6 +15788,56 @@
   "http": 200,
   "matched": "Roses Musk"
  },
+ "montale-sandflowers-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/marine/70-sandflowers.html",
+  "http": 200,
+  "matched": "Sandflowers"
+ },
+ "montale-santal-wood-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/boise/71-santal-wood.html",
+  "http": 200,
+  "matched": "Santal Wood"
+ },
+ "montale-sensual-instinct-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/277-sensual-instinct.html",
+  "http": 200,
+  "matched": "Sensual Instinct"
+ },
+ "montale-soleil-de-capri-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/fruite/74-soleil-de-capri.html",
+  "http": 200,
+  "matched": "Soleil de Capri"
+ },
+ "montale-spicy-aoud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/it/orientale/218-spicy-aoud.html",
+  "http": 200,
+  "matched": "Spicy Aoud"
+ },
  "montale-starry-nights-edp": {
   "brand": "montale",
   "checked": "2026-12-07",
@@ -14667,6 +15847,156 @@
   "url": "https://www.montaleparfums.com/en/floral/211-starry-nights.html",
   "http": 200,
   "matched": "Starry Nights"
+ },
+ "montale-sweet-flowers-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/268-sweet-flowers.html",
+  "http": 200,
+  "matched": "Sweet Flowers"
+ },
+ "montale-sweet-oriental-dream-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/gourmand/77-sweet-oriental-dream.html",
+  "http": 200,
+  "matched": "Sweet Oriental Dream"
+ },
+ "montale-sweet-peony-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/245-sweet-peony.html",
+  "http": 200,
+  "matched": "Sweet Peony"
+ },
+ "montale-sweet-vanilla-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/217-sweet-vanilla.html",
+  "http": 200,
+  "matched": "Sweet Vanilla"
+ },
+ "montale-tropical-wood-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/woody/225-tropical-wood.html",
+  "http": 200,
+  "matched": "Tropical Wood"
+ },
+ "montale-vanilla-cake-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/gourmand/256-vanilla-cake.html",
+  "http": 200,
+  "matched": "Vanilla Cake"
+ },
+ "montale-vanilla-extasy-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/gourmand/79-vanilla-extasy.html",
+  "http": 200,
+  "matched": "Vanilla Extasy"
+ },
+ "montale-vanille-absolu-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/gourmand/80-vanille-absolu.html",
+  "http": 200,
+  "matched": "Vanille Absolu"
+ },
+ "montale-velvet-fantasy-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/floral/286-velvet-fantasy.html",
+  "http": 200,
+  "matched": "Velvet Fantasy"
+ },
+ "montale-vetiver-patchouli-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/woody/275-vetiver-patchouli.html",
+  "http": 200,
+  "matched": "Vetiver Patchouli"
+ },
+ "montale-white-aoud-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/oriental/83-white-aoud.html",
+  "http": 200,
+  "matched": "White Aoud"
+ },
+ "montale-white-musk-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/floral/84-white-musk.html",
+  "http": 200,
+  "matched": "White Musk"
+ },
+ "montale-wild-pears-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/fr/fruite/87-wild-pears.html",
+  "http": 200,
+  "matched": "Wild Pears"
+ },
+ "montale-wood-and-spices-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "current",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/spicy/86-wood-spices-argent.html",
+  "http": 200,
+  "matched": "Wood & Spices"
+ },
+ "montale-wood-on-fire-edp": {
+  "brand": "montale",
+  "checked": "2026-12-12",
+  "method": "sitemap",
+  "status": "verified",
+  "kind": "official_product",
+  "url": "https://www.montaleparfums.com/en/oriental/311-wood-on-fire.html",
+  "http": 200,
+  "matched": "Wood On Fire"
  },
  "montblanc-explorer-edp": {
   "brand": "montblanc",
@@ -25511,375 +26841,5 @@
   "url": "https://www.zoologistperfumes.com/products/zoologist-tyrannosaurus-rex-deluxe-bottle",
   "http": 200,
   "matched": "Zoologist Tyrannosaurus Rex Deluxe Bottle"
- },
- "lorenzo-pazzaglia-adam-and-eve-s-dress-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/adam-eves-dress/",
-  "http": 200,
-  "matched": "Adam & Eve's Dress"
- },
- "lorenzo-pazzaglia-artik-sea-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/artik-sea/",
-  "http": 200,
-  "matched": "Artik Sea"
- },
- "lorenzo-pazzaglia-black-sea-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/black-sea/",
-  "http": 200,
-  "matched": "Black Sea"
- },
- "lorenzo-pazzaglia-bloody-smoke-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/bloody-smoke/",
-  "http": 200,
-  "matched": "Bloody Smoke"
- },
- "lorenzo-pazzaglia-carbonara-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/carbonara/",
-  "http": 200,
-  "matched": "Carbonara"
- },
- "lorenzo-pazzaglia-cherry-ink-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/cherry-ink/",
-  "http": 200,
-  "matched": "Cherry Ink"
- },
- "lorenzo-pazzaglia-choco-raptor-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/choco-raptor/",
-  "http": 200,
-  "matched": "Choco Raptor"
- },
- "lorenzo-pazzaglia-coffeee-passion-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/coffeee-passion/",
-  "http": 200,
-  "matched": "Coffeee Passion"
- },
- "lorenzo-pazzaglia-dangerous-maryx-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/dangerous-maryx/",
-  "http": 200,
-  "matched": "Dangerous Maryx"
- },
- "lorenzo-pazzaglia-dark-florum-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/dark-florum/",
-  "http": 200,
-  "matched": "Dark Florum"
- },
- "lorenzo-pazzaglia-dream-sea-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/dream-sea/",
-  "http": 200,
-  "matched": "Dream Sea"
- },
- "lorenzo-pazzaglia-esco-pazzo-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/esco-pazzo/",
-  "http": 200,
-  "matched": "Esco Pazzo"
- },
- "lorenzo-pazzaglia-evil-angel-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/evil-angel/",
-  "http": 200,
-  "matched": "Evil Angel"
- },
- "lorenzo-pazzaglia-extreme-passion-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/extreme-passion/",
-  "http": 200,
-  "matched": "Extreme Passion"
- },
- "lorenzo-pazzaglia-ficus-in-fabula-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/ficus-in-fabula/",
-  "http": 200,
-  "matched": "Ficus in Fabula"
- },
- "lorenzo-pazzaglia-fom-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/fom/",
-  "http": 200,
-  "matched": "Fôm"
- },
- "lorenzo-pazzaglia-foresta-magica-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/foresta-magica/",
-  "http": 200,
-  "matched": "Foresta Magica"
- },
- "lorenzo-pazzaglia-gasoleather-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/gasoleather/",
-  "http": 200,
-  "matched": "Gasoleather"
- },
- "lorenzo-pazzaglia-ginfusion-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/gin-fusion/",
-  "http": 200,
-  "matched": "Ginfusion"
- },
- "lorenzo-pazzaglia-green-island-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/green-island/",
-  "http": 200,
-  "matched": "Green Island"
- },
- "lorenzo-pazzaglia-incenso-notturno-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/incenso-notturno/",
-  "http": 200,
-  "matched": "Incenso notturno"
- },
- "lorenzo-pazzaglia-narcotix-citrus-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/narcotix-citrus/",
-  "http": 200,
-  "matched": "Narcotix Citrus"
- },
- "lorenzo-pazzaglia-passion-rose-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/passion-rose/",
-  "http": 200,
-  "matched": "Passion Rose"
- },
- "lorenzo-pazzaglia-pax-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/pax/",
-  "http": 200,
-  "matched": "Pax"
- },
- "lorenzo-pazzaglia-pink-milk-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/pink-milk/",
-  "http": 200,
-  "matched": "Pink Milk"
- },
- "lorenzo-pazzaglia-que-chimba-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/que-chimba/",
-  "http": 200,
-  "matched": "Que Chimba!"
- },
- "lorenzo-pazzaglia-sex-sea-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/sex-sea/",
-  "http": 200,
-  "matched": "Sex-Sea"
- },
- "lorenzo-pazzaglia-speachless-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/speachless/",
-  "http": 200,
-  "matched": "Speachless"
- },
- "lorenzo-pazzaglia-sugar-kisses-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/sugar-kisses/",
-  "http": 200,
-  "matched": "Sugar Kisses"
- },
- "lorenzo-pazzaglia-summer-hammer-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/summer-hammer/",
-  "http": 200,
-  "matched": "Summer Hammer"
- },
- "lorenzo-pazzaglia-sun-gria-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/sun-gria/",
-  "http": 200,
-  "matched": "Sun-gria"
- },
- "lorenzo-pazzaglia-sweet-xplosion-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/sweet-xplosion/",
-  "http": 200,
-  "matched": "Sweet Xplosion"
- },
- "lorenzo-pazzaglia-tropikalys-karma-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/tropikalys-karma/",
-  "http": 200,
-  "matched": "Tropikalys Karma"
- },
- "lorenzo-pazzaglia-van-exstasyx-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/van-exstasyx/",
-  "http": 200,
-  "matched": "Van Exstasyx"
- },
- "lorenzo-pazzaglia-van-py-rhum-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/van-py-rhum/",
-  "http": 200,
-  "matched": "Van Py Rhum"
- },
- "lorenzo-pazzaglia-van-sea-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/van-sea/",
-  "http": 200,
-  "matched": "Van Sea"
- },
- "lorenzo-pazzaglia-vesuviuur-extrait": {
-  "brand": "lorenzo-pazzaglia",
-  "checked": "2026-12-12",
-  "method": "woocommerce",
-  "status": "verified",
-  "kind": "official_product",
-  "url": "https://www.lorenzopazzaglia.com/prodotto/vesuviuur/",
-  "http": 200,
-  "matched": "Vesuviuur"
  }
 }

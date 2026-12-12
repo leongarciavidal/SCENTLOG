@@ -244,3 +244,19 @@ oregano|Oregano|Orégano
 wisteria|Wisteria|Glicinia
 almond-blossom|Almond blossom|Flor de almendro
 pomelo|Pomelo|Pomelo
+vanilla-sugar|Vanilla sugar|Azúcar de vainilla
+tiare|Tiare flower|Flor de tiaré
+rose-water|Rose water|Agua de rosas
+taif-rose|Taif rose|Rosa de Taif
+teak|Teak wood|Madera de teca
+pine-resin|Pine resin|Resina de pino
+chamomile|Chamomile|Manzanilla
+immortelle|Immortelle|Siempreviva
+blackberry|Blackberry|Mora
+tiramisu|Tiramisu|Tiramisú
+black-tea|Black tea|Té negro
+sumac|Sumac|Zumaque
+matcha|Matcha|Matcha
+plum-blossom|Plum blossom|Flor de ciruelo
+ambrocenide|Ambrocenide|Ambrocenide
+muscenone|Muscenone|Muscenona

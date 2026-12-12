@@ -100,5 +100,19 @@
     "withSource": 37,
     "withCandidate": 0,
     "inPrivateLines": 0
+  },
+  {
+    "migration": "supabase/migrations/20261230110000_catalogue_montale.sql",
+    "date": "2026-12-12",
+    "files": [
+      "20-niche.txt",
+      "78-montale-2026-12.txt"
+    ],
+    "fragrances": 214,
+    "withYear": 88,
+    "withGender": 118,
+    "withSource": 144,
+    "withCandidate": 0,
+    "inPrivateLines": 0
   }
 ]
