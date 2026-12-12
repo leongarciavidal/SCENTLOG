@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
 import { Container } from "@/components/ui/Container";
 import { getCurrentUser } from "@/features/auth/session";
 import {
   getBrandsWithCounts,
+  getDemoHiddenGems,
+  getDemoTopRated,
+  getDiscoverProfiles,
   getFeaturedFragrances,
   getPopularFragrances,
+  getRecentReleases,
+  type FragranceCardData,
 } from "@/features/fragrances/queries";
+import { ratingFormatter } from "@/features/ratings/components/CommunityRating";
 import { ListCard } from "@/features/lists/components/ListCard";
 import { getPopularLists } from "@/features/lists/queries";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
@@ -34,22 +41,38 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
   const { locale } = await params;
   setRequestLocale(locale as Locale);
 
-  const [t, viewer, popularLogged, topRated, reviews, lists, brands] = await Promise.all([
-    getTranslations("Discover"),
-    getCurrentUser(),
-    getPopularFragrances(8),
-    getRanking({
-      kind: "best",
-      brand: null,
-      family: null,
-      concentration: null,
-      gender: null,
-      page: 1,
-    }).then((r) => r.items.slice(0, 8).map((i) => i.fragrance)),
-    getRecentReviews(4),
-    getPopularLists(3),
-    getBrandsWithCounts(),
-  ]);
+  const [t, format, viewer, popularLogged, topRated, reviews, lists, brands, gems, recent, people] =
+    await Promise.all([
+      getTranslations("Discover"),
+      getFormatter(),
+      getCurrentUser(),
+      getPopularFragrances(8),
+      getRanking({
+        kind: "best",
+        brand: null,
+        family: null,
+        concentration: null,
+        gender: null,
+        page: 1,
+      }).then((r) => r.items.slice(0, 8).map((i) => i.fragrance)),
+      getRecentReviews(4),
+      getPopularLists(6),
+      getBrandsWithCounts(),
+      getDemoHiddenGems(5),
+      getRecentReleases(5),
+      getDiscoverProfiles(8),
+    ]);
+  // Real ratings first. While the community has rated too little, show what
+  // the demo accounts rate highest instead, labelled as such (never mixed).
+  const demoTop = topRated.length >= 4 ? [] : await getDemoTopRated(10);
+  const fmt = ratingFormatter(format);
+  const demoMeta = (f: FragranceCardData) =>
+    f.demo_rating_avg === null ? null : (
+      <p className="flex items-center gap-1.5 text-xs text-fg-muted">
+        <span className="numeral text-fg">{fmt(Number(f.demo_rating_avg))}</span>
+        <span>· {t("demoVotes", { count: f.demo_rating_count })}</span>
+      </p>
+    );
   // Early on, few fragrances are in diaries: fill "popular" from the catalogue.
   const featured = popularLogged.length >= 4 ? null : await getFeaturedFragrances(8);
   const popular = featured?.status === "ok" ? featured.data.items : popularLogged;
@@ -78,18 +101,24 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
         <FragranceGrid items={popular} />
       </Section>
 
-      <Section
-        title={t("topRated")}
-        hint={t("topRatedHint")}
-        href="/rankings"
-        viewAll={t("viewAll")}
-      >
-        {topRated.length === 0 ? (
-          <Empty>{t("noRated")}</Empty>
-        ) : (
-          <FragranceGrid items={topRated} morph={false} />
-        )}
-      </Section>
+      {demoTop.length > 0 ? (
+        <Section title={t("demoTopRated")} hint={t("demoTopRatedHint")} demo>
+          <FragranceGrid items={demoTop} morph={false} metaFor={demoMeta} />
+        </Section>
+      ) : (
+        <Section
+          title={t("topRated")}
+          hint={t("topRatedHint")}
+          href="/rankings"
+          viewAll={t("viewAll")}
+        >
+          {topRated.length === 0 ? (
+            <Empty>{t("noRated")}</Empty>
+          ) : (
+            <FragranceGrid items={topRated} morph={false} />
+          )}
+        </Section>
+      )}
 
       <Section title={t("lists")} href="/lists" viewAll={t("viewAll")}>
         {lists.length === 0 ? (
@@ -122,6 +151,53 @@ export default async function DiscoverPage({ params }: PageProps<"/[locale]/disc
         )}
       </Section>
 
+      {people.length > 0 ? (
+        <Section title={t("people")} hint={t("peopleHint")}>
+          <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
+            {people.map((person) => (
+              <li key={person.id} className="flex flex-col gap-1.5 border-t border-line pt-4">
+                <p className="flex flex-wrap items-center gap-x-2">
+                  <Link
+                    href={`/${person.username}`}
+                    className="font-semibold text-fg hover:text-accent"
+                  >
+                    {person.display_name || person.username}
+                  </Link>
+                  {person.is_demo ? <DemoBadge /> : null}
+                </p>
+                {person.bio ? (
+                  <p className="line-clamp-2 text-sm text-fg-muted">{person.bio}</p>
+                ) : null}
+                <p className="folio">
+                  {t("personStats", {
+                    reviews: person.reviews,
+                    lists: person.lists,
+                    collection: person.collection,
+                  })}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
+
+      {gems.length > 0 ? (
+        <Section title={t("gems")} hint={t("gemsHint")} demo>
+          <FragranceGrid items={gems} morph={false} metaFor={demoMeta} />
+        </Section>
+      ) : null}
+
+      {recent.length > 0 ? (
+        <Section
+          title={t("recent")}
+          hint={t("recentHint")}
+          href="/fragrances?sort=newest"
+          viewAll={t("viewAll")}
+        >
+          <FragranceGrid items={recent} morph={false} />
+        </Section>
+      ) : null}
+
       <Section title={t("houses")} href="/brands" viewAll={t("viewAll")}>
         <ul className="flex flex-wrap gap-x-8 gap-y-4">
           {topBrands.map((brand) => (
@@ -142,12 +218,15 @@ function Section({
   hint,
   href,
   viewAll,
+  demo = false,
   children,
 }: {
   title: string;
   hint?: string;
   href?: string;
   viewAll?: string;
+  /** Everything in the section comes from demo accounts: label the heading. */
+  demo?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -155,7 +234,10 @@ function Section({
       <Container className="py-10 sm:py-12">
         <div className="mb-6 flex items-end justify-between gap-6 border-b border-rule pb-4">
           <div className="flex flex-col gap-2">
-            <h2 className="text-h2">{title}</h2>
+            <h2 className="flex flex-wrap items-baseline gap-x-3 text-h2">
+              {title}
+              {demo ? <DemoBadge className="text-xs" /> : null}
+            </h2>
             {hint ? <p className="text-xs text-fg-faint">{hint}</p> : null}
           </div>
           {href && viewAll ? (

@@ -28,6 +28,7 @@
     "journal": "Journal",
     "journalAdmin": "Journal · Dashboard",
     "brandsAdmin": "Brands · Logos",
+    "demoAdmin": "Demo content",
     "rankings": "Rankings",
     "notifications": "Notifications",
     "layering": "Layering"
@@ -500,7 +501,8 @@
   "Demo": {
     "badge": "Demo",
     "hint": "Demo account created by the SCENTLOG team to show how the platform works. Its reviews and ratings are example content, not opinions of real people.",
-    "ratingsNote": "Includes demo accounts."
+    "score": "Demo accounts' mean: {rating} · {count, plural, one {# rating} other {# ratings}}. Not part of the community mean or the rankings.",
+    "rankingsNote": "Only ratings from real people count: demo accounts are left out of the rankings."
   },
   "Diary": {
     "title": "Your collection",
@@ -817,7 +819,17 @@
     "viewAll": "View all",
     "noRated": "Nothing has been rated yet.",
     "noReviews": "No reviews yet.",
-    "noLists": "No public lists yet."
+    "noLists": "No public lists yet.",
+    "demoTopRated": "Rated highest by the demo accounts",
+    "demoTopRatedHint": "An example while real ratings arrive: the demo accounts' mean. It is not the community score and does not count in the rankings.",
+    "demoVotes": "{count, plural, one {# demo rating} other {# demo ratings}}",
+    "people": "Profiles to explore",
+    "peopleHint": "Collections, reviews and lists to browse",
+    "personStats": "{reviews, plural, one {# review} other {# reviews}} · {lists, plural, one {# list} other {# lists}} · {collection} in collection",
+    "gems": "Hidden gems",
+    "gemsHint": "Rated very highly by a few demo accounts, away from the big houses",
+    "recent": "Recent releases",
+    "recentHint": "By release year, from the catalogue"
   },
   "Account": {
     "dataTitle": "Your data",
@@ -1246,6 +1258,44 @@
       "forbidden": "You do not have permission.",
       "invalid": "Invalid data.",
       "url": "The URL must start with https://."
+    }
+  },
+  "DemoAdmin": {
+    "eyebrow": "Admin",
+    "title": "Demo content",
+    "intro": "Catalogue coverage and content from the demo accounts. Demo content is kept apart from authentic content: its ratings do not count in the community mean or the rankings, and it is removed entirely with supabase/demo/remove-demo.sql.",
+    "coverage": "Catalogue coverage",
+    "bySegment": "By segment",
+    "segment": "Segment",
+    "demoContent": "Accounts and content",
+    "eligibleNote": "{eligible} fragrances have a clear enough identity for demo ratings ({unrated} still without any). {curated} have notes or accords, needed to write a review without inventing ({unreviewed} still unreviewed).",
+    "fillTitle": "Generate demo ratings",
+    "fillIntro": "Adds ratings from the demo accounts ({personas} profiles with defined tastes) to fragrances that have none. It only adds what is missing: it changes or deletes nothing and never writes for real accounts.",
+    "batchLabel": "Fragrances per batch",
+    "run": "Run batch",
+    "running": "Running…",
+    "added": "{count, plural, =0 {Nothing was missing.} one {Added # rating.} other {Added # ratings.}}",
+    "gapsTitle": "Fragrances with olfactory data and no review",
+    "gapsIntro": "Candidates for the next demo reviews (reviews are written in data/demo/ and loaded with the script).",
+    "errors": {
+      "forbidden": "You do not have permission.",
+      "invalid": "The batch could not run."
+    },
+    "stats": {
+      "fragrances": "Fragrances",
+      "demoRated": "With a demo rating",
+      "authenticRated": "With a real rating",
+      "reviewed": "With a review",
+      "listed": "In a list",
+      "noContent": "No content",
+      "demoProfiles": "Demo profiles",
+      "demoRatings": "Demo ratings",
+      "demoReviews": "Demo reviews",
+      "demoLists": "Demo lists",
+      "demoComments": "Demo comments",
+      "demoFollows": "Demo follows",
+      "authenticProfiles": "Real profiles",
+      "testProfiles": "Test profiles"
     }
   },
   "Layering": {

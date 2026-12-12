@@ -15,6 +15,10 @@ import { fileURLToPath } from "node:url";
 import profilesA from "../../data/demo/profiles-1.mjs";
 import profilesB from "../../data/demo/profiles-2.mjs";
 import { comments, follows, listLikes, reviewLikes } from "../../data/demo/social.mjs";
+import personasA from "../../data/demo/v2/personas-a.mjs";
+import personasB from "../../data/demo/v2/personas-b.mjs";
+import personasC from "../../data/demo/v2/personas-c.mjs";
+import personasD from "../../data/demo/v2/personas-d.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const profiles = [...profilesA, ...profilesB];
@@ -267,10 +271,16 @@ w("  if missing is not null then");
 w("    raise exception 'Demo seed aborted: perfumes missing from the catalogue: %', missing;");
 w("  end if;");
 w();
-w("  -- Demo accounts from an older version of this script (different ids).");
+w("  -- Demo accounts from an older version of these scripts (different ids).");
 w("  if exists (");
 w("    select 1 from public.profiles p");
-w(`    where p.is_demo and p.id <> all (array[${users.map((p) => q(p.id)).join(", ")}]::uuid[])`);
+// Accounts from the second wave (scripts/demo/build-seed-v2.mjs) are expected too.
+const secondWave = [...personasA, ...personasB, ...personasC, ...personasD].map((p) =>
+  demoUuid(`user:${p.username}`),
+);
+w(
+  `    where p.is_demo and p.id <> all (array[${[...users.map((p) => p.id), ...secondWave].map(q).join(", ")}]::uuid[])`,
+);
 w("  ) then");
 w(
   "    raise exception 'Demo seed aborted: an older version of the demo content is loaded. Run supabase/demo/remove-demo.sql first, then this script again.';",

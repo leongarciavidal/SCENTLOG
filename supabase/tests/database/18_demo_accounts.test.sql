@@ -37,7 +37,7 @@ reset role;
 
 -- Both rate the same perfume; the demo account also reviews it.
 create temp table frag on commit drop as
-  select id, rating_count, review_count from public.fragrances order by slug limit 1;
+  select id, rating_count, demo_rating_count, review_count from public.fragrances order by slug limit 1;
 
 insert into public.user_fragrances (user_id, fragrance_id, status, rating)
 select u, (select id from frag), 'tested', r
@@ -47,8 +47,9 @@ insert into public.reviews (user_id, fragrance_id, body)
 values ('f6666666-0000-0000-0000-0000000000a2', (select id from frag), 'Demo review');
 
 select is(
-  (select f.rating_count - frag.rating_count from public.fragrances f, frag where f.id = frag.id),
-  2, 'demo ratings count through the normal triggers');
+  (select array[f.rating_count - frag.rating_count, f.demo_rating_count - frag.demo_rating_count]
+   from public.fragrances f, frag where f.id = frag.id),
+  array[1, 1], 'demo ratings go to the demo aggregates, not the community ones');
 
 -- The removal used by supabase/demo/remove-demo.sql.
 delete from auth.users u
@@ -61,9 +62,12 @@ select is(
 select is(
   (select count(*)::int from public.user_fragrances where user_id = 'f6666666-0000-0000-0000-0000000000a1'),
   1, 'real users keep their ratings');
+-- Every demo account is gone (including any loaded demo content), so no demo
+-- rating is left on the perfume.
 select is(
-  (select f.rating_count - frag.rating_count from public.fragrances f, frag where f.id = frag.id),
-  1, 'the community rating drops the demo rating');
+  (select array[f.rating_count - frag.rating_count, f.demo_rating_count]
+   from public.fragrances f, frag where f.id = frag.id),
+  array[1, 0], 'removal drops the demo ratings and keeps the real one');
 select is(
   (select f.review_count - frag.review_count from public.fragrances f, frag where f.id = frag.id),
   0, 'the review count drops the demo review');

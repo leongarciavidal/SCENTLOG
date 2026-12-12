@@ -133,6 +133,26 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"demo_personas": {
+                  Row: {
+                    "active_from": string,"active_to": string,"archetype": string,"batch": string,"bias": number,"created_at": string,"disliked_accords": (string)[],"liked_accords": (string)[],"liked_brands": (string)[],"own_rate": number,"profile_id": string,"reach": number,"segments": (string)[]
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "active_from"?: string,"active_to"?: string,"archetype": string,"batch"?: string,"bias"?: number,"created_at"?: string,"disliked_accords"?: (string)[],"liked_accords"?: (string)[],"liked_brands"?: (string)[],"own_rate"?: number,"profile_id": string,"reach"?: number,"segments"?: (string)[]
+                  }
+                  Update: {
+                    "active_from"?: string,"active_to"?: string,"archetype"?: string,"batch"?: string,"bias"?: number,"created_at"?: string,"disliked_accords"?: (string)[],"liked_accords"?: (string)[],"liked_brands"?: (string)[],"own_rate"?: number,"profile_id"?: string,"reach"?: number,"segments"?: (string)[]
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "demo_personas_profile_id_fkey"
+      columns: ["profile_id"]
+isOneToOne: true
+      referencedRelation: "profiles"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"diary_logs": {
                   Row: {
                     "created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"note": string | null,"occasion": string | null,"rating": number | null,"tags": (string)[],"updated_at": string,"user_id": string,"worn_on": string
@@ -279,14 +299,14 @@ isOneToOne: false
                   ]
                 },"fragrances": {
                   Row: {
-                    "accords": (string)[],"brand_id": string,"brand_line_id": string | null,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence": string | null,"created_at": string,"data_source": string | null,"description_en": string | null,"description_es": string | null,"diary_count": number,"discontinued": boolean | null,"family_id": number | null,"gender": string | null,"id": string,"image_credit": string | null,"image_url": string | null,"name": string,"parent_id": string | null,"rating_avg": number | null,"rating_count": number,"rating_dist": (number)[],"rating_sum": number,"release_year": number | null,"review_count": number,"search_text": string,"sizes_ml": (number)[],"slug": string,"source_candidate_url": string | null,"source_checked_at": string | null,"source_domain": string | null,"source_http_status": number | null,"source_kind": string | null,"source_note": string | null,"source_status": string | null,"source_url": string | null,"updated_at": string,"verified_on": string | null
+                    "accords": (string)[],"brand_id": string,"brand_line_id": string | null,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence": string | null,"created_at": string,"data_source": string | null,"demo_entry_count": number,"demo_rating_avg": number | null,"demo_rating_count": number,"demo_rating_sum": number,"description_en": string | null,"description_es": string | null,"diary_count": number,"discontinued": boolean | null,"family_id": number | null,"gender": string | null,"id": string,"image_credit": string | null,"image_url": string | null,"name": string,"parent_id": string | null,"rating_avg": number | null,"rating_count": number,"rating_dist": (number)[],"rating_sum": number,"release_year": number | null,"review_count": number,"search_text": string,"sizes_ml": (number)[],"slug": string,"source_candidate_url": string | null,"source_checked_at": string | null,"source_domain": string | null,"source_http_status": number | null,"source_kind": string | null,"source_note": string | null,"source_status": string | null,"source_url": string | null,"updated_at": string,"verified_on": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "accords"?: (string)[],"brand_id": string,"brand_line_id"?: string | null,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name": string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug": string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
+                    "accords"?: (string)[],"brand_id": string,"brand_line_id"?: string | null,"concentration": Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"demo_entry_count"?: number,"demo_rating_avg"?: number | null,"demo_rating_count"?: number,"demo_rating_sum"?: number,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name": string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug": string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
                   }
                   Update: {
-                    "accords"?: (string)[],"brand_id"?: string,"brand_line_id"?: string | null,"concentration"?: Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name"?: string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug"?: string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
+                    "accords"?: (string)[],"brand_id"?: string,"brand_line_id"?: string | null,"concentration"?: Database["public"]['Enums']["fragrance_concentration"],"confidence"?: string | null,"created_at"?: string,"data_source"?: string | null,"demo_entry_count"?: number,"demo_rating_avg"?: number | null,"demo_rating_count"?: number,"demo_rating_sum"?: number,"description_en"?: string | null,"description_es"?: string | null,"diary_count"?: number,"discontinued"?: boolean | null,"family_id"?: number | null,"gender"?: string | null,"id"?: string,"image_credit"?: string | null,"image_url"?: string | null,"name"?: string,"parent_id"?: string | null,"rating_avg"?: number | null,"rating_count"?: number,"rating_dist"?: (number)[],"rating_sum"?: number,"release_year"?: number | null,"review_count"?: number,"search_text"?: string,"sizes_ml"?: (number)[],"slug"?: string,"source_candidate_url"?: string | null,"source_checked_at"?: string | null,"source_domain"?: never,"source_http_status"?: number | null,"source_kind"?: string | null,"source_note"?: string | null,"source_status"?: string | null,"source_url"?: string | null,"updated_at"?: string,"verified_on"?: string | null
                   }
                   Relationships: [
                     {
@@ -665,14 +685,14 @@ isOneToOne: false
                   ]
                 },"profiles": {
                   Row: {
-                    "avatar_url": string | null,"banner_path": string | null,"banner_position_x": number,"banner_position_y": number,"bio": string | null,"created_at": string,"display_name": string | null,"id": string,"is_admin": boolean,"is_demo": boolean,"is_founder": boolean,"locale": string,"location": string | null,"updated_at": string,"username": string
+                    "avatar_url": string | null,"banner_path": string | null,"banner_position_x": number,"banner_position_y": number,"bio": string | null,"created_at": string,"display_name": string | null,"id": string,"is_admin": boolean,"is_demo": boolean,"is_founder": boolean,"is_test": boolean,"locale": string,"location": string | null,"updated_at": string,"username": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "avatar_url"?: string | null,"banner_path"?: string | null,"banner_position_x"?: number,"banner_position_y"?: number,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id": string,"is_admin"?: boolean,"is_demo"?: boolean,"is_founder"?: boolean,"locale"?: string,"location"?: string | null,"updated_at"?: string,"username": string
+                    "avatar_url"?: string | null,"banner_path"?: string | null,"banner_position_x"?: number,"banner_position_y"?: number,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id": string,"is_admin"?: boolean,"is_demo"?: boolean,"is_founder"?: boolean,"is_test"?: boolean,"locale"?: string,"location"?: string | null,"updated_at"?: string,"username": string
                   }
                   Update: {
-                    "avatar_url"?: string | null,"banner_path"?: string | null,"banner_position_x"?: number,"banner_position_y"?: number,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id"?: string,"is_admin"?: boolean,"is_demo"?: boolean,"is_founder"?: boolean,"locale"?: string,"location"?: string | null,"updated_at"?: string,"username"?: string
+                    "avatar_url"?: string | null,"banner_path"?: string | null,"banner_position_x"?: number,"banner_position_y"?: number,"bio"?: string | null,"created_at"?: string,"display_name"?: string | null,"id"?: string,"is_admin"?: boolean,"is_demo"?: boolean,"is_founder"?: boolean,"is_test"?: boolean,"locale"?: string,"location"?: string | null,"updated_at"?: string,"username"?: string
                   }
                   Relationships: [
                     
@@ -856,6 +876,12 @@ isOneToOne: false
             "add_list_item":
 { Args: { "p_fragrance_id": string,"p_list_id": string }; Returns: undefined
                            },
+"admin_demo_coverage":
+{ Args: Record<PropertyKey, never>; Returns: Json
+                           },
+"admin_demo_fill_ratings":
+{ Args: { "p_batch"?: number }; Returns: number
+                           },
 "admin_set_brand_logo":
 { Args: { "p_brand_id": string,"p_domain"?: string,"p_logo_dark_url"?: string,"p_logo_url"?: string,"p_source": string }; Returns: undefined
                            },
@@ -865,8 +891,14 @@ isOneToOne: false
 "app_setting":
 { Args: { "p_key": string }; Returns: number
                            },
+"apply_fragrance_demo_rating_delta":
+{ Args: { "entries_delta": number,"new_r": number,"old_r": number,"target": string }; Returns: undefined
+                           },
 "apply_fragrance_rating_delta":
 { Args: { "entries_delta": number,"new_r": number,"old_r": number,"target": string }; Returns: undefined
+                           },
+"apply_rating_change":
+{ Args: { "entries_delta": number,"new_r": number,"old_r": number,"target": string,"uid": string }; Returns: undefined
                            },
 "bayesian_rating":
 { Args: { "c": number,"m": number,"r": number,"v": number }; Returns: number
@@ -879,6 +911,25 @@ isOneToOne: false
                            },
 "delete_my_account":
 { Args: Record<PropertyKey, never>; Returns: undefined
+                           },
+"demo_fill_ratings":
+{ Args: { "p_max_fragrances"?: number,"p_min_per_fragrance"?: number }; Returns: number
+                           },
+"demo_seed_active":
+{ Args: { "uid": string }; Returns: boolean
+                           },
+"demo_top_rated":
+{ Args: { "p_limit"?: number,"p_min_votes"?: number }; Returns: {
+              "average": number,"fragrance_id": string,"votes": number
+            }[]
+                           },
+"demo_unit":
+{ Args: { "k": string }; Returns: number
+                           },
+"discover_profiles":
+{ Args: { "p_limit"?: number }; Returns: {
+              "avatar_url": string,"bio": string,"collection": number,"display_name": string,"id": string,"is_demo": boolean,"lists": number,"reviews": number,"username": string
+            }[]
                            },
 "feed_events":
 { Args: { "before_id"?: number,"page_size"?: number }; Returns: {
@@ -912,6 +963,9 @@ isOneToOne: false
                            },
 "normalize_search":
 { Args: { "value": string }; Returns: string
+                           },
+"profile_origin":
+{ Args: { "uid": string }; Returns: string
                            },
 "quick_search_fragrances":
 { Args: { "p_limit"?: number,"p_query": string }; Returns: {

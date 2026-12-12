@@ -8,10 +8,13 @@ export function FragranceGrid({
   className,
   showReviews,
   morph = true,
+  metaFor,
 }: {
   items: FragranceCardData[];
   className?: string;
   showReviews?: boolean;
+  /** Replaces each card's rating line (see FragranceCard `meta`). */
+  metaFor?: (fragrance: FragranceCardData) => React.ReactNode;
   /** See FragranceCard. Turn off when the same fragrance can repeat on the page. */
   morph?: boolean;
 }) {
@@ -28,6 +31,7 @@ export function FragranceGrid({
           fragrance={fragrance}
           showReviews={showReviews}
           morph={morph}
+          meta={metaFor?.(fragrance)}
         />
       ))}
     </div>

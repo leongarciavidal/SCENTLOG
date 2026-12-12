@@ -28,6 +28,7 @@
     "journal": "Journal",
     "journalAdmin": "Journal · Panel",
     "brandsAdmin": "Marcas · Logotipos",
+    "demoAdmin": "Contenido demo",
     "rankings": "Rankings",
     "notifications": "Notificaciones",
     "layering": "Layering"
@@ -500,7 +501,8 @@
   "Demo": {
     "badge": "Demo",
     "hint": "Cuenta de demostración creada por el equipo de SCENTLOG para enseñar cómo funciona la plataforma. Sus reseñas y valoraciones son contenido de ejemplo, no opiniones de personas reales.",
-    "ratingsNote": "Incluye cuentas demo."
+    "score": "Media de las cuentas demo: {rating} · {count, plural, one {# valoración} other {# valoraciones}}. No cuenta en la media de la comunidad ni en los rankings.",
+    "rankingsNote": "Solo cuentan valoraciones de personas reales: las cuentas demo no entran en los rankings."
   },
   "Diary": {
     "title": "Tu colección",
@@ -817,7 +819,17 @@
     "viewAll": "Ver todo",
     "noRated": "Todavía no se ha valorado nada.",
     "noReviews": "Todavía no hay reseñas.",
-    "noLists": "Todavía no hay listas públicas."
+    "noLists": "Todavía no hay listas públicas.",
+    "demoTopRated": "Lo mejor valorado por las cuentas demo",
+    "demoTopRatedHint": "Ejemplo mientras llegan las valoraciones reales: media de las cuentas de demostración. No es la puntuación de la comunidad ni cuenta en los rankings.",
+    "demoVotes": "{count, plural, one {# valoración demo} other {# valoraciones demo}}",
+    "people": "Perfiles para descubrir",
+    "peopleHint": "Colecciones, reseñas y listas para curiosear",
+    "personStats": "{reviews, plural, one {# reseña} other {# reseñas}} · {lists, plural, one {# lista} other {# listas}} · {collection} en colección",
+    "gems": "Joyas ocultas",
+    "gemsHint": "Muy bien valoradas por pocas cuentas demo, lejos de las grandes casas",
+    "recent": "Lanzamientos recientes",
+    "recentHint": "Por año de lanzamiento, según el catálogo"
   },
   "Account": {
     "dataTitle": "Tus datos",
@@ -1246,6 +1258,44 @@
       "forbidden": "No tienes permiso.",
       "invalid": "Datos no válidos.",
       "url": "La URL debe empezar por https://."
+    }
+  },
+  "DemoAdmin": {
+    "eyebrow": "Administración",
+    "title": "Contenido demo",
+    "intro": "Cobertura del catálogo y contenido de las cuentas de demostración. El contenido demo está separado del auténtico: sus valoraciones no cuentan en la media de la comunidad ni en los rankings, y se retira entero con supabase/demo/remove-demo.sql.",
+    "coverage": "Cobertura del catálogo",
+    "bySegment": "Por segmento",
+    "segment": "Segmento",
+    "demoContent": "Cuentas y contenido",
+    "eligibleNote": "{eligible} perfumes tienen identidad suficiente para recibir valoraciones demo ({unrated} aún sin ninguna). {curated} tienen notas o acordes, necesarios para escribir una reseña sin inventar ({unreviewed} aún sin reseña).",
+    "fillTitle": "Generar valoraciones demo",
+    "fillIntro": "Añade valoraciones de las cuentas demo ({personas} perfiles con gustos definidos) a los perfumes que aún no tienen. Solo añade lo que falta: no cambia ni borra nada, y nunca escribe en cuentas reales.",
+    "batchLabel": "Perfumes por lote",
+    "run": "Generar lote",
+    "running": "Generando…",
+    "added": "{count, plural, =0 {No faltaba nada.} one {Añadida # valoración.} other {Añadidas # valoraciones.}}",
+    "gapsTitle": "Perfumes con datos olfativos y sin reseña",
+    "gapsIntro": "Candidatos para las próximas reseñas demo (las reseñas se escriben en data/demo/ y se cargan con el script).",
+    "errors": {
+      "forbidden": "No tienes permiso.",
+      "invalid": "No se ha podido generar el lote."
+    },
+    "stats": {
+      "fragrances": "Perfumes",
+      "demoRated": "Con valoración demo",
+      "authenticRated": "Con valoración real",
+      "reviewed": "Con reseña",
+      "listed": "En alguna lista",
+      "noContent": "Sin contenido",
+      "demoProfiles": "Perfiles demo",
+      "demoRatings": "Valoraciones demo",
+      "demoReviews": "Reseñas demo",
+      "demoLists": "Listas demo",
+      "demoComments": "Comentarios demo",
+      "demoFollows": "Seguimientos demo",
+      "authenticProfiles": "Perfiles reales",
+      "testProfiles": "Perfiles de prueba"
     }
   },
   "Layering": {

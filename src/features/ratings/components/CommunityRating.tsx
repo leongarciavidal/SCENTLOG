@@ -1,5 +1,6 @@
 import { getFormatter, getTranslations } from "next-intl/server";
 
+import { DemoBadge } from "@/components/demo/DemoBadge";
 import { RatingStars } from "@/components/ui/RatingStars";
 
 import { RatingHistogram } from "./RatingHistogram";
@@ -10,20 +11,22 @@ export function ratingFormatter(format: Awaited<ReturnType<typeof getFormatter>>
 }
 
 /**
- * Community rating block: real mean (never invented), stars, number of
- * ratings and the half-star distribution as horizontal bars.
+ * Community rating block: real mean of real accounts (never invented), stars,
+ * number of ratings and the half-star distribution as horizontal bars.
+ * Ratings from demo accounts never enter that mean; when there are some they
+ * get their own line, labelled as demo.
  */
 export async function CommunityRating({
   average,
   count,
   distribution,
-  demoNote = false,
+  demo = null,
 }: {
   average: number | null;
   count: number;
   distribution: number[];
-  /** Some ratings come from demo accounts: say so under the count. */
-  demoNote?: boolean;
+  /** Mean and number of ratings from demo accounts (kept apart). */
+  demo?: { average: number; count: number } | null;
 }) {
   const [t, td, format] = await Promise.all([
     getTranslations("Ratings"),
@@ -48,9 +51,14 @@ export async function CommunityRating({
             </p>
             <RatingStars rating={average} label={t("averageLabel", { rating: fmt(average) })} />
             <p className="folio">{t("count", { count })}</p>
-            {demoNote ? <p className="folio">{td("ratingsNote")}</p> : null}
           </>
         )}
+        {demo && demo.count > 0 ? (
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-fg-muted">
+            <DemoBadge />
+            <span>{td("score", { rating: fmt(demo.average), count: demo.count })}</span>
+          </p>
+        ) : null}
       </div>
 
       {count > 0 ? <RatingHistogram distribution={distribution} count={count} /> : null}

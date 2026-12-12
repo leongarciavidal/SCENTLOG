@@ -12,6 +12,7 @@ import { normalizeSearch, type CatalogueParams } from "./search-params";
 /** Columns needed to render a FragranceCard. */
 export const FRAGRANCE_CARD_COLUMNS = `
   id, slug, name, concentration, release_year, image_url, rating_avg, rating_count, review_count,
+  demo_rating_avg, demo_rating_count,
   brand:brands!inner ( name, slug ),
   family:fragrance_families ( slug, name_en, name_es )
 ` as const;
@@ -233,6 +234,7 @@ export const getFragranceBySlug = cache(async (slug: string) => {
       `
       id, slug, name, concentration, release_year, image_url, image_credit,
       description_en, description_es, rating_avg, rating_count, rating_dist, review_count, diary_count,
+      demo_rating_avg, demo_rating_count,
       parent_id, brand_id, gender, accords, sizes_ml, discontinued,
       data_source, source_url, source_status, source_kind, verified_on, confidence,
       brand:brands!inner ( slug, name, country, segment ),
@@ -441,4 +443,59 @@ export async function getBrandCollections(brandId: string) {
       count: line.fragrances[0]?.count ?? 0,
     }))
     .filter((line) => line.count > 0);
+}
+
+// ---------------------------------------------------------------------------
+// Discover: sections fed by demo accounts (always labelled in the UI) and by
+// the catalogue itself. Demo scores never mix with the community ones.
+// ---------------------------------------------------------------------------
+
+/** Best mean among demo accounts (at least `minVotes` demo ratings), in order. */
+export async function getDemoTopRated(limit = 8, minVotes = 3) {
+  const supabase = await createClient();
+  const { data: ranked } = await supabase.rpc("demo_top_rated", {
+    p_min_votes: minVotes,
+    p_limit: limit,
+  });
+  const ids = (ranked ?? []).map((r) => r.fragrance_id);
+  if (ids.length === 0) return [];
+  const { data } = await cards(supabase).in("id", ids);
+  const byId = new Map((data ?? []).map((f) => [f.id, f]));
+  return ids.map((id) => byId.get(id)).filter((f): f is FragranceCardData => Boolean(f));
+}
+
+/**
+ * Hidden gems according to demo accounts: well liked (mean of 4 or more) by
+ * only a few of them, away from the big designer houses.
+ */
+export async function getDemoHiddenGems(limit = 5) {
+  const { data } = await cards(await createClient())
+    .gte("demo_rating_avg", 4)
+    .gte("demo_rating_count", 2)
+    .lte("demo_rating_count", 4)
+    .eq("rating_count", 0)
+    .neq("brand.segment", "designer")
+    .not("accords", "eq", "{}")
+    .order("demo_rating_avg", { ascending: false })
+    .order("demo_rating_count", { ascending: false })
+    .order("slug")
+    .limit(limit);
+  return data ?? [];
+}
+
+/** Most recent releases in the catalogue (by release year). */
+export async function getRecentReleases(limit = 5) {
+  const { data } = await cards(await createClient())
+    .not("release_year", "is", null)
+    .order("release_year", { ascending: false })
+    .order("slug")
+    .limit(limit);
+  return data ?? [];
+}
+
+/** Profiles to visit: real accounts with activity first, then demo ones. */
+export async function getDiscoverProfiles(limit = 8) {
+  const supabase = await createClient();
+  const { data } = await supabase.rpc("discover_profiles", { p_limit: limit });
+  return data ?? [];
 }

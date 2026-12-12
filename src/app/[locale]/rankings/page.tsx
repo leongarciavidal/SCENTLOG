@@ -96,7 +96,7 @@ export default async function RankingsPage({ params, searchParams }: Props) {
         <Container className="flex flex-col gap-4 pt-10 sm:pt-12">
           <p className="eyebrow text-accent">{t("eyebrow")}</p>
           <h1 className="text-display">{t("title")}</h1>
-          {demoNote ? <p className="text-xs text-fg-faint">{td("ratingsNote")}</p> : null}
+          {demoNote ? <p className="text-xs text-fg-faint">{td("rankingsNote")}</p> : null}
           <nav aria-label={t("kindsLabel")} className="-mx-4 mt-4 overflow-x-auto px-4">
             <ul className="flex gap-6 whitespace-nowrap">
               {RANKING_KINDS.map((kind) => (

@@ -28,21 +28,3 @@ export const hasDemoContent = cache(async (): Promise<boolean> => {
   const { data, error } = await supabase.from("profiles").select("id").eq("is_demo", true).limit(1);
   return !error && (data?.length ?? 0) > 0;
 });
-
-/**
- * Whether a fragrance's community rating includes ratings from demo accounts.
- * Used to say so next to the score and to keep that score out of structured
- * data for search engines.
- */
-export const fragranceHasDemoRatings = cache(async (fragranceId: string): Promise<boolean> => {
-  const supabase = publicClient();
-  if (!supabase) return false;
-  const { data, error } = await supabase
-    .from("user_fragrances")
-    .select("user_id, profile:profiles!user_fragrances_user_id_fkey!inner ( is_demo )")
-    .eq("fragrance_id", fragranceId)
-    .not("rating", "is", null)
-    .eq("profile.is_demo", true)
-    .limit(1);
-  return !error && (data?.length ?? 0) > 0;
-});

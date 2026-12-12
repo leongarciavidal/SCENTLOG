@@ -34,6 +34,7 @@ const CLIENT_NAMESPACES = [
   "Admin",
   "SourcesAdmin",
   "BrandsAdmin",
+  "DemoAdmin",
   "Auth",
   "Banner",
   "Catalogue",

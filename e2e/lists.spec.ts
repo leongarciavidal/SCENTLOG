@@ -30,7 +30,7 @@ test("create, fill, reorder, like and delete a list", async ({ browser }) => {
 
   // --- Add two more via search ----------------------------------------------
   const search = owner.getByRole("searchbox", { name: "Search by name or house…" });
-  await search.fill("jardin");
+  await search.fill("jardin sur le nil");
   await owner.getByRole("button", { name: "Add: Hermès Un Jardin sur le Nil" }).click();
   await expect(items.getByText("Un Jardin sur le Nil")).toBeVisible();
   await search.fill("terre");
@@ -113,7 +113,10 @@ test("discover page and navigation", async ({ page }) => {
   await expect(page).toHaveURL(/\/en\/discover$/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("What the community is wearing");
   await expect(page.getByRole("heading", { name: "Popular this season" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Highest rated" })).toBeVisible();
+  // Until enough real people rate, the demo accounts' top list stands in (labelled demo).
+  await expect(
+    page.getByRole("heading", { name: /^(Highest rated|Rated highest by the demo accounts)/ }),
+  ).toBeVisible();
   await expect(page.getByRole("heading", { name: "Houses" })).toBeVisible();
   // The houses with the most fragrances (which ones depends on the catalogue).
   const houses = page.locator("section", { has: page.getByRole("heading", { name: "Houses" }) });

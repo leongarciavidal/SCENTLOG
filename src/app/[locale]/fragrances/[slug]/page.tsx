@@ -18,7 +18,6 @@ import { LayeringCard } from "@/features/layering/components/LayeringCard";
 import { getLayeringsWithFragrance } from "@/features/layering/queries";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { getMyListsFor } from "@/features/lists/queries";
-import { fragranceHasDemoRatings } from "@/features/demo/queries";
 import { CommunityRating } from "@/features/ratings/components/CommunityRating";
 import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
@@ -94,7 +93,6 @@ export default async function FragrancePage({ params }: Props) {
     liked,
     likeCount,
     myLogs,
-    demoRatings,
     layerings,
     tLayering,
     communityPhotos,
@@ -121,7 +119,6 @@ export default async function FragrancePage({ params }: Props) {
     isFragranceLiked(uid, fragrance.id),
     getFragranceLikeCount(fragrance.id),
     uid ? getMyLogsFor(uid, fragrance.id) : [],
-    fragrance.rating_count > 0 ? fragranceHasDemoRatings(fragrance.id) : false,
     getLayeringsWithFragrance(fragrance.id, 3),
     getTranslations("Layering"),
     getFragrancePhotos(fragrance.id, 12),
@@ -148,9 +145,9 @@ export default async function FragrancePage({ params }: Props) {
         ...(description ? { description } : {}),
         ...(fragrance.image_url ? { image: [fragrance.image_url] } : {}),
         ...(fragrance.release_year ? { releaseDate: String(fragrance.release_year) } : {}),
-        // Only real community ratings, never an invented score: a mean that
-        // includes demo accounts is not offered to search engines.
-        ...(rating !== null && fragrance.rating_count > 0 && !demoRatings
+        // Only real community ratings (the aggregates exclude demo and test
+        // accounts), never an invented score.
+        ...(rating !== null && fragrance.rating_count > 0
           ? {
               aggregateRating: {
                 "@type": "AggregateRating",
@@ -235,7 +232,14 @@ export default async function FragrancePage({ params }: Props) {
                 average={rating}
                 count={fragrance.rating_count}
                 distribution={fragrance.rating_dist}
-                demoNote={demoRatings}
+                demo={
+                  fragrance.demo_rating_avg === null
+                    ? null
+                    : {
+                        average: Number(fragrance.demo_rating_avg),
+                        count: fragrance.demo_rating_count,
+                      }
+                }
               />
               <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-5">
                 {profile ? (
