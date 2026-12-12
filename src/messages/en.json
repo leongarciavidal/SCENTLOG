@@ -589,7 +589,20 @@
     "clear": "Clear",
     "yearFilter": "Added in {year}",
     "removeFilter": "Show all",
-    "noMatches": "Nothing in the collection matches."
+    "noMatches": "Nothing in the collection matches.",
+    "brand": "House",
+    "allBrands": "All houses",
+    "segmentLabel": "Filter by kind of house",
+    "stats": {
+      "label": "The collection in numbers",
+      "bottles": "{count, plural, one {bottle} other {bottles}}",
+      "houses": "{count, plural, one {house} other {houses}}",
+      "average": "average rating · {count} rated",
+      "ratedFew": "average rating · too few ratings",
+      "topHouses": "Houses with most bottles",
+      "kinds": "Kind of houses",
+      "families": "Leading families"
+    }
   },
   "Favorites": {
     "metaTitle": "Top four",

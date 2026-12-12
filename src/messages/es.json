@@ -589,7 +589,20 @@
     "clear": "Quitar filtros",
     "yearFilter": "Añadidos en {year}",
     "removeFilter": "Ver todos",
-    "noMatches": "Nada en la colección coincide."
+    "noMatches": "Nada en la colección coincide.",
+    "brand": "Casa",
+    "allBrands": "Todas las casas",
+    "segmentLabel": "Filtrar por tipo de casa",
+    "stats": {
+      "label": "La colección en cifras",
+      "bottles": "{count, plural, one {frasco} other {frascos}}",
+      "houses": "{count, plural, one {casa} other {casas}}",
+      "average": "nota media · {count} valorados",
+      "ratedFew": "nota media · pocas valoraciones",
+      "topHouses": "Casas con más frascos",
+      "kinds": "Tipo de casas",
+      "families": "Familias dominantes"
+    }
   },
   "Favorites": {
     "metaTitle": "Top cuatro",

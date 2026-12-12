@@ -111,17 +111,17 @@ test("discover page and navigation", async ({ page }) => {
     .getByRole("link", { name: "Discover" })
     .click();
   await expect(page).toHaveURL(/\/en\/discover$/);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("What the community is wearing");
-  await expect(page.getByRole("heading", { name: "Popular this season" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Your next fragrance is here");
+  // "This week" needs enough real activity; until then the all-time shelf stands in.
+  await expect(
+    page.getByRole("heading", { name: /^(Popular this week|Most logged)$/ }),
+  ).toBeVisible();
   // Until enough real people rate, the demo accounts' top list stands in (with a demo mark).
   await expect(
-    page.getByRole("heading", { name: /^(Highest rated|Rated highest by the demo accounts)/ }),
+    page.getByRole("heading", { name: /^(Top rated by the community|Rated highest by the demo accounts)/ }),
   ).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Houses" })).toBeVisible();
-  // The houses with the most fragrances (which ones depends on the catalogue).
-  const houses = page.locator("section", { has: page.getByRole("heading", { name: "Houses" }) });
-  await houses.locator('a[href^="/en/brands/"]').first().click();
-  await expect(page).toHaveURL(/\/en\/brands\/[a-z0-9-]+$/);
+  await page.locator('main a[href^="/en/fragrances?family="]').first().click();
+  await expect(page).toHaveURL(/\/en\/fragrances\?family=[a-z0-9-]+$/);
 
   await page.goto("/es/lists");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Listas");

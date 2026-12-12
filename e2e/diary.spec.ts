@@ -150,3 +150,28 @@ test("several bottles of one fragrance are one entry with quantity and sizes", a
   await diaryForm(page).getByText("Wishlist", { exact: true }).click();
   await expect(diaryForm(page).getByLabel("Bottles", { exact: true })).toHaveCount(0);
 });
+
+test("collection filters by house and kind, and shows its numbers", async ({ page }) => {
+  await page.goto("/en/bolsillo_pablo/collection");
+  const stats = page.getByRole("region", { name: "The collection in numbers" });
+  await expect(stats).toBeVisible();
+  await expect(stats.getByText("Houses with most bottles")).toBeVisible();
+
+  // A house in the stats opens the filtered shelf; the numbers step aside.
+  await stats.getByRole("listitem").first().getByRole("link").click();
+  await expect(page).toHaveURL(/brand=/);
+  await expect(stats).toHaveCount(0);
+  await expect(page.getByLabel("House", { exact: true })).not.toHaveValue("");
+  await expect(page.getByText(/shown/)).toBeVisible();
+
+  // Kind-of-house chips filter and mark the current one.
+  await page.goto("/en/bolsillo_pablo/collection");
+  const kinds = page.getByRole("list", { name: "Filter by kind of house" });
+  await kinds.getByRole("link", { name: "Middle Eastern" }).click();
+  await expect(page).toHaveURL(/segment=middle_eastern/);
+  await expect(
+    page
+      .getByRole("list", { name: "Filter by kind of house" })
+      .getByRole("link", { name: "Middle Eastern" }),
+  ).toHaveAttribute("aria-current", "true");
+});

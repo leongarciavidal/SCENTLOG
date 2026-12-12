@@ -91,6 +91,15 @@ export async function getFavoriteCandidates(userId: string) {
     .sort((a, b) => `${a.brand.name} ${a.name}`.localeCompare(`${b.brand.name} ${b.name}`));
 }
 
+/** Entry columns plus the house's segment (designer / niche / …) for shelf filters. */
+const SHELF_COLUMNS =
+  `id, status, rating, notes, is_private, added_on, quantity, tags, fragrance:fragrances!inner (
+  id, slug, name, concentration, release_year, image_url, rating_avg, rating_count, review_count, created_at,
+  demo_rating_avg, demo_rating_count,
+  brand:brands!inner ( name, slug, segment ),
+  family:fragrance_families ( slug, name_en, name_es )
+)` as const;
+
 /**
  * Every entry of one status (owned / wishlist) for a user, for the profile
  * Collection and Wishlist pages. Personal collections are small, so search,
@@ -100,7 +109,7 @@ export async function getEntriesByStatus(userId: string, status: "owned" | "wish
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("user_fragrances")
-    .select(ENTRY_COLUMNS)
+    .select(SHELF_COLUMNS)
     .eq("user_id", userId)
     .eq("status", status)
     .order("added_on", { ascending: false })

@@ -9,6 +9,11 @@ import { Container } from "@/components/ui/Container";
 import { Pagination } from "@/components/ui/Pagination";
 import { RatingStars } from "@/components/ui/RatingStars";
 import { getCurrentUser } from "@/features/auth/session";
+import {
+  CollectionStats,
+  SHELF_SEGMENTS,
+  type ShelfSegment,
+} from "@/features/diary/components/CollectionStats";
 import { getEntriesByStatus } from "@/features/diary/queries";
 import { normalizeSearch } from "@/features/fragrances/search-params";
 import { ProfileEmpty } from "@/features/profiles/components/ProfileSection";
@@ -29,6 +34,12 @@ const querySchema = z.object({
     .regex(/^[a-z0-9-]+$/)
     .optional()
     .catch(undefined),
+  brand: z
+    .string()
+    .regex(/^[a-z0-9-]+$/)
+    .optional()
+    .catch(undefined),
+  segment: z.enum(SHELF_SEGMENTS).optional().catch(undefined),
   year: z.literal("current").optional().catch(undefined),
   sort: z.enum(SORTS).catch("recent"),
   page: z.coerce.number().int().min(1).max(1000).catch(1),
@@ -53,14 +64,17 @@ export default async function CollectionPage({ params, searchParams }: Props) {
   const query = querySchema.parse({
     q: first(raw.q) ?? "",
     family: first(raw.family) || undefined,
+    brand: first(raw.brand) || undefined,
+    segment: first(raw.segment) || undefined,
     year: first(raw.year) || undefined,
     sort: first(raw.sort) ?? "recent",
     page: first(raw.page) ?? 1,
   });
 
-  const [t, td, format, currentLocale, viewer, entries] = await Promise.all([
+  const [t, td, tf, format, currentLocale, viewer, entries] = await Promise.all([
     getTranslations("Collection"),
     getTranslations("Diary"),
+    getTranslations("Fragrance"),
     getFormatter(),
     getLocale(),
     getCurrentUser(),
@@ -79,10 +93,19 @@ export default async function CollectionPage({ params, searchParams }: Props) {
     }
   }
 
+  // Houses present (for the filter).
+  const brands = new Map<string, string>();
+  for (const e of entries) brands.set(e.fragrance.brand.slug, e.fragrance.brand.name);
+  const segmentsPresent = SHELF_SEGMENTS.filter((s) =>
+    entries.some((e) => e.fragrance.brand.segment === s),
+  );
+
   const words = normalizeSearch(query.q).split(/\s+/).filter(Boolean);
   const yearStart = `${new Date().getUTCFullYear()}-01-01`;
   let items = entries.filter((e) => {
     if (query.family && e.fragrance.family?.slug !== query.family) return false;
+    if (query.brand && e.fragrance.brand.slug !== query.brand) return false;
+    if (query.segment && e.fragrance.brand.segment !== query.segment) return false;
     if (query.year && e.added_on < yearStart) return false;
     if (words.length) {
       const haystack = normalizeSearch(
@@ -112,15 +135,19 @@ export default async function CollectionPage({ params, searchParams }: Props) {
     const search = new URLSearchParams();
     if (merged.q) search.set("q", merged.q);
     if (merged.family) search.set("family", merged.family);
+    if (merged.brand) search.set("brand", merged.brand);
+    if (merged.segment) search.set("segment", merged.segment);
     if (merged.year) search.set("year", merged.year);
     if (merged.sort !== "recent") search.set("sort", merged.sort);
     if (merged.page > 1) search.set("page", String(merged.page));
     const value = search.toString();
     return value ? `${base}?${value}` : base;
   };
-  const filtered = Boolean(query.q || query.family || query.year);
+  const filtered = Boolean(query.q || query.family || query.brand || query.segment || query.year);
+  const filterHref = (next: { brand?: string; family?: string; segment?: ShelfSegment }) =>
+    href({ ...next, page: 1 });
   const control =
-    "h-9 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
+    "h-9 min-w-0 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none";
 
   return (
     <Container className="flex flex-col gap-8 py-10">
@@ -133,7 +160,13 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             </span>
           ) : null}
         </h2>
-        <form method="get" role="search" className="flex flex-wrap items-end gap-2">
+        <form
+          // Remount on navigation so the fields show the filters in the URL.
+          key={`${query.q}|${query.family}|${query.brand}|${query.segment}|${query.sort}`}
+          method="get"
+          role="search"
+          className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-end"
+        >
           <label className="sr-only" htmlFor="collection-q">
             {t("searchLabel")}
           </label>
@@ -143,7 +176,7 @@ export default async function CollectionPage({ params, searchParams }: Props) {
             name="q"
             defaultValue={query.q}
             placeholder={t("searchPlaceholder")}
-            className={`${control} w-44 sm:w-56`}
+            className={`${control} col-span-2 w-full sm:w-56`}
           />
           <label className="sr-only" htmlFor="collection-family">
             {t("family")}
@@ -163,6 +196,29 @@ export default async function CollectionPage({ params, searchParams }: Props) {
                 </option>
               ))}
           </select>
+          {brands.size > 1 ? (
+            <>
+              <label className="sr-only" htmlFor="collection-brand">
+                {t("brand")}
+              </label>
+              <select
+                id="collection-brand"
+                name="brand"
+                defaultValue={query.brand ?? ""}
+                className={`${control} min-w-0 sm:max-w-44`}
+              >
+                <option value="">{t("allBrands")}</option>
+                {[...brands.entries()]
+                  .sort((a, b) => collator.compare(a[1], b[1]))
+                  .map(([slug, name]) => (
+                    <option key={slug} value={slug}>
+                      {name}
+                    </option>
+                  ))}
+              </select>
+            </>
+          ) : null}
+          {query.segment ? <input type="hidden" name="segment" value={query.segment} /> : null}
           <label className="sr-only" htmlFor="collection-sort">
             {t("sort")}
           </label>
@@ -184,6 +240,30 @@ export default async function CollectionPage({ params, searchParams }: Props) {
           ) : null}
         </form>
       </div>
+
+      {segmentsPresent.length > 1 ? (
+        <ul aria-label={t("segmentLabel")} className="-mt-3 flex flex-wrap gap-2">
+          {[undefined, ...segmentsPresent].map((segment) => (
+            <li key={segment ?? "all"}>
+              <Link
+                href={href({ segment, page: 1 })}
+                aria-current={segment === query.segment ? "true" : undefined}
+                className={
+                  segment === query.segment
+                    ? "chip inline-block border-fg bg-fg text-canvas hover:text-canvas"
+                    : "chip inline-block"
+                }
+              >
+                {segment ? tf(`segments.${segment}`) : t("all")}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+
+      {!filtered && query.page === 1 ? (
+        <CollectionStats entries={entries} hrefFor={filterHref} />
+      ) : null}
 
       {query.year ? (
         <p className="-mt-4 text-xs text-fg-faint">
