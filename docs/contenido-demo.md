@@ -159,6 +159,13 @@ npx supabase db query --remote -f supabase/demo/v2/4-social.sql
 npx supabase db query --remote -f supabase/demo/v2/5-ratings.sql
 ```
 
+Opcional (necesita la migración `20261230100000`): valoraciones demo también para los
+perfumes de baja fiabilidad, para que ninguno salga sin estrellas.
+
+```bash
+npx supabase db query --remote -f supabase/demo/v2/6-ratings-all.sql
+```
+
 4. Comprobar: `npx supabase db query --remote -f supabase/demo/audit.sql`
 
 Para retirarlo todo:

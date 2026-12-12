@@ -28,10 +28,15 @@ select throws_ok(
   '42501', null, 'users cannot change the test flag');
 reset role;
 
--- Two fragrances without ratings, to measure deltas from zero.
+-- Two fragrances without real ratings, to measure deltas from zero. With the
+-- demo content loaded every fragrance has demo ratings: clear theirs (inside
+-- this test's transaction, which is rolled back).
 create temp table fr on commit drop as
-  select id from public.fragrances where rating_count = 0 and demo_rating_count = 0
-  order by slug limit 2;
+  select id from public.fragrances where rating_count = 0
+  order by demo_rating_count, slug limit 2;
+delete from public.user_fragrances uf
+using public.profiles p
+where p.id = uf.user_id and p.is_demo and uf.fragrance_id in (select id from fr);
 create temp table base on commit drop as select public.community_mean_rating() as c;
 
 -- Real 4, demo 1, test 2 on the first fragrance.
@@ -99,10 +104,10 @@ select is(
 select set_config('scentlog.demo_seed', 'on', true);
 insert into public.user_fragrances (user_id, fragrance_id, status, rating, rated_at)
 select 'e7777777-0000-0000-0000-0000000000a2', id, 'tested', 4, '2026-10-01 12:00+00'
-from public.fragrances where rating_count = 0 and demo_rating_count = 0 order by slug offset 5 limit 1;
+from public.fragrances f where f.rating_count = 0 and f.id not in (select id from fr) order by slug offset 5 limit 1;
 insert into public.user_fragrances (user_id, fragrance_id, status, rating, rated_at)
 select 'e7777777-0000-0000-0000-0000000000a1', id, 'tested', 2.5, '2026-10-01 12:00+00'
-from public.fragrances where rating_count = 0 and demo_rating_count = 0 order by slug offset 6 limit 1;
+from public.fragrances f where f.rating_count = 0 and f.id not in (select id from fr) order by slug offset 6 limit 1;
 select set_config('scentlog.demo_seed', 'off', true);
 
 select is(
