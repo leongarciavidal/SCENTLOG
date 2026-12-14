@@ -36,6 +36,7 @@ kenzo|Kenzo|FR|designer|1970|
 davidoff|Davidoff|CH|designer||
 marc-jacobs|Marc Jacobs|US|designer|1984|
 jimmy-choo|Jimmy Choo|GB|designer|1996|
+louis-vuitton|Louis Vuitton|FR|designer|1854|
 # --- Niche ------------------------------------------------------------------
 creed|Creed|FR|niche|1760|
 xerjoff|Xerjoff|IT|niche|2003|

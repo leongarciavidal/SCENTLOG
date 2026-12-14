@@ -1,0 +1,81 @@
+# Louis Vuitton (2026-12-14) — louisvuitton.com answers 403 to automated access (even
+#  robots.txt), so no page of it was read by us and nothing was imported from it.
+# Method: names, years and genders come from launch coverage in the press (LVMH news,
+#  Wallpaper*, Hypebeast, WWD, Dezeen, Haute Living, Gear Patrol, Tag-Walk, Moodie Davitt,
+#  NST Perfume) found by web search; every name also appears on the official site as
+#  indexed by the search engine. Official URLs from that index are stored as source
+#  candidates (cand=) for review in /admin/sources, never as verified sources. conf=medium.
+# Notes: Louis Vuitton publishes "key notes" without top/heart/base layers, so the
+#  pyramid is left empty (we do not guess layers). Accords only name what the official
+#  key notes or the launch coverage state (rose, oud, leather, citrus…).
+# Concentration: the house sells its range as eau de parfum; Les Extraits are extraits
+#  (30 % per the house); the Pure Perfumes do not state one ("other").
+# Year, gender or family empty = not confirmed by a press source.
+#
+# 2016 — first collection, seven women's eaux de parfum (Buro247, FashionUnited, NST Perfume)
+louis-vuitton|Rose des Vents|edp|2016|floral|f|Jacques Cavallier||||rose,iris,floral||conf=medium;cand=https://us.louisvuitton.com/eng-us/products/rose-des-vents-nvprod7290028v/LP0468
+louis-vuitton|Turbulences|edp|2016|floral|f|Jacques Cavallier||||white-floral,leather||conf=medium
+louis-vuitton|Dans la Peau|edp|2016|leather|f|Jacques Cavallier||||leather,musky,floral||conf=medium
+louis-vuitton|Apogée|edp|2016|floral|f|Jacques Cavallier||||floral,white-floral||conf=medium
+louis-vuitton|Contre Moi|edp|2016|amber|f|Jacques Cavallier||||vanilla,floral||conf=medium
+louis-vuitton|Matière Noire|edp|2016|chypre|f|Jacques Cavallier||||oud,floral||conf=medium
+louis-vuitton|Mille Feux|edp|2016|leather|f|Jacques Cavallier||||leather,fruity||conf=medium
+# 2018 — Le Jour se Lève (LVMH news, early 2018)
+louis-vuitton|Le Jour se Lève|edp|2018||f|||||||conf=medium;cand=https://us.louisvuitton.com/eng-us/products/le-jour-se-leve-nvprod7290014v/LP0475
+# 2018 — first men's collection, five eaux de parfum (Hypebeast May 2018, Wallpaper*, L'Officiel)
+louis-vuitton|L'Immensité|edp|2018||m|Jacques Cavallier||||citrus,fresh-spicy,amber||conf=medium
+louis-vuitton|Orage|edp|2018||m|Jacques Cavallier||||iris,woody||conf=medium
+louis-vuitton|Nouveau Monde|edp|2018||m|Jacques Cavallier||||oud,warm-spicy||conf=medium
+louis-vuitton|Sur la Route|edp|2018||m|Jacques Cavallier||||citrus,woody,fresh-spicy||conf=medium
+louis-vuitton|Au Hasard|edp|2018||m|Jacques Cavallier||||woody||conf=medium
+# 2018 — Ombre Nomade, the house's first oud, unisex (Haute Living, July 2018)
+louis-vuitton|Ombre Nomade|edp|2018||u|Jacques Cavallier||||oud||conf=medium;cand=https://ca.louisvuitton.com/eng-ca/products/ombre-nomade-nvprod990245v/LP0095
+# 2018 — Attrape-Rêves, women's (LVMH news, 18 Sept 2018)
+louis-vuitton|Attrape-Rêves|edp|2018||f|Jacques Cavallier||||||conf=medium
+# 2019 — Cologne Perfumes with Alex Israel, unisex (LVMH news, May 2019)
+louis-vuitton|Sun Song|edp|2019||u|Jacques Cavallier||||white-floral,citrus,musky||conf=medium;line=louis-vuitton-cologne-perfumes
+louis-vuitton|Cactus Garden|edp|2019||u|Jacques Cavallier||||green,citrus,aromatic||conf=medium;line=louis-vuitton-cologne-perfumes
+louis-vuitton|Afternoon Swim|edp|2019||u|Jacques Cavallier||||citrus,fresh-spicy||conf=medium;sizes=100/200;line=louis-vuitton-cologne-perfumes;cand=https://us.louisvuitton.com/eng-us/products/afternoon-swim-nvprod7330060v/LP0484
+# 2019 — Les Sables Roses, rose and oud (LVMH news)
+louis-vuitton|Les Sables Roses|edp|2019|||||||rose,oud,amber,warm-spicy||conf=medium;cand=https://us.louisvuitton.com/eng-us/products/les-sables-roses-nvprod1550066v/LP0121
+# 2020 — Nuit de Feu, gender-neutral (Tag-Walk; Moodie Davitt). Météore, men's (Hypebeast Aug 2020)
+louis-vuitton|Nuit de Feu|edp|2020||u|||||smoky,leather,oud||conf=medium;cand=https://uk.louisvuitton.com/eng-gb/products/nuit-de-feu-nvprod2210029v/LP0167
+louis-vuitton|Météore|edp|2020||m|||||||conf=medium
+# 2021 — Imagination, the seventh men's fragrance (Perfumer & Flavorist; Wanted, Aug 2021)
+louis-vuitton|Imagination|edp|2021||m|Jacques Cavallier||||citrus,amber||conf=medium;cand=https://us.louisvuitton.com/eng-us/products/imagination-nvprod2970067v/LP0221
+# 2021 — Spell on You, women's (NST Perfume, 3 Sept 2021)
+louis-vuitton|Spell on You|edp|2021||f|Jacques Cavallier||||||conf=medium
+# 2021 — Les Extraits Collection, Frank Gehry bottle (Hypebeast Oct 2021, Dezeen, WWD)
+louis-vuitton|Stellar Times|extrait|2021|||Jacques Cavallier||||||conf=medium;line=louis-vuitton-les-extraits
+louis-vuitton|Cosmic Cloud|extrait|2021|||Jacques Cavallier||||||conf=medium;line=louis-vuitton-les-extraits
+louis-vuitton|Dancing Blossom|extrait|2021|||Jacques Cavallier||||||conf=medium;line=louis-vuitton-les-extraits
+louis-vuitton|Rhapsody|extrait|2021|||Jacques Cavallier||||||conf=medium;line=louis-vuitton-les-extraits
+louis-vuitton|Symphony|extrait|2021|||Jacques Cavallier||||||conf=medium;line=louis-vuitton-les-extraits
+# 2022 — City of Stars, fourth LA cologne, unisex (Haute Living Apr 2022; Perfumer & Flavorist)
+louis-vuitton|City of Stars|edp|2022||u|Jacques Cavallier||||citrus,white-floral,woody,musky||conf=medium;line=louis-vuitton-cologne-perfumes;cand=https://us.louisvuitton.com/eng-us/products/city-of-stars-nvprod3600014v/LP0282
+# 2023 — Pacific Chill, fifth LA cologne (WWD May 2023). Myriad, sixth extrait (Oct 2023)
+louis-vuitton|Pacific Chill|edp|2023||u|||||||conf=medium;line=louis-vuitton-cologne-perfumes
+louis-vuitton|Myriad|extrait|2023|||Jacques Cavallier||||oud,rose,warm-spicy,musky||conf=medium;sizes=100;line=louis-vuitton-les-extraits;cand=https://us.louisvuitton.com/eng-us/products/myriad-nvprod7290019v/LP0528
+# 2024 — LV Lovers, with Pharrell Williams (Gear Patrol). Gender: press says unisex, others men's -> empty
+louis-vuitton|LV Lovers|edp|2024|||Jacques Cavallier||||woody,green,fresh-spicy||conf=medium;cand=https://us.louisvuitton.com/eng-us/products/lv-lovers-nvprod5650060v/LP0276
+# 2025 — eLVes, women's (NST Perfume Apr 2025; Haute Living May 2025)
+louis-vuitton|eLVes|edp|2025||f|||||rose,floral,amber||conf=medium;sizes=100;cand=https://us.louisvuitton.com/eng-us/products/elves-louis-vuitton-nvprod7150051v/LP0463
+# 2025 — Fantasmagory, added to Les Extraits (NST Perfume Oct 2025)
+louis-vuitton|Fantasmagory|extrait|2025|||||||||conf=medium;sizes=100;line=louis-vuitton-les-extraits
+# 2025 — Journey to China, first sold in China; worldwide 2026 (Jing Daily Oct 2025; NST Perfume Aug 2026).
+#  Tea Storm was first called Rain Tea.
+louis-vuitton|Tea Storm|edp|2025|||||||floral,rose||conf=medium;sizes=100;cand=https://us.louisvuitton.com/eng-us/products/tea-storm-louis-vuitton-nvprod7890097v/LP0455
+louis-vuitton|Ink Mark|edp|2025|||||||woody,smoky,amber,rose||conf=medium;sizes=100;cand=https://uk.louisvuitton.com/eng-gb/products/ink-mark-louis-vuitton-nvprod7890098v/LP0456
+louis-vuitton|Moon Tale|edp|2025|||||||floral,white-floral,fruity||conf=medium;sizes=100;cand=https://us.louisvuitton.com/eng-us/products/moon-tale-louis-vuitton-nvprod7890099v/LP0457
+# On the official site, launch year not confirmed by the press
+louis-vuitton|Cœur Battant|edp|||f|Jacques Cavallier||||fruity,white-floral||conf=medium;sizes=100/200;cand=https://us.louisvuitton.com/eng-us/products/coeur-battant-nvprod1780069v/LP0153
+louis-vuitton|Heures d'Absence|edp||||||||||conf=medium
+louis-vuitton|California Dream|edp|||u|||||citrus||conf=medium;sizes=100/200;line=louis-vuitton-cologne-perfumes
+louis-vuitton|On the Beach|edp|||u|||||||conf=medium;line=louis-vuitton-cologne-perfumes
+louis-vuitton|Étoile Filante|edp||||||||floral||conf=medium
+louis-vuitton|Fleur du Désert|edp||||||||white-floral,rose,oud||conf=medium;cand=https://uk.louisvuitton.com/eng-gb/products/fleur-du-desert-nvprod7290013v/LP0532
+louis-vuitton|Ambre Levant|edp||||Jacques Cavallier||||amber,oud||conf=medium
+# Pure Perfumes: one ingredient each, meant for layering (Gulf News). Concentration not stated.
+louis-vuitton|Pur Oud|other||||||||oud,musky||conf=medium
+louis-vuitton|Pur Ambre|other||||||||amber||conf=medium
+louis-vuitton|Pur Santal|other||||||||woody||conf=medium

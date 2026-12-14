@@ -114,5 +114,18 @@
     "withSource": 144,
     "withCandidate": 0,
     "inPrivateLines": 0
+  },
+  {
+    "migration": "supabase/migrations/20261231150000_catalogue_louis_vuitton.sql",
+    "date": "2026-12-14",
+    "files": [
+      "79-louis-vuitton-2026-12.txt"
+    ],
+    "fragrances": 47,
+    "withYear": 37,
+    "withGender": 28,
+    "withSource": 0,
+    "withCandidate": 16,
+    "inPrivateLines": 7
   }
 ]

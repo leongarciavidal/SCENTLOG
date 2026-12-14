@@ -21,3 +21,5 @@ bentley-beyond-the-collection|bentley|Beyond the Collection|private
 gisada-prestige-line|gisada|Prestige Line|main
 gisada-luxury-line|gisada|Luxury Line|main
 chloe-atelier-des-fleurs|chloe|Atelier des Fleurs|private
+louis-vuitton-les-extraits|louis-vuitton|Les Extraits Collection|private
+louis-vuitton-cologne-perfumes|louis-vuitton|Cologne Perfumes|main
