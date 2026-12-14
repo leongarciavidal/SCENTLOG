@@ -17,6 +17,7 @@ import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-par
 import { LayeringCard } from "@/features/layering/components/LayeringCard";
 import { getLayeringsWithFragrance } from "@/features/layering/queries";
 import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
+import { compareHref } from "@/features/compare/params";
 import { getMyListsFor } from "@/features/lists/queries";
 import { CommunityRating } from "@/features/ratings/components/CommunityRating";
 import { displayRating } from "@/features/ratings/display";
@@ -106,6 +107,7 @@ export default async function FragrancePage({ params }: Props) {
     tPhotos,
     demoDist,
     insights,
+    tCompare,
   ] = await Promise.all([
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
@@ -134,6 +136,7 @@ export default async function FragrancePage({ params }: Props) {
     getTranslations("ReviewPhotos"),
     shown && shown.demoCount > 0 ? getDemoRatingDistribution(fragrance.id) : null,
     getReviewInsights(fragrance.id),
+    getTranslations("Compare"),
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
@@ -268,24 +271,25 @@ export default async function FragrancePage({ params }: Props) {
               </div>
             </section>
 
-            {profile || likeCount > 0 ? (
-              <div className="flex flex-wrap items-start gap-3">
-                {profile ? (
-                  <>
-                    <FragranceLikeButton
-                      fragranceId={fragrance.id}
-                      liked={liked}
-                      count={likeCount}
-                    />
-                    <AddToListMenu fragranceId={fragrance.id} lists={myLists} />
-                  </>
-                ) : likeCount > 0 ? (
-                  <span className="text-xs text-fg-faint">
-                    {tl("likeCount", { count: likeCount })}
-                  </span>
-                ) : null}
-              </div>
-            ) : null}
+            <div className="flex flex-wrap items-center gap-3">
+              {profile ? (
+                <>
+                  <FragranceLikeButton fragranceId={fragrance.id} liked={liked} count={likeCount} />
+                  <AddToListMenu fragranceId={fragrance.id} lists={myLists} />
+                </>
+              ) : likeCount > 0 ? (
+                <span className="text-xs text-fg-faint">
+                  {tl("likeCount", { count: likeCount })}
+                </span>
+              ) : null}
+              <Link
+                href={compareHref([fragrance.slug])}
+                title={tCompare("compareThisHint")}
+                className={buttonClasses("secondary", undefined, "sm")}
+              >
+                {tCompare("compareThis")}
+              </Link>
+            </div>
 
             {description ? (
               <p className="max-w-2xl text-h3 leading-snug text-fg">{description}</p>
