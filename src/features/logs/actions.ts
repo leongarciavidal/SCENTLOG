@@ -9,7 +9,17 @@ import { createClient } from "@/lib/supabase/server";
 
 import { logSchema } from "./schemas";
 
-export type LogField = "worn_on" | "rating" | "note" | "occasion" | "tags" | "is_private";
+export type LogField =
+  | "worn_on"
+  | "rating"
+  | "note"
+  | "occasion"
+  | "tags"
+  | "is_private"
+  | "worn_at"
+  | "weather"
+  | "temperature_c"
+  | "feelings";
 
 const uuid = z.uuid();
 
@@ -29,10 +39,15 @@ export async function saveLog(
     note: text(formData, "note"),
     occasion: text(formData, "occasion"),
     tags: text(formData, "tags"),
+    worn_at: text(formData, "worn_at"),
+    weather: text(formData, "weather"),
+    temperature_c: text(formData, "temperature_c"),
   };
   const parsed = logSchema.safeParse({
     ...values,
-    is_private: formData.get("is_private") === "on",
+    feelings: formData.getAll("feelings").map(String),
+    // Private unless the person chose to share it on their profile.
+    is_private: formData.get("share") !== "on",
   });
   if (!parsed.success) return { status: "error", fieldErrors: toFieldErrors(parsed.error), values };
   if (!uuid.safeParse(fragranceId).success || (logId && !uuid.safeParse(logId).success)) {

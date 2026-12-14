@@ -207,7 +207,9 @@
       "layeringTooMany": "Máximo 5 perfumes.",
       "layeringDuplicate": "Cada perfume solo puede aparecer una vez.",
       "layeringPercentages": "Las proporciones deben sumar 100 %.",
-      "photosFailed": "La reseña se ha guardado, pero alguna fotografía no se ha podido subir."
+      "photosFailed": "La reseña se ha guardado, pero alguna fotografía no se ha podido subir.",
+      "temperatureInvalid": "La temperatura debe estar entre -40 y 55 °C.",
+      "feelingsInvalid": "Elige como máximo 6 sensaciones de la lista."
     },
     "success": {
       "checkEmail": "Casi listo. Te hemos enviado un enlace de confirmación por email: ábrelo para activar tu cuenta.",
@@ -1093,7 +1095,42 @@
     "liked": "Te gusta",
     "likeCount": "{count, plural, one {# me gusta} other {# me gusta}}",
     "yourLogs": "{count, plural, one {Lo has registrado una vez} other {Lo has registrado # veces}}",
-    "viewDiary": "Ver diario"
+    "viewDiary": "Ver diario",
+    "details": "Más detalles",
+    "detailsHint": "Hora, tiempo y cómo te sentiste. Todo opcional.",
+    "time": "Hora",
+    "weather": "Tiempo",
+    "noWeather": "Sin indicar",
+    "weathers": {
+      "sunny": "Soleado",
+      "cloudy": "Nublado",
+      "rainy": "Lluvia",
+      "stormy": "Tormenta",
+      "snowy": "Nieve",
+      "windy": "Viento",
+      "foggy": "Niebla",
+      "humid": "Húmedo"
+    },
+    "temperature": "Temperatura (°C)",
+    "feelings": "Cómo te sentiste",
+    "feelingsHint": "Hasta {max}.",
+    "feelingNames": {
+      "confident": "Con confianza",
+      "relaxed": "Relajado/a",
+      "cozy": "Acogido/a",
+      "fresh": "Fresco/a",
+      "elegant": "Elegante",
+      "energized": "Con energía",
+      "sensual": "Sensual",
+      "nostalgic": "Nostálgico/a",
+      "happy": "Feliz",
+      "focused": "Concentrado/a",
+      "comforted": "Reconfortado/a",
+      "mysterious": "Misterioso/a"
+    },
+    "share": "Mostrar en mi perfil",
+    "shareHint": "Por defecto, tus usos son privados: solo tú los ves.",
+    "viewHistory": "Ver historial"
   },
   "ProfileActivity": {
     "metaTitle": "Actividad de {name}",
@@ -1790,5 +1827,70 @@
     "dataNote": "Solo se comparan datos guardados en el catálogo. Un dato que falta se muestra como «sin documentar», nunca se supone. La valoración es la media de la comunidad; si incluye cuentas demo, se indica.",
     "compareThis": "Comparar",
     "compareThisHint": "Compara este perfume con otros"
+  },
+  "WearJournal": {
+    "views": {
+      "calendar": "Calendario",
+      "list": "Historial",
+      "stats": "Estadísticas"
+    },
+    "viewsLabel": "Vistas del diario",
+    "explainOwn": "Tu diario de uso: cada día que llevaste o probaste un perfume. Es privado salvo los registros que decidas mostrar.",
+    "historyTitle": "Historial de {name}",
+    "historyCount": "{count, plural, =0 {Sin usos registrados} one {# uso registrado} other {# usos registrados}}",
+    "allEntries": "Todo el diario",
+    "calendar": {
+      "logged": "Registrado {logged} de {elapsed} días",
+      "unlogged": "{count, plural, =0 {Ningún día sin registro} one {# día sin registro} other {# días sin registro}}",
+      "nav": "Cambiar de mes",
+      "previous": "Mes anterior",
+      "today": "Hoy",
+      "next": "Mes siguiente",
+      "noLog": "sin registro",
+      "emptyMonth": "No hay usos registrados este mes."
+    },
+    "stats": {
+      "totalLabel": "Usos registrados",
+      "fragrancesHint": "{count, plural, one {# perfume distinto} other {# perfumes distintos}}",
+      "last30Label": "Últimos 30 días",
+      "daysHint": "{days} días con registro · {empty} sin registro",
+      "perWeekLabel": "Por semana",
+      "perMonthHint": "{value} al mes de media",
+      "rotationLabel": "Rotación",
+      "rotationEmpty": "—",
+      "rotationHint": "{worn} de {owned} frascos de la colección usados en 90 días",
+      "topTitle": "Los más usados",
+      "lastWorn": "Último uso: {date}",
+      "uses": "{count, plural, one {# uso} other {# usos}}",
+      "monthlyTitle": "Por mes",
+      "days": "{count, plural, one {# día} other {# días}}",
+      "weeklyTitle": "Por semana",
+      "weekOf": "Semana del {date}",
+      "noRecent": "Sin usos en este periodo.",
+      "seasonsTitle": "Por estación",
+      "hemispheres": {
+        "north": "Hemisferio norte",
+        "south": "Hemisferio sur"
+      },
+      "seasons": {
+        "spring": "Primavera",
+        "summer": "Verano",
+        "autumn": "Otoño",
+        "winter": "Invierno"
+      },
+      "seasonsNote": "Según la fecha de cada registro.",
+      "seasonsNotEnough": "Hacen falta al menos {min} registros para ver las estaciones.",
+      "contextsTitle": "Ocasiones",
+      "contextsEmpty": "Aún no has indicado ocasiones.",
+      "weatherTitle": "Tiempo",
+      "temperature": "Entre {min} y {max} °C, media {avg} °C ({count, plural, one {# registro} other {# registros}})",
+      "weatherEmpty": "Aún no has indicado el tiempo.",
+      "feelingsTitle": "Sensaciones",
+      "feelingsEmpty": "Aún no has indicado sensaciones.",
+      "neglectedTitle": "Olvidados en tu colección",
+      "neglectedHint": "Frascos que tienes y llevas más tiempo sin usar.",
+      "neverWorn": "Nunca registrado",
+      "rotationHintOwn": "{worn} de {owned} frascos de tu colección usados en 90 días"
+    }
   }
 }

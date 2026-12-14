@@ -10,6 +10,7 @@ import type { FormState } from "@/lib/forms";
 
 import { saveLog, type LogField } from "../actions";
 import { OCCASIONS } from "../constants";
+import { WearDetailsFields } from "./WearDetailsFields";
 
 const CONTROL =
   "h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg placeholder:text-fg-faint hover:border-fg-faint focus:border-accent focus:outline-none aria-invalid:border-danger";
@@ -22,6 +23,10 @@ export type EditableLog = {
   occasion: string | null;
   tags: string[];
   is_private: boolean;
+  worn_at: string | null;
+  weather: string | null;
+  temperature_c: number | null;
+  feelings: string[];
 };
 
 /**
@@ -130,14 +135,36 @@ export function LogForm({
         ) : null}
       </label>
 
-      <label className="flex items-center gap-3">
+      <WearDetailsFields
+        defaults={{
+          worn_at: v?.worn_at ?? log?.worn_at?.slice(0, 5) ?? "",
+          weather: v?.weather ?? log?.weather ?? "",
+          temperature_c:
+            v?.temperature_c ?? (log?.temperature_c != null ? String(log.temperature_c) : ""),
+          feelings: log?.feelings ?? [],
+        }}
+        errors={{
+          temperature_c: state.fieldErrors?.temperature_c
+            ? te(state.fieldErrors.temperature_c)
+            : undefined,
+          feelings: state.fieldErrors?.feelings ? te(state.fieldErrors.feelings) : undefined,
+        }}
+        open={Boolean(
+          log && (log.worn_at || log.weather || log.temperature_c != null || log.feelings.length),
+        )}
+      />
+
+      <label className="flex items-start gap-3">
         <input
           type="checkbox"
-          name="is_private"
-          defaultChecked={log?.is_private ?? false}
-          className="size-4 accent-[var(--color-accent)]"
+          name="share"
+          defaultChecked={log ? !log.is_private : false}
+          className="mt-0.5 size-4 accent-[var(--color-accent)]"
         />
-        <span className="text-sm text-fg">{t("private")}</span>
+        <span className="flex flex-col gap-0.5">
+          <span className="text-sm text-fg">{t("share")}</span>
+          <span className="text-xs text-fg-faint">{t("shareHint")}</span>
+        </span>
       </label>
 
       <SubmitButton className="self-start">{log ? t("update") : t("save")}</SubmitButton>

@@ -129,7 +129,7 @@ export default async function FragrancePage({ params }: Props) {
     uid ? getMyListsFor(uid, fragrance.id) : [],
     isFragranceLiked(uid, fragrance.id),
     getFragranceLikeCount(fragrance.id),
-    uid ? getMyLogsFor(uid, fragrance.id) : [],
+    uid ? getMyLogsFor(uid, fragrance.id) : { total: 0, last: null },
     getLayeringsWithFragrance(fragrance.id, 3),
     getTranslations("Layering"),
     getFragrancePhotos(fragrance.id, 12),
@@ -436,11 +436,14 @@ export default async function FragrancePage({ params }: Props) {
               <div className="flex flex-col gap-6">
                 <DiaryPanel fragranceId={fragrance.id} entry={diaryEntry} today={today} />
                 <LogForm fragranceId={fragrance.id} today={today} />
-                {myLogs.length > 0 ? (
+                {myLogs.total > 0 ? (
                   <p className="folio">
-                    {tl("yourLogs", { count: myLogs.length })} ·{" "}
-                    <Link href={`/${profile.username}/diary`} className="link-underline">
-                      {tl("viewDiary")}
+                    {tl("yourLogs", { count: myLogs.total })} ·{" "}
+                    <Link
+                      href={`/${profile.username}/diary?fragrance=${fragrance.slug}`}
+                      className="link-underline"
+                    >
+                      {tl("viewHistory")}
                     </Link>
                   </p>
                 ) : null}

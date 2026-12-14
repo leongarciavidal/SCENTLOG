@@ -207,7 +207,9 @@
       "layeringTooMany": "Up to 5 fragrances.",
       "layeringDuplicate": "Each fragrance can only appear once.",
       "layeringPercentages": "Proportions must add up to 100 %.",
-      "photosFailed": "The review was saved, but some photos could not be uploaded."
+      "photosFailed": "The review was saved, but some photos could not be uploaded.",
+      "temperatureInvalid": "Temperature must be between -40 and 55 °C.",
+      "feelingsInvalid": "Choose up to 6 feelings from the list."
     },
     "success": {
       "checkEmail": "Almost there. We have sent a confirmation link to your email — open it to activate your account.",
@@ -1093,7 +1095,42 @@
     "liked": "Liked",
     "likeCount": "{count, plural, one {# like} other {# likes}}",
     "yourLogs": "{count, plural, one {You logged it once} other {You logged it # times}}",
-    "viewDiary": "View diary"
+    "viewDiary": "View diary",
+    "details": "More details",
+    "detailsHint": "Time, weather and how you felt. All optional.",
+    "time": "Time",
+    "weather": "Weather",
+    "noWeather": "Not set",
+    "weathers": {
+      "sunny": "Sunny",
+      "cloudy": "Cloudy",
+      "rainy": "Rainy",
+      "stormy": "Stormy",
+      "snowy": "Snowy",
+      "windy": "Windy",
+      "foggy": "Foggy",
+      "humid": "Humid"
+    },
+    "temperature": "Temperature (°C)",
+    "feelings": "How you felt",
+    "feelingsHint": "Up to {max}.",
+    "feelingNames": {
+      "confident": "Confident",
+      "relaxed": "Relaxed",
+      "cozy": "Cozy",
+      "fresh": "Fresh",
+      "elegant": "Elegant",
+      "energized": "Energized",
+      "sensual": "Sensual",
+      "nostalgic": "Nostalgic",
+      "happy": "Happy",
+      "focused": "Focused",
+      "comforted": "Comforted",
+      "mysterious": "Mysterious"
+    },
+    "share": "Show on my profile",
+    "shareHint": "Wears are private by default: only you can see them.",
+    "viewHistory": "View history"
   },
   "ProfileActivity": {
     "metaTitle": "{name}’s activity",
@@ -1790,5 +1827,70 @@
     "dataNote": "Only data stored in the catalogue is compared. Missing data is shown as “not documented”, never assumed. The rating is the community average; when it includes demo accounts, that is shown.",
     "compareThis": "Compare",
     "compareThisHint": "Compare this fragrance with others"
+  },
+  "WearJournal": {
+    "views": {
+      "calendar": "Calendar",
+      "list": "History",
+      "stats": "Stats"
+    },
+    "viewsLabel": "Diary views",
+    "explainOwn": "Your wear journal: every day you wore or tried a fragrance. It's private except for the entries you choose to show.",
+    "historyTitle": "{name} history",
+    "historyCount": "{count, plural, =0 {No wears logged} one {# wear logged} other {# wears logged}}",
+    "allEntries": "Whole diary",
+    "calendar": {
+      "logged": "Logged {logged} of {elapsed} days",
+      "unlogged": "{count, plural, =0 {No unlogged days} one {# unlogged day} other {# unlogged days}}",
+      "nav": "Change month",
+      "previous": "Previous month",
+      "today": "Today",
+      "next": "Next month",
+      "noLog": "nothing logged",
+      "emptyMonth": "No wears logged this month."
+    },
+    "stats": {
+      "totalLabel": "Wears logged",
+      "fragrancesHint": "{count, plural, one {# different fragrance} other {# different fragrances}}",
+      "last30Label": "Last 30 days",
+      "daysHint": "{days} days logged · {empty} without a log",
+      "perWeekLabel": "Per week",
+      "perMonthHint": "{value} a month on average",
+      "rotationLabel": "Rotation",
+      "rotationEmpty": "—",
+      "rotationHint": "{worn} of {owned} bottles in the collection worn in 90 days",
+      "topTitle": "Most worn",
+      "lastWorn": "Last worn: {date}",
+      "uses": "{count, plural, one {# wear} other {# wears}}",
+      "monthlyTitle": "By month",
+      "days": "{count, plural, one {# day} other {# days}}",
+      "weeklyTitle": "By week",
+      "weekOf": "Week of {date}",
+      "noRecent": "No wears in this period.",
+      "seasonsTitle": "By season",
+      "hemispheres": {
+        "north": "Northern hemisphere",
+        "south": "Southern hemisphere"
+      },
+      "seasons": {
+        "spring": "Spring",
+        "summer": "Summer",
+        "autumn": "Autumn",
+        "winter": "Winter"
+      },
+      "seasonsNote": "Based on the date of each entry.",
+      "seasonsNotEnough": "At least {min} entries are needed to show seasons.",
+      "contextsTitle": "Occasions",
+      "contextsEmpty": "No occasions noted yet.",
+      "weatherTitle": "Weather",
+      "temperature": "Between {min} and {max} °C, average {avg} °C ({count, plural, one {# entry} other {# entries}})",
+      "weatherEmpty": "No weather noted yet.",
+      "feelingsTitle": "Feelings",
+      "feelingsEmpty": "No feelings noted yet.",
+      "neglectedTitle": "Forgotten in your collection",
+      "neglectedHint": "Bottles you own and haven't worn for the longest.",
+      "neverWorn": "Never logged",
+      "rotationHintOwn": "{worn} of {owned} bottles in your collection worn in 90 days"
+    }
   }
 }

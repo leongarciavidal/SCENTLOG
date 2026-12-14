@@ -36,3 +36,38 @@ export function normalizeTags(value: string): string[] {
     .filter(Boolean);
   return [...new Set(tags)];
 }
+
+/** Same values as the diary_logs_weather_valid constraint. */
+export const WEATHERS = [
+  "sunny",
+  "cloudy",
+  "rainy",
+  "stormy",
+  "snowy",
+  "windy",
+  "foggy",
+  "humid",
+] as const;
+export type Weather = (typeof WEATHERS)[number];
+
+/** Same values as the diary_logs_feelings_valid constraint. */
+export const FEELINGS = [
+  "confident",
+  "relaxed",
+  "cozy",
+  "fresh",
+  "elegant",
+  "energized",
+  "sensual",
+  "nostalgic",
+  "happy",
+  "focused",
+  "comforted",
+  "mysterious",
+] as const;
+export type Feeling = (typeof FEELINGS)[number];
+export const MAX_FEELINGS = 6;
+
+/** Temperature as typed by the user, in °C (diary_logs_temperature_range). */
+export const TEMPERATURE_MIN = -40;
+export const TEMPERATURE_MAX = 55;

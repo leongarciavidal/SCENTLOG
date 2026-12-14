@@ -27,14 +27,14 @@ select throws_ok(
 
 -- Diary logs ----------------------------------------------------------------------------
 select lives_ok(
-  $$ insert into public.diary_logs (user_id, fragrance_id, worn_on, rating, note, occasion, tags)
+  $$ insert into public.diary_logs (user_id, fragrance_id, worn_on, rating, note, occasion, tags, is_private)
      select 'a1111111-0000-0000-0000-000000000001', id, current_date, 4.5, 'Cena con amigos', 'evening',
-            array['verano', 'noche-de-cena']
+            array['verano', 'noche-de-cena'], false
      from frag $$,
   'owner logs a wear with rating, note, occasion and tags');
 select lives_ok(
-  $$ insert into public.diary_logs (user_id, fragrance_id, worn_on)
-     select 'a1111111-0000-0000-0000-000000000001', id, current_date - 1 from frag $$,
+  $$ insert into public.diary_logs (user_id, fragrance_id, worn_on, is_private)
+     select 'a1111111-0000-0000-0000-000000000001', id, current_date - 1, false from frag $$,
   'the same fragrance can be logged on several days (diary ≠ collection)');
 select is(
   (select count(*)::int from public.activity_events

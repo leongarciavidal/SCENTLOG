@@ -8,6 +8,7 @@ import { DIARY_STATUSES, type DiaryStatus } from "@/features/diary/schemas";
 import { rateFragrance } from "@/features/ratings/actions";
 import { isValidRating } from "@/features/ratings/scale";
 import { saveReview } from "@/features/reviews/actions";
+import { OCCASIONS, wearDetails } from "@/features/logs/schemas";
 import { isRateLimited } from "@/lib/supabase/errors";
 import { createClient } from "@/lib/supabase/server";
 import type { Database } from "@/types/database";
@@ -152,6 +153,21 @@ const quickLogSchema = z.object({
   requestId: z.uuid().optional(),
   /** Also put it in the collection (the "both" option). */
   addToCollection: z.boolean().optional(),
+  /** Optional wear details (same rules as the log form). */
+  details: z
+    .object({
+      worn_at: wearDetails.worn_at,
+      weather: wearDetails.weather,
+      temperature_c: wearDetails.temperature_c,
+      feelings: wearDetails.feelings,
+      occasion: z
+        .string()
+        .transform((value) => (value === "" ? null : value))
+        .refine((value) => value === null || (OCCASIONS as readonly string[]).includes(value)),
+    })
+    .optional(),
+  /** Show the log on the profile. Logs are private unless this is true. */
+  share: z.boolean().optional(),
 });
 
 export type QuickLogInput = z.input<typeof quickLogSchema>;
@@ -174,7 +190,8 @@ export async function quickLog(input: QuickLogInput): Promise<QuickLogResult> {
     const tooLong = parsed.error.issues.some((issue) => issue.path[0] === "review");
     return { ok: false, error: tooLong ? "reviewTooLong" : "invalid" };
   }
-  const { fragranceId, wornOn, rating, review, addToCollection, requestId } = parsed.data;
+  const { fragranceId, wornOn, rating, review, addToCollection, requestId, details, share } =
+    parsed.data;
 
   const supabase = await createClient();
   const { data: auth } = await supabase.auth.getClaims();
@@ -199,6 +216,8 @@ export async function quickLog(input: QuickLogInput): Promise<QuickLogResult> {
       fragrance_id: fragranceId,
       worn_on: wornOn,
       rating,
+      ...(details ?? {}),
+      is_private: !share,
     })
     .select("id")
     .single();

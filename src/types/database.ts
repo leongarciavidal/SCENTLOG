@@ -155,14 +155,14 @@ isOneToOne: true
                   ]
                 },"diary_logs": {
                   Row: {
-                    "created_at": string,"fragrance_id": string,"id": string,"is_private": boolean,"note": string | null,"occasion": string | null,"rating": number | null,"tags": (string)[],"updated_at": string,"user_id": string,"worn_on": string
+                    "created_at": string,"feelings": (string)[],"fragrance_id": string,"id": string,"is_private": boolean,"note": string | null,"occasion": string | null,"rating": number | null,"tags": (string)[],"temperature_c": number | null,"updated_at": string,"user_id": string,"weather": string | null,"worn_at": string | null,"worn_on": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"fragrance_id": string,"id"?: string,"is_private"?: boolean,"note"?: string | null,"occasion"?: string | null,"rating"?: number | null,"tags"?: (string)[],"updated_at"?: string,"user_id": string,"worn_on"?: string
+                    "created_at"?: string,"feelings"?: (string)[],"fragrance_id": string,"id"?: string,"is_private"?: boolean,"note"?: string | null,"occasion"?: string | null,"rating"?: number | null,"tags"?: (string)[],"temperature_c"?: number | null,"updated_at"?: string,"user_id": string,"weather"?: string | null,"worn_at"?: string | null,"worn_on"?: string
                   }
                   Update: {
-                    "created_at"?: string,"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"note"?: string | null,"occasion"?: string | null,"rating"?: number | null,"tags"?: (string)[],"updated_at"?: string,"user_id"?: string,"worn_on"?: string
+                    "created_at"?: string,"feelings"?: (string)[],"fragrance_id"?: string,"id"?: string,"is_private"?: boolean,"note"?: string | null,"occasion"?: string | null,"rating"?: number | null,"tags"?: (string)[],"temperature_c"?: number | null,"updated_at"?: string,"user_id"?: string,"weather"?: string | null,"worn_at"?: string | null,"worn_on"?: string
                   }
                   Relationships: [
                     {
@@ -1057,6 +1057,9 @@ isOneToOne: false
                            },
 "tags_are_valid":
 { Args: { "tags": (string)[] }; Returns: boolean
+                           },
+"wear_journal_stats":
+{ Args: { "p_today": string,"p_user": string }; Returns: Json
                            },
 "wrapped_year":
 { Args: { "p_year": number }; Returns: Json

@@ -56,6 +56,13 @@ export const RESERVED_USERNAMES = new Set([
   "notifications",
   "rankings",
   "cookies",
+  "compare",
+  "welcome",
+  "recommendations",
+  "achievements",
+  "badges",
+  "calendar",
+  "cards",
 ]);
 
 export const PASSWORD_MIN_LENGTH = 8;

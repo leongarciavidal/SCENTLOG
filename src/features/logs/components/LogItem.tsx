@@ -5,7 +5,7 @@ import { RatingStars } from "@/components/ui/RatingStars";
 import { Link } from "@/i18n/navigation";
 
 import type { DiaryLog } from "../queries";
-import type { Occasion } from "../schemas";
+import type { Feeling, Occasion, Weather } from "../constants";
 import { LogActions } from "./LogActions";
 
 /**
@@ -80,9 +80,23 @@ export async function LogItem({
           {rating !== null ? (
             <RatingStars rating={rating} label={t("ratingLabel", { rating })} />
           ) : null}
+          {log.worn_at ? <span className="tabular-nums">{log.worn_at.slice(0, 5)}</span> : null}
           {log.occasion ? <span>{t(`occasions.${log.occasion as Occasion}`)}</span> : null}
+          {log.weather || log.temperature_c !== null ? (
+            <span>
+              {log.weather ? t(`weathers.${log.weather as Weather}`) : null}
+              {log.weather && log.temperature_c !== null ? " · " : null}
+              {log.temperature_c !== null ? `${log.temperature_c} °C` : null}
+            </span>
+          ) : null}
           {log.is_private ? <span className="text-accent">{t("privateBadge")}</span> : null}
         </div>
+        {!compact && log.feelings.length > 0 ? (
+          <p className="text-xs text-fg-muted">
+            <span className="sr-only">{t("feelings")}: </span>
+            {log.feelings.map((f) => t(`feelingNames.${f as Feeling}`)).join(" · ")}
+          </p>
+        ) : null}
         {!compact && log.note ? (
           <p className="max-w-2xl text-sm leading-relaxed whitespace-pre-line text-fg-muted">
             {log.note}
@@ -115,6 +129,10 @@ export async function LogItem({
                 occasion: log.occasion,
                 tags: log.tags,
                 is_private: log.is_private,
+                worn_at: log.worn_at,
+                weather: log.weather,
+                temperature_c: log.temperature_c,
+                feelings: log.feelings,
               }}
             />
           </div>

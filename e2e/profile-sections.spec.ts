@@ -18,6 +18,8 @@ test("diary logs, tags, likes, activity and the profile sections", async ({ page
   await log.getByLabel("Context").selectOption("evening");
   await log.getByLabel("Comment").fill("Dinner with friends.");
   await log.getByLabel("Tags").fill("Winter, Night Out");
+  // Wears are private by default; this one is shared on the profile.
+  await log.getByLabel("Show on my profile").check();
   await log.getByRole("button", { name: "Log it" }).click();
   await expect(log.getByRole("status")).toHaveText("Saved to your diary.");
   await expect(page.getByText("You logged it once")).toBeVisible();

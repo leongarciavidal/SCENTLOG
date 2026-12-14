@@ -16,6 +16,8 @@ import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { buttonClasses } from "@/components/ui/Button";
 import { RatingInput } from "@/features/diary/components/RatingInput";
 import { deleteLog } from "@/features/logs/actions";
+import { WearDetailsFields } from "@/features/logs/components/WearDetailsFields";
+import { OCCASIONS } from "@/features/logs/constants";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -49,7 +51,19 @@ type View =
       collection: CollectionChange | null;
     };
 
-type LogInput = { wornOn: string; rating: number | null; review: string };
+type LogInput = {
+  wornOn: string;
+  rating: number | null;
+  review: string;
+  details?: {
+    worn_at: string;
+    weather: string;
+    temperature_c: string;
+    feelings: string[];
+    occasion: string;
+  };
+  share?: boolean;
+};
 
 const localToday = () => {
   const now = new Date();
@@ -240,6 +254,14 @@ export function QuickLogDialog({ username }: { username: string }) {
       wornOn: String(data.get("worn_on") ?? localToday()),
       rating: rating === "" ? null : Number(rating),
       review: String(data.get("review") ?? ""),
+      details: {
+        worn_at: String(data.get("worn_at") ?? ""),
+        weather: String(data.get("weather") ?? ""),
+        temperature_c: String(data.get("temperature_c") ?? ""),
+        feelings: data.getAll("feelings").map(String),
+        occasion: String(data.get("occasion") ?? ""),
+      },
+      share: data.get("share") === "on",
     });
   }
 
@@ -530,6 +552,7 @@ function QuickLogForm({
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
 }) {
   const t = useTranslations("QuickLog");
+  const tl = useTranslations("Logs");
   const format = useFormatter();
   const today = localToday();
   const submitRef = useRef<HTMLButtonElement>(null);
@@ -691,6 +714,36 @@ function QuickLogForm({
                 />
               </label>
             )}
+
+            <label className="flex flex-col gap-2">
+              <span className="eyebrow">{tl("occasion")}</span>
+              <select
+                name="occasion"
+                defaultValue=""
+                className="h-10 rounded-md border border-line-strong bg-surface px-3 text-sm text-fg hover:border-fg-faint focus:border-accent focus:outline-none"
+              >
+                <option value="">{tl("noOccasion")}</option>
+                {OCCASIONS.map((code) => (
+                  <option key={code} value={code}>
+                    {tl(`occasions.${code}`)}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <WearDetailsFields />
+
+            <label className="flex items-start gap-3">
+              <input
+                type="checkbox"
+                name="share"
+                className="mt-0.5 size-4 accent-[var(--color-accent)]"
+              />
+              <span className="flex flex-col gap-0.5">
+                <span className="text-sm text-fg">{tl("share")}</span>
+                <span className="text-xs text-fg-faint">{tl("shareHint")}</span>
+              </span>
+            </label>
           </div>
         ) : null}
 

@@ -58,8 +58,14 @@ test("quick log: search with typos, one-click log, detailed log, undo", async ({
   await expect(page.getByText("Honeyed tobacco, perfect for winter nights.")).toBeVisible();
   await page.goto(`/en/${user.username}/ratings`);
   await expect(page.getByRole("main")).toContainText("Tobacco Vanille");
+  // Wears are private by default: no public activity for the one-click log,
+  // and a visitor does not see it in the diary.
   await page.goto(`/en/${user.username}/activity`);
-  await expect(page.getByRole("main")).toContainText("Aventus");
+  await expect(page.getByRole("main")).not.toContainText("Aventus");
+  const visitor = await page.context().browser()!.newPage();
+  await visitor.goto(`/en/${user.username}/diary`);
+  await expect(visitor.getByRole("main")).not.toContainText("Aventus");
+  await visitor.close();
 
   // --- Undo removes the log ------------------------------------------------------
   await page.getByRole("button", { name: "Log", exact: true }).first().click();
