@@ -1,6 +1,7 @@
 import "server-only";
 
 import { FRAGRANCE_CARD_COLUMNS } from "@/features/fragrances/queries";
+import { createPublicClient } from "@/lib/supabase/public";
 import { createClient } from "@/lib/supabase/server";
 
 const LOG_COLUMNS =
@@ -32,19 +33,6 @@ export async function getUserLogs(
 
 export type DiaryLog = Awaited<ReturnType<typeof getUserLogs>>["items"][number];
 
-/** The viewer's own logs for one fragrance (fragrance page): the latest and the total. */
-export async function getMyLogsFor(userId: string, fragranceId: string) {
-  const supabase = await createClient();
-  const { data, count } = await supabase
-    .from("diary_logs")
-    .select("id, worn_on", { count: "exact" })
-    .eq("user_id", userId)
-    .eq("fragrance_id", fragranceId)
-    .order("worn_on", { ascending: false })
-    .limit(1);
-  return { total: count ?? 0, last: data?.[0]?.worn_on ?? null };
-}
-
 /** Tags a user has used, with how many logs carry each one. */
 export async function getUserTags(userId: string) {
   const supabase = await createClient();
@@ -75,20 +63,8 @@ export async function getUserTags(userId: string) {
 // ---------------------------------------------------------------------------
 // Likes
 // ---------------------------------------------------------------------------
-export async function isFragranceLiked(userId: string | null | undefined, fragranceId: string) {
-  if (!userId) return false;
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("fragrance_likes")
-    .select("fragrance_id")
-    .eq("user_id", userId)
-    .eq("fragrance_id", fragranceId)
-    .maybeSingle();
-  return Boolean(data);
-}
-
 export async function getFragranceLikeCount(fragranceId: string) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { count } = await supabase
     .from("fragrance_likes")
     .select("user_id", { count: "exact", head: true })

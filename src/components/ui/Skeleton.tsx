@@ -1,4 +1,4 @@
-import { getTranslations } from "next-intl/server";
+import { LoadingLabel } from "./LoadingLabel";
 
 import { cn } from "@/lib/utils";
 
@@ -45,19 +45,18 @@ export function CardGridSkeleton({
 }
 
 /** Announces the wait to screen readers; the bones themselves are hidden. */
-export async function LoadingRegion({
+export function LoadingRegion({
   children,
   className,
 }: {
   children: React.ReactNode;
   className?: string;
 }) {
-  const t = await getTranslations("Common");
   return (
     // At least a screen tall: the footer stays out of view until the content
     // (always longer) replaces the placeholder, so nothing visible jumps.
     <div role="status" aria-busy="true" className={cn("min-h-svh", className)}>
-      <span className="sr-only">{t("loading")}</span>
+      <LoadingLabel />
       {children}
     </div>
   );

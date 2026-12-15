@@ -72,6 +72,7 @@ export async function saveFragranceImage(formData: FormData): Promise<ImageAdmin
   }
 
   if (newPath) await removeStaleImages(slug, newPath);
+  // The picture shows on cards all over the site: drop every cached page (rare, admin only).
   revalidatePath("/", "layout");
   return { ok: true };
 }
@@ -90,6 +91,7 @@ export async function removeFragranceImage(
   if (error) return { ok: false, error: "unknown" };
 
   await removeStaleImages(slug, null);
+  // The picture shows on cards all over the site: drop every cached page (rare, admin only).
   revalidatePath("/", "layout");
   return { ok: true };
 }

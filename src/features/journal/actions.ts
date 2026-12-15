@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange } from "@/lib/revalidate";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 
@@ -34,7 +34,7 @@ async function adminSession() {
 }
 
 function revalidateJournal() {
-  revalidatePath("/", "layout");
+  refreshAfterChange();
 }
 
 const optionalText = (max: number) =>
@@ -326,6 +326,6 @@ export async function saveSource(
     console.error("[journal] source", error.code, error.message);
     return { status: "error", formError: "unknown", values };
   }
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { status: "success", success: "sourceSaved", values: sourceId ? values : {} };
 }

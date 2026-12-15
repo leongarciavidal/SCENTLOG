@@ -1,6 +1,6 @@
 import { execSync } from "node:child_process";
 
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page } from "./test";
 
 import { signUpAndConfirm } from "./helpers";
 

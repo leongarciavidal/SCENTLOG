@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange } from "@/lib/revalidate";
 import { redirect } from "next/navigation";
 
 import { text, toFieldErrors, type FormState } from "@/lib/forms";
@@ -43,7 +43,7 @@ export async function updateProfile(
     return { status: "error", formError: "unknown", values };
   }
 
-  revalidatePath("/", "layout");
+  refreshAfterChange();
 
   // Switch the interface to the newly chosen language if it changed.
   const currentLocale = text(formData, "currentLocale");
@@ -108,7 +108,7 @@ export async function uploadAvatar(formData: FormData): Promise<AvatarResult> {
   }
 
   await removeOtherAvatars(userId, path);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true, url: publicUrl.publicUrl };
 }
 
@@ -122,7 +122,7 @@ export async function removeAvatar(): Promise<AvatarResult> {
   if (error) return { ok: false, error: "unknown" };
 
   await removeOtherAvatars(userId, null);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true, url: "" };
 }
 
@@ -188,7 +188,7 @@ export async function uploadBanner(formData: FormData): Promise<BannerResult> {
   }
 
   await removeOtherBanners(userId, path);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true, path, x, y };
 }
 
@@ -207,7 +207,7 @@ export async function setBannerPosition(xValue: number, yValue: number): Promise
     .single();
   if (error) return { ok: false, error: "unknown" };
 
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true, path: data.banner_path, x, y };
 }
 
@@ -223,7 +223,7 @@ export async function removeBanner(): Promise<BannerResult> {
   if (error) return { ok: false, error: "unknown" };
 
   await removeOtherBanners(userId, null);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true, path: null, x: 50, y: 50 };
 }
 

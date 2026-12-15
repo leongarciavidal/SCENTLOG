@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
 test("canonical and hreflang point to the page itself", async ({ page }) => {
   await page.goto("/es/fragrances/dior-sauvage-edt");

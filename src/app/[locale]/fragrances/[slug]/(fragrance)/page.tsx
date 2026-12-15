@@ -5,42 +5,40 @@ import { getFormatter, getTranslations, setRequestLocale } from "next-intl/serve
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { FragranceGrid } from "@/components/fragrance/FragranceGrid";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { Container } from "@/components/ui/Container";
 import { buttonClasses } from "@/components/ui/Button";
-import { getCurrentProfile, getCurrentUser } from "@/features/auth/session";
-import { DiaryPanel } from "@/features/diary/components/DiaryPanel";
-import { getMyDiaryEntry } from "@/features/diary/queries";
-import { FragranceLikeButton } from "@/features/logs/components/FragranceLikeButton";
-import { LogForm } from "@/features/logs/components/LogForm";
-import { getFragranceLikeCount, getMyLogsFor, isFragranceLiked } from "@/features/logs/queries";
+import { Container } from "@/components/ui/Container";
+import { getFragranceLikeCount } from "@/features/logs/queries";
 import type { Accord, GENDERS, SEGMENTS } from "@/features/fragrances/search-params";
 import { LayeringCard } from "@/features/layering/components/LayeringCard";
 import { getLayeringsWithFragrance } from "@/features/layering/queries";
-import { AddToListMenu } from "@/features/lists/components/AddToListMenu";
 import { compareHref } from "@/features/compare/params";
-import { getMyListsFor } from "@/features/lists/queries";
 import { CommunityRating } from "@/features/ratings/components/CommunityRating";
 import { displayRating } from "@/features/ratings/display";
 import { getDemoRatingDistribution } from "@/features/ratings/queries";
-import { RatingWidget } from "@/features/ratings/components/RatingWidget";
 import { ReviewCard } from "@/features/reviews/components/ReviewCard";
 import { CommunityPhotos } from "@/features/reviews/components/CommunityPhotos";
-import { ReviewEditor } from "@/features/reviews/components/ReviewEditor";
 import { ReviewInsights } from "@/features/reviews/components/ReviewInsights";
 import {
   getFragrancePhotos,
   getFragranceReviews,
-  getLikedReviewIdsForFragrance,
-  getMyReview,
   getReviewInsights,
 } from "@/features/reviews/queries";
-import { FragranceImageAdmin } from "@/features/fragrances/components/FragranceImageAdmin";
 import { NotesPyramid } from "@/features/fragrances/components/NotesPyramid";
 import {
   getFragranceBySlug,
   getMoreFromBrand,
   getRelatedEditions,
 } from "@/features/fragrances/queries";
+import {
+  FragranceViewerProvider,
+  SignedInOnly,
+  ViewerDiary,
+  ViewerImageAdmin,
+  ViewerLayeringLink,
+  ViewerLikes,
+  ViewerRating,
+  ViewerReviewEditor,
+} from "@/features/viewer/FragranceViewer";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { siteUrl } from "@/lib/env";
@@ -48,6 +46,20 @@ import { alternatesFor, openGraphFor } from "@/lib/seo";
 import { localized } from "@/lib/localized";
 
 type Props = PageProps<"/[locale]/fragrances/[slug]">;
+
+/**
+ * The page is the same for every visitor, so it is cached (ISR): rendered on
+ * the first visit, served from the cache afterwards and refreshed at most
+ * every 10 minutes, or right away when a member reviews, rates, collects or
+ * likes this fragrance (see lib/revalidate). What belongs to the visitor is
+ * filled in by the browser (FragranceViewer islands).
+ */
+export const revalidate = 600;
+
+export function generateStaticParams() {
+  // None at build time: each fragrance is cached on its first visit.
+  return [];
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
@@ -71,11 +83,10 @@ export default async function FragrancePage({ params }: Props) {
   const { locale, slug } = await params;
   setRequestLocale(locale as Locale);
 
-  // Everything is loaded in two parallel waves (the database is a network
-  // round trip away): the fragrance + the signed-in user, then the rest.
-  const [fragrance, user] = await Promise.all([getFragranceBySlug(slug), getCurrentUser()]);
+  // Two parallel waves (the database is a network round trip away): the
+  // fragrance, then everything that depends on it.
+  const fragrance = await getFragranceBySlug(slug);
   if (!fragrance) notFound();
-  const uid = user?.id ?? null;
   // What visitors see: real and demo ratings together. `rating` (real only)
   // stays the one for structured data.
   const shown = displayRating(fragrance);
@@ -84,23 +95,12 @@ export default async function FragrancePage({ params }: Props) {
     t,
     tc,
     tr,
-    td,
-    tReviews,
-    tl,
-    tRatings,
     tBrands,
     format,
     editions,
-    profile,
     reviews,
     brandFragrances,
-    diaryEntry,
-    myReview,
-    likedIds,
-    myLists,
-    liked,
     likeCount,
-    myLogs,
     layerings,
     tLayering,
     communityPhotos,
@@ -112,24 +112,13 @@ export default async function FragrancePage({ params }: Props) {
     getTranslations("FragrancePage"),
     getTranslations("Fragrance.concentration"),
     getTranslations("Fragrance"),
-    getTranslations("Diary"),
-    getTranslations("Reviews"),
-    getTranslations("Logs"),
-    getTranslations("Ratings"),
     getTranslations("Brands"),
     getFormatter(),
     getRelatedEditions(fragrance),
-    uid ? getCurrentProfile() : null,
     getFragranceReviews(fragrance.id),
     // A few extra so editions can be left out below without a second query.
     getMoreFromBrand(fragrance.brand_id, [fragrance.id], 12),
-    uid ? getMyDiaryEntry(uid, fragrance.id) : null,
-    uid ? getMyReview(uid, fragrance.id) : null,
-    getLikedReviewIdsForFragrance(uid, fragrance.id),
-    uid ? getMyListsFor(uid, fragrance.id) : [],
-    isFragranceLiked(uid, fragrance.id),
     getFragranceLikeCount(fragrance.id),
-    uid ? getMyLogsFor(uid, fragrance.id) : { total: 0, last: null },
     getLayeringsWithFragrance(fragrance.id, 3),
     getTranslations("Layering"),
     getFragrancePhotos(fragrance.id, 12),
@@ -140,13 +129,14 @@ export default async function FragrancePage({ params }: Props) {
   ]);
   const editionIds = new Set(editions.map((e) => e.id));
   const moreFromBrand = brandFragrances.filter((f) => !editionIds.has(f.id)).slice(0, 4);
-  const today = new Date().toISOString().slice(0, 10);
   const description = localized(fragrance, "description", locale);
   const rating = fragrance.rating_avg === null ? null : Number(fragrance.rating_avg);
   const shownDist = demoDist
     ? fragrance.rating_dist.map((n, i) => n + demoDist[i])
     : fragrance.rating_dist;
   const perfumers = fragrance.perfumers.map((p) => p.perfumer).filter(Boolean);
+
+  const loginHref = `/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`;
 
   const pageUrl = `${siteUrl}/${locale}/fragrances/${fragrance.slug}`;
   const brandUrl = `${siteUrl}/${locale}/brands/${fragrance.brand.slug}`;
@@ -193,7 +183,7 @@ export default async function FragrancePage({ params }: Props) {
   };
 
   return (
-    <>
+    <FragranceViewerProvider fragranceId={fragrance.id} slug={fragrance.slug} loginHref={loginHref}>
       <JsonLd data={jsonLd} />
       <section className="border-b border-line">
         <Container className="grid gap-10 py-8 sm:py-12 lg:grid-cols-12 lg:gap-16">
@@ -213,14 +203,11 @@ export default async function FragrancePage({ params }: Props) {
             {fragrance.image_url && fragrance.image_credit ? (
               <p className="folio">{t("imageCredit", { credit: fragrance.image_credit })}</p>
             ) : null}
-            {profile?.is_admin ? (
-              <FragranceImageAdmin
-                fragranceId={fragrance.id}
-                slug={fragrance.slug}
-                imageUrl={fragrance.image_url}
-                credit={fragrance.image_credit}
-              />
-            ) : null}
+            <ViewerImageAdmin
+              slug={fragrance.slug}
+              imageUrl={fragrance.image_url}
+              credit={fragrance.image_credit}
+            />
           </div>
 
           {/* --------------------------------------------------------- Details */}
@@ -252,36 +239,13 @@ export default async function FragrancePage({ params }: Props) {
                 demoCount={shown?.demoCount ?? 0}
               />
               <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-5">
-                {profile ? (
-                  <RatingWidget
-                    fragranceId={fragrance.id}
-                    initial={
-                      diaryEntry?.rating === null || !diaryEntry ? null : Number(diaryEntry.rating)
-                    }
-                  />
-                ) : (
-                  <Link
-                    href={`/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`}
-                    className="link-underline text-sm text-fg-muted"
-                  >
-                    {tRatings("signInToRate")}
-                  </Link>
-                )}
+                <ViewerRating />
                 <span className="folio">{t("inDiaries", { count: fragrance.diary_count })}</span>
               </div>
             </section>
 
             <div className="flex flex-wrap items-center gap-3">
-              {profile ? (
-                <>
-                  <FragranceLikeButton fragranceId={fragrance.id} liked={liked} count={likeCount} />
-                  <AddToListMenu fragranceId={fragrance.id} lists={myLists} />
-                </>
-              ) : likeCount > 0 ? (
-                <span className="text-xs text-fg-faint">
-                  {tl("likeCount", { count: likeCount })}
-                </span>
-              ) : null}
+              <ViewerLikes likeCount={likeCount} />
               <Link
                 href={compareHref([fragrance.slug])}
                 title={tCompare("compareThisHint")}
@@ -432,39 +396,7 @@ export default async function FragrancePage({ params }: Props) {
             </div>
 
             {/* -------------------------------------------------------- Diary */}
-            {profile ? (
-              <div className="flex flex-col gap-6">
-                <DiaryPanel fragranceId={fragrance.id} entry={diaryEntry} today={today} />
-                <LogForm fragranceId={fragrance.id} today={today} />
-                {myLogs.total > 0 ? (
-                  <p className="folio">
-                    {tl("yourLogs", { count: myLogs.total })} ·{" "}
-                    <Link
-                      href={`/${profile.username}/diary?fragrance=${fragrance.slug}`}
-                      className="link-underline"
-                    >
-                      {tl("viewHistory")}
-                    </Link>
-                  </p>
-                ) : null}
-              </div>
-            ) : (
-              <div className="flex flex-col items-start gap-4 border-y border-rule py-6">
-                <h2 className="text-h2">{td("title")}</h2>
-                <p className="text-fg-muted">{td("signInPrompt")}</p>
-                <div className="flex flex-wrap gap-3">
-                  <Link
-                    href={`/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`}
-                    className={buttonClasses("primary")}
-                  >
-                    {td("signIn")}
-                  </Link>
-                  <Link href="/signup" className={buttonClasses("secondary")}>
-                    {td("join")}
-                  </Link>
-                </div>
-              </div>
-            )}
+            <ViewerDiary />
           </div>
         </Container>
       </section>
@@ -508,22 +440,7 @@ export default async function FragrancePage({ params }: Props) {
           {insights ? (
             <ReviewInsights insights={insights} ratingCount={fragrance.rating_count} />
           ) : null}
-          {profile ? (
-            <ReviewEditor
-              fragranceId={fragrance.id}
-              existing={myReview}
-              rating={diaryEntry?.rating == null ? null : Number(diaryEntry.rating)}
-            />
-          ) : (
-            <p className="text-sm text-fg-muted">
-              <Link
-                href={`/login?next=${encodeURIComponent(`/${locale}/fragrances/${fragrance.slug}`)}`}
-                className="link-underline text-fg"
-              >
-                {tReviews("signInPrompt")}
-              </Link>
-            </p>
-          )}
+          <ViewerReviewEditor />
           {reviews.length === 0 ? (
             <p className="max-w-lg text-h3 text-fg-muted">{t("reviewsEmpty")}</p>
           ) : (
@@ -532,8 +449,9 @@ export default async function FragrancePage({ params }: Props) {
                 <ReviewCard
                   key={review.id}
                   review={review}
-                  liked={likedIds.has(review.id)}
-                  viewerId={profile?.id ?? null}
+                  liked={false}
+                  viewerId={null}
+                  viewerOnClient
                 />
               ))}
             </div>
@@ -542,33 +460,28 @@ export default async function FragrancePage({ params }: Props) {
       </Section>
 
       {/* --------------------------------------------------------- Layering */}
-      {layerings.length > 0 || profile ? (
+      {layerings.length > 0 ? (
         <Section
           title={tLayering("withThis")}
-          aside={
-            <Link
-              href={
-                profile
-                  ? `/layering/new?with=${fragrance.id}`
-                  : `/login?next=${encodeURIComponent(`/${locale}/layering/new?with=${fragrance.id}`)}`
-              }
-              className="link-underline text-sm text-fg-muted"
-            >
-              + {tLayering("createWithThis")}
-            </Link>
-          }
+          aside={<ViewerLayeringLink label={tLayering("createWithThis")} />}
         >
-          {layerings.length > 0 ? (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {layerings.map((layering) => (
-                <LayeringCard key={layering.id} layering={layering} />
-              ))}
-            </div>
-          ) : (
-            <p className="max-w-lg text-fg-muted">{tLayering("intro")}</p>
-          )}
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {layerings.map((layering) => (
+              <LayeringCard key={layering.id} layering={layering} />
+            ))}
+          </div>
         </Section>
-      ) : null}
+      ) : (
+        // Nothing to show yet: only members, who can create one, see the invitation.
+        <SignedInOnly>
+          <Section
+            title={tLayering("withThis")}
+            aside={<ViewerLayeringLink label={tLayering("createWithThis")} />}
+          >
+            <p className="max-w-lg text-fg-muted">{tLayering("intro")}</p>
+          </Section>
+        </SignedInOnly>
+      )}
 
       {/* ---------------------------------------------------- More from brand */}
       {moreFromBrand.length > 0 ? (
@@ -586,7 +499,7 @@ export default async function FragrancePage({ params }: Props) {
           <FragranceGrid items={moreFromBrand} morph={false} />
         </Section>
       ) : null}
-    </>
+    </FragranceViewerProvider>
   );
 }
 

@@ -2,6 +2,7 @@ import "server-only";
 
 import { FRAGRANCE_CARD_COLUMNS } from "@/features/fragrances/queries";
 import { getSupabaseConfig } from "@/lib/env";
+import { createPublicClient } from "@/lib/supabase/public";
 import { createClient } from "@/lib/supabase/server";
 import type { Database } from "@/types/database";
 
@@ -147,7 +148,7 @@ export async function getRanking({
  */
 export async function getDemoRatingDistribution(fragranceId: string): Promise<number[]> {
   const dist = Array<number>(10).fill(0);
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data } = await supabase
     .from("user_fragrances")
     .select("rating, profile:profiles!user_fragrances_user_id_fkey!inner ( is_demo )")

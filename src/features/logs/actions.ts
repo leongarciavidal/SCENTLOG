@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange, revalidateFragrance } from "@/lib/revalidate";
 import { z } from "zod";
 
 import { text, toFieldErrors, type FormState } from "@/lib/forms";
@@ -71,7 +71,8 @@ export async function saveLog(
     return { status: "error", formError: "unknown", values };
   }
 
-  revalidatePath("/", "layout");
+  // A wear can add the fragrance to the diary, whose counts its page shows.
+  await revalidateFragrance(fragranceId);
   // A new log starts empty again; an edited one keeps its values.
   return logId
     ? { status: "success", success: "logSaved", values }
@@ -90,7 +91,7 @@ export async function deleteLog(logId: string): Promise<{ ok: boolean }> {
     .eq("id", logId)
     .eq("user_id", userId);
   if (error) return { ok: false };
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -112,6 +113,6 @@ export async function setFragranceLike(
         .eq("user_id", userId)
         .eq("fragrance_id", fragranceId);
   if (error && error.code !== "23505") return { ok: false };
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true };
 }

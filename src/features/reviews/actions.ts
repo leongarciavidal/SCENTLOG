@@ -1,6 +1,10 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import {
+  refreshAfterChange,
+  revalidateFragrance,
+  revalidateReviewFragrance,
+} from "@/lib/revalidate";
 import { z } from "zod";
 
 import { isValidRating } from "@/features/ratings/scale";
@@ -99,7 +103,7 @@ export async function saveReview(
     return { status: "error", formError: "unknown", values };
   }
 
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { status: "success", success: "reviewSaved", values };
 }
 
@@ -130,7 +134,8 @@ export async function deleteReview(reviewId: string): Promise<{ ok: boolean }> {
       // A hidden entry that also holds a rating stays: the rating is separate.
       .is("rating", null);
   }
-  revalidatePath("/", "layout");
+  if (deleted) await revalidateFragrance(deleted.fragrance_id);
+  else refreshAfterChange();
   return { ok: true };
 }
 
@@ -145,7 +150,7 @@ export async function setReviewLike(reviewId: string, like: boolean): Promise<{ 
     : await supabase.from("review_likes").delete().eq("user_id", userId).eq("review_id", reviewId);
   // A duplicate like (double click) is not an error for the user.
   if (error && error.code !== "23505") return { ok: false };
-  revalidatePath("/", "layout");
+  await revalidateReviewFragrance(reviewId);
   return { ok: true };
 }
 
@@ -170,7 +175,7 @@ export async function addComment(
     console.error("[comment]", error.code, error.message);
     return { status: "error", formError: "unknown", values };
   }
-  revalidatePath("/", "layout");
+  await revalidateReviewFragrance(reviewId);
   // Empty values clear the textarea after posting.
   return { status: "success", success: "commentAdded", values: { body: "" } };
 }
@@ -180,8 +185,14 @@ export async function deleteComment(commentId: string): Promise<{ ok: boolean }>
   const { supabase, userId } = await session();
   if (!userId) return { ok: false };
   // RLS allows the author or an admin.
-  const { error } = await supabase.from("review_comments").delete().eq("id", commentId);
+  const { data: deleted, error } = await supabase
+    .from("review_comments")
+    .delete()
+    .eq("id", commentId)
+    .select("review_id")
+    .maybeSingle();
   if (error) return { ok: false };
-  revalidatePath("/", "layout");
+  if (deleted) await revalidateReviewFragrance(deleted.review_id);
+  else refreshAfterChange();
   return { ok: true };
 }

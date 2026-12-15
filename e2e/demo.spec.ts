@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { settleAnimations } from "./helpers";
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
 // Runs against a database with supabase/demo/seed-demo.sql loaded. Without it
 // the demo profile does not exist and these checks are skipped.

@@ -108,25 +108,6 @@ export async function hasLikedList(userId: string | null | undefined, listId: st
   return Boolean(data);
 }
 
-/** The user's lists, flagged with whether each already contains the fragrance. */
-export async function getMyListsFor(userId: string, fragranceId: string) {
-  const supabase = await createClient();
-  const [{ data: lists }, { data: memberships }] = await Promise.all([
-    supabase
-      .from("lists")
-      .select("id, title, is_public")
-      .eq("user_id", userId)
-      .order("updated_at", { ascending: false }),
-    supabase
-      .from("list_fragrances")
-      .select("list_id, lists!inner ( user_id )")
-      .eq("fragrance_id", fragranceId)
-      .eq("lists.user_id", userId),
-  ]);
-  const inList = new Set((memberships ?? []).map((m) => m.list_id));
-  return (lists ?? []).map((list) => ({ ...list, contains: inList.has(list.id) }));
-}
-
 /** Lists a user has liked (only those the viewer may see), newest like first. */
 export async function getLikedLists(userId: string, limit = 50) {
   const supabase = await createClient();

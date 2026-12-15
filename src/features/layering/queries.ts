@@ -3,6 +3,7 @@ import "server-only";
 import { cache } from "react";
 
 import { FRAGRANCE_CARD_COLUMNS } from "@/features/fragrances/queries";
+import { createPublicClient } from "@/lib/supabase/public";
 import { createClient } from "@/lib/supabase/server";
 
 /** Columns for a layering card: author and the composition in order. */
@@ -90,7 +91,7 @@ export async function getSavedLayerings(userId: string, limit = 48) {
 
 /** Public layerings that use a fragrance (for its page). */
 export async function getLayeringsWithFragrance(fragranceId: string, limit = 6) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data: rows } = await supabase
     .from("layering_items")
     .select("layering_id")

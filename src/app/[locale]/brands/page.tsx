@@ -8,6 +8,9 @@ import type { Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/seo";
 import { countryName } from "@/lib/localized";
 
+// Same for everyone: cached, refreshed at most every hour.
+export const revalidate = 3600;
+
 export async function generateMetadata({
   params,
 }: PageProps<"/[locale]/brands">): Promise<Metadata> {

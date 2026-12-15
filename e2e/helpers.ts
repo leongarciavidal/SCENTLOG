@@ -54,7 +54,9 @@ export async function signUpAndConfirm(page: Page, user = uniqueUser()) {
 export async function signOut(page: Page) {
   await accountMenu(page).click();
   await page.getByRole("button", { name: /Sign out|Cerrar sesión/ }).click();
-  await expect(page.getByRole("link", { name: /Sign in|Entrar/ })).toBeVisible();
+  await expect(
+    page.getByRole("banner").getByRole("link", { name: /^(Sign in|Entrar)$/ }),
+  ).toBeVisible();
 }
 
 /** Form alerts (scoped to <main>; Next.js adds its own hidden route announcer). */

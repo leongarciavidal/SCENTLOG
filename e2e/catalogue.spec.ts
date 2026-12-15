@@ -1,6 +1,6 @@
 import path from "node:path";
 
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
 import { makeAdmin, signOut, signUpAndConfirm, accountMenu } from "./helpers";
 
@@ -10,6 +10,7 @@ const cards = (page: import("@playwright/test").Page) => page.locator("main arti
 // page instead of hard-coding it.
 async function resultCount(page: import("@playwright/test").Page) {
   const text = await page
+    .getByRole("main")
     .getByText(/^[\d,]+ fragrances?$/)
     .first()
     .textContent();
@@ -20,7 +21,9 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await page.goto("/en/fragrances");
   const total = await resultCount(page);
   expect(total).toBeGreaterThan(1600);
-  await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
+  await expect(
+    page.getByRole("main").getByText(`${total.toLocaleString("en-US")} fragrances`),
+  ).toBeVisible();
   await expect(cards(page)).toHaveCount(24); // first page
 
   // "hermes" (no accent) finds "Hermès" fragrances; brand name is searchable.
@@ -32,14 +35,16 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
   await expect(page.getByRole("link", { name: "Un Jardin sur le Nil" })).toBeVisible();
 
   // Selecting a concentration submits immediately and narrows the results.
-  await page.getByLabel("Concentration").selectOption("parfum");
+  await page.getByRole("main").getByLabel("Concentration").selectOption("parfum");
   await expect(page).toHaveURL(/concentration=parfum/);
   // Terre d'Hermès Parfum (2009) and Voyage d'Hermès Parfum.
   await expect(cards(page)).toHaveCount(2);
   await expect(page.getByText("Parfum · 2009")).toBeVisible();
 
   await page.getByRole("link", { name: "Clear filters" }).click();
-  await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
+  await expect(
+    page.getByRole("main").getByText(`${total.toLocaleString("en-US")} fragrances`),
+  ).toBeVisible();
 
   // Every word must match, in any order; single letters match whole words.
   // ("Y" EDP and "Y Intense" EDP; not "MYSLF" or "Libre").
@@ -53,7 +58,7 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
 
   // Category, accord and gender filters.
   await page.goto("/en/fragrances");
-  await page.getByLabel("Category").selectOption("middle_eastern");
+  await page.getByRole("main").getByLabel("Category").selectOption("middle_eastern");
   await expect(page).toHaveURL(/segment=middle_eastern/);
   const middleEastern = await resultCount(page);
   expect(middleEastern).toBeGreaterThan(300);
@@ -75,7 +80,9 @@ test("catalogue lists, searches accent-insensitively and filters", async ({ page
     "/en/fragrances?sort=hack&page=-4&concentration=x&segment=y&accord=z",
   );
   expect(response?.status()).toBe(200);
-  await expect(page.getByText(`${total.toLocaleString("en-US")} fragrances`)).toBeVisible();
+  await expect(
+    page.getByRole("main").getByText(`${total.toLocaleString("en-US")} fragrances`),
+  ).toBeVisible();
 });
 
 test("fragrance page: details, notes, editions, perfumer and brand links", async ({ page }) => {
@@ -111,7 +118,7 @@ test("fragrance page: details, notes, editions, perfumer and brand links", async
   await page.locator("main").getByRole("link", { name: "Dior", exact: true }).first().click();
   await expect(page).toHaveURL(/\/en\/brands\/dior$/);
   // The house's catalogue, first page (shelves above it repeat some cards).
-  await expect(page.locator("#catalogue article")).toHaveCount(24);
+  await expect(page.locator("main #catalogue article")).toHaveCount(24);
 
   // Records checked against a source show where and when.
   await page.goto("/en/fragrances/lattafa-asad-edp");

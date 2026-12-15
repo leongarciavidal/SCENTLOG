@@ -10,6 +10,13 @@ import { alternatesFor } from "@/lib/seo";
 
 type Props = PageProps<"/[locale]/perfumers/[slug]">;
 
+// Same for everyone: cached on the first visit, refreshed at most every hour.
+export const revalidate = 3600;
+
+export function generateStaticParams() {
+  return [];
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const perfumer = await getPerfumerBySlug(slug);

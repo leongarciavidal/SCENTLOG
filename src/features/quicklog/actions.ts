@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidateFragrance } from "@/lib/revalidate";
 import { z } from "zod";
 
 import { removeDiaryEntry } from "@/features/diary/actions";
@@ -271,7 +271,7 @@ export async function quickLog(input: QuickLogInput): Promise<QuickLogResult> {
     }
   }
 
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true, logId, reviewSkipped, collection };
 }
 
@@ -328,7 +328,7 @@ export async function quickAddToCollection(
       console.error("[quicklog] collection update", error.code, error.message);
       return { ok: false, error: isRateLimited(error) ? "rateLimited" : "unknown" };
     }
-    revalidatePath("/", "layout");
+    await revalidateFragrance(fragranceId);
     return { ok: true, previousStatus: entry.status, alreadyOwned: false };
   }
 
@@ -346,7 +346,7 @@ export async function quickAddToCollection(
     console.error("[quicklog] collection insert", error.code, error.message);
     return { ok: false, error: "unknown" };
   }
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true, previousStatus: null, alreadyOwned: false };
 }
 
@@ -373,6 +373,6 @@ export async function undoQuickCollection(
     .eq("fragrance_id", fragranceId)
     .eq("status", "owned");
   if (error) return { ok: false };
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true };
 }

@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange, revalidateFragrance } from "@/lib/revalidate";
 import { z } from "zod";
 
 import { sniffImageType } from "@/features/profiles/banner";
@@ -146,7 +146,7 @@ export async function uploadReviewPhoto(
     return { ok: false, error: "unknown" };
   }
 
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true, photo };
 }
 
@@ -163,7 +163,7 @@ export async function deleteReviewPhoto(photoId: string): Promise<{ ok: boolean 
     .maybeSingle();
   if (error || !photo) return { ok: false };
   await supabase.storage.from(PHOTO_BUCKET).remove([photo.path, photo.thumb_path]);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -179,6 +179,6 @@ export async function setReviewPhotoOrder(photoIds: string[]): Promise<{ ok: boo
     ),
   );
   if (results.some((result) => result.error)) return { ok: false };
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }

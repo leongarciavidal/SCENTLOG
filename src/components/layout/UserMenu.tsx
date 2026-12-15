@@ -1,4 +1,6 @@
-import { getLocale, getTranslations } from "next-intl/server";
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
 
 import { Avatar } from "@/components/profile/Avatar";
 import { signOut } from "@/features/auth/actions";
@@ -11,7 +13,7 @@ import { DropdownDetails } from "./DropdownDetails";
  * Account menu built on <details>/<summary>: keyboard accessible and works
  * without JavaScript; with JavaScript it closes after choosing an item. Sign out is a real form POST (Server Action).
  */
-export async function UserMenu({
+export function UserMenu({
   username,
   displayName,
   avatarUrl,
@@ -22,8 +24,8 @@ export async function UserMenu({
   avatarUrl: string | null;
   isAdmin?: boolean;
 }) {
-  const t = await getTranslations("Nav");
-  const locale = await getLocale();
+  const t = useTranslations("Nav");
+  const locale = useLocale();
   const itemClass =
     "block rounded-md px-3 py-2 text-sm text-fg-muted hover:bg-elevated hover:text-fg";
 

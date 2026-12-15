@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
 import { signUpAndConfirm } from "./helpers";
 
@@ -12,8 +12,12 @@ test("dark by default; the header switch changes and remembers the theme", async
   expect(await theme(page)).toBe("dark");
   expect(await background(page)).toBe("rgb(20, 19, 18)");
 
+  // The header is interactive once React has hydrated it (the visitor's
+  // links only appear then).
+  await expect(page.getByRole("banner").getByRole("link", { name: "Sign in" })).toBeVisible();
   await page.getByRole("button", { name: "Switch to light mode" }).click();
-  expect(await theme(page)).toBe("light");
+  // The switch runs inside a view transition, so it lands a frame later.
+  await expect.poll(() => theme(page)).toBe("light");
   expect(await background(page)).toBe("rgb(239, 235, 227)");
 
   // Persists across reloads and navigation, and is applied before React
@@ -27,7 +31,7 @@ test("dark by default; the header switch changes and remembers the theme", async
   expect(await theme(page)).toBe("light");
 
   await page.getByRole("button", { name: "Switch to dark mode" }).click();
-  expect(await theme(page)).toBe("dark");
+  await expect.poll(() => theme(page)).toBe("dark");
   await page.reload();
   expect(await theme(page)).toBe("dark");
 });

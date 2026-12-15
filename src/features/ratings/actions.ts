@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidateFragrance } from "@/lib/revalidate";
 import { z } from "zod";
 
 import { createClient } from "@/lib/supabase/server";
@@ -34,6 +34,6 @@ export async function rateFragrance(
     console.error("[ratings]", error.code, error.message);
     return { ok: false, error: "unknown" };
   }
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true };
 }

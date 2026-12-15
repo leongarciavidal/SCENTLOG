@@ -1,23 +1,25 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page } from "./test";
 
 import { rate, signUpAndConfirm } from "./helpers";
 
 /** The number shown under a stat label in the brand header (0 when hidden). */
 async function stat(page: Page, label: string) {
-  const term = page.locator("dl dt", { hasText: new RegExp(`^${label}$`) });
+  const term = page.locator("main dl dt", { hasText: new RegExp(`^${label}$`) });
   if ((await term.count()) === 0) return 0;
   const value = await term.locator("xpath=following-sibling::dd[1]").innerText();
   return Number(value.replace(/[^\d]/g, ""));
 }
 
 const resultCount = async (page: Page) =>
-  Number((await page.locator("#catalogue p[aria-live]").innerText()).replace(/[^\d]/g, "") || "0");
+  Number(
+    (await page.locator("main #catalogue p[aria-live]").innerText()).replace(/[^\d]/g, "") || "0",
+  );
 
 test("a large house: header, stats, shelves, filters, sorting and navigation", async ({ page }) => {
   await page.goto("/en/brands/xerjoff");
   await expect(page).toHaveTitle(/Xerjoff: fragrances, reviews and ratings/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Xerjoff");
-  await expect(page.getByText("Italy", { exact: true })).toBeVisible();
+  await expect(page.getByRole("main").getByText("Italy", { exact: true })).toBeVisible();
   await expect(page.getByRole("link", { name: /xerjoff\.com/ })).toHaveAttribute(
     "href",
     "https://www.xerjoff.com",
@@ -42,7 +44,7 @@ test("a large house: header, stats, shelves, filters, sorting and navigation", a
   );
 
   // --- Filter by concentration (the select only offers what the house has) ---
-  const catalogue = page.locator("#catalogue");
+  const catalogue = page.locator("main #catalogue");
   await catalogue.getByLabel("Concentration").selectOption("parfum");
   await expect(page).toHaveURL(/\/en\/brands\/xerjoff\?.*concentration=parfum/);
   const parfums = await resultCount(page);
@@ -80,14 +82,14 @@ test("a large house: header, stats, shelves, filters, sorting and navigation", a
 
   // --- Clearing filters returns the full catalogue ----------------------------
   await page.goto("/en/brands/xerjoff?concentration=parfum");
-  await page.getByRole("link", { name: "Clear filters" }).click();
+  await page.getByRole("main").getByRole("link", { name: "Clear filters" }).click();
   await expect(page).toHaveURL(/\/en\/brands\/xerjoff$/);
   expect(await resultCount(page)).toBe(total);
 });
 
 test("lines: filter a house by a fragrance and its editions", async ({ page }) => {
   await page.goto("/es/brands/issey-miyake");
-  const select = page.locator("#catalogue").getByLabel("Línea");
+  const select = page.locator("main #catalogue").getByLabel("Línea");
   const option = select.locator("option").nth(1);
   const label = await option.innerText();
   const expected = Number(label.match(/\((\d+)\)$/)?.[1]);
@@ -106,7 +108,7 @@ test("a small house: no empty sections, a working page", async ({ page }) => {
   }
   // Stats without data are not shown (no zero rows).
   // (Checked on every stat, so it holds whether or not the house has reviews.)
-  const values = await page.locator("dl dd").allInnerTexts();
+  const values = await page.locator("main dl dd").allInnerTexts();
   expect(values.map((v) => v.trim())).not.toContain("0");
 
   const missing = await page.goto("/es/brands/no-existe");
@@ -123,5 +125,5 @@ test("community activity shows up in the house's stats", async ({ page }) => {
 
   await page.goto("/en/brands/xerjoff");
   expect(await stat(page, "Ratings")).toBe(before + 1);
-  await expect(page.locator("dl dt", { hasText: /^Average$/ })).toBeVisible();
+  await expect(page.locator("main dl dt", { hasText: /^Average$/ })).toBeVisible();
 });

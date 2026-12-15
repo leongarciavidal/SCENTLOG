@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange } from "@/lib/revalidate";
 import { z } from "zod";
 
 import { createClient } from "@/lib/supabase/server";
@@ -22,6 +22,6 @@ export async function setFollow(targetId: string, follow: boolean): Promise<{ ok
         .eq("following_id", targetId);
   if (error && error.code !== "23505") return { ok: false };
 
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }

@@ -7,6 +7,7 @@ import { getCurrentProfile } from "@/features/auth/session";
 import { FragranceArtwork } from "@/components/fragrance/FragranceArtwork";
 import { Link } from "@/i18n/navigation";
 import { ReviewText } from "@/features/translations/components/ReviewText";
+import { ViewerReviewLike, ViewerReviewOwnerControls } from "@/features/viewer/FragranceViewer";
 import { cn } from "@/lib/utils";
 
 import { deleteReview } from "../actions";
@@ -23,12 +24,18 @@ export async function ReviewCard({
   viewerId,
   showFragrance = false,
   full = false,
+  viewerOnClient = false,
 }: {
   review: ReviewCardData;
   liked: boolean;
   viewerId: string | null;
   showFragrance?: boolean;
   full?: boolean;
+  /**
+   * On cached pages the server does not know the visitor: the like, edit and
+   * delete controls are then drawn in the browser (FragranceViewerProvider).
+   */
+  viewerOnClient?: boolean;
 }) {
   const [t, tr, format] = await Promise.all([
     getTranslations("Reviews"),
@@ -37,7 +44,8 @@ export async function ReviewCard({
   ]);
   const isOwn = viewerId === review.user_id;
   // Admins can remove any review (moderation); only the author can edit it.
-  const canDelete = isOwn || Boolean(viewerId && (await getCurrentProfile())?.is_admin);
+  const canDelete =
+    !viewerOnClient && (isOwn || Boolean(viewerId && (await getCurrentProfile())?.is_admin));
   const name = review.author.display_name || review.author.username;
   const rating =
     review.entry?.rating === null || review.entry?.rating === undefined
@@ -157,18 +165,29 @@ export async function ReviewCard({
       ) : null}
 
       <footer className="flex flex-wrap items-center gap-x-6 gap-y-2">
-        <LikeButton
-          reviewId={review.id}
-          liked={liked}
-          count={review.like_count}
-          mode={!viewerId ? "signin" : isOwn ? "readonly" : "interactive"}
-        />
+        {viewerOnClient ? (
+          <ViewerReviewLike
+            reviewId={review.id}
+            authorId={review.user_id}
+            count={review.like_count}
+          />
+        ) : (
+          <LikeButton
+            reviewId={review.id}
+            liked={liked}
+            count={review.like_count}
+            mode={!viewerId ? "signin" : isOwn ? "readonly" : "interactive"}
+          />
+        )}
         <Link href={`/reviews/${review.id}`} className="folio relative z-10 hover:text-fg">
           {full
             ? t("comments", { count: review.comment_count })
             : `${t("comments", { count: review.comment_count })} · ${t("readMore")}`}
         </Link>
-        {isOwn ? (
+        {viewerOnClient ? (
+          <ViewerReviewOwnerControls reviewId={review.id} authorId={review.user_id} />
+        ) : null}
+        {isOwn && !viewerOnClient ? (
           <Link
             href={`/fragrances/${review.fragrance.slug}#review`}
             className="folio relative z-10 hover:text-fg"

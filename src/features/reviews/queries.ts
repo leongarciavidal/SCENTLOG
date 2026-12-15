@@ -4,6 +4,7 @@ import { cache } from "react";
 
 import { getSupabaseConfig } from "@/lib/env";
 import type { QueryResult } from "@/lib/result";
+import { createPublicClient } from "@/lib/supabase/public";
 import { createClient } from "@/lib/supabase/server";
 
 /** Everything needed to render a review card. */
@@ -34,25 +35,12 @@ export async function getRecentReviews(limit = 3): Promise<QueryResult<ReviewCar
 }
 
 export async function getFragranceReviews(fragranceId: string, limit = 30) {
-  const { data } = await reviews(await createClient())
+  const { data } = await reviews(createPublicClient())
     .eq("fragrance_id", fragranceId)
     .order("like_count", { ascending: false })
     .order("created_at", { ascending: false })
     .limit(limit);
   return data ?? [];
-}
-
-export async function getMyReview(userId: string, fragranceId: string) {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("reviews")
-    .select(
-      "id, body, longevity, projection, sillage, versatility, value, seasons, times, photos:review_photos ( id, path, thumb_path, width, height, position )",
-    )
-    .eq("user_id", userId)
-    .eq("fragrance_id", fragranceId)
-    .maybeSingle();
-  return data;
 }
 
 export const getReviewById = cache(async (id: string) => {
@@ -84,21 +72,6 @@ export async function getLikedReviewIds(userId: string | null | undefined, revie
     .select("review_id")
     .eq("user_id", userId)
     .in("review_id", reviewIds);
-  return new Set((data ?? []).map((row) => row.review_id));
-}
-
-/** Reviews of one fragrance the user has liked (one query, no review ids needed). */
-export async function getLikedReviewIdsForFragrance(
-  userId: string | null | undefined,
-  fragranceId: string,
-) {
-  if (!userId) return new Set<string>();
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("review_likes")
-    .select("review_id, review:reviews!inner ( fragrance_id )")
-    .eq("user_id", userId)
-    .eq("review.fragrance_id", fragranceId);
   return new Set((data ?? []).map((row) => row.review_id));
 }
 
@@ -139,7 +112,7 @@ export const COMMUNITY_PHOTO_COLUMNS = `
 ` as const;
 
 export async function getFragrancePhotos(fragranceId: string, limit = 12, offset = 0) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, count } = await supabase
     .from("review_photos")
     .select(COMMUNITY_PHOTO_COLUMNS, { count: "exact" })
@@ -162,7 +135,7 @@ export type ReviewInsights = {
 
 /** Performance, wear votes, agreement and trend from authentic reviews and ratings. */
 export async function getReviewInsights(fragranceId: string): Promise<ReviewInsights | null> {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase.rpc("fragrance_review_insights", {
     p_fragrance_id: fragranceId,
   });

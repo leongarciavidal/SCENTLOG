@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
 // The whole fragrance card is a link: clicking the artwork panel (not only
 // the name below it) opens the fragrance page.

@@ -5,7 +5,7 @@ import { cache } from "react";
 
 import { getSupabaseConfig } from "@/lib/env";
 import type { QueryResult } from "@/lib/result";
-import { createClient } from "@/lib/supabase/server";
+import { createPublicClient } from "@/lib/supabase/public";
 
 import { normalizeSearch, type CatalogueParams } from "./search-params";
 
@@ -17,7 +17,7 @@ export const FRAGRANCE_CARD_COLUMNS = `
   family:fragrance_families ( slug, name_en, name_es )
 ` as const;
 
-type ServerClient = Awaited<ReturnType<typeof createClient>>;
+type ServerClient = ReturnType<typeof createPublicClient>;
 
 /**
  * Base query for fragrance cards. Deliberately synchronous: Supabase query
@@ -40,7 +40,7 @@ export async function getFeaturedFragrances(
 ): Promise<QueryResult<{ items: FragranceCardData[]; total: number }>> {
   if (!getSupabaseConfig()) return { status: "unconfigured" };
 
-  const { data, error, count } = await cards(await createClient())
+  const { data, error, count } = await cards(createPublicClient())
     .order("diary_count", { ascending: false })
     .order("rating_avg", { ascending: false, nullsFirst: false })
     .order("release_year", { ascending: false, nullsFirst: false })
@@ -64,7 +64,7 @@ export async function getRandomFragrance(): Promise<FragranceCardData | null> {
   // Different output per request: never prerender or reuse a static render.
   await connection();
   if (!getSupabaseConfig()) return null;
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const pick = async (count: number) => {
     const offset = Math.floor(Math.random() * count);
     const { data } = await supabase
@@ -102,7 +102,7 @@ export async function searchCatalogue(
   known: { brandId?: string } = {},
 ): Promise<QueryResult<{ items: FragranceCardData[]; total: number; pageCount: number }>> {
   if (!getSupabaseConfig()) return { status: "unconfigured" };
-  const supabase = await createClient();
+  const supabase = createPublicClient();
 
   // Filters by slug are resolved to ids first (small lookups, all indexed).
   const luxury = params.segment === "luxury";
@@ -233,7 +233,7 @@ export async function searchCatalogue(
 }
 
 async function fragranceIdsWithNote(noteSlug: string): Promise<string[]> {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data } = await supabase
     .from("fragrance_notes")
     .select("fragrance_id, note:notes!inner ( slug )")
@@ -243,7 +243,7 @@ async function fragranceIdsWithNote(noteSlug: string): Promise<string[]> {
 
 /** Options for the catalogue filter selects. */
 export const getCatalogueFilterOptions = cache(async () => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const [families, brands] = await Promise.all([
     supabase.from("fragrance_families").select("slug, name_en, name_es").order("name_en"),
     supabase.from("brands").select("slug, name").order("name"),
@@ -252,7 +252,7 @@ export const getCatalogueFilterOptions = cache(async () => {
 });
 
 export const getNoteBySlug = cache(async (slug: string) => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data } = await supabase
     .from("notes")
     .select("slug, name_en, name_es")
@@ -265,7 +265,7 @@ export const getNoteBySlug = cache(async (slug: string) => {
 // Fragrance detail
 // ---------------------------------------------------------------------------
 export const getFragranceBySlug = cache(async (slug: string) => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase
     .from("fragrances")
     .select(
@@ -296,7 +296,7 @@ export type FragranceDetail = NonNullable<Awaited<ReturnType<typeof getFragrance
  */
 export async function getRelatedEditions(fragrance: Pick<FragranceDetail, "id" | "parent_id">) {
   const rootId = fragrance.parent_id ?? fragrance.id;
-  const { data } = await cards(await createClient())
+  const { data } = await cards(createPublicClient())
     .or(`id.eq.${rootId},parent_id.eq.${rootId}`)
     .neq("id", fragrance.id)
     .order("release_year", { ascending: true, nullsFirst: false });
@@ -304,7 +304,7 @@ export async function getRelatedEditions(fragrance: Pick<FragranceDetail, "id" |
 }
 
 export async function getMoreFromBrand(brandId: string, excludeIds: string[], limit = 4) {
-  let query = cards(await createClient()).eq("brand_id", brandId);
+  let query = cards(createPublicClient()).eq("brand_id", brandId);
   if (excludeIds.length > 0) query = query.not("id", "in", `(${excludeIds.join(",")})`);
   const { data } = await query
     .order("diary_count", { ascending: false })
@@ -317,7 +317,7 @@ export async function getMoreFromBrand(brandId: string, excludeIds: string[], li
 // Brands & perfumers
 // ---------------------------------------------------------------------------
 export async function getBrandsWithCounts() {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   // brand_stats is a view (migration 20261201100000) so counts do not depend
   // on Data API aggregates, which hosted projects may have disabled.
   const { data, error } = await supabase
@@ -348,7 +348,7 @@ export async function getBrandsWithCounts() {
 }
 
 export const getBrandBySlug = cache(async (slug: string) => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase
     .from("brands")
     .select(
@@ -381,7 +381,7 @@ export type BrandProfile = {
 };
 
 export const getBrandProfile = cache(async (slug: string): Promise<BrandProfile | null> => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase.rpc("brand_profile", { p_slug: slug });
   if (error) throw new Error(error.message);
   if (!data) return null;
@@ -398,7 +398,7 @@ export const getBrandProfile = cache(async (slug: string): Promise<BrandProfile 
  * fragrances that have the data it is about.
  */
 export async function getBrandShelves(brandId: string, limit = 5) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const [popular, recent] = await Promise.all([
     cards(supabase)
       .eq("brand_id", brandId)
@@ -419,14 +419,12 @@ export async function getBrandShelves(brandId: string, limit = 5) {
 }
 
 export async function getFragranceCardBySlug(slug: string) {
-  const { data } = await cards(await createClient())
-    .eq("slug", slug)
-    .maybeSingle();
+  const { data } = await cards(createPublicClient()).eq("slug", slug).maybeSingle();
   return data;
 }
 
 export const getPerfumerBySlug = cache(async (slug: string) => {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase
     .from("perfumers")
     .select("id, slug, name")
@@ -437,14 +435,14 @@ export const getPerfumerBySlug = cache(async (slug: string) => {
 });
 
 export async function getPerfumerFragrances(perfumerId: string) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data: links } = await supabase
     .from("fragrance_perfumers")
     .select("fragrance_id")
     .eq("perfumer_id", perfumerId);
   const ids = (links ?? []).map((link) => link.fragrance_id);
   if (ids.length === 0) return [];
-  const { data } = await cards(await createClient())
+  const { data } = await cards(createPublicClient())
     .in("id", ids)
     .order("release_year", { ascending: false, nullsFirst: false });
   return data ?? [];
@@ -456,7 +454,7 @@ export async function getPerfumerFragrances(perfumerId: string) {
 
 /** Most logged fragrances (diary entries of any status). */
 export async function getPopularFragrances(limit = 8) {
-  const { data } = await cards(await createClient())
+  const { data } = await cards(createPublicClient())
     .gt("diary_count", 0)
     .order("diary_count", { ascending: false })
     .order("rating_avg", { ascending: false, nullsFirst: false })
@@ -466,7 +464,7 @@ export async function getPopularFragrances(limit = 8) {
 
 /** A house's collections (main and private lines) with how many fragrances each holds. */
 export async function getBrandCollections(brandId: string) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data } = await supabase
     .from("brand_lines")
     .select("slug, name, tier, fragrances(count)")
@@ -490,7 +488,7 @@ export async function getBrandCollections(brandId: string) {
 
 /** Best mean among demo accounts (at least `minVotes` demo ratings), in order. */
 export async function getDemoTopRated(limit = 8, minVotes = 3) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data: ranked } = await supabase.rpc("demo_top_rated", {
     p_min_votes: minVotes,
     p_limit: limit,
@@ -507,7 +505,7 @@ export async function getDemoTopRated(limit = 8, minVotes = 3) {
  * only a few of them, away from the big designer houses.
  */
 export async function getDemoHiddenGems(limit = 5) {
-  const { data } = await cards(await createClient())
+  const { data } = await cards(createPublicClient())
     .gte("demo_rating_avg", 4)
     .gte("demo_rating_count", 2)
     .lte("demo_rating_count", 4)
@@ -523,7 +521,7 @@ export async function getDemoHiddenGems(limit = 5) {
 
 /** Most recent releases in the catalogue (by release year). */
 export async function getRecentReleases(limit = 5) {
-  const { data } = await cards(await createClient())
+  const { data } = await cards(createPublicClient())
     .not("release_year", "is", null)
     .order("release_year", { ascending: false })
     .order("slug")
@@ -533,7 +531,7 @@ export async function getRecentReleases(limit = 5) {
 
 /** Latest additions to the catalogue (when SCENTLOG added them, not release year). */
 export async function getRecentlyAdded(limit = 10) {
-  const { data } = await cards(await createClient())
+  const { data } = await cards(createPublicClient())
     .order("created_at", { ascending: false })
     .order("id")
     .limit(limit);
@@ -542,7 +540,7 @@ export async function getRecentlyAdded(limit = 10) {
 
 /** Profiles to visit: real accounts with activity first, then demo ones. */
 export async function getDiscoverProfiles(limit = 8) {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data } = await supabase.rpc("discover_profiles", { p_limit: limit });
   return data ?? [];
 }
@@ -554,7 +552,7 @@ export async function getDiscoverProfiles(limit = 8) {
  */
 export async function getFuzzyMatches(q: string, limit = 12): Promise<FragranceCardData[]> {
   if (q.trim().length < 2) return [];
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase.rpc("quick_search_fragrances", {
     p_query: q,
     p_limit: limit,

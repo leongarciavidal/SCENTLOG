@@ -1,6 +1,6 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
-import { signUpAndConfirm } from "./helpers";
+import { accountMenu, signUpAndConfirm } from "./helpers";
 
 test("quick log: search with typos, one-click log, detailed log, undo", async ({ page }) => {
   test.setTimeout(120_000);
@@ -44,6 +44,8 @@ test("quick log: search with typos, one-click log, detailed log, undo", async ({
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
   await page.goto("/en/fragrances");
+  // The shortcut listens once the header knows who is signed in.
+  await expect(accountMenu(page)).toBeVisible();
   await page.locator("body").press("l");
   await expect(page.getByRole("dialog", { name: "Quick log" })).toBeVisible();
   // A click on the backdrop closes it too.

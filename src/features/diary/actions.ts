@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange, revalidateFragrance } from "@/lib/revalidate";
 import { z } from "zod";
 
 import { text, toFieldErrors, type FormState } from "@/lib/forms";
@@ -71,7 +71,7 @@ export async function saveDiaryEntry(
     return { status: "error", formError: "unknown", values };
   }
 
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { status: "success", success: "diarySaved", values };
 }
 
@@ -107,7 +107,7 @@ export async function removeDiaryEntry(fragranceId: string): Promise<{ ok: boole
       : await supabase.from("user_fragrances").delete().eq("id", entry.id);
   if (error) return { ok: false };
 
-  revalidatePath("/", "layout");
+  await revalidateFragrance(fragranceId);
   return { ok: true };
 }
 
@@ -136,6 +136,6 @@ export async function saveFavorites(
     return { status: "error", formError: "unknown" };
   }
 
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { status: "success", success: "favoritesSaved" };
 }

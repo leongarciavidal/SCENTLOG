@@ -1,12 +1,12 @@
-import { getTranslations } from "next-intl/server";
+"use client";
 
-import { countNewNotifications, getSeenAt } from "@/features/notifications/queries";
+import { useTranslations } from "next-intl";
+
 import { Link } from "@/i18n/navigation";
 
 /** Bell in the header with a dot while there are unseen notifications. */
-export async function NotificationsBell({ userId }: { userId: string }) {
-  const [t, since] = await Promise.all([getTranslations("Notifications"), getSeenAt()]);
-  const count = await countNewNotifications(userId, since);
+export function NotificationsBell({ count }: { count: number }) {
+  const t = useTranslations("Notifications");
 
   return (
     <Link

@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { refreshAfterChange } from "@/lib/revalidate";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 
@@ -71,7 +71,7 @@ export async function createList(
     await supabase.rpc("add_list_item", { p_list_id: data.id, p_fragrance_id: firstFragrance });
   }
 
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   redirect(`/${locale}/lists/${data.id}/edit`);
 }
 
@@ -94,7 +94,7 @@ export async function updateList(
     .eq("user_id", userId);
   if (error) return { status: "error", formError: "unknown", values };
 
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { status: "success", success: "listSaved", values };
 }
 
@@ -112,7 +112,7 @@ export async function deleteList(localeValue: string, listId: string) {
   if (error) return { ok: false };
 
   await removeCoverFiles(userId, listId, null);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   redirect(`/${locale}/${profile?.username ?? ""}/lists`);
 }
 
@@ -128,7 +128,7 @@ export async function addToList(listId: string, fragranceId: string): Promise<{ 
     p_fragrance_id: fragranceId,
   });
   if (error) return { ok: false };
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -145,7 +145,7 @@ export async function removeFromList(
     .eq("list_id", listId)
     .eq("fragrance_id", fragranceId);
   if (error) return { ok: false };
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -168,7 +168,7 @@ export async function setListItemNote(
     .eq("fragrance_id", fragranceId)
     .select("list_id");
   if (error || !data?.length) return { ok: false };
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -188,7 +188,7 @@ export async function reorderList(
     console.error("[lists] reorder", error.code, error.message);
     return { ok: false };
   }
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -231,7 +231,7 @@ export async function setListLike(listId: string, like: boolean): Promise<{ ok: 
     ? await supabase.from("list_likes").insert({ user_id: userId, list_id: listId })
     : await supabase.from("list_likes").delete().eq("user_id", userId).eq("list_id", listId);
   if (error && error.code !== "23505") return { ok: false };
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 
@@ -272,7 +272,7 @@ export async function uploadListCover(
     return { ok: false };
   }
   await removeCoverFiles(userId, listId, path);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true, url };
 }
 
@@ -287,7 +287,7 @@ export async function removeListCover(listId: string): Promise<{ ok: boolean }> 
     .eq("user_id", userId);
   if (error) return { ok: false };
   await removeCoverFiles(userId, listId, null);
-  revalidatePath("/", "layout");
+  refreshAfterChange();
   return { ok: true };
 }
 

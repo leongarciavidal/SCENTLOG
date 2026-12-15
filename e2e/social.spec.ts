@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./test";
 
 import { signUpAndConfirm } from "./helpers";
 
@@ -59,11 +59,15 @@ test("review, follow, like, comment and see it in the activity feed", async ({ b
   const review = ben.locator("article", { hasText: "A soft desert haze" });
   await review.getByRole("button", { name: /Like · No likes/ }).click();
   await expect(review.getByRole("button", { name: /Unlike · 1 like/ })).toBeVisible();
-  await ben.reload();
-  await expect(review.getByRole("button", { name: /Unlike · 1 like/ })).toHaveAttribute(
-    "aria-pressed",
-    "true",
-  );
+  // Stored: after a reload (once the server has saved it) the like is still there.
+  await expect(async () => {
+    await ben.reload();
+    await expect(review.getByRole("button", { name: /Unlike · 1 like/ })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+      { timeout: 2000 },
+    );
+  }).toPass({ timeout: 15_000 });
 
   await review.getByRole("link", { name: /Read review/ }).click();
   await expect(ben).toHaveURL(/\/en\/reviews\//);

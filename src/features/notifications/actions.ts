@@ -6,8 +6,9 @@ import { z } from "zod";
 import { SEEN_COOKIE } from "./constants";
 
 /**
- * Remembers that notifications up to `latest` have been seen. Setting the
- * cookie in a Server Action re-renders the layout, so the header badge clears.
+ * Remembers that notifications up to `latest` have been seen. MarkSeen
+ * normally writes the cookie in the browser; this is only needed once, to
+ * replace an older server-only (httpOnly) cookie with the readable one.
  */
 export async function markNotificationsSeen(latest: string) {
   const parsed = z.iso.datetime({ offset: true }).safeParse(latest);
@@ -23,6 +24,8 @@ export async function markNotificationsSeen(latest: string) {
     maxAge: 60 * 60 * 24 * 365,
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production",
-    httpOnly: true,
+    // Read by the header in the browser to count new notifications; it only
+    // holds a timestamp.
+    httpOnly: false,
   });
 }

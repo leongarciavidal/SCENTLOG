@@ -5,18 +5,6 @@ import { createClient } from "@/lib/supabase/server";
 
 import { VISIBLE_STATUSES, type DiaryStatus } from "./schemas";
 
-/** The signed-in user's entry for a fragrance (or null). */
-export async function getMyDiaryEntry(userId: string, fragranceId: string) {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("user_fragrances")
-    .select("id, status, rating, notes, is_private, added_on, quantity, bottle_sizes_ml, tags")
-    .eq("user_id", userId)
-    .eq("fragrance_id", fragranceId)
-    .maybeSingle();
-  return data;
-}
-
 export const COLLECTION_SORTS = ["recent", "rating", "az"] as const;
 export type CollectionSort = (typeof COLLECTION_SORTS)[number];
 export const COLLECTION_PAGE_SIZE = 24;

@@ -12,6 +12,7 @@ import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/env";
 
 import { MotionRuntime } from "@/features/motion/MotionRuntime";
+import { ViewerProvider } from "@/features/viewer/ViewerProvider";
 import { THEME_SCRIPT } from "@/features/theme/theme";
 
 import "../globals.css";
@@ -65,10 +66,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           >
             {t("skipToContent")}
           </a>
-          <SiteHeader />
-          <main id="main" className="flex-1">
-            {children}
-          </main>
+          <ViewerProvider>
+            <SiteHeader />
+            <main id="main" className="flex-1">
+              {children}
+            </main>
+          </ViewerProvider>
           <SiteFooter showJournal={await hasPublishedJournal()} />
           <MotionRuntime />
         </NextIntlClientProvider>
