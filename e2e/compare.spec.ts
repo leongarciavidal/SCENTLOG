@@ -6,7 +6,7 @@ test("compare fragrances from a fragrance page, add one by search and share the 
 }) => {
   test.setTimeout(60_000);
   await page.goto("/en/fragrances/dior-sauvage-edt");
-  await page.getByRole("link", { name: "Compare", exact: true }).click();
+  await page.getByRole("main").getByRole("link", { name: "Compare", exact: true }).click();
   await expect(page).toHaveURL(/\/en\/compare\?f=dior-sauvage-edt$/);
   await expect(page.getByText("Add at least one more fragrance")).toBeVisible();
 

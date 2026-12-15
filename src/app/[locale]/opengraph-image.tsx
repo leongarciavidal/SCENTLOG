@@ -2,6 +2,11 @@ import { ImageResponse } from "next/og";
 
 import { routing } from "@/i18n/routing";
 
+// One image per language, generated at build time (not on every request).
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = "SCENTLOG — A diary of fragrance";

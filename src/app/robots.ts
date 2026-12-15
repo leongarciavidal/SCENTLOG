@@ -15,6 +15,8 @@ export default function robots(): MetadataRoute.Robots {
         "/*/feed",
         "/*/notifications",
         "/*/wrapped",
+        // Any pair of fragrances is a URL: endless, and the page is noindex anyway.
+        "/*/compare",
         "/*/login",
         "/*/signup",
         "/*/forgot-password",
